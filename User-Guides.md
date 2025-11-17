@@ -1,1 +1,26 @@
+# Introduction
+
+The x app allows you to create and save data.
+
+|Information Type| Description|
+---|---
+|Concept|Use it to provide conceptual information.
+|Task| Use it to provide instructional information.
+|Reference|Use it to provide reference information.
+
+|col1|col2|col3|
+--- | --- | -- |
+|Data|Text|More text
+|Data|Text|More text
+|Data|Text|More text
+
+
+## Heading 2
+
+### Heading 3
+
+#### Heading 4
+
+##### Heading 5
+
 Welcome to the Tech-writing-portfolio wiki!
