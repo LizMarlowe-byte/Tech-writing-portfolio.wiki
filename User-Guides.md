@@ -14,7 +14,9 @@ The x app allows you to create and save data.
 |Data|Text|More text
 |Data|Text|More text
 
-[text](url)
+[link text](mailto:email address)
+Example:
+[Liz.Marlowe@gmail.com](mailto:Liz.Marlowe@gmail.com)
 
 
 ## Heading 2
