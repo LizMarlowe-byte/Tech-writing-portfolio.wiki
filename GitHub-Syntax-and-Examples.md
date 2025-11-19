@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [Heading 2](#Heading-2)
+2. [Heading 2](#this-is-an-overview-topic)
 
 # This is an Overview topic
 
