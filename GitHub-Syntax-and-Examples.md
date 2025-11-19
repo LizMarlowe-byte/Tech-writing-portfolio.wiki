@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [My topic subtitle](#my-topic-subtitle)
+2. [Heading 2](#Heading-2)
 
 # Introduction
 
@@ -21,9 +21,6 @@ The x app allows you to create and save data.
 [link text](mailto:email address)
 Example:
 [Liz.Marlowe@gmail.com](mailto:Liz.Marlowe@gmail.com)
-
-
-
 
 ## Heading 2
 
