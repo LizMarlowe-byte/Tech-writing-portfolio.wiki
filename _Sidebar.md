@@ -2,7 +2,7 @@
 # Documentation Navigation
 
 ## 📚 User Guides
-- [Getting Started](User-Guides-Getting-Started)
+- [User Guide 1](User-Guide-1)
 - [Advanced Features](User-Guides-Advanced-Features)
 - [Troubleshooting](User-Guides-Troubleshooting)
 
