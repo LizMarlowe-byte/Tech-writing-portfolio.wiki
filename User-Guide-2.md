@@ -1,1 +1,1 @@
-This will be user guide 2.
+This will be the content for User Guide 2.
