@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Introduction)
+2. [My topic subtitle](#my-topic-subtitle)
+
 # Introduction
 
 The x app allows you to create and save data.
@@ -18,9 +22,7 @@ The x app allows you to create and save data.
 Example:
 [Liz.Marlowe@gmail.com](mailto:Liz.Marlowe@gmail.com)
 
-# Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My topic subtitle](#my-topic-subtitle)
+
 
 
 ## Heading 2
