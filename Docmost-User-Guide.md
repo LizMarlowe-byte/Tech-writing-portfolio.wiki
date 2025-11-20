@@ -1,5 +1,5 @@
 :warning: **DISCLAIMER**  
-This user guide is created for portfolio purposes and is based on an open-source application. Some content may be modified or adapted to demonstrate technical writing skills and may not fully reflect the current functionality or official documentation of the application. For accurate and up-to-date information, please refer to the official project repository and documentation.
+Although this user guide is based on a real open-source application, it was created for portfolio purposes only. Some content may be modified or adapted to demonstrate technical writing skills and might not fully reflect the current or accurate functionality of the application. For accurate and up-to-date information, please refer to the application's official project repository and documentation.
 
 ***
 
