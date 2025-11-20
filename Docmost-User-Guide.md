@@ -36,9 +36,10 @@ Install our Cloud-hosted version of Docmost, and set up your profile and prefere
 
 Install the Cloud-hosted version of Docmost. 
 
-> **Note:** To install the 
+> **Note:** To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
+
 > [!NOTE]
-> To install the enterprise version of Docmost, refer to the [installation instructions](https://docmost.com/docs/installation/).
+> To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
 
 ## Create account
 
