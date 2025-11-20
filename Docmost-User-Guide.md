@@ -21,18 +21,20 @@ This guide is designed for users who want to create and share content in a wiki 
 
 ## Key features
 
-- **Collaborative real-time, rich text editor**: Work together with other defined users on the same pages in real time. With built-in support for _Draw.io_, _Excalidraw_ and _Mermaid_ diagramming tools, you can add highly professional graphics to your content.
+- **Collaborative real-time, rich text editor**: Work together with other defined users on the same pages in real time. With built-in support for _Draw.io_, _Excalidraw_ and _Mermaid_ diagramming tools, add highly professional graphics to your content.
 - **Highly organized collaboration areas**: Create Spaces to organize your wiki pages by team, projects, or departments for easy and targeted collaboration.
-- **Permissions management**: Control access to content by defining permissions for all users. You can define permissions for individual users or groups of users, simplifying access across your workspace.
+- **Permissions management**: Control access to content by defining permissions for all users. Define permissions for individual users or groups of users, simplifying access across your workspace.
 - **History and version control**: Track all changes with a comprehensive version history.
 - **Optimized search functionality**: Quickly and easily find the information you need with powerful search capabilities.
 - **File import and export integration**: Import and export pages in Markdown and HTML formats using Zip import, Notion import, and Confluence import.
 
 # Getting Started with Docmost
 
+Install our Cloud-hosted version of Docmost, and set up your profile and preferences.
+
 ## Install Docmost
 
-Install the Cloud-hosted version of Docmost, 
+Install the Cloud-hosted version of Docmost. 
 
 ## Create account
 
