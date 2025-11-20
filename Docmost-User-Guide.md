@@ -7,7 +7,7 @@ Although this user guide is based on a real open-source application, it was crea
 
 Document is an open-source collaborative wiki that provides easy and robust content creation and real-time collaboration.
 
-## Docmost overview
+## Overview
 
 Docmost allows multiple users to work on the same page in real time without overwriting each other. It is an open-source collaborative wiki that provides an alternative to Notion and Confluence. Docmost allows you to create, collaborate and share knowledge with dedicated collaborators. You can use Docmost to manage a wiki, knowledge base, or even project documentation.
 
@@ -20,8 +20,6 @@ Using a rich text editor with built-in support for _Draw.io_, _Excalidraw_ and _
 This guide is designed for users who want to create and share content in a wiki format and collaborate with other users.
 
 ## Key features
-
-Docmost supports the following key features:
 
 - Collaborative real-time editor:
 
