@@ -1,4 +1,4 @@
-**DISCLAIMER**  
+:warning: **DISCLAIMER**  
 This user guide is created for portfolio purposes and is based on an open-source application. Some content may be modified or adapted to demonstrate technical writing skills and may not fully reflect the current functionality or official documentation of the application. For accurate and up-to-date information, please refer to the official project repository and documentation.
 
 ***
