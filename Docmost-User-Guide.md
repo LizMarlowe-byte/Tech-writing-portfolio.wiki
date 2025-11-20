@@ -53,6 +53,9 @@ Set up your account for the Cloud-hosted version of Docmost, which provides you 
 
 ![Create workspace screen](../Images/DocMost2.png "Create workspace")
 
+![Create workspace screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png "Create workspace")
+
+
 
 
 
