@@ -4,5 +4,5 @@ Docmost is an open-source collaborative wiki that allows multiple users to work 
 
 Using Docmost, you can create areas of collaboration, or _Spaces_, for different teams, projects or departments with defined permissions for each Space. Spaces allows you to organize and optimize your collaboration work. You can also publicly share specific pages, allowing anyone with a link to view them.
 
-Using a rich text editor with built-in support for _Draw.io_, _Excalidraw_ and _Mermaid_ diagramming tools, you can easily create highly professional and visually appealing content in Docmost. You can also easily import and export pages in Markdown and HTML formats.
+Using a rich text editor with built-in support for _Draw.io_, _Excalidraw_ and _Mermaid_ diagramming tools, you can easily create highly professional and visually appealing content in Docmost. You can also import and export pages in Markdown and HTML formats.
 
