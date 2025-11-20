@@ -2,7 +2,7 @@
 # Documentation Navigation
 
 ## 📚 User Guides
-- [User Guide 1](User-Guide-1)
+- [Docmost User Guide](Docmost-User-Guide)
 - [User Guide 2](User-Guide-2)
 - [User Guide 3](User-Guide-3)
 
