@@ -36,7 +36,7 @@ This guide is designed for users who want to create and share content in a wiki 
 
 # Getting Started with Docmost
 
-Install our Cloud-hosted version of Docmost, and set up your profile and preferences.
+Set up your account for our Cloud-hosted version of Docmost. Then, set up your profile and preferences.
 
 ## Set up your account
 
