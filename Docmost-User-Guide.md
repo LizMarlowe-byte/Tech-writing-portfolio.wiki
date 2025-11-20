@@ -36,6 +36,10 @@ Install our Cloud-hosted version of Docmost, and set up your profile and prefere
 
 Install the Cloud-hosted version of Docmost. 
 
+> **Note:** To install the 
+> [!NOTE]
+> To install the
+
 ## Create account
 
 ## Set profile and preferences
