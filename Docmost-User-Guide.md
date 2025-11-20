@@ -50,7 +50,7 @@ Set up your account for the Cloud-hosted version of Docmost, which provides you 
 2. From **Create workspace**, do one of the following:
     - Select **Signup with Google** and select a Google account displayed on the following screen (depending if you have a Google account to select).
     - Enter your name, email and password. Select **Create workspace**.
-![Create workspace screen](images/DocMost2.png "Create workspace")
+![Create workspace screen](Images/DocMost2.png "Create workspace")
 
 
 
