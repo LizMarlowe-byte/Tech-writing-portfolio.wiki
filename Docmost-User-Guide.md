@@ -45,7 +45,7 @@ Set up the Cloud-hosted version of Docmost, which provides you with web-based, t
 > **Note:** To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
 
 **Procedure**
-1. Go to (https://app.docmost.com/create?utm_medium=installation).
+1. [Create your workspace](https://app.docmost.com/create?utm_medium=installation).
 2. 
 
 
