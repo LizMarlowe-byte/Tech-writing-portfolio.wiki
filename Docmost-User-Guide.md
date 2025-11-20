@@ -3,6 +3,12 @@ Although this user guide is based on a real open-source application, it was crea
 
 ***
 
+# Table of Contents
+1. [Introduction to Docmost](#introduction-to-docmost)
+2. [Getting Started with Docmost](#getting-started-with-docmost)
+3. [Heading 3](#heading-3)
+4. [Heading 4](#heading-4)
+
 # Introduction to Docmost
 
 Document is an open-source collaborative wiki that provides easy and robust content creation and real-time collaboration.
