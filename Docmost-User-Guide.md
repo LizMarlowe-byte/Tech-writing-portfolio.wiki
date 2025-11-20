@@ -38,9 +38,9 @@ This guide is designed for users who want to create and share content in a wiki 
 
 Install our Cloud-hosted version of Docmost, and set up your profile and preferences.
 
-## Install Docmost
+## Set up your account
 
-Install the Cloud-hosted version of Docmost. 
+Set up the Cloud-hosted version of Docmost, which provides you with web-based, thin client access through your browser. 
 
 > **Note:** To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
 
