@@ -40,13 +40,15 @@ Install our Cloud-hosted version of Docmost, and set up your profile and prefere
 
 ## Set up your account
 
-Set up the Cloud-hosted version of Docmost, which provides you with web-based, thin client access through your browser. 
+Set up your account for the Cloud-hosted version of Docmost, which provides you with web-based, thin client access through your browser. 
 
 > **Note:** To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
 
 **Procedure**
 1. To create your workspace, [click here](https://app.docmost.com/create?utm_medium=installation).
-2. From Create workspace, do one of the following:
+The system prompts you to create your workspace.
+![Create workspace screen](images/workflow-diagram.png "Create workspace")
+2. From **Create workspace**, do one of the following:
     - Select **Signup with Google** and select a Google account displayed on the following screen (depending if you have a Google account to select).
     - Enter your name, email and password. Select **Create workspace**.
 
