@@ -9,11 +9,11 @@ Document is an open-source collaborative wiki that provides easy and robust cont
 
 ## Overview
 
-Docmost allows multiple users to work on the same page in real time without overwriting each other. It is an open-source collaborative wiki that provides an alternative to Notion and Confluence. Docmost allows you to create, collaborate and share knowledge with dedicated collaborators. You can use Docmost to manage a wiki, knowledge base, or even project documentation.
+Docmost allows multiple users to work on the same page in real time without overwriting the content of other users. It is an open-source collaborative wiki that provides an alternative to Notion and Confluence. Docmost allows you to create, collaborate and share knowledge with dedicated collaborators. You can use Docmost to manage a wiki, knowledge base, or even project documentation.
 
 Using Docmost, you can create areas of collaboration, or _Spaces_, for different teams, projects or departments with defined permissions for each Space. Spaces allow you to organize and optimize your collaboration work. You can also publicly share specific pages, allowing anyone with a link to view them.
 
-Using a rich text editor with built-in support for _Draw.io_, _Excalidraw_ and _Mermaid_ diagramming tools, you can easily create highly professional and visually appealing content in Docmost. You can also import and export pages in Markdown and HTML formats.
+Using a rich text editor with built-in support for multiple diagramming tools, you can easily create highly professional and visually appealing content in Docmost. You can also import and export pages in Markdown and HTML formats.
 
 ## Target audience
 
@@ -21,8 +21,23 @@ This guide is designed for users who want to create and share content in a wiki 
 
 ## Key features
 
-- Collaborative real-time editor:
+- **Collaborative real-time, rich text editor**: Work together with other defined users on the same pages in real time. With built-in support for _Draw.io_, _Excalidraw_ and _Mermaid_ diagramming tools, you can add highly professional graphics to your content.
+- **Highly organized collaboration areas**: Create Spaces to organize your wiki pages by team, projects, or departments for easy and targeted collaboration.
+- **Permissions management**: Control access to content by defining permissions for all users. You can define permissions for individual users or groups of users, simplifying access across your workspace.
+- **History and version control**: Track all changes with a comprehensive version history.
+- **Optimized search functionality**: Quickly and easily find the information you need with powerful search capabilities.
+- **File import and export integration**: Import and export pages in Markdown and HTML formats using Zip import, Notion import, and Confluence import.
 
 # Getting Started with Docmost
+
+## Install Docmost
+
+Install the Cloud-hosted version of Docmost, 
+
+## Create account
+
+## Set profile and preferences
+
+
 
 
