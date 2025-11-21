@@ -71,7 +71,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ![Update My Profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile")
 
-|Profile Setting|Description|
+|Setting        |Description|
 |:--------------|:----------| 
 |Name           |Displays your profile name.
 |Email          |Displays your email address.
@@ -86,9 +86,9 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ![Update My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost7.png "Update My Preferences")
 
-|Preference Setting|Description|
- --- | --- | 
-|Theme|Defines the color scheme used in the application: <ul><li>Light: Application has a light color scheme.</li><li>Dark: Application has a dark color scheme.</li><li>System settings: Application maintains the default color scheme.</li></ul>
+|Setting|Description|
+|:------|:----------| 
+|Theme  |Defines the color scheme used in the application: <ul><li>Light: Application has a light color scheme.</li><li>Dark: Application has a dark color scheme.</li><li>System settings: Application maintains the default color scheme.</li></ul>
 |Language|Defines the language used on the user interface. Docmost supports 12 languages.
 |Full Page Width|Defines the page width used by the application.
 |Default page edit mode|Defines the default page mode: <ul><li>**Edit**: Default page mode is **Edit**, which provides for a seamless editing experience.</li><li>**Read**: Default page mode is **Read**, which provides more security when using the application. To make any changes in this mode, you need to manually change the mode to **Edit**.</li></ul>
