@@ -83,10 +83,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 |Field|Description|
  --- | --- | 
-|Theme|Defines the theme in the application: 
-* Light: Application has a light background. 
-* Dark: Application has a dark background. 
-* System settings: Application maintains the default background theme.
+|Theme|Defines the theme in the application: <ul><li>Light: Application has a light background.</li><li>Dark: Application has a dark background.</li><li>System settings: Application maintains the default background theme.</li></ul>
 |Language|Text|
 |Full Page Width|Text|
 |Default page edit mode|
