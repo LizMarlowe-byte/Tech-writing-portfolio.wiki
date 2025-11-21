@@ -69,6 +69,9 @@ After setting up your Docmost account, define your profile settings and preferen
 
 2. From the **My Profile** page, you can update your name, email, and password. To set up two-factor authentication, select **Add 2FA method** and follow the instructions to set up and verify this authentication method.
 
+![Update My Profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile")
+
+
 
 
 
