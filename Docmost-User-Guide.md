@@ -40,7 +40,7 @@ Set up your account for our Cloud-hosted version of Docmost. Then, set up your p
 
 ## Set up your account
 
-Set up your account for the Cloud-hosted version of Docmost, which provides you with web-based, thin client access through your browser. 
+Set up your account for the cloud-hosted version of Docmost, which provides you with web-based, thin client access through your browser. 
 
 > **Note:** To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
 
