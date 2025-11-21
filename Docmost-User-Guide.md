@@ -75,7 +75,13 @@ After setting up your Docmost account, define your profile settings and preferen
 
 3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
 
-![Update My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost6.png "Update My Preferences")
+![My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost6.png "My Preferences")
+
+4. From the **My Preferences** page, select a theme, language, full page width preference and default page edit mode. 
+
+> **Note:** To provide more editing restrictions, select **Read** for **Default page edit mode**. To make any changes, you need to manually change the edit mode to **Edit**.
+
+![Update My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost7.png "Update My Preferences")
 
 
 
