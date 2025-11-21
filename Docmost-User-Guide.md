@@ -53,8 +53,6 @@ Within a space, you can create and manage individual documents, or **_pages_**, 
 
 ![Workspaces, spaces, and pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost8.png "Workspaces, spaces, and pages")
 
-
-
 # Getting Started with Docmost
 
 Set up your account for our Cloud-hosted version of Docmost. Then, set up your profile and preferences.
