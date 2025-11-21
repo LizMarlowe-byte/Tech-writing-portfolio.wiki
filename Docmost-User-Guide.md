@@ -73,11 +73,6 @@ After setting up your Docmost account, define your profile settings and preferen
 
 > **Note:** To set up two-factor authentication, select **Add 2FA method** and follow the instructions to set up and verify this authentication method.
 
-|col1|col2|col3|
---- | --- | -- |
-|Data|Text|More text
-|Data|Text|More text
-|Data|Text|More text
 
 
 
