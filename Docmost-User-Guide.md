@@ -53,9 +53,9 @@ Set up your account for the Cloud-hosted version of Docmost, which provides you 
 
     ![Create workspace screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png "Create workspace")
 
-As soon as you create your workspace, the system displays the Docmost Home screen. By default, it creates a General Space and adds you as the first member.
+``As soon as you create your workspace, the system displays the Docmost Home screen. By default, it creates a General Space and adds you as the first member.
 
-![Docmost Home Screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost1.png "Docmost home screen")
+``![Docmost Home Screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost1.png "Docmost home screen")
 
 ## Set your profile settings and preferences
 
