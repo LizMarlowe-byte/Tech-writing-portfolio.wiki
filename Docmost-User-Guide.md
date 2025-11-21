@@ -73,6 +73,10 @@ After setting up your Docmost account, define your profile settings and preferen
 
 > **Note:** To set up two-factor authentication, select **Add 2FA method** and follow the instructions to set up and verify this authentication method.
 
+3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
+
+![Update My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost6.png "Update My Preferences")
+
 
 
 
