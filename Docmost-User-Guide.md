@@ -57,14 +57,12 @@ As soon as you create your workspace, the system displays the Docmost Home scree
 
 ![Docmost Home Screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost1.png "Docmost home screen")
 
+## Set your profile settings and preferences
 
+After setting up your Docmost account, define your profile settings and preferences.
 
+1. From the **My workspace** drop-down list, select **My profile**.
 
-
-
-## Create account
-
-## Set profile and preferences
 
 
 
