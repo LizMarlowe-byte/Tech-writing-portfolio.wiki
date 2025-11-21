@@ -13,7 +13,7 @@ Although this user guide is based on a real open-source application, it was crea
 
 Document is an open-source collaborative wiki that provides easy and robust content creation and real-time collaboration.
 
-**Topics**
+**Topics**:
 
 * [Overview](#overview)
 * [Target audience](#target-audience)
@@ -43,6 +43,11 @@ This guide is designed for users who want to create and share content in a wiki 
 # Getting Started with Docmost
 
 Set up your account for our Cloud-hosted version of Docmost. Then, set up your profile and preferences.
+
+**Topics**:
+
+* [Set up your account](#set-up-your-account)
+* [Set your profile settings and preferences](#set-your-profile-settings-and-preferences)
 
 ## Set up your account
 
@@ -84,7 +89,7 @@ After setting up your Docmost account, define your profile settings and preferen
 |Password       |Allows you to change your password.
 |2-step verification|Allows you to set up two-factor authentication. Select **Add 2FA method** and follow the instructions to set up this authentication method.
 
-3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
+3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2 px solide #000; border-radius: 8 px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
 
 ![My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost6.png "My Preferences")
 
