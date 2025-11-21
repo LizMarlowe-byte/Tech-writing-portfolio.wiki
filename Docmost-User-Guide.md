@@ -72,10 +72,10 @@ After setting up your Docmost account, define your profile settings and preferen
 ![Update My Profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile")
 
 |Profile Setting|Description|
- --- | --- | 
-|Name| Displays your profile name.
-|Email|Displays your email address.
-|Password|Allows you to change your password.
+|:--------------|:----------| 
+|Name           |Displays your profile name.
+|Email          |Displays your email address.
+|Password       |Allows you to change your password.
 |2-step verification|Allows you to set up two-factor authentication. Select **Add 2FA method** and follow the instructions to set up this authentication method.
 
 3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
