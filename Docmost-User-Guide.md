@@ -71,7 +71,12 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ![Update My Profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile")
 
-> **Note:** To set up two-factor authentication, select **Add 2FA method** and follow the instructions to set up and verify this authentication method.
+|Profile Setting|Description|
+ --- | --- | 
+|Name| Displays your profile name.
+|Email|Displays your email address.
+|Password|Allows you to change your password.
+|2-step verification|Allows you to set up two-factor authentication. Select **Add 2FA method** and follow the instructions to set up this authentication method.
 
 3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
 
@@ -81,14 +86,13 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ![Update My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost7.png "Update My Preferences")
 
-|Field|Description|
+|Preference Setting|Description|
  --- | --- | 
-|Theme|Defines the theme in the application: <ul><li>Light: Application has a light background.</li><li>Dark: Application has a dark background.</li><li>System settings: Application maintains the default background theme.</li></ul>
-|Language|Text|
-|Full Page Width|Text|
-|Default page edit mode|
+|Theme|Defines the color scheme used in the application: <ul><li>Light: Application has a light color scheme.</li><li>Dark: Application has a dark color scheme.</li><li>System settings: Application maintains the default color scheme.</li></ul>
+|Language|Defines the language used on the user interface. Docmost supports 12 languages.
+|Full Page Width|Defines the page width used by the application.
+|Default page edit mode|Defines the default page mode: <ul><li>**Edit**: Default page mode is **Edit**, which provides for a seamless editing experience.</li><li>**Read**: Default page mode is **Read**, which provides more security when using the application. To make any changes in this mode, you need to manually change the mode to **Edit**.</li></ul>
 
-> **Note:** To provide more editing restrictions, select **Read** for **Default page edit mode**. To make any changes, you need to manually change the edit mode to **Edit**.
 
 
 
