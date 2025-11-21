@@ -79,9 +79,16 @@ After setting up your Docmost account, define your profile settings and preferen
 
 4. From the **My Preferences** page, select a theme, language, full page width preference and default page edit mode. 
 
-> **Note:** To provide more editing restrictions, select **Read** for **Default page edit mode**. To make any changes, you need to manually change the edit mode to **Edit**.
-
 ![Update My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost7.png "Update My Preferences")
+
+|Field|Description|
+ --- | --- | 
+|Theme|Defines the theme in the application: Light
+|Language|Text|
+|Full Page Width|Text|
+|Default page edit mode|
+
+> **Note:** To provide more editing restrictions, select **Read** for **Default page edit mode**. To make any changes, you need to manually change the edit mode to **Edit**.
 
 
 
