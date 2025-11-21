@@ -6,8 +6,10 @@ Although this user guide is based on a real open-source application, it was crea
 # Table of Contents
 1. [Introduction to Docmost](#introduction-to-docmost)
 2. [Getting Started with Docmost](#getting-started-with-docmost)
-3. [Heading 3](#heading-3)
-4. [Heading 4](#heading-4)
+3. [Managing workspaces](#managing-workspaces)
+4. [Managing spaces](#managing-spaces)
+5. [Managing pages](#managing-pages)
+6. [Defining permissions](#defining-permissions)
 
 # Introduction to Docmost
 
@@ -40,6 +42,12 @@ This guide is designed for users who want to create and share content in a wiki 
 - **History and version control**: Track all changes with a comprehensive version history.
 - **Optimized search functionality**: Quickly and easily find the information you need with powerful search capabilities.
 - **File import and export integration**: Import and export pages in Markdown and HTML formats using Zip import, Notion import, and Confluence import.
+
+## Workspaces, spaces, and pages
+
+A _workspace_ is the top-level entity in Docmost for organizing your documentation and collaboration efforts. It includes all of your content. Within a workspace, you can create multiple _spaces_ to categorize and manage information related to different teams, projects, or departments. Within a space, you can create and manage individual documents, or _pages_, which contain the content itself.
+
+
 
 # Getting Started with Docmost
 
