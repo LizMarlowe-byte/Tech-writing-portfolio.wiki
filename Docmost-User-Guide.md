@@ -63,7 +63,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 **Procedure**
 
-1. From the **My workspace** drop-down list, select **My profile**.
+1. From the <img src="DocMost3.png" alt="icon" style="width:1em; height:1em; vertical-align:middle;"> **My workspace** drop-down list, select **My profile**.
 
 
 
