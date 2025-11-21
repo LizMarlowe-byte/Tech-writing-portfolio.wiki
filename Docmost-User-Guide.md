@@ -65,7 +65,10 @@ After setting up your Docmost account, define your profile settings and preferen
 
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My profile**.
 
-![My profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost4.png "My profile")
+![My profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost1.png "My profile")
+
+
+
 
 
 
