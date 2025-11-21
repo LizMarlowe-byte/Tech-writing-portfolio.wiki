@@ -61,6 +61,8 @@ As soon as you create your workspace, the system displays the Docmost Home scree
 
 After setting up your Docmost account, define your profile settings and preferences.
 
+**Procedure**
+
 1. From the **My workspace** drop-down list, select **My profile**.
 
 
