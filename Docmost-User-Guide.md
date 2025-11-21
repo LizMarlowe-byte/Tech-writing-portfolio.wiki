@@ -15,10 +15,9 @@ Document is an open-source collaborative wiki that provides easy and robust cont
 
 **Topics**
 
-***
-[Overview](#overview)
-[Target audience](#target-audience)
-[Key features](#key-features)
+* [Overview](#overview)
+* [Target audience](#target-audience)
+* [Key features](#key-features)
 
 ## Overview
 
