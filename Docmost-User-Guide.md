@@ -20,7 +20,7 @@ Document is an open-source collaborative wiki that provides easy and robust cont
 * [Overview](#overview)
 * [Target audience](#target-audience)
 * [Key features](#key-features)
-* [Workspaces, spaces, and pages](#workspaces,-spaces,-and-pages)
+* [Workspaces, spaces, and pages](#workspaces-spaces-and-pages)
 
 ## Overview
 
@@ -45,7 +45,7 @@ This guide is designed for users who want to create and share content in a wiki 
 
 ## Workspaces, spaces, and pages
 
-A _workspace_ is the top-level entity in Docmost for organizing your documentation and collaboration efforts. It includes all of your content. Within a workspace, you can create multiple _spaces_ to categorize and manage information related to different teams, projects, or departments. Within a space, you can create and manage individual documents, or _pages_, which contain the content itself.
+A **_workspace_ **is the top-level entity in Docmost for organizing your documentation and collaboration efforts. It includes all of your content. Within a workspace, you can create multiple **_spaces_ **to categorize and manage information related to different teams, projects, or departments. Within a space, you can create and manage individual documents, or **_pages_**, which contain the content itself.
 
 
 
