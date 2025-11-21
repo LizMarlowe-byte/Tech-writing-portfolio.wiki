@@ -18,6 +18,7 @@ Document is an open-source collaborative wiki that provides easy and robust cont
 * [Overview](#overview)
 * [Target audience](#target-audience)
 * [Key features](#key-features)
+* [Workspaces, spaces, and pages](#workspaces,-spaces,-and-pages)
 
 ## Overview
 
