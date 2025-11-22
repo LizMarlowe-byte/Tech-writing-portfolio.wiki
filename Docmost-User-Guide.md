@@ -51,6 +51,7 @@ Within a workspace, you can create multiple **_spaces_** to categorize and manag
 
 Within a space, you can create and manage individual documents, or **_pages_**, which contain the content itself.
 
+![Workspaces, spaces, and pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost8.png "Workspaces, spaces, and pages")
 
 # Getting Started with Docmost
 
