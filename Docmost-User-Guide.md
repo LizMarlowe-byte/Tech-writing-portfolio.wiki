@@ -45,7 +45,7 @@ This guide is designed for users who want to create and share content in a wiki 
 
 ## Workspaces, spaces, and pages
 
-A **_workspace_** is the top-level entity in Docmost for organizing your documentation and collaboration efforts. It includes all of your content. 
+In Docmost, A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content. 
 
 Within a workspace, you can create multiple **_spaces_** to categorize and manage information related to different teams, projects, or departments. 
 
