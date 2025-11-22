@@ -117,6 +117,43 @@ After setting up your Docmost account, define your profile settings and preferen
 |Full Page Width|Defines the page width used by the application.
 |Default page edit mode|Defines the default page mode: <ul><li>**Edit**: Default page mode is **Edit**, which provides for a seamless editing experience.</li><li>**Read**: Default page mode is **Read**, which provides more security when using the application. To make any changes in this mode, you need to manually change the mode to **Edit**.</li></ul>
 
+# Managing workspaces
+
+Define settings for your workspaces, and invite others to collaborate within each workspace.
+
+**Topics**:
+
+* [Define workspace settings](#Define-workspace-settings)
+* [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration)
+
+# Managing spaces
+
+Within a workspace, create spaces. Invite and manage members for collaboration. You can export spaces.
+
+**Topics**:
+
+* [Create a space](#Create-a-space)
+* [Edit space settings](#Edit-space-settings)
+* [Invite members for space collaboration](#invite-members-for-space-collaboration)
+* [Remove members from a space](#remove-members-from-a-space)
+* [Export a space](#Export-a-space)
+* [Delete a space](#Delete-a-space)
+
+# Managing pages
+
+Within a space, create pages. <description about what to do with pages.>
+
+**Topics**:
+
+* [Create a page](#Create-a-page)
+* [Move a page](#Move-a-page)
+* [Copy a page](#copy-a-page)
+* [Create a page hierarchy](#create-a-page-hierarchy)
+* [Place a page in the sidebar](#Place-a-page-in-the-sidebar)
+* [Import a page](#Import-a-page)
+* [Export a page](#Import-a-page)
+
+
 
 
 
