@@ -262,7 +262,7 @@ Invite people to collaborate in your workspace.
 
         - **Member**: Members have member privileges for the workspace, including creating content and adding pages within all spaces on the workspace.
 
-**NOTE**: If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+          If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
 
    3. In the **Add to groups** field, search for and select the groups for which you want the invited members to have access. (If you have _not _ created any groups yet, leave this field blank. You can add members to groups at a later time.)
  
