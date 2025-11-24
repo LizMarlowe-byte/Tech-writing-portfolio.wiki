@@ -219,7 +219,7 @@ Invite people to collaborate in your workspace.
 
 > **Note:** If you want to assign different roles to different members, complete steps #1-4 for members for whom you want to assign the same role. Then, repeat steps #1-4 for members for whom you want to assign a different role. 
 
-    - In the **Add to groups** field, search for and select the groups for which you want the invited members to have access.
+   - In the **Add to groups** field, search for and select the groups for which you want the invited members to have access.
 
 > **Note:** If you have _not _ created any groups yet, leave this field blank. You can add members to groups at a later time. 
 
