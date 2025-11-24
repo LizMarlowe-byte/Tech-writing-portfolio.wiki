@@ -177,7 +177,7 @@ Create and customize your workspace, and invite others to collaborate within eac
 > **Note:** You cannot change the domain name, **.docmost.com**.).
 
    
-
+![Workspace settings applied](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost13.png "Workspace settings applied")
 
 
 
