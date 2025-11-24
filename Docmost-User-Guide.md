@@ -260,7 +260,7 @@ Invite people to collaborate in your workspace.
 
     The system sends an email invite to all valid email addresses.
 
-    From the **Members** page, on the **Pending** tab, the system displays all invited members who still need to accept their invitation.
+ 5. From the **Members** page, on the **Pending** tab, view all invited members who still need to accept their invitation.
 
 ---
 
@@ -278,7 +278,7 @@ Invite people to collaborate in your workspace.
 |...            |Allows you to resend or revoke the invitation for the invited member.
 
 
-From the **Members** page, on the **Members** tab, the system displays all invited members who have accepted their invitation.
+ 6. From the **Members** page, on the **Members** tab, view all invited members who have accepted their invitation.
 
 ---
 
