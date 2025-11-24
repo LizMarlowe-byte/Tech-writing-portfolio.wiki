@@ -267,12 +267,13 @@ Invite people to collaborate in your workspace.
 |Invite by email  |Valid email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
 |Select role   |Role for all invited members:<ul><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul> If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
 |Add to groups |Groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
+
           
  4. Select **Send invitation**.
 
-   The system sends an email invite to all valid email addresses.
+    The system sends an email invite to all valid email addresses.
 
-From the **Members** page, on the **Pending** tab, the system displays all invited members who still need to accept their invitation.
+    From the **Members** page, on the **Pending** tab, the system displays all invited members who still need to accept their invitation.
 
 ---
 
