@@ -258,9 +258,9 @@ Invite people to collaborate in your workspace.
 
    2. In the **Select role** field, select the drop-down list and select one of the following roles for all invited members:
 
-        - **Admin**: Members have administrative privileges for the workspace, including inviting and deleting members, editing workspace settings, and assigning permissions to all members. The Admin role cannot delete the workspace.
+        - **Admin**: Members have administrative privileges for the workspace, including inviting and deleting members, editing workspace settings, managing spaces and users within the workspace, and assigning roles to all members. The Admin role _cannot_ delete the workspace.
 
-        - **Member**: Members have member privileges for the workspace, including creating content and adding pages within all spaces on the workspace.
+        - **Member**: Members have member privileges for the workspace, including access to assigned spaces. Members can contribute content based on specific permissions.
 
           If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
 
@@ -291,7 +291,7 @@ From the **Members** page, on the **Pending** tab, the system displays all invit
 |Setting        |Description|
 |:--------------|:----------| 
 |Email          |Email of the member to which the system sent the invitation.
-|Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**).
+|Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). For details on the permissions of the **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).
 |Date           |Date when the invitation was sent. (If sent less than 24 hours ago, it displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.)
 |...            |Allows you to resend or revoke the invitation for the invited member.
 
@@ -310,7 +310,7 @@ From the **Members** page, on the **Members** tab, the system displays all invit
 |:--------------|:----------| 
 |User           |Name and email of the member of the workspace.
 |Status         |Status of the member, which can be either **Active** or **Inactive**. **Inactive** members have _not_ logged into the workspace for at least 30 days.
-|Role           |Role of the member, which can be one of the following:<ul><li>**Owner**: Can perform all operations related to the workspace, including inviting and deleting members, editing workspace settings, assigning permissions to members, and deleting the workspace.</li><li>**Admin**: Can perform the same operations as the Owner role, _except_ for deleting the workspace.</li><li>**Member**: Can become members of groups and spaces in the workspace.</li></ul>
+|Role           |Role of the member, which can be one of the following:<ul><li>**Owner**: Can perform all operations related to the workspace, including inviting and deleting members, editing workspace settings, managing spaces and users within the workspace, assigning roles to all members, and deleting the workspace.</li><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role cannot delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul>
 |...            |Allows you to delete the member.
 
 
