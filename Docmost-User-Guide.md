@@ -278,7 +278,7 @@ Invite people to collaborate in your workspace.
 
    The system sends an email invite to all valid email addresses.
 
-From the **Members** page, on the **Pending** tab, the system displays all invited members who still need to accept their invitation for workspace collaboration.
+From the **Members** page, on the **Pending** tab, the system displays all invited members who still need to accept their invitation.
 
 ---
 
@@ -293,9 +293,25 @@ From the **Members** page, on the **Pending** tab, the system displays all invit
 |Email          |Email of the member to which the system sent the invitation.
 |Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**).
 |Date           |Date when the invitation was sent. (If sent less than 24 hours ago, it displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.
-|...            |Allows you to either resend or revoke the invitation for the invited member.
+|...            |Resend or revoke the invitation for the invited member.
 
 
+From the **Members** page, on the **Members** tab, the system displays all invited members who have accepted their invitation.
+
+---
+
+
+![Members tab](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost19.png "Members tab")
+
+
+---
+
+|Setting        |Description|
+|:--------------|:----------| 
+|User           |Name and email of the member of the workspace.
+|Status         |Status of the member, which can be either **Active** or **Inactive**. **Inactive ** members have not logged into the workspace for at least 30 days.
+|Role           |Role of the member, which can be one of the following:<ul><li>**Owner**: Can perform all operations related to the workspace, including inviting and deleting members, editing workspace settings, and deleting the workspace.</li><li>**Admin**: Can perform all operations related to the workspace, except for deleting the workspace.</li><li>**Member**: Can become members of groups and spaces in the workspace.</li></ul>
+|...            |Deletes the member.
 
 
 
