@@ -217,11 +217,15 @@ Invite people to collaborate in your workspace.
 
         - **Member**: Members have member privileges for the workspace, including creating content and adding pages within all spaces on the workspace.
 
-> **Note:** If you want to assign different roles to different members, complete steps #1-4 for members for whom you want to assign the same role. Then, repeat steps #1-4 for members for whom you want to assign a different role. 
-
    - In the **Add to groups** field, search for and select the groups for which you want the invited members to have access.
+ 
+   - Select **Send invitation**.
+
+![Invite new members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png "Invite new members")
 
 > **Note:** If you have _not _ created any groups yet, leave this field blank. You can add members to groups at a later time. 
+
+> **Note:** If you want to assign different roles to different members, complete steps #1-4 for members for whom you want to assign the same role. Then, repeat steps #1-4 for members for whom you want to assign a different role. 
 
 
 
