@@ -79,7 +79,7 @@ Set up your account for the cloud-hosted version of Docmost, which provides you 
 > **Note:** To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
 
 **Procedure**
-1. To create your workspace, [click here](https://app.docmost.com/create?utm_medium=installation).
+1. [Create your workspace](https://app.docmost.com/create?utm_medium=installation).
 
 2. From the **Create workspace** screen, do one of the following:
     * Select **Signup with Google** and select a Google account (depends on available Google accounts).**
@@ -114,13 +114,25 @@ After setting up your Docmost account, define your profile settings and preferen
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My profile**.
 
 
+---
+
+
 ![My profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost4.png "My profile")
+
+
+---
 
 
 2. From the **My Profile** page, you can update your name, email, and password.
 
 
+---
+
+
 ![Update My Profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile")
+
+
+---
 
 
 |Setting        |Description|
@@ -132,14 +144,24 @@ After setting up your Docmost account, define your profile settings and preferen
 
 3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2 px solid #000; border-radius: 8 px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
 
+---
+
 
 ![My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost6.png "My Preferences")
 
 
+---
+
+
 4. From the **My Preferences** page, select a theme, language, full page width preference and default page edit mode. 
+
+---
 
 
 ![Update My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost7.png "Update My Preferences")
+
+
+---
 
 
 |Setting|Description|
