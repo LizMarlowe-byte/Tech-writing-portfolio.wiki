@@ -156,8 +156,8 @@ Create and customize your workspace, and invite others to collaborate within eac
 ![Workspace settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost11.png "Workspace settings")
 
 
-2. To change the default icon to a customized icon that defines your workspace:
-* Click the icon and select **Upload image**
+2. To change the default icon to a customized icon that defines your workspace:<ul><li>Click the icon and select **Upload image**.</li><li>Dark: Application has a dark color scheme.</li><li>System settings: Application maintains the default color scheme.</li></ul>
+* 
 
 
 
