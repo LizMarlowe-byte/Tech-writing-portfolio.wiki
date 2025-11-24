@@ -209,23 +209,34 @@ Invite people to collaborate in your workspace.
 
 3. From the **Invite new members** screen, do the following:
 
-   - In the **Invite by email** field, enter valid email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
+   1. In the **Invite by email** field, enter valid email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
 
-   - In the **Select role** field, select the drop-down list and select one of the following roles for all invited members:
+   2. In the **Select role** field, select the drop-down list and select one of the following roles for all invited members:
 
         - **Admin**: Members have administrative privileges for the workspace, including creating content and adding pages within all spaces on the workspace, editing workspace settings and assigning permissions to all members.
 
         - **Member**: Members have member privileges for the workspace, including creating content and adding pages within all spaces on the workspace.
 
-   - In the **Add to groups** field, search for and select the groups for which you want the invited members to have access.
+   3. In the **Add to groups** field, search for and select the groups for which you want the invited members to have access.
  
-   - Select **Send invitation**.
+   4. Select **Send invitation**.
 
----
+
+<figure style="text-align:center; margin:20px 0;">
+  <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png" 
+       alt="Invite new members" 
+       style="border: 2px solid #ccc; border-radius: 8px; max-width: 80%; display:block; margin:auto;">
+  <figcaption style="font-style: italic; margin-top: 8px;">
+    Figure 1: Invite new members
+  </figcaption>
+</figure>
+
+
+
 
 <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png" alt="Invite new members" style="border: 2px solid #000; border-radius: 8px; padding: 4px;">
 
----
+
 
 
 
