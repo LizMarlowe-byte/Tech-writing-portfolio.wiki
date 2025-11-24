@@ -150,6 +150,8 @@ Create and customize your workspace, and invite others to collaborate within eac
 
 ## Define workspace settings
 
+Customize the default workspace according to your needs. You can change the icon, name, and hostname for your workspace.
+
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **Workspace settings**.
 
 
@@ -188,6 +190,21 @@ Create and customize your workspace, and invite others to collaborate within eac
 
 
 ![Workspace name and icon updated](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost14.png "Workspace name and icon updated")
+
+## Invite members for workspace collaboration
+
+Invite people to collaborate in your workspace. 
+
+1. From your workspace drop-down list, select **Manage members**.
+
+
+![Manage members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost15.png "Manage members")
+
+
+
+> 💡 **Tip:** Alternatively, from the left pane, under **Settings** and **Workspace**, select **Members**.
+
+
 
 
 
