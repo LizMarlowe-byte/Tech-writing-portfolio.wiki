@@ -186,16 +186,22 @@ Customize the default workspace according to your needs. You can change the icon
 
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **Workspace settings**.
 
+---
 
 ![Workspace settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost11.png "Workspace settings")
+
+---
 
 
 2. To change the default icon to a customized icon that defines your workspace:
 
    - Click the icon and select **Upload image** .
 
+---
 
    ![Upload image](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost12.png "Upload image").
+
+---
 
 
     - Browse and select the icon you want to upload, and select **Open**.
@@ -214,8 +220,11 @@ Customize the default workspace according to your needs. You can change the icon
 
    You have successfully defined your workplace settings.
 
-   
+---
+
    ![Workspace settings applied](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost13.png "Workspace settings applied")
+
+---
 
 
    Your workspace name and icon have now been updated in the application:
