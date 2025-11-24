@@ -221,7 +221,13 @@ Invite people to collaborate in your workspace.
  
    - Select **Send invitation**.
 
-![Invite new members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png "Invite new members")
+
+<img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png" 
+     alt="Invite new members" 
+     title="Invite new members" 
+     style="border: 2px solid #000; border-radius: 8px; padding: 4px;" />
+
+
 
 > **Note:** If you have _not _ created any groups yet, leave this field blank. You can add members to groups at a later time. 
 
