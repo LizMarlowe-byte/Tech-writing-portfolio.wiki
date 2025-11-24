@@ -182,7 +182,7 @@ Create and customize your workspace, and invite others to collaborate within eac
 
 ## Define workspace settings
 
-Customize the default workspace according to your needs. You can change the icon, name, and hostname for your workspace.
+A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content. Customize the default workspace according to your needs. You can change the icon, name, and hostname for your workspace.
 
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **Workspace settings**.
 
@@ -291,7 +291,8 @@ From the **Members** page, on the **Pending** tab, the system displays all invit
 |Setting        |Description|
 |:--------------|:----------| 
 |Email          |Email of the member to which the system sent the invitation.
-|Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). For details on the permissions of the **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).
+|Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). 
+For details on the permissions of the **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).
 |Date           |Date when the invitation was sent. (If sent less than 24 hours ago, it displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.)
 |...            |Allows you to resend or revoke the invitation for the invited member.
 
@@ -330,7 +331,7 @@ From the **Members** page, on the **Members** tab, the system displays all invit
 
 # Managing spaces
 
-Within a workspace, create spaces. Invite and manage members for collaboration. You can export spaces.
+Within a workspace, you can create multiple **_spaces_** to categorize and manage information related to different teams, projects, or departments. Create spaces, and then invite and manage members for collaboration. You can also export spaces.
 
 **Topics**:
 
@@ -343,7 +344,7 @@ Within a workspace, create spaces. Invite and manage members for collaboration. 
 
 # Managing pages
 
-Within a space, create pages. <description about what to do with pages.>
+Within a space, you can create and manage individual documents, or **_pages_**, which contain the content itself. Create pages. <description about what to do with pages.>
 
 **Topics**:
 
