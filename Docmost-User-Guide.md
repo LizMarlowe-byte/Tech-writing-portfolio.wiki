@@ -192,28 +192,7 @@ Customize the default workspace according to your needs. You can change the icon
 
 ---
 
-The system displays the **General** screen.
-
-
-2. To change the default icon to a customized icon that defines your workspace:
-
-   - Click the icon and select **Upload image** .
-
-   - Browse and select the icon you want to upload, and select **Open**.
-    
-    The system changes your icon accordingly.
-
-3. In the **Name** field, change the name of your workspace. 
-
-   For example, if you want your workspace to include content for your organization, change the name to the name of your organization.
-
-4. _Optional_ . To change your hostname, select **Change hostname** and change the name of your hostname. Select **Change hostname** again.
-
-> **Note:** You cannot change the domain name, **.docmost.com**.).
-
-5. Select **Save**.
-
-   You have successfully defined your workplace settings.
+2. On the **General** screen, complete the fields.
 
 ---
 
@@ -221,6 +200,14 @@ The system displays the **General** screen.
 
 ---
 
+|Setting          |Description|
+|:----------------|:----------| 
+|Icon             |Customized icon associated with your workspace. Click the default icon, select **Upload image**, browse and select the icon you want to upload. 
+|Name             |Name of your workspace. For example, if you want your workspace to include content for your organization, change the name to the name of your organization.
+|Hostname         |Hostname of your workspace. To change your hostname, select **Change hostname** and change the name of your hostname. Select **Change hostname** again. You _cannot_ change the domain name, **.docmost.com**.
+
+
+3. Select **Save**.
 
    Your workspace name and icon have now been updated in the application.
 
