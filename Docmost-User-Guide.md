@@ -53,8 +53,13 @@ Within a space, you can create and manage individual documents, or **_pages_**, 
 
 ![Workspaces, spaces, and pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost8.png "Workspaces, spaces, and pages")
 
+For example, you want to create a wiki that holds content related to your organization, divided by departments. Your workspace is the name of your organization, such as Acme Corp. For each department, such as HR, R&D, and Finance, you create a space. Each space contains pages related to the activities in the department, such as Annual Goals, Dev Roadmap, and Financial Planning.
 
 ![Workspaces, spaces, and pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost10.png "Workspaces, spaces, and pages")
+
+
+
+
 
 # Getting Started with Docmost
 
