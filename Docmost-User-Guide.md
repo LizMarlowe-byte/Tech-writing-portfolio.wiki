@@ -322,7 +322,6 @@ Within your workspace, create a new space.
 
 ![Members tab](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost20.png "Members tab")
 
-
 ---
 
 |Field            |Description|
@@ -330,6 +329,16 @@ Within your workspace, create a new space.
 |Space name       |Name of the space. For example: **Human Resources**.
 |Space slug       |Slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.
 |Space description|Optional description of the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.** 
+
+5. Select **Create**.
+
+   The system creates the new space.
+
+---
+
+![Create a new space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost21.png "Create a new space")
+
+---
    
 
 # Managing pages
