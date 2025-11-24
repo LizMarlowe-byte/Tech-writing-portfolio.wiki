@@ -168,7 +168,7 @@ Create and customize your workspace, and invite others to collaborate within eac
     
     The system changes your icon accordingly.
 
-3. In the **Name** field, change the name of your workspace and select **Save**. 
+3. In the **Name** field, change the name of your workspace. 
 
    For example, if you want your workspace to include content for your organization, change the name to the name of your organization.
 
@@ -176,9 +176,20 @@ Create and customize your workspace, and invite others to collaborate within eac
 
 > **Note:** You cannot change the domain name, **.docmost.com**.).
 
+5. Select **Save**.
+
 You have successfully defined your workplace settings.
+
    
 ![Workspace settings applied](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost13.png "Workspace settings applied")
+
+
+Your workspace name and icon has now been updated in the application:
+
+
+![Workspace name and icon updated](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost14.png "Workspace name and icon updated")
+
+
 
 
 
