@@ -178,13 +178,13 @@ Create and customize your workspace, and invite others to collaborate within eac
 
 5. Select **Save**.
 
-You have successfully defined your workplace settings.
+   You have successfully defined your workplace settings.
 
    
-![Workspace settings applied](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost13.png "Workspace settings applied")
+   ![Workspace settings applied](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost13.png "Workspace settings applied")
 
 
-Your workspace name and icon has now been updated in the application:
+   Your workspace name and icon have now been updated in the application:
 
 
 ![Workspace name and icon updated](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost14.png "Workspace name and icon updated")
