@@ -87,7 +87,9 @@ Set up your account for the cloud-hosted version of Docmost, which provides you 
 
 ---
 
+
 ![Create workspace screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png "Create workspace")
+
 
 ---
 
