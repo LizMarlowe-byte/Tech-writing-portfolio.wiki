@@ -311,7 +311,7 @@ Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, 
 
 ## Create a space
 
-Within your workspace, create a new space.
+Within your workspace, create a new space. After you create a space, you become the Space Admin with Full Access permissions, including adding and removing members, and editing content in the space.
 
 1. From your workspace drop-down list, select **Workspace settings**.
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
@@ -332,14 +332,40 @@ Within your workspace, create a new space.
 
 5. Select **Create**.
 
-   The system creates the new space.
+   The system creates the new space. You are now the Space Admin with Full Access permissions, including adding and removing members, and editing content in the space. 
 
 ---
 
 ![Create a new space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost21.png "Create a new space")
 
 ---
+
+## Edit space settings
+
+After creating a space, you can easily edit a space's settings.
+
+1. From your workspace drop-down list, select **Workspace settings**.
+2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
+3. From the **Spaces** screen, select the space for which you want to edit settings.
+4. On the following screen, select the **Settings** tab.
+5. From **Settings**, update the **Icon**, **Name**, **Slug**, or **Description **fields. For more information on these fields, see [Create a new space](#create-a-new-space).
+
+---
+
+![Update space settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost22.png "Update space settings")
+
+---
+
+
    
+## Add a member to a space
+
+## Remove a member from a space
+
+## Export a space
+
+## Delete a space
+
 
 # Managing pages
 
