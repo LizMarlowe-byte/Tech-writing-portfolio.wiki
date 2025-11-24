@@ -192,6 +192,8 @@ Customize the default workspace according to your needs. You can change the icon
 
 ---
 
+The system displays the **General** screen.
+
 
 2. To change the default icon to a customized icon that defines your workspace:
 
