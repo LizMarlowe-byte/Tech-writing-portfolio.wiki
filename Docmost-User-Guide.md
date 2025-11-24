@@ -141,7 +141,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 # Managing workspaces
 
-Define settings for your workspaces, and invite others to collaborate within each workspace.
+Create and customize your workspace, and invite others to collaborate within each workspace.
 
 **Topics**:
 
@@ -154,6 +154,11 @@ Define settings for your workspaces, and invite others to collaborate within eac
 
 
 ![Workspace settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost11.png "Workspace settings")
+
+
+2. To change the default icon to a customized icon that defines your workspace:
+* Click the icon and select **Upload image**
+
 
 
 
