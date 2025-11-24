@@ -338,7 +338,7 @@ Within your workspace, create a new space.
 
 ---
 
-
+![Members tab](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost20.png "Members tab")
 
 
 ---
