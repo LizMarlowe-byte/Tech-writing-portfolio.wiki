@@ -199,7 +199,9 @@ Customize the default workspace according to your needs. You can change the icon
 
 ---
 
+
    ![Upload image](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost12.png "Upload image").
+
 
 ---
 
