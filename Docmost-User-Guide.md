@@ -158,13 +158,13 @@ Create and customize your workspace, and invite others to collaborate within eac
 
 2. To change the default icon to a customized icon that defines your workspace:
 
-   <ul><li>Click the icon and select **Upload image** .
+   - Click the icon and select **Upload image** .
 
 
    ![Upload image](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost12.png "Upload image").
 
 
-    </li><li>Browse and select the icon you want to upload, and select **Open**.</li></ul>
+    - Browse and select the icon you want to upload, and select **Open**.
     
     The system changes your icon accordingly.
 
