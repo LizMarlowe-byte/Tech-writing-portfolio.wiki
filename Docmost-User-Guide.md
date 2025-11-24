@@ -85,6 +85,11 @@ Set up your account for the cloud-hosted version of Docmost, which provides you 
     * Select **Signup with Google** and select a Google account (depends on available Google accounts).**
     * Enter your name, email and password, and select **Create workspace**.**
 
+<img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png"
+alt="Create workspace screen"
+title="Create wokspace"
+style="border: 2px solid #0000; border-radius: 8px;" />
+
     ![Create workspace screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png "Create workspace")
 
 As soon as you create your workspace, the system displays the Docmost Home screen. By default, it creates a General Space and adds you as the first member.
