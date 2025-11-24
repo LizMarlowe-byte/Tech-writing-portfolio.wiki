@@ -291,7 +291,7 @@ From the **Members** page, on the **Pending** tab, the system displays all invit
 |Setting        |Description|
 |:--------------|:----------| 
 |Email          |Email of the member to which the system sent the invitation.
-|Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). For details on the permissions of the **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).
+|Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). For details about **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).
 |Date           |Date when the invitation was sent. (If sent less than 24 hours ago, it displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.)
 |...            |Allows you to resend or revoke the invitation for the invited member.
 
@@ -316,7 +316,7 @@ From the **Members** page, on the **Members** tab, the system displays all invit
 
 # Managing spaces
 
-Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, organized areas within your workspace that group together documents, permissions, and collaborators by project, team, or purpose. Create spaces, and then invite and manage members for collaboration. You can also export spaces.
+Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, organized areas within your workspace that group together documents, permissions, and collaborators by project, team, or purpose. You can invite members to spaces and manage their permissions. You can also export spaces.
 
 **Topics**:
 
