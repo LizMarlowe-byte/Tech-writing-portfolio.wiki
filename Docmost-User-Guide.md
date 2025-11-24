@@ -32,9 +32,9 @@ Using a rich text editor with built-in support for multiple diagramming tools, y
 
 ## Workspaces, spaces, and pages
 
-In Docmost, A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content. 
+In Docmost, A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content, user roles, and permissions. 
 
-Within a workspace, you can create multiple **_spaces_** to categorize and manage information related to different teams, projects, or departments. 
+Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, organized areas within your workspace that group together documents, permissions, and collaborators by project, team, or purpose.  
 
 Within a space, you can create and manage individual documents, or **_pages_**, which contain the content itself.
 
@@ -173,7 +173,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 # Managing workspaces
 
-Create and customize your workspace, and invite others to collaborate within each workspace.
+A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content, user roles, and permissions. Create and customize your workspace, and invite others to collaborate within each workspace.
 
 **Topics**:
 
@@ -182,7 +182,7 @@ Create and customize your workspace, and invite others to collaborate within eac
 
 ## Define workspace settings
 
-A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content. Customize the default workspace according to your needs. You can change the icon, name, and hostname for your workspace.
+Customize the default workspace according to your needs. You can change the icon, name, and hostname for your workspace.
 
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **Workspace settings**.
 
@@ -314,23 +314,9 @@ From the **Members** page, on the **Members** tab, the system displays all invit
 |...            |Allows you to delete the member.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-     
-
 # Managing spaces
 
-Within a workspace, you can create multiple **_spaces_** to categorize and manage information related to different teams, projects, or departments. Create spaces, and then invite and manage members for collaboration. You can also export spaces.
+Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, organized areas within your workspace that group together documents, permissions, and collaborators by project, team, or purpose. Create spaces, and then invite and manage members for collaboration. You can also export spaces.
 
 **Topics**:
 
@@ -340,6 +326,16 @@ Within a workspace, you can create multiple **_spaces_** to categorize and manag
 * [Remove members from a space](#remove-members-from-a-space)
 * [Export a space](#Export-a-space)
 * [Delete a space](#Delete-a-space)
+
+## Create a space
+
+Within your workspace, create a new space.
+
+1. From your workspace drop-down list, select **Workspace settings**.
+2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
+3. From the **Spaces** screen, select **Create space**.
+4. On the **Create space** screen, complete the fields.
+   
 
 # Managing pages
 
