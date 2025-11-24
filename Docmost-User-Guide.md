@@ -222,10 +222,9 @@ Invite people to collaborate in your workspace.
    - Select **Send invitation**.
 
 
-<img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png" 
-     alt="Invite new members" 
-     title="Invite new members" 
-     style="border: 2px solid #000; border-radius: 8px; padding: 4px;" />
+
+<img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png" alt="Invite new members" style="border: 2px solid #000; border-radius: 8px; padding: 4px;">
+
 
 
 
