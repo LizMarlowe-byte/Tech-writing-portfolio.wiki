@@ -164,7 +164,8 @@ Create and customize your workspace, and invite others to collaborate within eac
    ![Upload image](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost12.png "Upload image").
 
 
-    </li><li>Browse and select the icon you want to upload, and select **Open** .</li></ul>
+    </li><li>Browse and select the icon you want to upload, and select **Open**.</li></ul>
+    
     The system changes your icon accordingly.
 
 3. In the **Name** field, change the name of your workspace and select **Save**. 
