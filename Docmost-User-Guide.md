@@ -252,21 +252,7 @@ Invite people to collaborate in your workspace.
 
 2. From the **Members** page, select **Invite members**.
 
-3. From the **Invite new members** screen, do the following:
-
-   1. In the **Invite by email** field, enter valid email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
-
-   2. In the **Select role** field, select the drop-down list and select one of the following roles for all invited members:
-
-        - **Admin**: Members have administrative privileges for the workspace, including inviting and deleting members, editing workspace settings, managing spaces and users within the workspace, and assigning roles to all members. The Admin role _cannot_ delete the workspace.
-
-        - **Member**: Members have member privileges for the workspace, including access to assigned spaces. Members can contribute content based on specific permissions.
-
-          If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
-
-   3. In the **Add to groups** field, search for and select the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
- 
-   4. Select **Send invitation**.
+3. On the **Invite new members** screen, complete the fields.
 
 ---
 
@@ -275,6 +261,14 @@ Invite people to collaborate in your workspace.
 
 
 ---
+
+|Setting        |Description|
+|:--------------|:----------| 
+|Invite by email  |Valid email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
+|Select role   |Role for all invited members:<ul><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul> If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+|Add to groups |Groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
+          
+ 4. Select **Send invitation**.
 
    The system sends an email invite to all valid email addresses.
 
