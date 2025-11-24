@@ -192,7 +192,7 @@ Customize the default workspace according to your needs. You can change the icon
 
 ---
 
-2. On the **General** screen, complete the fields.
+2. On the **General** screen, update your workplace settings.
 
 ---
 
@@ -249,7 +249,7 @@ Invite people to collaborate in your workspace.
 
 ---
 
-|Setting        |Description|
+|Field          |Description|
 |:--------------|:----------| 
 |Invite by email  |Valid email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
 |Select role   |Role for all invited members:<ul><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul> If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
@@ -270,7 +270,7 @@ Invite people to collaborate in your workspace.
 
 ---
 
-|Setting        |Description|
+|Field          |Description|
 |:--------------|:----------| 
 |Email          |Email of the member to which the system sent the invitation.
 |Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). For details about **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).
@@ -288,7 +288,7 @@ From the **Members** page, on the **Members** tab, the system displays all invit
 
 ---
 
-|Setting        |Description|
+|Field          |Description|
 |:--------------|:----------| 
 |User           |Name and email of the member of the workspace.
 |Status         |Status of the member, which can be either **Active** or **Inactive**. **Inactive** members have _not_ logged into the workspace for at least 30 days.
@@ -325,7 +325,7 @@ Within your workspace, create a new space.
 
 ---
 
-|Setting          |Description|
+|Field            |Description|
 |:----------------|:----------| 
 |Space name       |Name of the space. For example: **Human Resources**.
 |Space slug       |Slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.
