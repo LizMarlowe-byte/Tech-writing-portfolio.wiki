@@ -139,8 +139,8 @@ After setting up your Docmost account, define your profile settings and preferen
 |:--------------|:----------| 
 |Name           |Your profile name.
 |Email          |Your email address.
-|Password       |Change your password.
-|2-step verification|Set up two-factor authentication. Select **Add 2FA method** and follow the instructions to set up this authentication method.
+|Password       |Allows you to change your password.
+|2-step verification|Allows you to set up two-factor authentication. Select **Add 2FA method** and follow the instructions to set up this authentication method.
 
 3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2 px solid #000; border-radius: 8 px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
 
@@ -166,7 +166,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 |Setting|Description|
 |:------|:----------| 
-|Theme  |Color scheme used in the application: <ul><li>Light: Application has a light color scheme.</li><li>Dark: Application has a dark color scheme.</li><li>System settings: Application maintains the default color scheme.</li></ul>
+|Theme  |Color scheme used in the application: <ul><li>**Light**: Application has a light color scheme.</li><li>**Dark**: Application has a dark color scheme.</li><li>**System settings**: Application maintains the default color scheme.</li></ul>
 |Language|Language used on the user interface. Docmost supports 12 languages.
 |Full Page Width|Page width used by the application.
 |Default page edit mode|Default page mode: <ul><li>**Edit**: Default page mode is **Edit**, which provides for a seamless editing experience.</li><li>**Read**: Default page mode is **Read**, which provides more security when using the application. To make any changes in this mode, you need to manually change the mode to **Edit**.</li></ul>
@@ -292,7 +292,7 @@ From the **Members** page, on the **Pending** tab, the system displays all invit
 |:--------------|:----------| 
 |Email          |Email of the member to which the system sent the invitation.
 |Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**).
-|Date           |Date when the invitation was sent. (If sent less than 24 hours ago, it displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.
+|Date           |Date when the invitation was sent. (If sent less than 24 hours ago, it displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.)
 |...            |Allows you to resend or revoke the invitation for the invited member.
 
 
