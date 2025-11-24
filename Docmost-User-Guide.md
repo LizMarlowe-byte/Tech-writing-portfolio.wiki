@@ -346,9 +346,9 @@ Within your workspace, create a new space.
 
 |Setting          |Description|
 |:----------------|:----------| 
-|Space name       |Name of the space. For example: Human Resources.
-|Space slug       |Slug for the space, which identifies the page in a unique, user-friendly way. For example: HR.
-|Space description|Optional description of the purpose of the space. For example: Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes. 
+|Space name       |Name of the space. For example: **Human Resources**.
+|Space slug       |Slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.
+|Space description|Optional description of the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.** 
    
 
 # Managing pages
