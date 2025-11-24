@@ -120,7 +120,7 @@ After setting up your Docmost account, define your profile settings and preferen
 |Password       |Allows you to change your password.
 |2-step verification|Allows you to set up two-factor authentication. Select **Add 2FA method** and follow the instructions to set up this authentication method.
 
-3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2 px solide #000; border-radius: 8 px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
+3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2 px solid #000; border-radius: 8 px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
 
 
 ![My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost6.png "My Preferences")
@@ -147,6 +147,11 @@ Define settings for your workspaces, and invite others to collaborate within eac
 
 * [Define workspace settings](#Define-workspace-settings)
 * [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration)
+
+## Define workspace settings
+
+1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost11.png" alt="Workspace settings" title="Workspace settings" width="16" height="16"> **My workspace** drop-down list, select **Workspace settings**.
+
 
 # Managing spaces
 
