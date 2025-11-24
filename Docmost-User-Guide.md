@@ -205,8 +205,23 @@ Invite people to collaborate in your workspace.
 > 💡 **Tip:** Alternatively, from the left pane, under **Settings** and **Workspace**, select **Members**.
 
 
+2. From the **Members** page, select **Invite members**.
 
+3. From the **Invite new members** screen, do the following:
 
+   - In the **Invite by email** field, enter valid email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
+
+   - In the **Select role** field, select the drop-down list and select one of the following roles for all invited members:
+
+        - **Admin**: Members have administrative privileges for the workspace, including creating content and adding pages within all spaces on the workspace, editing workspace settings and assigning permissions to all members.
+
+        - **Member**: Members have member privileges for the workspace, including creating content and adding pages within all spaces on the workspace.
+
+> **Note:** If you want to assign different roles to different members, complete steps #1-4 for members for whom you want to assign the same role. Then, repeat steps #1-4 for members for whom you want to assign a different role. 
+
+    - In the **Add to groups** field, search for and select the groups for which you want the invited members to have access.
+
+> **Note:** If you have _not _ created any groups yet, leave this field blank. You can add members to groups at a later time. 
 
 
 
