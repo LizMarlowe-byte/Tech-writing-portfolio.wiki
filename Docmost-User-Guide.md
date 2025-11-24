@@ -197,16 +197,7 @@ Customize the default workspace according to your needs. You can change the icon
 
    - Click the icon and select **Upload image** .
 
----
-
-
-   ![Upload image](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost12.png "Upload image").
-
-
----
-
-
-    - Browse and select the icon you want to upload, and select **Open**.
+   - Browse and select the icon you want to upload, and select **Open**.
     
     The system changes your icon accordingly.
 
@@ -229,10 +220,15 @@ Customize the default workspace according to your needs. You can change the icon
 ---
 
 
-   Your workspace name and icon have now been updated in the application:
+   Your workspace name and icon have now been updated in the application.
+
+---
 
 
 ![Workspace name and icon updated](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost14.png "Workspace name and icon updated")
+
+
+---
 
 ## Invite members for workspace collaboration
 
@@ -241,9 +237,13 @@ Invite people to collaborate in your workspace.
 1. From your workspace drop-down list, select **Manage members**.
 
 
+---
+
+
 ![Manage members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost15.png "Manage members")
 
 
+---
 
 > 💡 **Tip:** Alternatively, from the left pane, under **Settings** and **Workspace**, select **Members**.
 
@@ -264,20 +264,13 @@ Invite people to collaborate in your workspace.
  
    4. Select **Send invitation**.
 
-
-<figure style="text-align:center; margin:20px 0;">
-  <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png" 
-       alt="Invite new members" 
-       style="border: 2px solid #ccc; border-radius: 8px; max-width: 80%; display:block; margin:auto;">
-  <figcaption style="font-style: italic; margin-top: 8px;">
-    Figure 1: Invite new members
-  </figcaption>
-</figure>
-
-
+---
 
 
 <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png" alt="Invite new members" style="border: 2px solid #000; border-radius: 8px; padding: 4px;">
+
+
+---
 
 
 
