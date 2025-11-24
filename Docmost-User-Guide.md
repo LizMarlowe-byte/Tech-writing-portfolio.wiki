@@ -278,14 +278,6 @@ Invite people to collaborate in your workspace.
 
    The system sends an email invite to all valid email addresses.
 
----
-
-
-![Email invite for workspace collaboration](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost18.png "Email invite for workspace collaboration")
-
-
----
-
 From the **Members** page, on the **Pending** tab, the system displays all invited members who still need to accept their invitation for workspace collaboration.
 
 ---
@@ -295,6 +287,14 @@ From the **Members** page, on the **Pending** tab, the system displays all invit
 
 
 ---
+
+|Setting        |Description|
+|:--------------|:----------| 
+|Email          |Email of the member to which the system sent the invitation.
+|Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**).
+|Date           |Date when the invitation was sent. (If sent less than 24 hours ago, it displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.
+|...            |Allows you to either resend or revoke the invitation for the invited member.
+
 
 
 
