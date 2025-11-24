@@ -158,18 +158,33 @@ Create and customize your workspace, and invite others to collaborate within eac
 
 2. To change the default icon to a customized icon that defines your workspace:
 
-   <ul><li>Click the icon and select **Upload image**.
+   <ul><li>Click the icon and select **Upload image** .
 
 
-![Upload image](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost12.png "Upload image").
+   ![Upload image](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost12.png "Upload image").
+
+
+    </li><li>Browse and select the icon you want to upload, and select **Open** .</li></ul>
+    The system changes your icon accordingly.
+
+3. In the **Name** field, change the name of your workspace and select **Save**. 
+
+   For example, if you want your workspace to include content for your organization, change the name to the name of your organization.
+
+4. _Optional_ . To change your hostname, select **Change hostname** and change the name of your hostname. Select **Change hostname** again.
+
+> **Note:** You cannot change the domain name, **.docmost.com**.).
+
+   
 
 
 
-</li><li>Dark: Application has a dark color scheme.</li><li>System settings: Application maintains the default color scheme.</li></ul>
-* 
 
 
 
+
+
+     
 
 # Managing spaces
 
