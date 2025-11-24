@@ -264,7 +264,7 @@ Invite people to collaborate in your workspace.
 
           If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
 
-   3. In the **Add to groups** field, search for and select the groups for which you want the invited members to have access. (If you have _not _ created any groups yet, leave this field blank. You can add members to groups at a later time.)
+   3. In the **Add to groups** field, search for and select the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
  
    4. Select **Send invitation**.
 
@@ -275,6 +275,32 @@ Invite people to collaborate in your workspace.
 
 
 ---
+
+   The system sends an email invite to all valid email addresses.
+
+---
+
+
+![Email invite for workspace collaboration](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost18.png "Email invite for workspace collaboration")
+
+
+---
+
+From the **Members** page, on the **Pending** tab, the system displays all invited members who still need to accept their invitation for workspace collaboration.
+
+---
+
+
+![Email invite for workspace collaboration](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost17.png "Email invite for workspace collaboration")
+
+
+---
+
+
+
+
+
+
 
 
 
