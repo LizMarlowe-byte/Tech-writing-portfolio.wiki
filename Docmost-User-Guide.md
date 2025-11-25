@@ -529,6 +529,26 @@ You can remove a member from a space.
 
 ## Export a space
 
+You can export a space in both Markdown and HTML formats for backup, migration, or offline use. Exporting a space allows you to have external access to all content within a space, including all pages and attachments.
+
+1. From your workspace drop-down list, select **Workspace settings**.
+
+2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
+
+3. From the **Spaces** screen, select the space you want to export.
+
+---
+
+
+![Select space to export](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to export")
+
+
+---
+
+4. On the following screen, select the **Settings** tab.
+
+5. From the **Export space** section on this screen, select **Export**.
+
 ## Delete a space
 
 
