@@ -568,7 +568,7 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 ---
 
 
-![Select Export space options](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost30.png "Select Export space options")
+![Select Export space options](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost30a.png "Select Export space options")
 
 
 ---
