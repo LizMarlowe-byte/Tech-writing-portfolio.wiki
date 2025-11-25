@@ -348,13 +348,9 @@ After creating a space, you can easily edit a space's settings.
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 3. From the **Spaces** screen, select the space for which you want to edit settings.
 4. On the following screen, select the **Settings** tab.
-5. From **Settings**, update the **Icon**, **Name**, **Slug**, or **Description **fields. For more information on these fields, see [Create a new space](#create-a-new-space).
+5. From **Settings**, update the **Icon**, **Name**, **Slug**, or **Description** fields. For more information on these fields, see [Create a new space](#create-a-new-space).
 
----
 
-![Update space settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost22.png "Update space settings")
-
----
 
 
    
