@@ -172,7 +172,7 @@ A **_workspace_** is the top-level entity for organizing your documentation and 
 **Topics**:
 
 * [Define workspace settings](#Define-workspace-settings)
-* [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration)
+* [Add members to the workspace](#add-members-to-the-workspace)
 
 ## Define workspace settings
 
@@ -234,7 +234,9 @@ Invite people to collaborate in your workspace.
    - In the **Select role** field, select one of the following roles for all selected users:
      - **Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.
      - **Member**: Has access to assigned spaces and can contribute content based on specific permissions.
-    If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+    
+If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+
    - In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
 
 ---
