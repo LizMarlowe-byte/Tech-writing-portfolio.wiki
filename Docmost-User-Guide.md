@@ -377,7 +377,7 @@ Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, 
 * [Create a space](#Create-a-space)
 * [Edit space settings](#Edit-space-settings)
 * [Add members to a space](#add-members-to-a-space)
-* [Remove members from a space](#remove-members-from-a-space)
+* [Remove a member from a space](#remove-a member-from-a-space)
 * [Export a space](#Export-a-space)
 * [Delete a space](#Delete-a-space)
 
@@ -514,7 +514,7 @@ You can remove a member from a space.
 
 4. On the following screen, select the **Members** tab.
 
-5. For the member you want to remove from the space, click the three dots next to their name (**...**), and select **Remove member**.
+5. For the member you want to remove from the space, click the three dots next to their name (**...**), and select **Remove space member**.
 
 ---
 
