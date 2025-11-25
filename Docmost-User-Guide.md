@@ -549,6 +549,34 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 
 5. From the **Export space** section on this screen, select **Export**.
 
+---
+
+
+![Select Export](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost29.png "Select Export")
+
+
+---
+
+6. From the **Export space** screen, select the following:
+
+   1. From the **Format** drop-down list, select the format in which you want to export the space: either **Markdown** or **HTML**.
+
+   2. For **Include attachments**, to include all attachments in the space in the exported file, move the toggle to the **On** position.
+
+   3. Select **Export**.
+
+---
+
+
+![Select Export space options](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost30.png "Select Export space options")
+
+
+---
+
+7. Save the .zip file locally.
+
+   Your exported file has been saved successfully.
+
 ## Delete a space
 
 
