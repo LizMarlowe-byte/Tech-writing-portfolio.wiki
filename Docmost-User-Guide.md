@@ -209,7 +209,7 @@ Customize the default workspace according to your needs. You can change the icon
 
 ---
 
-## Invite members for workspace collaboration
+## Add members to the workspace
 
 Invite people to collaborate in your workspace. 
 
@@ -233,11 +233,11 @@ Invite people to collaborate in your workspace.
    - In the **Invite by email** field, enter the email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
    - In the **Select role** field, select one of the following roles for all selected users:
      - **Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.
-     - **Member**: Has access to assigned spaces and can contribute content based on specific permissions.
-    
-If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+     - **Member**: Has access to assigned spaces and can contribute content based on specific permissions. 
+     - In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
 
-   - In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
+> [!NOTE]
+> If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role.
 
 ---
 
