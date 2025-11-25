@@ -316,7 +316,7 @@ After sending an invitation to a member, you can revoke the invitation.
 
 2. On the **Members** page, select the **Pending** tab.
 
-3. For the member for whom you want to resend the invitation, click the three dots next to their name (...), and select **Revoke invitation**.
+3. For the member for whom you want to resend the invitation, click the three dots next to their name (**...**), and select **Revoke invitation**.
 
 ---
 
@@ -337,7 +337,7 @@ You can easily delete a member from a workspace.
 
 2. On the **Members** page, select the **Members** tab.
 
-3. For the member you want to delete from the workspace, click the three dots next to their name (...), and select **Delete member**.
+3. For the member you want to delete from the workspace, click the three dots next to their name (**...**), and select **Delete member**.
 
 ---
 
