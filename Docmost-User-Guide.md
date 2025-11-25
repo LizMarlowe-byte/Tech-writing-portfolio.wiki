@@ -365,8 +365,8 @@ You can easily delete a member from a workspace.
 
 4. At the system prompt, select **Delete** to confirm deleting the member.
 
-   The system deletes the member, and removes them from the **Members** tab.
-
+   The system deletes the member from the workspace. They no longer appear under the **Members** tab.
+  
 
 # Managing spaces
 
