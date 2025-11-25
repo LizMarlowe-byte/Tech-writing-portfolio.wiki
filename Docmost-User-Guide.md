@@ -377,7 +377,7 @@ Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, 
 * [Create a space](#Create-a-space)
 * [Edit space settings](#Edit-space-settings)
 * [Add members to a space](#add-members-to-a-space)
-* [Remove a member from a space](#remove-a member-from-a-space)
+* [Remove a member from a space](#remove-a-member-from-a-space)
 * [Export a space](#Export-a-space)
 * [Delete a space](#Delete-a-space)
 
