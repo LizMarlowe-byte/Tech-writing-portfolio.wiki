@@ -304,7 +304,7 @@ Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, 
 
 * [Create a space](#Create-a-space)
 * [Edit space settings](#Edit-space-settings)
-* [Invite members for space collaboration](#invite-members-for-space-collaboration)
+* [Add members to a space](#add-members-to-a-space)
 * [Remove members from a space](#remove-members-from-a-space)
 * [Export a space](#Export-a-space)
 * [Delete a space](#Delete-a-space)
@@ -381,6 +381,14 @@ Add members to a space for collaboration, and define permissions for each member
 ![Add members to a space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost23.png "Add members to a space")
 
 ---
+
+8. Select **Add**.
+
+   The system adds the selected users as members to the space with the defined role. 
+
+> **Note:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+
+
 
 ## Remove a member from a space
 
