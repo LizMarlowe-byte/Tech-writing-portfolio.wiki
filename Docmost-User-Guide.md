@@ -153,7 +153,7 @@ After setting up your Docmost account, define your profile settings and preferen
    - In the **Theme** field, select the color scheme used in the application: **Light**, **Dark**, or **System settings**, which is the default color scheme.
    - In the **Language** field, set the language used on the user interface. Docmost supports 12 languages.
    - In the **Full Page Width** field, set the page width of the application.
-   - In the **Default page edit mode** field, select the default page mode:
+   - In the **Default page edit mode** field, select one of the following:
      - **Edit**. Provides for a seamless editing experience.
      - **Read**: Provides more security when using the application. To make any changes in this mode, you need to manually change the mode to **Edit**.
 
