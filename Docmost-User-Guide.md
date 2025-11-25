@@ -188,8 +188,8 @@ Customize the default workspace according to your needs. You can change the icon
 
 2. On the **General** screen, update your workplace settings:
    - To change the default icon, click the icon and select **Upload image**. Then, browse and select the icon you want.
-   - To change the name of your workspace, edit the text in this field. For example, if you want your workspace to include content for your organization, change the value in this field to the name of your organization.
-   - To change your hostname, select **Change hostname**, change the name of your hostname, and select **Change hostname** again. (You _cannot_ change the domain name, **.docmost.com**.)
+   - To change the name of your workspace, edit the text in this field. For example, if you want your workspace to include content for your organization, change this value to the name of your organization.
+   - To change your hostname, select **Change hostname**. Change the name of your hostname, and select **Change hostname** again. (You _cannot_ change the domain name, **.docmost.com**.)
 
 ---
 
