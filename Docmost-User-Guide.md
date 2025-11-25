@@ -172,7 +172,10 @@ A **_workspace_** is the top-level entity for organizing your documentation and 
 **Topics**:
 
 * [Define workspace settings](#Define-workspace-settings)
-* [Add members to the workspace](#add-members-to-the-workspace)
+* [Invite members to a workspace](#invite-members-to-a-workspace)
+* [Resend invitation to a member](#resend-invitation-to-a-member)
+* [Revoke invitation to a member](#revoke-invitation-to-a-member)
+* [Delete a member from a workspace](#delete-a-member-from-a-workspace)
 
 ## Define workspace settings
 
@@ -209,7 +212,7 @@ Customize the default workspace according to your needs. You can change the icon
 
 ---
 
-## Add members to the workspace
+## Invite members to a workspace
 
 Invite people to collaborate in your workspace. 
 
@@ -285,6 +288,30 @@ Invite people to collaborate in your workspace.
 |Status         |Status of the member, which can be either **Active** or **Inactive**. **Inactive** members have _not_ logged into the workspace for at least 30 days.
 |Role           |Role of the member, which can be one of the following:<ul><li>**Owner**: Can perform all operations related to the workspace, including inviting and deleting members, editing workspace settings, managing spaces and users within the workspace, assigning roles to all members, and deleting the workspace.</li><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role cannot delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul>
 |...            |Allows you to delete the member.
+
+## Resend invitation to a member
+
+After sending an invitation to a member, you can resend the invitation. This is helpful if you have not received a response from the member.
+
+1. From your workspace drop-down list, select **Manage members**.
+2. On the **Members** page, select the **Pending** tab.
+3. For the member for whom you want to resend the invitation, click the three dots next to their name (...), and select **Resend invitation**.
+
+   The system resends the invitation to the selected member.
+
+
+## Revoke invitation to a member
+
+After sending an invitation to a member, you can revoke the invitation.
+
+1. From your workspace drop-down list, select **Manage members**.
+2. On the **Members** page, select the **Pending** tab.
+3. For the member for whom you want to resend the invitation, click the three dots next to their name (...), and select **Revoke invitation**.
+4. At the system prompt, select **Revoke** to confirm deleting the invitation.
+   The system revokes the invitation to the selected member, and removes the invited member from the **Pending** tab.
+
+
+## Delete a member from a workspace
 
 
 # Managing spaces
