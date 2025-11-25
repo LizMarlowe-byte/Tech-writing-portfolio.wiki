@@ -581,8 +581,7 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 
 If you no longer need to keep a space, you can delete it.
 
-:warning:  
-Deleting a space deletes all pages, comments, attachments and permissions associated with the space. You _cannot_ undo this action.
+:warning: Deleting a space deletes all pages, comments, attachments and permissions associated with the space permanently. You _cannot_ undo this action.
 
 
 1. From your workspace drop-down list, select **Workspace settings**.
@@ -613,7 +612,7 @@ Deleting a space deletes all pages, comments, attachments and permissions associ
 
 6. At the system prompt, type the name of the space you want to delete and select **Confirm** to delete the space.
 
-This action deletes 
+This system deletes the space, including all of its pages, comments, attachments and permissions.
 
 
 # Managing pages
