@@ -552,7 +552,7 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 ---
 
 
-
+![Select Export](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost29.png "Select Export")
 
 
 ---
