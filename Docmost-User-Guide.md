@@ -356,6 +356,10 @@ After creating a space, you can easily edit a space's settings.
 
 ---
 
+6. Select **Save**.
+
+   The system updates the settings.
+
 
    
 ## Add a member to a space
