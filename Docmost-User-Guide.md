@@ -19,8 +19,8 @@ Document is an open-source collaborative wiki that provides easy and robust cont
 
 * [Overview](#overview)
 * [Workspaces, spaces, and pages](#workspaces-spaces-and-pages)
-* [Target audience](#target-audience)
 * [Key features](#key-features)
+* [Target audience](#target-audience)
 
 ## Overview
 
@@ -50,10 +50,6 @@ Here's what you do:
 
 ![Workspaces, spaces, and pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost10.png "Workspaces, spaces, and pages")
 
-## Target audience
-
-This guide is designed for users who want to create and share content in a wiki format and collaborate with other users.
-
 ## Key features
 
 - **Collaborative real-time, rich text editor**: Work together with other defined users on the same pages in real time. With built-in support for _Draw.io_, _Excalidraw_ and _Mermaid_ diagramming tools, add highly professional graphics to your content.
@@ -62,6 +58,10 @@ This guide is designed for users who want to create and share content in a wiki 
 - **History and version control**: Track all changes with a comprehensive version history.
 - **Optimized search functionality**: Quickly and easily find the information you need with powerful search capabilities.
 - **File import and export integration**: Import and export pages in Markdown and HTML formats using Zip import, Notion import, and Confluence import.
+
+## Target audience
+
+This guide is designed for users who want to create and share content in a wiki format and collaborate with other users.
 
 # Getting Started with Docmost
 
@@ -79,7 +79,7 @@ Set up your account for the cloud-hosted version of Docmost, which provides you 
 > **Note:** To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
 
 **Procedure**
-1. [Create your workspace](https://app.docmost.com/create?utm_medium=installation).
+1. To create your workspace, go to [Create your workspace in Docmost](https://app.docmost.com/create?utm_medium=installation).
 
 2. From the **Create workspace** screen, do one of the following:
     * Select **Signup with Google** and select a Google account (depends on available Google accounts).**
@@ -123,7 +123,11 @@ After setting up your Docmost account, define your profile settings and preferen
 ---
 
 
-2. From the **My Profile** page, you can update your name, email, and password.
+2. From the **My Profile** page, update the following:
+   - Your profile name.
+   - Your email address.
+   - Your password.
+   - _Optional_. To set up two-factor authentication, select **Add 2FA method** and follow the instructions to set up this authentication method.
 
 
 ---
@@ -133,14 +137,6 @@ After setting up your Docmost account, define your profile settings and preferen
 
 
 ---
-
-
-|Setting        |Description|
-|:--------------|:----------| 
-|Name           |Your profile name.
-|Email          |Your email address.
-|Password       |Allows you to change your password.
-|2-step verification|Allows you to set up two-factor authentication. Select **Add 2FA method** and follow the instructions to set up this authentication method.
 
 3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2 px solid #000; border-radius: 8 px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
 
@@ -153,7 +149,13 @@ After setting up your Docmost account, define your profile settings and preferen
 ---
 
 
-4. From the **My Preferences** page, select a theme, language, full page width preference and default page edit mode. 
+4. From the **My Preferences** page, set the following:
+   - In the **Theme** field, select the color scheme used in the application: **Light**, **Dark**, or **System settings**, which is the default color scheme.
+   - In the **Language** field, set the language used on the user interface. Docmost supports 12 languages.
+   - In the **Full Page Width** field, set the page width of the application.
+   - In the **Default page edit mode** field, select the default page mode:
+     - **Edit**. Provides for a seamless editing experience.
+     - **Read**: Provides more security when using the application. To make any changes in this mode, you need to manually change the mode to **Edit**.
 
 ---
 
@@ -162,14 +164,6 @@ After setting up your Docmost account, define your profile settings and preferen
 
 
 ---
-
-
-|Setting|Description|
-|:------|:----------| 
-|Theme  |Color scheme used in the application: <ul><li>**Light**: Application has a light color scheme.</li><li>**Dark**: Application has a dark color scheme.</li><li>**System settings**: Application maintains the default color scheme.</li></ul>
-|Language|Language used on the user interface. Docmost supports 12 languages.
-|Full Page Width|Page width used by the application.
-|Default page edit mode|Default page mode: <ul><li>**Edit**: Default page mode is **Edit**, which provides for a seamless editing experience.</li><li>**Read**: Default page mode is **Read**, which provides more security when using the application. To make any changes in this mode, you need to manually change the mode to **Edit**.</li></ul>
 
 # Managing workspaces
 
@@ -194,7 +188,7 @@ Customize the default workspace according to your needs. You can change the icon
 
 2. On the **General** screen, update your workplace settings:
    - To change the default icon, click the default icon, select **Upload image**, browse and select the icon you want.
-   - To change the name of your workspace, edit the text in this field.
+   - To change the name of your workspace, edit the text in this field. For example, if you want your workspace to include content for your organization, change the value in this field to the name of your organization.
    - To change your hostname, select **Change hostname**, change the name of your hostname, and select **Change hostname** again. (You _cannot_ change the domain name, **.docmost.com**.)
 
 ---
@@ -202,13 +196,6 @@ Customize the default workspace according to your needs. You can change the icon
    ![Workspace settings applied](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost13.png "Workspace settings applied")
 
 ---
-
-|Setting          |Description|
-|:----------------|:----------| 
-|Icon             |Customized icon associated with your workspace.  
-|Name             |Name of your workspace. For example, if you want your workspace to include content for your organization, change the value in this field to the name of your organization.
-|Hostname         |Hostname of your workspace.
-
 
 3. Select **Save**.
 
@@ -244,8 +231,10 @@ Invite people to collaborate in your workspace.
 
 3. On the **Invite new members** screen, complete the fields:
    - In the **Invite by email** field, enter the email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
-   - In the **Select role** field, select either the Admin or Member role for all selected users. 
-> **Note:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+   - In the **Select role** field, select one of the following roles for all selected users:
+     - **Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.
+     - **Member**: Has access to assigned spaces and can contribute content based on specific permissions.
+    If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
    - In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
 
 ---
@@ -255,13 +244,6 @@ Invite people to collaborate in your workspace.
 
 
 ---
-
-|Field          |Description|
-|:--------------|:----------| 
-|Invite by email  |Valid email addresses of the people with whom you want to collaborate on the workspace.
-|Select role   |Role for all invited members:<ul><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul> 
-|Add to groups |Groups for which you want the invited members to have access.
-
           
  4. Select **Send invitation**.
 
@@ -281,7 +263,7 @@ Invite people to collaborate in your workspace.
 |:--------------|:----------| 
 |Email          |Email of the member to which the system sent the invitation.
 |Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). For details about **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).
-|Date           |Date when the invitation was sent. (If sent less than 24 hours ago, it displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.)
+|Date           |Date when the invitation was sent. (If sent less than 24 hours ago, the system displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.)
 |...            |Allows you to resend or revoke the invitation for the invited member.
 
 
@@ -318,24 +300,21 @@ Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, 
 
 ## Create a space
 
-Within your workspace, create a new space. After you create a space, you become the Space Admin with Full Access permissions, including adding and removing members, and editing content in the space.
+Within your workspace, create a new space.
 
 1. From your workspace drop-down list, select **Workspace settings**.
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 3. From the **Spaces** screen, select **Create space**.
-4. On the **Create space** screen, complete the fields.
+4. On the **Create space** screen, complete the fields:
+   - In the **Space name** field, type the name of the space. For example: **Human Resources**.
+   - In the **Space slug** field, type the slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.
+   - In the **Space description** field, type the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**
 
 ---
 
 ![Members tab](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost20.png "Members tab")
 
 ---
-
-|Field            |Description|
-|:----------------|:----------| 
-|Space name       |Name of the space. For example: **Human Resources**.
-|Space slug       |Slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.
-|Space description|Optional description of the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.** 
 
 5. Select **Create**.
 
