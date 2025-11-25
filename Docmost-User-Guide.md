@@ -124,9 +124,13 @@ After setting up your Docmost account, define your profile settings and preferen
 
 
 2. From the **My Profile** page, update the following:
+
    - Your profile name.
+
    - Your email address.
+
    - Your password.
+
    - _Optional_. To set up two-factor authentication, select **Add 2FA method** and follow the instructions to set up this authentication method.
 
 
@@ -150,11 +154,17 @@ After setting up your Docmost account, define your profile settings and preferen
 
 
 4. From the **My Preferences** page, set the following:
+
    - In the **Theme** field, select the color scheme used in the application: **Light**, **Dark**, or **System settings**, which is the default color scheme.
+
    - In the **Language** field, set the language used on the user interface. Docmost supports 12 languages.
+
    - In the **Full Page Width** field, set the page width of the application.
+
    - In the **Default page edit mode** field, select one of the following:
+
      - **Edit**. Provides for a seamless editing experience.
+
      - **Read**: Provides more security when using the application. To make any changes in this mode, you need to manually change the mode to **Edit**.
 
 ---
@@ -190,8 +200,11 @@ Customize the default workspace according to your needs. You can change the icon
 ---
 
 2. On the **General** screen, update your workplace settings:
+
    - To change the default icon, click the icon and select **Upload image**. Then, browse and select the icon you want.
+
    - To change the name of your workspace, edit the text in this field. For example, if you want your workspace to include content for your organization, change this value to the name of your organization.
+
    - To change your hostname, select **Change hostname**. Change the name of your hostname, and select **Change hostname** again. (You _cannot_ change the domain name, **.docmost.com**.)
 
 ---
@@ -233,10 +246,15 @@ Invite people to collaborate in your workspace.
 2. From the **Members** page, select **Invite members**.
 
 3. On the **Invite new members** screen, complete the fields:
+
    - In the **Invite by email** field, enter the email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
+
    - In the **Select role** field, select one of the following roles for all selected users:
+
      - **Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.
+
      - **Member**: Has access to assigned spaces and can contribute content based on specific permissions. 
+
      - In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
 
 > [!NOTE]
