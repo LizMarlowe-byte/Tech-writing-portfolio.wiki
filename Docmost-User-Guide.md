@@ -347,6 +347,15 @@ After creating a space, you can easily edit a space's settings.
 1. From your workspace drop-down list, select **Workspace settings**.
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 3. From the **Spaces** screen, select the space for which you want to edit settings.
+
+---
+
+
+![Select space to edit](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to edit")
+
+
+---
+
 4. On the following screen, select the **Settings** tab.
 5. From **Settings**, update the **Icon**, **Name**, **Slug**, or **Description** fields. For more information on these fields, see [Create a new space](#create-a-new-space).
 
@@ -368,6 +377,15 @@ Add members to a space for collaboration, and define permissions for each member
 1. From your workspace drop-down list, select **Workspace settings**.
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 3. From the **Spaces** screen, select the space for which you want to edit settings.
+
+---
+
+
+![Select space to edit](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to edit")
+
+
+---
+
 4. On the following screen, select the **Members** tab. 
 5. From **Members**, select **Add space members**.
 6. On the **Add space members** screen, in the **Add Members** field, search for and select the users you want to add as members to the space.
