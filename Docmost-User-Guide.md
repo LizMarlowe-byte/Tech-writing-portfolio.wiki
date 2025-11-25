@@ -294,7 +294,9 @@ Invite people to collaborate in your workspace.
 After sending an invitation to a member, you can resend the invitation. This is helpful if you have not received a response from the member.
 
 1. From your workspace drop-down list, select **Manage members**.
+
 2. On the **Members** page, select the **Pending** tab.
+
 3. For the member for whom you want to resend the invitation, click the three dots next to their name (...), and select **Resend invitation**.
 
    The system resends the invitation to the selected member.
@@ -305,9 +307,13 @@ After sending an invitation to a member, you can resend the invitation. This is 
 After sending an invitation to a member, you can revoke the invitation.
 
 1. From your workspace drop-down list, select **Manage members**.
+
 2. On the **Members** page, select the **Pending** tab.
+
 3. For the member for whom you want to resend the invitation, click the three dots next to their name (...), and select **Revoke invitation**.
+
 4. At the system prompt, select **Revoke** to confirm deleting the invitation.
+
    The system revokes the invitation to the selected member, and removes the invited member from the **Pending** tab.
 
 
