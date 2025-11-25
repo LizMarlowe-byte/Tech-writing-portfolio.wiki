@@ -255,7 +255,7 @@ Invite people to collaborate in your workspace.
 
      - **Member**: Has access to assigned spaces and can contribute content based on specific permissions. 
 
-     - In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
+    - In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
 
 > [!NOTE]
 > If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role.
