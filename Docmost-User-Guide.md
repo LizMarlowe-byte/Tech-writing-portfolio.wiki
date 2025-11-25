@@ -490,11 +490,42 @@ Add members to a space for collaboration, and define permissions for each member
 
    The system adds the selected users as members to the space with the defined role. 
 
-> **Note:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
-
+> [!NOTE]
+> If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
 
 
 ## Remove a member from a space
+
+You can remove a member from a space.
+
+1. From your workspace drop-down list, select **Workspace settings**.
+
+2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
+
+3. From the **Spaces** screen, select the space for which you want to edit settings.
+
+---
+
+
+![Select space to edit](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to edit")
+
+
+---
+
+4. On the following screen, select the **Members** tab.
+
+5. For the member you want to remove from the space, click the three dots next to their name (**...**), and select **Remove member**.
+
+---
+
+![Remove member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost28.png "Remove member")
+
+---
+
+4. At the system prompt, select **Remove** to confirm removing the member from the space.
+
+   The system removes the member from the space. They no longer appear under the **Members** tab.
+
 
 ## Export a space
 
