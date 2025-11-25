@@ -177,7 +177,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 # Managing workspaces
 
-A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content, user roles, and permissions. Create and customize your workspace, and invite others to collaborate within each workspace.
+A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content, user roles, and permissions. Create and customize your workspace, and invite others to collaborate within your workspace.
 
 **Topics**:
 
@@ -227,7 +227,7 @@ Customize the default workspace according to your needs. You can change the icon
 
 ## Invite members to a workspace
 
-Invite people to collaborate in your workspace. 
+Invite people to collaborate in your workspace. Before sending the invitation, you can assign the invited members to either an **Admin** or **Member** role. In addition, you can assign the members to groups for which you want them to have access.
 
 1. From your workspace drop-down list, select **Manage members**.
 
@@ -328,7 +328,7 @@ After sending an invitation to a member, you can resend the invitation. This is 
 
 ## Revoke invitation to a member
 
-After sending an invitation to a member, you can revoke the invitation.
+After sending an invitation to a member, you can revoke the invitation. This is helpful when an invitation was accidentally sent to the wrong person.
 
 1. From your workspace drop-down list, select **Manage members**.
 
@@ -349,7 +349,7 @@ After sending an invitation to a member, you can revoke the invitation.
 
 ## Delete a member from a workspace
 
-You can easily delete a member from a workspace.
+You can delete a member from a workspace.
 
 1. From your workspace drop-down list, select **Manage members**.
 
@@ -579,7 +579,7 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 
 ## Delete a space
 
-If you no longer need to keep a space, you can delete it.
+If you no longer need a space, you can delete it. For example, you created a space for a small group of members and they have merged into a bigger group that belongs to a different space.
 
 :warning: **Deleting a space deletes all pages, comments, attachments and permissions associated with the space permanently. You _cannot_ undo this action.**
 
