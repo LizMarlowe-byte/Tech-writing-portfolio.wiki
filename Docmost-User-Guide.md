@@ -579,6 +579,42 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 
 ## Delete a space
 
+If you no longer need to keep a space, you can delete it.
+
+:warning:  
+Deleting a space deletes all pages, comments, attachments and permissions associated with the space. You _cannot_ undo this action.
+
+
+1. From your workspace drop-down list, select **Workspace settings**.
+
+2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
+
+3. From the **Spaces** screen, select the space you want to delete.
+
+---
+
+
+![Select space to delete](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to delete")
+
+
+---
+
+4. On the following screen, select the **Settings** tab.
+
+5. From the **Delete space** section on this screen, select **Delete**.
+
+---
+
+
+![Select Delete](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost31.png "Select Delete")
+
+
+---
+
+6. At the system prompt, type the name of the space you want to delete and select **Confirm** to delete the space.
+
+This action deletes 
+
 
 # Managing pages
 
