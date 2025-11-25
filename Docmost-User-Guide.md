@@ -297,7 +297,13 @@ After sending an invitation to a member, you can resend the invitation. This is 
 
 2. On the **Members** page, select the **Pending** tab.
 
-3. For the member for whom you want to resend the invitation, click the three dots next to their name (...), and select **Resend invitation**.
+3. For the member for whom you want to resend the invitation, click the three dots next to their name (**...**), and select **Resend invitation**.
+
+---
+
+![Resend invitation](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost25.png "Resend invitation")
+
+---
 
    The system resends the invitation to the selected member.
 
@@ -312,12 +318,36 @@ After sending an invitation to a member, you can revoke the invitation.
 
 3. For the member for whom you want to resend the invitation, click the three dots next to their name (...), and select **Revoke invitation**.
 
+---
+
+![Revoke invitation](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost26.png "Revoke invitation")
+
+---
+
 4. At the system prompt, select **Revoke** to confirm deleting the invitation.
 
    The system revokes the invitation to the selected member, and removes the invited member from the **Pending** tab.
 
 
 ## Delete a member from a workspace
+
+You can easily delete a member from a workspace.
+
+1. From your workspace drop-down list, select **Manage members**.
+
+2. On the **Members** page, select the **Members** tab.
+
+3. For the member you want to delete from the workspace, click the three dots next to their name (...), and select **Delete member**.
+
+---
+
+![Delete member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost27.png "Delete member")
+
+---
+
+4. At the system prompt, select **Delete** to confirm deleting the member.
+
+   The system deletes the member, and removes them from the **Members** tab.
 
 
 # Managing spaces
@@ -338,11 +368,17 @@ Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, 
 Within your workspace, create a new space.
 
 1. From your workspace drop-down list, select **Workspace settings**.
+
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
+
 3. From the **Spaces** screen, select **Create space**.
+
 4. On the **Create space** screen, complete the fields:
+
    - In the **Space name** field, type the name of the space. For example: **Human Resources**.
+
    - In the **Space slug** field, type the slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.
+
    - In the **Space description** field, type the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**
 
 ---
@@ -366,7 +402,9 @@ Within your workspace, create a new space.
 After creating a space, you can easily edit a space's settings.
 
 1. From your workspace drop-down list, select **Workspace settings**.
+
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
+
 3. From the **Spaces** screen, select the space for which you want to edit settings.
 
 ---
@@ -378,6 +416,7 @@ After creating a space, you can easily edit a space's settings.
 ---
 
 4. On the following screen, select the **Settings** tab.
+
 5. From **Settings**, update the **Icon**, **Name**, **Slug**, or **Description** fields. For more information on these fields, see [Create a new space](#create-a-new-space).
 
 ---
@@ -396,7 +435,9 @@ After creating a space, you can easily edit a space's settings.
 Add members to a space for collaboration, and define permissions for each member.
 
 1. From your workspace drop-down list, select **Workspace settings**.
+
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
+
 3. From the **Spaces** screen, select the space for which you want to edit settings.
 
 ---
@@ -408,11 +449,17 @@ Add members to a space for collaboration, and define permissions for each member
 ---
 
 4. On the following screen, select the **Members** tab. 
+
 5. From **Members**, select **Add space members**.
+
 6. On the **Add space members** screen, in the **Add Members** field, search for and select the users you want to add as members to the space.
+
 7. In the **Select role** field, select the role or set of permissions you want for the selected members:
+
    - **Full access**: Full access permissions to all space settings and pages.
+
    - **Can edit**: Can create and edit pages in the space.
+
    - **Can view**: Can view pages in the space but _cannot_ edit them.
 
 ---
