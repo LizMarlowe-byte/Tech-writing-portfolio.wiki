@@ -195,7 +195,7 @@ Customize the default workspace according to your needs. You can change the icon
 2. On the **General** screen, update your workplace settings:
    - To change the default icon, click the default icon, select **Upload image**, browse and select the icon you want.
    - To change the name of your workspace, edit the text in this field.
-   - _Optional_. To To change your hostname, select **Change hostname**, change the name of your hostname, and select **Change hostname** again. (You _cannot_ change the domain name, **.docmost.com**.)
+   - To change your hostname, select **Change hostname**, change the name of your hostname, and select **Change hostname** again. (You _cannot_ change the domain name, **.docmost.com**.)
 
 ---
 
@@ -242,7 +242,11 @@ Invite people to collaborate in your workspace.
 
 2. From the **Members** page, select **Invite members**.
 
-3. On the **Invite new members** screen, complete the fields.
+3. On the **Invite new members** screen, complete the fields:
+   - In the **Invite by email** field, enter the email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
+   - In the **Select role** field, select either the Admin or Member role for all selected users. 
+> **Note:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+   - In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
 
 ---
 
@@ -254,9 +258,9 @@ Invite people to collaborate in your workspace.
 
 |Field          |Description|
 |:--------------|:----------| 
-|Invite by email  |Valid email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
-|Select role   |Role for all invited members:<ul><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul> If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
-|Add to groups |Groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
+|Invite by email  |Valid email addresses of the people with whom you want to collaborate on the workspace.
+|Select role   |Role for all invited members:<ul><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul> 
+|Add to groups |Groups for which you want the invited members to have access.
 
           
  4. Select **Send invitation**.
