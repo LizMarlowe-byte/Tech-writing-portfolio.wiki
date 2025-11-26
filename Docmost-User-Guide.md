@@ -8,8 +8,8 @@ This user guide is based on a real open-source application and was created exclu
 2. [Getting Started with Docmost](#getting-started-with-docmost)
 3. [Managing workspaces](#managing-workspaces)
 4. [Managing spaces](#managing-spaces)
-5. [Managing pages](#managing-pages)
-6. [Managing groups](#managing-groups)
+5. [Managing groups](#managing-groups)
+6. [Managing pages](#managing-pages)
 
 # Introduction to Docmost
 
