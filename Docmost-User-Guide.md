@@ -88,6 +88,7 @@ Set up your account for the cloud-hosted version of Docmost, which provides you 
 > **Note:** To install the enterprise version of Docmost, refer to the [Docmost enterprise installation instructions](https://docmost.com/docs/installation/).
 
 **Procedure**
+
 1. To create your workspace, go to the [Create workspace](https://app.docmost.com/create?utm_medium=installation) page in Docmost.
 
 2. From the **Create workspace** screen, do one of the following:
@@ -666,7 +667,7 @@ Create a group to manage user permissions for multiple users simultaneously.
 ---
 
 
-![Create group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Create group")
+![Create group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost47.png "Create group")
 
 
 ---
@@ -676,7 +677,7 @@ On the **Manage Group** screen, the system displays the group.
 ---
 
 
-![Group created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Group created")
+![Group created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost48.png "Group created")
 
 
 ---
@@ -698,7 +699,7 @@ After creating a group, you can edit the group's name and description. This is h
 ---
 
 
-![Edit group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Edit group")
+![Edit group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost49.png "Edit group")
 
 
 ---
@@ -708,7 +709,7 @@ After creating a group, you can edit the group's name and description. This is h
 ---
 
 
-![Edit group name and description](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Edit group name and description")
+![Edit group name and description](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost50.png "Edit group name and description")
 
 
 ---
@@ -746,7 +747,7 @@ Instead of adding _individual_ members to a space, you can add _groups_. Assign 
 ---
 
 
-![Add space members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Add space members")
+![Add space members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost51.png "Add space members")
 
 
 ---
@@ -756,7 +757,7 @@ Instead of adding _individual_ members to a space, you can add _groups_. Assign 
 ---
 
 
-![Group added as a space member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Group added as a space member")
+![Group added as a space member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost52.png "Group added as a space member")
 
 
 ---
@@ -785,7 +786,7 @@ After creating a group, you can easily add a member to the group.
 ---
 
 
-![Add group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Add group member")
+![Add group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost53.png "Add group member")
 
 
 ---
@@ -813,7 +814,7 @@ If needed, you can easily remove a member from the group.
 ---
 
 
-![Remove group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Remove group member")
+![Remove group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost54.png "Remove group member")
 
 
 ---
@@ -837,7 +838,7 @@ If needed, you can delete a group.
 ---
 
 
-![Delete group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Delete group")
+![Delete group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost55.png "Delete group")
 
 
 ---
