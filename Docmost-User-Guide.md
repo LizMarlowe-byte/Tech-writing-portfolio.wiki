@@ -689,26 +689,105 @@ Create a page, which contains content within a space. For example, for the Human
 |2     |Shares the page with other members of the space.
 |3     |Displays the **Comments** pane.
 |4     |Displays the Table of Contents of the page (defined by applied headings).
-|5     |Provides additional options, including: <ul><li>**Copy link**: Copies the link to the page for sharing with other users.</li><li>**Full width**: Toggles the width of the page to the full page width.</li><li>**Page history**: Displays a history of saved versions of the page, and restores versions.</li><li>**Move**: Moves the page to another space.</li><li>**Export**: Exports the page to an external file.</li><li>**Print PDF**: Prints a PDF of the page.</li><li>**Move to trash**: Deletes the page (moves to Trash).</li></ul>  
+|5     |Provides additional options, including: <ul><li>**Copy link**: Copies the link to the page for sharing with other users.</li><li>**Full width**: Toggles to the full page width.</li><li>**Page history**: Displays a history of page versions.</li><li>**Move**: Moves the page to another space.</li><li>**Export**: Exports the page to an external file.</li><li>**Print PDF**: Prints a PDF of the page.</li><li>**Move to trash**: Deletes the page (moves to Trash).</li></ul>  
 |6     |Displays **Open** and **Resolved** comments on the page.
 |7     |Allows you to **Edit**, **Resolve**, and **Delete** comments on the page.
 
 ## Move a page to a different space
 
-You can easily move a page to a different space. This allows you to easily move content between spaces, if needed.
+You can easily move a page to a different space. This is helpful if the content on the page is more suitable for a different space. 
 
 **Procedure**
 
 1. From the Home page, select the space for which you want to move a page.
+
 2. From the list of pages displayed in the space, select the page you want to move.
-3. From the left pane, hover the mouse over the page you want to move, select the three dots and select **Move**.
-4. From Move page, select the space to which you want to move the page and select **Move**.
+
+3. From the left pane, hover the mouse over the page, select the three dots and select **Move**.
+
+4. From **Move page**, select the space to which you want to move the page and select **Move**.
+
    The system moves the page to the selected space.
 
 ## Copy a page to a different space
-## Duplicate a page in the same space
+
+You can easily copy a page to a different space. This allows you to include the same content in multiple spaces, if needed.
+
+**Procedure**
+
+1. From the Home page, select the space for which you want to copy a page.
+
+2. From the list of pages displayed in the space, select the page you want to copy.
+
+3. From the left pane, hover the mouse over the page, select the three dots and select **Copy to space**.
+
+4. From **Copy page**, select the space to which you want to copy the page and select **Copy**.
+
+   The system copies the page to the selected space.
+
+## Duplicate a page to the same space
+
+You can duplicate a page to the same space. This is helpful if you want to create a page that is similar to an existing page with some slight modifications. Duplicate the page, and then modify the duplicated page as needed.
+
+**Procedure**
+
+1. From the Home page, select the space for which you want to duplicate a page.
+
+2. From the list of pages displayed in the space, select the page you want to duplicate.
+
+3. From the left pane, hover the mouse over the page, select the three dots and select **Duplicate**.
+
+   The system duplicates the page in the same space, naming it: **Copy of <page name>**. For example, if you duplicated a page called **Annual Goals**, the duplicated page is named: **Copy of Annual Goals**.
+
 ## Import a page
+
+You can import pages to a specific space in HTML and Markdown formats. You can also import pages from Notion and Confluence. This allows you to add pages sourced from external content in your space, and share the content with all space members.
+
+**Procedure**
+
+1. From the Home page, select the space for which you want to import a file.
+
+2. From the left pane, hover the mouse over the **Pages** heading, select the three dots and select **Import pages**.
+
+3. From **Import pages**, select the type of page you want to import:
+
+   - **Markdown**: Imports a page in Markdown format.
+
+   - **HTML**: Imports a page in HTML format.
+
+   - **Notion**: Imports a Notion page.
+
+   - **Confluence**: Imports a Confluence page.
+
+4. Select **Upload file**, and select the page you want to upload (in the selected format).
+
+   The system imports the file into the selected space.
+
 ## Export a page
+
+You can export a page in either Markdown or HTML format for external use. You can select whether to include all subpages and attachments in the exported file.
+
+**Procedure**
+
+1. From the Home page, select the space for which you want to export a page.
+
+2. From the list of pages displayed in the space, select the page you want to export.
+
+3. From the left pane, hover the mouse over the page, select the three dots and select **Export page**.
+
+4. From **Export page**, select the following:
+
+   1. From **Format**, select whether to export the file in **Markdown** or **HTML** format.
+
+   2. From **Include subpages**, toggle to **On** to include all subpages on the page in the exported file.
+   
+   3. From **Include attachments**, toggle to **On** to include all attachments on the page in the exported file.
+
+   4. Select **Export**.
+
+5. Save the exported file as a .zip file in the selected location.
+
+ 
 
 
 
