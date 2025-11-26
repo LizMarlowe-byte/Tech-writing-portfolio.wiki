@@ -665,13 +665,7 @@ Create a page, which contains content within a space. For example, for the Human
 
 ---
 
-5. Once you have added content, you can:
-
-   - Share the page with other space members
-   - Enter, view, resolve and delete comments
-   - View history and restore previous versions of pages
-   - Adjust page width
-   - Print page in PDF format
+5. Once you have added content, you can share the page with other members of the space, manage comments, and do other actions related to the page (including but not limited to move, export, print, and view page history).
 
 ---
 
@@ -683,11 +677,11 @@ Create a page, which contains content within a space. For example, for the Human
 
 |Number|Description|
 |:-----|:----------| 
-|1     |Page edit mode, as described in [Set your profile settings and preferences](#Set-your-profile-settings-and-preferences). To edit the page, set this mode to **Edit**.
-|2     |Allows you to share the page with other members of the space.
+|1     |Sets the page edit mode, as described in [Set your profile settings and preferences](#Set-your-profile-settings-and-preferences).
+|2     |Shares the page with other members of the space.
 |3     |Displays the **Comments** pane.
 |4     |Displays the Table of Contents of the page (defined by applied headings).
-|5     |Provides additional options, including: <ul><li>**Copy link**: Copies the link to the page for sharing with other users.</li><li>**Full width**: Toggles the width of the page to the full page width.</li><li>**Page history**: View a history of saved versions of the page, and restore versions.</li><li>**Move**: Moves the page to another space.</li><li>**Export**: Exports the page to an external file.</li><li>**Print PDF**: Prints a PDF of the page.</li><li>Move to trash: Deletes the page (moves to Trash).</li></ul>  
+|5     |Provides additional options, including: <ul><li>**Copy link**: Copies the link to the page for sharing with other users.</li><li>**Full width**: Toggles the width of the page to the full page width.</li><li>**Page history**: Displays a history of saved versions of the page, and restores versions.</li><li>**Move**: Moves the page to another space.</li><li>**Export**: Exports the page to an external file.</li><li>**Print PDF**: Prints a PDF of the page.</li><li>**Move to trash**: Deletes the page (moves to Trash).</li></ul>  
 |6     |Displays **Open** and **Resolved** comments on the page.
 |7     |Allows you to **Edit**, **Resolve**, and **Delete** comments on the page.
 
