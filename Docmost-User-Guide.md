@@ -638,16 +638,32 @@ Create a page, which contains content within a space. For example, for the Human
 ---
 
 
-![Create a page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost31.png "Create a page")
+![Select space to create a page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost32.png "Select space to create a page")
 
 
 ---
 
 2. From the left pane, select **+ New page**. 
 
+---
+
+
+![New page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost33.png "New page")
+
+
+---
+
 3. On the new page, type a title for the page, such as **Annual Goals**.
 
-4. Type content in the page. You can use the editing bar to apply headings, alignment, text formatting, links and comments.  
+4. Add content to the page. You can use the editing bar to apply headings, alignment, text formatting, links and comments.  
+
+---
+
+
+![Add content to the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost34.png "Add content to the page")
+
+
+---
 
 5. Once you have added content, you can:
 
@@ -657,7 +673,23 @@ Create a page, which contains content within a space. For example, for the Human
    - Adjust page width
    - Print page in PDF format
 
+---
 
+
+![Manage the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost35a.png "Manage the page")
+
+
+---
+
+|Number|Description|
+|:-----|:----------| 
+|1     |Page edit mode, as described in [Set your profile settings and preferences](#Set-your-profile-settings-and-preferences). To edit the page, set this mode to **Edit**.
+|2     |Allows you to share the page with other members of the space.
+|3     |Displays the **Comments** pane.
+|4     |Displays the Table of Contents of the page (defined by applied headings).
+|5     |Provides additional options, including: <ul><li>**Copy link**: Copies the link to the page for sharing with other users.</li><li>**Full width**: Toggles the width of the page to the full page width.</li><li>**Page history**: View a history of saved versions of the page, and restore versions.</li><li>**Move**: Moves the page to another space.</li><li>**Export**: Exports the page to an external file.</li><li>**Print PDF**: Prints a PDF of the page.</li><li>Move to trash: Deletes the page (moves to Trash).</li></ul>  
+|6     |Displays **Open** and **Resolved** comments on the page.
+|7     |Allows you to **Edit**, **Resolve**, and **Delete** comments on the page.
 
 
 
