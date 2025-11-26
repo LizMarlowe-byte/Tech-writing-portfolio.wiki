@@ -670,7 +670,7 @@ Create a page, which contains content within a space. For example, for the Human
 ---
 
 
-![Manage the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost35a.png "Manage the page")
+![Manage the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost35b.png "Manage the page")
 
 
 ---
