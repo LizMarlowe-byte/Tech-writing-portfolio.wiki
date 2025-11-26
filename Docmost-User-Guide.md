@@ -631,10 +631,9 @@ Within a space, you can create and manage individual documents, or **_pages_**, 
 **Topics**:
 
 * [Create a page](#Create-a-page)
-* [Move a page](#Move-a-page)
-* [Copy a page](#copy-a-page)
-* [Create a page hierarchy](#create-a-page-hierarchy)
-* [Place a page in the sidebar](#Place-a-page-in-the-sidebar)
+* [Move a page to a different space](#move-a-page-to-a-different-space)
+* [Copy a page to a different space](#copy-a-page-to-a-different-space)
+* [Duplicate a page in the same space](#duplicate-a-page-in-the-same-space)
 * [Import a page](#Import-a-page)
 * [Export a page](#Import-a-page)
 
@@ -693,6 +692,23 @@ Create a page, which contains content within a space. For example, for the Human
 |5     |Provides additional options, including: <ul><li>**Copy link**: Copies the link to the page for sharing with other users.</li><li>**Full width**: Toggles the width of the page to the full page width.</li><li>**Page history**: Displays a history of saved versions of the page, and restores versions.</li><li>**Move**: Moves the page to another space.</li><li>**Export**: Exports the page to an external file.</li><li>**Print PDF**: Prints a PDF of the page.</li><li>**Move to trash**: Deletes the page (moves to Trash).</li></ul>  
 |6     |Displays **Open** and **Resolved** comments on the page.
 |7     |Allows you to **Edit**, **Resolve**, and **Delete** comments on the page.
+
+## Move a page to a different space
+
+You can easily move a page to a different space. This allows you to easily move content between spaces, if needed.
+
+**Procedure**
+
+1. From the Home page, select the space for which you want to move a page.
+2. From the list of pages displayed in the space, select the page you want to move.
+3. From the left pane, hover the mouse over the page you want to move, select the three dots and select **Move**.
+4. From Move page, select the space to which you want to move the page and select **Move**.
+   The system moves the page to the selected space.
+
+## Copy a page to a different space
+## Duplicate a page in the same space
+## Import a page
+## Export a page
 
 
 
