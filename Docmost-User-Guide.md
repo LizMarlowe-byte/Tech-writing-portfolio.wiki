@@ -30,7 +30,7 @@ Using Docmost, you can create areas of collaboration, or _Spaces_, for different
 
 Using a rich text editor with built-in support for multiple diagramming tools, you can easily create highly professional and visually appealing content in Docmost. You can also import and export pages in Markdown and HTML formats.
 
-![Docmost Home Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost36.png "Docmost Home Page")
+![Docmost Home Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost36a.png "Docmost Home Page")
 
 ## Workspaces, spaces, and pages
 
