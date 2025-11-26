@@ -617,7 +617,7 @@ This system deletes the space, including all of its pages, comments, attachments
 
 # Managing pages
 
-Within a space, you can create and manage individual documents, or **_pages_**, which contain the content itself. Create pages. <description about what to do with pages.>
+Within a space, you can create and manage individual documents, or **_pages_**, which contain the content itself. Each page should contain specific content for the space, such as a department's budget, project roadmap, or annual goals.
 
 **Topics**:
 
@@ -629,6 +629,33 @@ Within a space, you can create and manage individual documents, or **_pages_**, 
 * [Import a page](#Import-a-page)
 * [Export a page](#Import-a-page)
 
+## Create a page
+
+Create a page, which contains content within a space. For example, for the Human Resources space, you can create a page that describes the department's annual goals.
+
+1. From the Home page, select the space for which you want to create a page.
+
+---
+
+
+![Create a page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost31.png "Create a page")
+
+
+---
+
+2. From the left pane, select **+ New page**. 
+
+3. On the new page, type a title for the page, such as **Annual Goals**.
+
+4. Type content in the page. You can use the editing bar to apply headings, alignment, text formatting, links and comments.  
+
+5. Once you have added content, you can:
+
+   - Share the page with other space members
+   - Enter, view, resolve and delete comments
+   - View history and restore previous versions of pages
+   - Adjust page width
+   - Print page in PDF format
 
 
 
