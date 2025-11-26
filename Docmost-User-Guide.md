@@ -705,7 +705,23 @@ You can easily move a page to a different space. This is helpful if the content 
 
 3. From the left pane, hover the mouse over the page, select the three dots and select **Move**.
 
+---
+
+
+![Move the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost37.png "Move the page")
+
+
+---
+
 4. From **Move page**, select the space to which you want to move the page and select **Move**.
+
+---
+
+
+![Select the space to move the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost38.png "Select the space to move the page")
+
+
+---
 
    The system moves the page to the selected space.
 
@@ -721,7 +737,23 @@ You can easily copy a page to a different space. This allows you to include the 
 
 3. From the left pane, hover the mouse over the page, select the three dots and select **Copy to space**.
 
+---
+
+
+![Copy to space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost39.png "Copy to space")
+
+
+---
+
 4. From **Copy page**, select the space to which you want to copy the page and select **Copy**.
+
+---
+
+
+![Select the space to copy the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost40.png "Select the space to copy the page")
+
+
+---
 
    The system copies the page to the selected space.
 
@@ -737,7 +769,23 @@ You can duplicate a page to the same space. This is helpful if you want to creat
 
 3. From the left pane, hover the mouse over the page, select the three dots and select **Duplicate**.
 
+---
+
+
+![Duplicate page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost41.png "Duplicate page")
+
+
+---
+
    The system duplicates the page in the same space, naming it: **Copy of <page name>**. For example, if you duplicated a page called **Annual Goals**, the duplicated page is named: **Copy of Annual Goals**.
+
+---
+
+
+![Copy page to the same space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost42.png "Copy page to the same space")
+
+
+---
 
 ## Import a page
 
@@ -748,6 +796,14 @@ You can import pages to a specific space in HTML and Markdown formats. You can a
 1. From the Home page, select the space for which you want to import a file.
 
 2. From the left pane, hover the mouse over the **Pages** heading, select the three dots and select **Import pages**.
+
+---
+
+
+![Import pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost45.png "Import pages")
+
+
+---
 
 3. From **Import pages**, select the type of page you want to import:
 
@@ -760,6 +816,14 @@ You can import pages to a specific space in HTML and Markdown formats. You can a
    - **Confluence**: Imports a Confluence page.
 
 4. Select **Upload file**, and select the page you want to upload (in the selected format).
+
+---
+
+
+![Upload file](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost46.png "Upload file")
+
+
+---
 
    The system imports the file into the selected space.
 
@@ -775,6 +839,14 @@ You can export a page in either Markdown or HTML format for external use. You ca
 
 3. From the left pane, hover the mouse over the page, select the three dots and select **Export page**.
 
+---
+
+
+![Export page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost43.png "Export page")
+
+
+---
+
 4. From **Export page**, select the following:
 
    1. From **Format**, select whether to export the file in **Markdown** or **HTML** format.
@@ -784,6 +856,14 @@ You can export a page in either Markdown or HTML format for external use. You ca
    3. From **Include attachments**, toggle to **On** to include all attachments on the page in the exported file.
 
    4. Select **Export**.
+
+---
+
+
+![Select options for exported page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Select options for exported page")
+
+
+---
 
 5. Save the exported file as a .zip file in the selected location.
 
