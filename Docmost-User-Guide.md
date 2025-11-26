@@ -881,8 +881,8 @@ All users are assigned to a default group called **Everyone**.
 * [Create a group](#create-a-group)
 * [Edit group settings](#edit-group-settings)
 * [Grant group access to a space](#grant-group-access-to-a-space)
-* [Add members to a group](#add-members-to-a-group)
-* [Remove a user from a group](#remove-a-user-from-a-group)
+* [Add a member to a group](#add-a-member-to-a-group)
+* [Remove a member from a group](#remove-a-member-from-a-group)
 * [Delete a group](#delete-a-group)
 
 ## Create a group
@@ -937,7 +937,7 @@ After creating a group, you can edit the group's name and description. This is h
 
 3. From **Groups**, select the group you want.
 
-4. From the three dots (...) on the top right, select **Edit group**.
+4. On the **Manage Group** screen, from the three dots (...) on the top right, select **Edit group**.
 
 ---
 
@@ -977,9 +977,9 @@ Instead of adding _individual_ members to a space, you can add _groups_. Assign 
 
    1. From the **Add members** field, search for and select the group to which you want to grant access to the space.
  
-   2. From the **Select role** field, select one of the following set of permissions:
+   2. From the **Select role** field, select one of the following permission levels:
 
-      - **Full access**: Has access to all space settings and pages, and full editing privileges.
+      - **Full access**: Has administrative access to all space settings and pages, and full editing privileges.
 
       - **Can edit**: Can create and edit pages in the space, but _cannot_ access space settings.
 
@@ -1005,6 +1005,91 @@ Instead of adding _individual_ members to a space, you can add _groups_. Assign 
 
 ---
 
+>[!NOTE]
+> If a user has been added as an individual member and as a group member to the same space with different permission levels, the highest permission level applies. For example,  Alex Smith has been added as a member to the space, **Research & Development**, with **Can View** permissions. Alex has also been added to the group, **Core Engineering Team**, which has **Can Edit** permissions to this space. Therefore, Alex has edit privileges for this space. 
+
+## Add a member to a group
+
+After creating a group, you can easily add a member to the group.
+
+**Procedure**
+
+1. From your workspace drop-down menu, select **Workspace settings**.
+
+2. From the left pane, select **Groups**.
+
+3. From **Groups**, select the group you want.
+
+4. On the **Manage Group** screen, select **Add group members**.
+
+5. From the **Add group members** field, search for and enter the users you want to add to the group.
+
+6. Select **Add**.
+
+---
+
+
+![Add group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Add group member")
+
+
+---
+
+The system adds the member to the group.
+
+## Remove a member from a group
+
+If needed, you can easily remove a member from the group.
+
+**Procedure**
+
+1. From your workspace drop-down menu, select **Workspace settings**.
+
+2. From the left pane, select **Groups**.
+
+3. From **Groups**, select the group you want.
+
+4. On the **Manage Group** screen, find the member you want to remove.
+
+5. From the three dots (**...**) next to their name, select **Remove group member**.
+
+6. To confirm removing the member from the group, select **Delete**.
+
+---
+
+
+![Remove group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Remove group member")
+
+
+---
+
+The system removes the member from the group.
+
+## Delete a group
+
+If needed, you can delete a group.
+
+**Procedure**
+
+1. From your workspace drop-down menu, select **Workspace settings**.
+
+2. From the left pane, select **Groups**.
+
+3. From **Groups**, select the group you want to delete.
+
+4. On the **Manage Group** screen, from the three dots (...) on the top right, select **Delete group**.
+
+---
+
+
+![Delete group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Delete group")
+
+
+---
+
+5. To confirm deleting the group, select **Delete**.
+
+
+The system deletes the group.
 
 
 
