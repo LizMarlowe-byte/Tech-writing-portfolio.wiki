@@ -623,6 +623,231 @@ If you no longer need a space, you can delete it. For example, you created a spa
 
 This system deletes the space, including all of its pages, comments, attachments and permissions.
 
+# Managing groups
+
+_Groups_ allow you to manage user permissions for multiple users simultaneously. Instead of assigning roles and privileges to individual users, assign them to a group, simplifying access control across your workspace.
+
+All users are assigned to a default group called **Everyone**.
+
+> [!NOTE]
+> Only users with **Admin** or **Owner** roles can manage groups, including creating, editing and deleting groups.
+
+**Topics**:
+
+* [Create a group](#create-a-group)
+* [Edit group settings](#edit-group-settings)
+* [Grant group access to a space](#grant-group-access-to-a-space)
+* [Add a member to a group](#add-a-member-to-a-group)
+* [Remove a member from a group](#remove-a-member-from-a-group)
+* [Delete a group](#delete-a-group)
+
+## Create a group
+
+Create a group to manage user permissions for multiple users simultaneously.
+
+**Procedure**
+
+1. From your workspace drop-down menu, select **Workspace settings**.
+
+2. From the left pane, select **Groups**.
+
+3. From **Groups**, select **Create group**.
+
+4. On the **Create group** screen:
+
+   1. In the **Group name** field, type the name of the group. For example: **Core Engineering Team**.
+
+   2. In the **Group description** field, type a description for the group. For example: **Developers working on the core features for the NovaBuild release.**
+
+   3. In the **Add group members** field, search for and enter the members you want to add to the group. (You can also add members at a later time.)
+
+   4. Select **Create**.
+
+---
+
+
+![Create group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Create group")
+
+
+---
+
+On the **Manage Group** screen, the system displays the group.
+
+---
+
+
+![Group created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Group created")
+
+
+---
+
+## Edit group settings
+
+After creating a group, you can edit the group's name and description. This is helpful if the name or purpose of the group changed after you created it.
+
+**Procedure**
+
+1. From your workspace drop-down menu, select **Workspace settings**.
+
+2. From the left pane, select **Groups**.
+
+3. From **Groups**, select the group you want.
+
+4. On the **Manage Group** screen, from the three dots (...) on the top right, select **Edit group**.
+
+---
+
+
+![Edit group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Edit group")
+
+
+---
+
+5. On the **Edit group** screen, update the **Group name** and **Group description** fields and select **Save**.
+
+---
+
+
+![Edit group name and description](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Edit group name and description")
+
+
+---
+
+The system saves your updates.
+
+## Grant group access to a space
+
+Instead of adding _individual_ members to a space, you can add _groups_. Assign a specific set of permissions to the entire group. This functionality makes it easy to grant multiple users access and ensure they have the correct permissions for working in the space.
+
+**Procedure**
+
+1. From your workspace drop-down menu, select **Workspace settings**.
+
+2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
+
+3. From the **Spaces** screen, select the space for which you want to grant group access.
+
+4. From the **Members** tab, select **Add space members**.
+
+5. On the **Add space members** screen:
+
+   1. From the **Add members** field, search for and select the group to which you want to grant access to the space.
+ 
+   2. From the **Select role** field, select one of the following permission levels:
+
+      - **Full access**: Has administrative access to all space settings and pages, and full editing privileges.
+
+      - **Can edit**: Can create and edit pages in the space, but _cannot_ access space settings.
+
+      - **Can view**: Can view all page content but _cannot_ edit any content.
+
+   3. Select **Add**.
+
+---
+
+
+![Add space members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Add space members")
+
+
+---
+
+  The system adds the group as a member to the space.
+
+---
+
+
+![Group added as a space member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Group added as a space member")
+
+
+---
+
+>[!NOTE]
+> If a user has been added as an individual member and as a group member to the same space with different permission levels, the highest permission level applies. For example,  Alex Smith has been added as a member to the space, **Research & Development**, with **Can View** permissions. Alex has also been added to the group, **Core Engineering Team**, which has **Can Edit** permissions to this space. Therefore, Alex has edit privileges for this space. 
+
+## Add a member to a group
+
+After creating a group, you can easily add a member to the group.
+
+**Procedure**
+
+1. From your workspace drop-down menu, select **Workspace settings**.
+
+2. From the left pane, select **Groups**.
+
+3. From **Groups**, select the group you want.
+
+4. On the **Manage Group** screen, select **Add group members**.
+
+5. From the **Add group members** field, search for and enter the users you want to add to the group.
+
+6. Select **Add**.
+
+---
+
+
+![Add group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Add group member")
+
+
+---
+
+The system adds the member to the group.
+
+## Remove a member from a group
+
+If needed, you can easily remove a member from the group.
+
+**Procedure**
+
+1. From your workspace drop-down menu, select **Workspace settings**.
+
+2. From the left pane, select **Groups**.
+
+3. From **Groups**, select the group you want.
+
+4. On the **Manage Group** screen, find the member you want to remove.
+
+5. From the three dots (**...**) next to their name, select **Remove group member**.
+
+6. To confirm removing the member from the group, select **Delete**.
+
+---
+
+
+![Remove group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Remove group member")
+
+
+---
+
+The system removes the member from the group.
+
+## Delete a group
+
+If needed, you can delete a group.
+
+**Procedure**
+
+1. From your workspace drop-down menu, select **Workspace settings**.
+
+2. From the left pane, select **Groups**.
+
+3. From **Groups**, select the group you want to delete.
+
+4. On the **Manage Group** screen, from the three dots (...) on the top right, select **Delete group**.
+
+---
+
+
+![Delete group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Delete group")
+
+
+---
+
+5. To confirm deleting the group, select **Delete**.
+
+
+The system deletes the group.
+
+
 
 # Managing pages
 
@@ -867,229 +1092,6 @@ You can export a page in either Markdown or HTML format for external use. You ca
 
 5. Save the exported file as a .zip file in the selected location.
 
-# Managing groups
-
-_Groups_ allow you to manage user permissions for multiple users simultaneously. Instead of assigning roles and privileges to individual users, assign them to a group, simplifying access control across your workspace.
-
-All users are assigned to a default group called **Everyone**.
-
-> [!NOTE]
-> Only users with **Admin** or **Owner** roles can manage groups, including creating, editing and deleting groups.
-
-**Topics**:
-
-* [Create a group](#create-a-group)
-* [Edit group settings](#edit-group-settings)
-* [Grant group access to a space](#grant-group-access-to-a-space)
-* [Add a member to a group](#add-a-member-to-a-group)
-* [Remove a member from a group](#remove-a-member-from-a-group)
-* [Delete a group](#delete-a-group)
-
-## Create a group
-
-Create a group to manage user permissions for multiple users simultaneously.
-
-**Procedure**
-
-1. From your workspace drop-down menu, select **Workspace settings**.
-
-2. From the left pane, select **Groups**.
-
-3. From **Groups**, select **Create group**.
-
-4. On the **Create group** screen:
-
-   1. In the **Group name** field, type the name of the group. For example: **Core Engineering Team**.
-
-   2. In the **Group description** field, type a description for the group. For example: **Developers working on the core features for the NovaBuild release.**
-
-   3. In the **Add group members** field, search for and enter the members you want to add to the group. (You can also add members at a later time.)
-
-   4. Select **Create**.
-
----
-
-
-![Create group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Create group")
-
-
----
-
-On the **Manage Group** screen, the system displays the group.
-
----
-
-
-![Group created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Group created")
-
-
----
-
-## Edit group settings
-
-After creating a group, you can edit the group's name and description. This is helpful if the purpose of the group changed after you created it.
-
-**Procedure**
-
-1. From your workspace drop-down menu, select **Workspace settings**.
-
-2. From the left pane, select **Groups**.
-
-3. From **Groups**, select the group you want.
-
-4. On the **Manage Group** screen, from the three dots (...) on the top right, select **Edit group**.
-
----
-
-
-![Edit group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Edit group")
-
-
----
-
-5. On the **Edit group** screen, update the **Group name** and **Group description** fields and select **Save**.
-
----
-
-
-![Edit group name and description](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Edit group name and description")
-
-
----
-
-The system saves your updates.
-
-## Grant group access to a space
-
-Instead of adding _individual_ members to a space, you can add _groups_. Assign a specific set of permissions to the entire group. This functionality makes it easy to grant multiple users access and ensure they have the correct permissions for working in the space.
-
-**Procedure**
-
-1. From your workspace drop-down menu, select **Workspace settings**.
-
-2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
-
-3. From the **Spaces** screen, select the space for which you want to grant group access.
-
-4. From the **Members** tab, select **Add space members**.
-
-5. On the **Add space members** screen:
-
-   1. From the **Add members** field, search for and select the group to which you want to grant access to the space.
- 
-   2. From the **Select role** field, select one of the following permission levels:
-
-      - **Full access**: Has administrative access to all space settings and pages, and full editing privileges.
-
-      - **Can edit**: Can create and edit pages in the space, but _cannot_ access space settings.
-
-      - **Can view**: Can view all page content but _cannot_ edit any content.
-
-   3. Select **Add**.
-
----
-
-
-![Add space members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Add space members")
-
-
----
-
-  The system adds the group as a member to the space.
-
----
-
-
-![Group added as a space member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Group added as a space member")
-
-
----
-
->[!NOTE]
-> If a user has been added as an individual member and as a group member to the same space with different permission levels, the highest permission level applies. For example,  Alex Smith has been added as a member to the space, **Research & Development**, with **Can View** permissions. Alex has also been added to the group, **Core Engineering Team**, which has **Can Edit** permissions to this space. Therefore, Alex has edit privileges for this space. 
-
-## Add a member to a group
-
-After creating a group, you can easily add a member to the group.
-
-**Procedure**
-
-1. From your workspace drop-down menu, select **Workspace settings**.
-
-2. From the left pane, select **Groups**.
-
-3. From **Groups**, select the group you want.
-
-4. On the **Manage Group** screen, select **Add group members**.
-
-5. From the **Add group members** field, search for and enter the users you want to add to the group.
-
-6. Select **Add**.
-
----
-
-
-![Add group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Add group member")
-
-
----
-
-The system adds the member to the group.
-
-## Remove a member from a group
-
-If needed, you can easily remove a member from the group.
-
-**Procedure**
-
-1. From your workspace drop-down menu, select **Workspace settings**.
-
-2. From the left pane, select **Groups**.
-
-3. From **Groups**, select the group you want.
-
-4. On the **Manage Group** screen, find the member you want to remove.
-
-5. From the three dots (**...**) next to their name, select **Remove group member**.
-
-6. To confirm removing the member from the group, select **Delete**.
-
----
-
-
-![Remove group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Remove group member")
-
-
----
-
-The system removes the member from the group.
-
-## Delete a group
-
-If needed, you can delete a group.
-
-**Procedure**
-
-1. From your workspace drop-down menu, select **Workspace settings**.
-
-2. From the left pane, select **Groups**.
-
-3. From **Groups**, select the group you want to delete.
-
-4. On the **Manage Group** screen, from the three dots (...) on the top right, select **Delete group**.
-
----
-
-
-![Delete group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Delete group")
-
-
----
-
-5. To confirm deleting the group, select **Delete**.
-
-
-The system deletes the group.
 
 
 
