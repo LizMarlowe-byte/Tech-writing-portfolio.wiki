@@ -61,8 +61,8 @@ Here's what you do:
 
 ## Key features
 
-- **Collaborative real-time, rich text editor**: Work together with other defined users on the same pages in real time. With built-in support for _Draw.io_, _Excalidraw_ and _Mermaid_ diagramming tools, add highly professional graphics to your content.
-- **Highly organized collaboration areas**: Create Spaces to organize your wiki pages by team, projects, or departments for easy and targeted collaboration.
+- **Collaborative real-time, rich text editor**: Using a rich text editor with powerful formatting features, work together with other defined users on the same pages in real time.
+- **Highly organized collaboration areas**: Create _Spaces_ to organize your wiki pages by team, projects, or departments for easy and targeted collaboration.
 - **Permissions management**: Control access to content by defining permissions for all users. Define permissions for individual users or groups of users, simplifying access across your workspace.
 - **History and version control**: Track all changes with a comprehensive version history.
 - **Optimized search functionality**: Quickly and easily find the information you need with powerful search capabilities.
@@ -460,7 +460,10 @@ After creating a space, you can easily edit a space's settings.
 
 ## Add members to a space
 
-Add members to a space for collaboration, and define permissions for each member.
+Add individual members to a space for collaboration, and specific permission levels for each member.
+
+> [!NOTE]
+> If you want to add multiple users to a space simultaneously, [create a group](#create-a-group) and then [add the entire group as a space member](#grant-group-access-to-a-space).
 
 1. From your workspace drop-down list, select **Workspace settings**.
 
