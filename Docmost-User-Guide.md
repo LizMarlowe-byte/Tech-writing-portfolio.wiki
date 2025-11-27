@@ -127,13 +127,13 @@ After setting up your Docmost account, define your profile settings and preferen
 
 2. From the **My Profile** page:
 
-   - In the **Name** field, enter your profile name.
+   - In the **Name** field, type your profile name.
 
    - In the **Email** field, type your email address.
 
-   - In the **Change password** field, update your password.
+   - In the **Password** field, update your password.
 
-   - _Optional_. To set up two-factor authentication, select **Add 2FA method** and follow the instructions to set up this authentication method.
+   - In the **2-step verification** field, select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.
 
 ---
 
