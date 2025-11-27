@@ -41,23 +41,23 @@ Using a rich text editor with built-in support for multiple diagramming tools, y
 
 ## Workspaces, spaces, and pages
 
-In Docmost, A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content, user roles, and permissions. 
+In Docmost, a **_Workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all your content, user roles, and permissions. 
 
-Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, organized areas within your workspace that group together documents, permissions, and collaborators by project, team, or purpose.  
+Within a Workspace, you can create multiple **_Spaces_**. Spaces are dedicated, organized areas within your workspace that group together pages, documents, permissions, and members by project, team, or purpose.  
 
-Within a space, you can create and manage individual documents, or **_pages_**, which contain the content itself.
+Within a Space, you can create and manage individual documents, or **_Pages_**, which contain the content itself.
 
-![Workspaces, spaces, and pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost8.png "Workspaces, spaces, and pages")
+![Workspaces, Spaces, and Pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost8.png "Workspaces, Spaces, and Pages")
 
 For example, you want to create a wiki that holds content related to your organization, divided by departments. 
 
-Here's what you do:
+Here's what you can do:
 
-* Create a _workspace_ and call it the name of your organization, such as **Acme Corp**. 
-* Within your workspace, create a _space_ for each department, such as **HR**, **R&D**, and **Finance**. 
-* Within each space, create _pages_ related to the activities in the department, such as **Annual Goals**, **Dev Roadmap**, and **Planning & Analysis**.
+* Create a _Workspace_ and call it the name of your organization, such as **Acme Corp**. 
+* Within your Workspace, create a _Space_ for each department, such as **Human Resources**, **Research & Development**, and **Finance**. 
+* Within each Space, create _Pages_ related to the activities in the department, such as **Annual Goals**, **Dev Roadmap**, and **Planning & Analysis**.
 
-![Workspaces, spaces, and pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost10.png "Workspaces, spaces, and pages")
+![Example: Workspaces, Spaces, and Pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost10.png "Example: Workspaces, Spaces, and Pages")
 
 ## Key features
 
