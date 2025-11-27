@@ -53,9 +53,9 @@ For example, you want to create a wiki that holds content related to your organi
 
 Here's what you can do:
 
-* Create a _Workspace_ and call it the name of your organization, such as **Acme Corp**. 
-* Within your Workspace, create a _Space_ for each department, such as **Human Resources**, **Research & Development**, and **Finance**. 
-* Within each Space, create _Pages_ related to the activities in the department, such as **Annual Goals**, **Dev Roadmap**, and **Planning & Analysis**.
+* Create a **_Workspace_** and call it the name of your organization, such as **Acme Corp**. 
+* Within your Workspace, create a **_Space_** for each department, such as **Human Resources**, **Research & Development**, and **Finance**. 
+* Within each Space, create **_Pages_** related to the activities in the department, such as **Annual Goals**, **Dev Roadmap**, and **Planning & Analysis**.
 
 ![Example: Workspaces, Spaces, and Pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost10.png "Example: Workspaces, Spaces, and Pages")
 
