@@ -24,7 +24,9 @@ Document is an open-source collaborative wiki that provides easy and robust cont
 
 ## Overview
 
-Docmost allows multiple users to work on the same page in real time without overwriting the content of other users. It is an open-source collaborative wiki that provides an alternative to Notion and Confluence. Docmost allows you to create, collaborate and share knowledge with dedicated collaborators. You can use Docmost to manage a wiki, knowledge base, or even project documentation.
+Docmost allows multiple users to work on the same page in real time without overwriting the content of other users. It is an open-source collaborative wiki that provides an alternative to Notion and Confluence. 
+
+Docmost allows you to create, collaborate and share knowledge with dedicated collaborators. You can use Docmost to manage a wiki, knowledge base, or even project documentation.
 
 Using Docmost, you can create areas of collaboration, or _Spaces_, for different teams, projects or departments with defined permissions for each Space. Spaces allow you to organize and optimize your collaboration work. You can also publicly share specific pages, allowing anyone with a link to view them.
 
