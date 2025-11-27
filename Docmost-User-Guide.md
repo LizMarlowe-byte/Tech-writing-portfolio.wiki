@@ -5,11 +5,11 @@ This user guide is based on a real open-source application and was created exclu
 
 # Table of Contents
 1. [Introduction to Docmost](#introduction-to-docmost)
-2. [Getting Started with Docmost](#getting-started-with-docmost)
-3. [Managing workspaces](#managing-workspaces)
-4. [Managing spaces](#managing-spaces)
-5. [Managing groups](#managing-groups)
-6. [Managing pages](#managing-pages)
+2. [Getting started with Docmost](#getting-started-with-docmost)
+3. [Managing Workspaces](#managing-Workspaces)
+4. [Managing Spaces](#managing-Spaces)
+5. [Managing Groups](#managing-Groups)
+6. [Managing Pages](#managing-Pages)
 
 # Introduction to Docmost
 
@@ -39,7 +39,7 @@ Using a rich text editor with built-in support for multiple diagramming tools, y
 ---
 
 
-## Workspaces, spaces, and pages
+## Workspaces, Spaces, and Pages
 
 In Docmost, a **_Workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all your content, user roles, and permissions. 
 
@@ -72,9 +72,9 @@ Here's what you can do:
 
 This guide is designed for users who want to create and share content in a wiki format and collaborate with other users.
 
-# Getting Started with Docmost
+# Getting started with Docmost
 
-Set up your account for our Cloud-hosted version of Docmost. Then, set up your profile and preferences.
+Set up your account for the Cloud-hosted version of Docmost. Then, set up your profile and preferences.
 
 **Topics**:
 
@@ -185,19 +185,19 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-# Managing workspaces
+# Managing Workspaces
 
-A **_workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content, user roles, and permissions. Create and customize your workspace, and invite others to collaborate within your workspace.
+A **_Workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content, user roles, and permissions. Create and customize your workspace, and invite others to collaborate within your workspace.
 
 **Topics**:
 
-* [Define workspace settings](#Define-workspace-settings)
-* [Invite members to a workspace](#invite-members-to-a-workspace)
+* [Define Workspace settings](#Define-Workspace-settings)
+* [Invite members to a Workspace](#invite-members-to-a-Workspace)
 * [Resend invitation to a member](#resend-invitation-to-a-member)
 * [Revoke invitation to a member](#revoke-invitation-to-a-member)
-* [Delete a member from a workspace](#delete-a-member-from-a-workspace)
+* [Delete a member from a Workspace](#delete-a-member-from-a-Workspace)
 
-## Define workspace settings
+## Define Workspace settings
 
 Customize the default workspace according to your needs. You can change the icon, name, and hostname for your workspace.
 
@@ -209,7 +209,7 @@ Customize the default workspace according to your needs. You can change the icon
 
 ---
 
-2. On the **General** screen, update your workplace settings:
+2. On the **General** screen, update your Workplace settings:
 
    - To change the default icon, click the icon and select **Upload image**. Then, browse and select the icon you want.
 
@@ -225,7 +225,7 @@ Customize the default workspace according to your needs. You can change the icon
 
 3. Select **Save**.
 
-   Your workspace name and icon have now been updated in the application.
+   Your Workspace name and icon have now been updated in the application.
 
 ---
 
