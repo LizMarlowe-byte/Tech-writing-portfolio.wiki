@@ -3,7 +3,7 @@
 
 ## 📚 User Guides
 - [Docmost User Guide](Docmost-User-Guide)
-- [User Guide 2](User-Guide-2)
+- [Taiga User Guide](Taiga-User-Guide)
 - [User Guide 3](User-Guide-3)
 
 ## 🔗 API Docs
