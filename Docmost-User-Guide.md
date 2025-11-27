@@ -95,7 +95,7 @@ Set up your account for Docmost, which provides you with web-based, thin client 
 
     * Select **Signup with Google** and select an existing Google account.
 
-    * Enter your name, email and password, and select **Create workspace**.
+    * Enter your name, email, and password, and select **Create workspace**.
 
 ---
 
@@ -107,12 +107,9 @@ As soon as you create your workspace, the system displays the Docmost Home scree
 
 ---
 
-
 ![Docmost Home Screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost1.png "Docmost home screen")
 
-
 ---
-
 
 ## Set your profile settings and preferences
 
@@ -122,15 +119,11 @@ After setting up your Docmost account, define your profile settings and preferen
 
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My profile**.
 
-
 ---
-
 
 ![My profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost4.png "My profile")
 
-
 ---
-
 
 2. From the **My Profile** page, update the following:
 
@@ -142,12 +135,9 @@ After setting up your Docmost account, define your profile settings and preferen
 
    - _Optional_. To set up two-factor authentication, select **Add 2FA method** and follow the instructions to set up this authentication method.
 
-
 ---
 
-
 ![Update My Profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile")
-
 
 ---
 
@@ -155,12 +145,9 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-
 ![My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost6.png "My Preferences")
 
-
 ---
-
 
 4. From the **My Preferences** page, set the following:
 
@@ -178,9 +165,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-
 ![Update My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost7.png "Update My Preferences")
-
 
 ---
 
