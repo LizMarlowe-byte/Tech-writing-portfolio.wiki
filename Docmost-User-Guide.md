@@ -92,17 +92,16 @@ Set up your account for Docmost, which provides you with web-based, thin client 
 1. To create your workspace, go to [Create workspace](https://app.docmost.com/create?utm_medium=installation) in Docmost.
 
 2. From the **Create workspace** screen, do one of the following:
-    * Select **Signup with Google** and select a Google account (depends on available Google accounts).
+
+    * Select **Signup with Google** and select an existing Google account.
+
     * Enter your name, email and password, and select **Create workspace**.
 
 ---
 
-
 ![Create workspace screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png "Create workspace")
 
-
 ---
-
 
 As soon as you create your workspace, the system displays the Docmost Home screen. By default, it creates a General Space and adds you as the first member.
 
