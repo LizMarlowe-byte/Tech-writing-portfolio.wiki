@@ -89,7 +89,7 @@ Set up your account for Docmost, which provides you with web-based, thin client 
 
 **Procedure**
 
-1. To create your workspace, go to [Create workspace](https://app.docmost.com/create?utm_medium=installation).
+1. To create your workspace, go to the [Create workspace](https://app.docmost.com/create?utm_medium=installation) screen.
 
 2. From the **Create workspace** screen, do one of the following:
 
@@ -125,13 +125,13 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-2. From the **My Profile** page, update the following:
+2. From the **My Profile** page:
 
-   - Your profile name.
+   - In the **Name** field, enter your profile name.
 
-   - Your email address.
+   - In the **Email** field, type your email address.
 
-   - Your password.
+   - In the **Change password** field, update your password.
 
    - _Optional_. To set up two-factor authentication, select **Add 2FA method** and follow the instructions to set up this authentication method.
 
@@ -149,7 +149,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-4. From the **My Preferences** page, set the following:
+4. From the **My Preferences** page:
 
    - In the **Theme** field, select the color scheme used in the application: **Light**, **Dark**, or **System settings**, which is the default color scheme.
 
