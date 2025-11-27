@@ -63,7 +63,7 @@ Here's what you can do:
 
 - **Collaborative real-time, rich text editor**: Work together with other users on the same pages in real time using a rich text editor.
 - **Highly organized collaboration areas**: Create _Spaces_ to organize your content by team, projects, or departments for easy and targeted collaboration.
-- **Permissions management**: Control access to content by defining permission levels for individual users or groups of users, simplifying access across your workspace.
+- **Permissions management**: Control access to content by defining permission levels for individual users or groups of users, simplifying access control across your workspace.
 - **History and version control**: Track all changes with a comprehensive version history.
 - **Optimized search functionality**: Find the information you need quickly and easily with powerful search capabilities.
 - **File import and export integration**: Import and export pages in Markdown and HTML formats.
