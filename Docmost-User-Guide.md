@@ -578,7 +578,7 @@ You can export a Space in both Markdown and HTML formats for backup, migration, 
 
 If you no longer need a Space, you can delete it. For example, you created a Space for a small group of members and they have merged into a bigger group that belongs to a different Space.
 
-:warning: **Deleting a space deletes all pages, comments, attachments and permissions associated with the space permanently. You _cannot_ undo this action.**
+:warning: **Deleting a space permanently removes all pages, comments, attachments and permissions associated with the space. You _cannot_ undo this action.**
 
 **Procedure**
 
