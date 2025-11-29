@@ -362,34 +362,36 @@ You can delete a member from a Workspace.
 
 # Managing Spaces
 
-Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, organized areas within your workspace that group together documents, permissions, and collaborators by project, team, or purpose. You can invite members to spaces and manage their permissions. You can also export spaces.
+Create multiple **_Spaces_**, which are dedicated, organized areas within your Workspace that group together documents, permissions, and collaborators by project, team, or purpose. You can add members to Spaces and manage their permissions. You can also export Spaces for backup, migration, or offline use.
 
 **Topics**:
 
-* [Create a space](#Create-a-space)
-* [Edit space settings](#Edit-space-settings)
-* [Add members to a space](#add-members-to-a-space)
-* [Remove a member from a space](#remove-a-member-from-a-space)
-* [Export a space](#Export-a-space)
-* [Delete a space](#Delete-a-space)
+* [Create a Space](#Create-a-Space)
+* [Edit Space settings](#Edit-Space-settings)
+* [Add members to a Space](#add-members-to-a-Space)
+* [Remove a member from a Space](#remove-a-member-from-a-Space)
+* [Export a Space](#Export-a-Space)
+* [Delete a Space](#Delete-a-Space)
 
-## Create a space
+## Create a Space
 
-Within your workspace, create a new space.
+Within your Workspace, create a new Space to group together documents, permissions, and collaborators by project, team, or purpose.
 
-1. From your workspace drop-down list, select **Workspace settings**.
+**Procedure**
+
+1. From your Workspace drop-down list, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
 3. From the **Spaces** screen, select **Create space**.
 
-4. On the **Create space** screen:
+4. From the **Create space** screen:
 
-   1. In the **Space name** field, type the name of the space. For example: **Human Resources**.
+   1. In the **Space name** field, type the name of the Space. For example: **Human Resources**.
 
-   2. In the **Space slug** field, type the slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.
+   2. In the **Space slug** field, type the slug for the Space, which identifies the page in a unique, user-friendly way. For example: **HR**.
 
-   3. In the **Space description** field, type the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**
+   3. In the **Space description** field, type the purpose of the Space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**
 
    4. Select **Create**.
 
@@ -399,39 +401,41 @@ Within your workspace, create a new space.
 
 ---
 
-   The system creates the new space. You are now the Space Admin with Full Access permissions, including adding and removing members, and editing content in the space. 
+   The system creates the new Space. You are now the Space Admin with Full Access permissions, including adding and removing members, and editing content in the space. 
 
 ---
 
-![Create a new space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost21.png "Create a new space")
+![Create a new Space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost21.png "Create a new Space")
 
 ---
 
-## Edit space settings
+## Edit Space settings
 
-After creating a space, you can easily edit a space's settings.
+After creating a Space, you can easily edit the settings of a Space.
 
-1. From your workspace drop-down list, select **Workspace settings**.
+**Procedure**
+
+1. From your Workspace drop-down list, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space for which you want to edit settings.
+3. From the **Spaces** screen, select the Space for which you want to edit settings.
 
 ---
 
-
-![Select space to edit](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to edit")
-
+![Select Space to edit settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select Space to edit settings")
 
 ---
 
-4. On the following screen, select the **Settings** tab.
+4. From the following screen, select the **Settings** tab.
 
-5. From **Settings**, update the **Icon**, **Name**, **Slug**, or **Description** fields. For more information on these fields, see [Create a new space](#create-a-new-space).
+5. From **Settings**, update the **Icon**, **Name**, **Slug**, or **Description** fields. 
+
+   For more information on these fields, see [Create a Space](#create-a-Space).
 
 ---
 
-![Update space settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost22.png "Update space settings")
+![Update Space settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost22.png "Update Space settings")
 
 ---
 
@@ -440,24 +444,24 @@ After creating a space, you can easily edit a space's settings.
    The system updates the settings.
 
 
-## Add members to a space
+## Add members to a Space
 
-Add individual members to a space for collaboration, and specific permission levels for each member.
+Add individual members to a Space for collaboration. Set specific permission levels for each member.
 
 > [!NOTE]
-> If you want to add multiple users to a space simultaneously, [create a group](#create-a-group) and then [add the entire group as a space member](#grant-group-access-to-a-space).
+> If you want to add multiple users to a Space simultaneously, [create a Group](#create-a-Group) and then [add the entire Group as a Space member](#grant-Group-access-to-a-Space).
 
-1. From your workspace drop-down list, select **Workspace settings**.
+**Procedure**
+
+1. From your Workspace drop-down list, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space for which you want to edit settings.
+3. From the **Spaces** screen, select the Space for which you want to add members.
 
 ---
 
-
-![Select space to edit](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to edit")
-
+![Select Space to add members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select Space to add members")
 
 ---
 
@@ -465,78 +469,78 @@ Add individual members to a space for collaboration, and specific permission lev
 
 5. From **Members**, select **Add space members**.
 
-6. On the **Add space members** screen, in the **Add Members** field, search for and select the users you want to add as members to the space.
+6. On the **Add space members** screen, in the **Add Members** field, search for and select the users you want to add as members to the Space.
 
 7. In the **Select role** field, select the role or set of permissions you want for the selected members:
 
-   - **Full access**: Full access permissions to all space settings and pages.
+   - **Full access**: Has full access permissions to all Space settings and pages.
 
-   - **Can edit**: Can create and edit pages in the space.
+   - **Can edit**: Can create and edit pages in the Space.
 
-   - **Can view**: Can view pages in the space but _cannot_ edit them.
+   - **Can view**: Can view pages in the Space but _cannot_ edit them.
 
 ---
 
-![Add members to a space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost23.png "Add members to a space")
+![Add members to a Space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost23.png "Add members to a Space")
 
 ---
 
 8. Select **Add**.
 
-   The system adds the selected users as members to the space with the defined role. 
+   The system adds the selected users as members to the Space with the defined role. 
 
 > [!NOTE]
 > If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
 
 
-## Remove a member from a space
+## Remove a member from a Space
 
-You can remove a member from a space.
+You can remove a member from a Space.
 
-1. From your workspace drop-down list, select **Workspace settings**.
+**Procedure**
+
+1. From your Workspace drop-down list, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space for which you want to edit settings.
+3. From the **Spaces** screen, select the Space from which you want to remove a member.
 
 ---
 
-
-![Select space to edit](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to edit")
-
+![Select Space from which to remove a member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select Space from which to remove a member")
 
 ---
 
 4. On the following screen, select the **Members** tab.
 
-5. For the member you want to remove from the space, click the three dots next to their name (**...**), and select **Remove space member**.
+5. For the member you want to remove from the Space, click the three dots next to their name (**...**), and select **Remove space member**.
 
 ---
 
-![Remove member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost28.png "Remove member")
+![Remove member from Space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost28.png "Remove member from Space")
 
 ---
 
-4. At the system prompt, select **Remove** to confirm removing the member from the space.
+4. At the system prompt, select **Remove** to confirm removing the member from the Space.
 
-   The system removes the member from the space. They no longer appear under the **Members** tab.
+   The system removes the member from the Space. They no longer appear under the **Members** tab.
 
 
-## Export a space
+## Export a Space
 
-You can export a space in both Markdown and HTML formats for backup, migration, or offline use. Exporting a space allows you to have external access to all content within a space, including all pages and attachments.
+You can export a Space in both Markdown and HTML formats for backup, migration, or offline use. Exporting a Space allows you to have external access to all content within a space, including all pages and attachments.
 
-1. From your workspace drop-down list, select **Workspace settings**.
+**Procedure**
+
+1. From your Workspace drop-down list, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space you want to export.
+3. From the **Spaces** screen, select the Space you want to export.
 
 ---
 
-
-![Select space to export](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to export")
-
+![Select Space to export](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select Space to export")
 
 ---
 
@@ -546,24 +550,22 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 
 ---
 
-
 ![Select Export](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost29a.png "Select Export")
-
 
 ---
 
-6. From the **Export space** screen, select the following:
+6. From the **Export space** screen:
 
-   1. From the **Format** drop-down list, select the format in which you want to export the space: either **Markdown** or **HTML**.
+   1. From the **Format** drop-down list, select the format in which you want to export the Space: either **Markdown** or **HTML**.
 
-   2. To include all attachments in the space in the exported file, move the toggle for **Include attachments** to the **On** position.
+   2. To include all attachments in the Space in the exported file, move the toggle for **Include attachments** to the **On** position.
 
    3. Select **Export**.
 
 ---
 
 
-![Select Export space options](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost30a.png "Select Export space options")
+![Select Export Space options](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost30a.png "Select Export Space options")
 
 
 ---
@@ -572,24 +574,23 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 
    Your exported file has been saved successfully.
 
-## Delete a space
+## Delete a Space
 
-If you no longer need a space, you can delete it. For example, you created a space for a small group of members and they have merged into a bigger group that belongs to a different space.
+If you no longer need a Space, you can delete it. For example, you created a Space for a small group of members and they have merged into a bigger group that belongs to a different Space.
 
 :warning: **Deleting a space deletes all pages, comments, attachments and permissions associated with the space permanently. You _cannot_ undo this action.**
 
+**Procedure**
 
-1. From your workspace drop-down list, select **Workspace settings**.
+1. From your Workspace drop-down list, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space you want to delete.
+3. From the **Spaces** screen, select the Space you want to delete.
 
 ---
 
-
-![Select space to delete](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select space to delete")
-
+![Select Space to delete](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost24.png "Select Space to delete")
 
 ---
 
@@ -599,15 +600,13 @@ If you no longer need a space, you can delete it. For example, you created a spa
 
 ---
 
-
 ![Select Delete](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost31.png "Select Delete")
-
 
 ---
 
-6. At the system prompt, type the name of the space you want to delete and select **Confirm** to delete the space.
+6. At the system prompt, type the name of the Space you want to delete and select **Confirm** to delete the Space.
 
-This system deletes the space, including all of its pages, comments, attachments and permissions.
+This system deletes the Space, including all of its pages, comments, attachments and permissions.
 
 # Managing groups
 
