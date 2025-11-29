@@ -99,7 +99,7 @@ Set up your account for Docmost, which provides you with web-based, thin client 
 
 ---
 
-![Create workspace screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png "Create workspace")
+![Select Create workspace](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png "Select Create workspace")
 
 ---
 
@@ -107,7 +107,7 @@ As soon as you create your workspace, the system displays the Docmost Home scree
 
 ---
 
-![Docmost Home Screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost1.png "Docmost home screen")
+![Docmost Home screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost1.png "Docmost Home screen")
 
 ---
 
@@ -121,7 +121,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-![My profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost4.png "My profile")
+![Select My profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost4.png "Select My profile")
 
 ---
 
@@ -137,7 +137,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-![Update My Profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile")
+![Update My Profile page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile page")
 
 ---
 
@@ -145,7 +145,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-![My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost6.png "My Preferences")
+![Select My preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost6.png "Select My preferences")
 
 ---
 
@@ -171,7 +171,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 # Managing Workspaces
 
-A **_Workspace_** is the top-level entity for organizing your documentation and collaboration efforts. It includes all of your content, user roles, and permissions. Create and customize your workspace, and invite others to collaborate within your workspace.
+Create and customize your _**Workspace**_, which is the top-level entity for organizing your content, user roles, and permissions.  After creating your Workspace, invite others to collaborate within it.
 
 **Topics**:
 
@@ -183,82 +183,78 @@ A **_Workspace_** is the top-level entity for organizing your documentation and 
 
 ## Define Workspace settings
 
-Customize the default workspace according to your needs. You can change the icon, name, and hostname for your workspace.
+Customize the default Workspace according to your needs. You can change the icon, name, and hostname for your Workspace.
+
+**Procedure**
 
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **Workspace settings**.
 
 ---
 
-![Workspace settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost11.png "Workspace settings")
+![Select Workspace settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost11.png "Select Workspace settings")
 
 ---
 
-2. On the **General** screen, update your Workplace settings:
+2. From the **General** screen:
 
    - To change the default icon, click the icon and select **Upload image**. Then, browse and select the icon you want.
 
-   - To change the name of your workspace, edit the text in this field. For example, if you want your workspace to include content for your organization, change this value to the name of your organization.
+   - To change the name of your Workspace, edit the text in this field. For example, if you want your Workspace to include content for your organization, change this value to the name of your organization.
 
    - To change your hostname, select **Change hostname**. Change the name of your hostname, and select **Change hostname** again. (You _cannot_ change the domain name, **.docmost.com**.)
 
 ---
 
-   ![Workspace settings applied](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost13.png "Workspace settings applied")
+   ![Update Workspace settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost13.png "Update Workspace settings")
 
 ---
 
 3. Select **Save**.
 
-   Your Workspace name and icon have now been updated in the application.
+   The system updates your Workspace settings in the application.
 
 ---
 
-
-![Workspace name and icon updated](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost14.png "Workspace name and icon updated")
-
+![View updated Workspace settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost14.png "View updated Workspace settings")
 
 ---
 
-## Invite members to a workspace
+## Invite members to a Workspace
 
-Invite people to collaborate in your workspace. Before sending the invitation, you can assign the invited members to either an **Admin** or **Member** role. In addition, you can assign the members to groups for which you want them to have access.
+Invite people to collaborate in your Workspace. Assign the invited members to either an **Admin** or **Member** role. In addition, assign the members to Groups to which you want them to have access in your Workspace.
 
-1. From your workspace drop-down list, select **Manage members**.
+**Procedure**
 
+1. From your Workspace drop-down list, select **Manage members**.
 
 ---
 
-
-![Manage members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost15.png "Manage members")
-
+![Select Manage members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost15.png "Select Manage members")
 
 ---
 
 > 💡 **Tip:** Alternatively, from the left pane, under **Settings** and **Workspace**, select **Members**.
 
-
 2. From the **Members** page, select **Invite members**.
 
-3. On the **Invite new members** screen, complete the fields:
+3. From the **Invite new members** screen:
 
-   - In the **Invite by email** field, enter the email addresses of the people with whom you want to collaborate on the workspace. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
+   - In the **Invite by email** field, enter the email addresses of the people with whom you want to collaborate. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
 
    - In the **Select role** field, select one of the following roles for all selected users:
 
-     - **Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.
+     - **Admin**: Can invite and delete members, edit Workspace settings, manage Spaces and users within the Workspace, and assign roles to all members. The Admin role _cannot_ delete the Workspace.
 
-     - **Member**: Has access to assigned spaces and can contribute content based on specific permissions. 
+     - **Member**: Has access to assigned Spaces and can contribute content based on specific permissions. 
 
-    - In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
+    - In the **Add to groups** field, enter the Groups for which you want the invited members to have access. (If you have _not_ created any Groups yet, leave this field blank. You can add members to Groups at a later time.)
 
 > [!NOTE]
 > If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role.
 
 ---
 
-
 <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png" alt="Invite new members" style="border: 2px solid #000; border-radius: 8px; padding: 4px;">
-
 
 ---
           
@@ -270,42 +266,40 @@ Invite people to collaborate in your workspace. Before sending the invitation, y
 
 ---
 
-
-![Email invite for workspace collaboration](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost17.png "Email invite for workspace collaboration")
-
+![View all invited members who need to accept the invitation](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost17.png "View all invited members who need to accept the invitation")
 
 ---
 
 |Field          |Description|
 |:--------------|:----------| 
-|Email          |Email of the member to which the system sent the invitation.
+|Email          |Email of the member.
 |Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). For details about **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).
 |Date           |Date when the invitation was sent. (If sent less than 24 hours ago, the system displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.)
-|...            |Allows you to resend or revoke the invitation for the invited member.
+|...            |Resend or revoke the invitation for the invited member.
 
 
  6. From the **Members** page, on the **Members** tab, view all invited members who have accepted their invitation.
 
 ---
 
-
-![Members tab](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost19.png "Members tab")
-
+![View all invited members who accepted the invitation](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost19.png "View all invited members who accepted the invitation")
 
 ---
 
 |Field          |Description|
 |:--------------|:----------| 
-|User           |Name and email of the member of the workspace.
+|User           |Name and email of the member.
 |Status         |Status of the member, which can be either **Active** or **Inactive**. **Inactive** members have _not_ logged into the workspace for at least 30 days.
-|Role           |Role of the member, which can be one of the following:<ul><li>**Owner**: Can perform all operations related to the workspace, including inviting and deleting members, editing workspace settings, managing spaces and users within the workspace, assigning roles to all members, and deleting the workspace.</li><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role cannot delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul>
-|...            |Allows you to delete the member.
+|Role           |Role of the member, which can be one of the following:<ul><li>**Owner**: Can perform all operations related to the Workspace, including inviting and deleting members, editing Workspace settings, managing Spaces and users within the Workspace, assigning roles to all members, and deleting the Workspace.</li><li>**Admin**: Can invite and delete members, edit Workspace settings, manage Spaces and users within the Workspace, and assign roles to all members. The Admin role _cannot_ delete the Workspace.</li><li>**Member**: Has access to assigned Spaces and can contribute content based on specific permissions.</li></ul>
+|...            |Deletes the member.
 
 ## Resend invitation to a member
 
 After sending an invitation to a member, you can resend the invitation. This is helpful if you have not received a response from the member.
 
-1. From your workspace drop-down list, select **Manage members**.
+**Procedure**
+
+1. From your Workspace drop-down list, select **Manage members**.
 
 2. On the **Members** page, select the **Pending** tab.
 
@@ -324,7 +318,9 @@ After sending an invitation to a member, you can resend the invitation. This is 
 
 After sending an invitation to a member, you can revoke the invitation. This is helpful when an invitation was accidentally sent to the wrong person.
 
-1. From your workspace drop-down list, select **Manage members**.
+**Procedure**
+
+1. From your Workspace drop-down list, select **Manage members**.
 
 2. On the **Members** page, select the **Pending** tab.
 
@@ -341,15 +337,17 @@ After sending an invitation to a member, you can revoke the invitation. This is 
    The system revokes the invitation to the selected member, and removes the invited member from the **Pending** tab.
 
 
-## Delete a member from a workspace
+## Delete a member from a Workspace
 
-You can delete a member from a workspace.
+You can delete a member from a Workspace.
 
-1. From your workspace drop-down list, select **Manage members**.
+**Procedure**
+
+1. From your Workspace drop-down list, select **Manage members**.
 
 2. On the **Members** page, select the **Members** tab.
 
-3. For the member you want to delete from the workspace, click the three dots next to their name (**...**), and select **Delete member**.
+3. For the member you want to delete from the Workspace, click the three dots next to their name (**...**), and select **Delete member**.
 
 ---
 
@@ -362,7 +360,7 @@ You can delete a member from a workspace.
    The system deletes the member from the workspace. They no longer appear under the **Members** tab.
   
 
-# Managing spaces
+# Managing Spaces
 
 Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, organized areas within your workspace that group together documents, permissions, and collaborators by project, team, or purpose. You can invite members to spaces and manage their permissions. You can also export spaces.
 
