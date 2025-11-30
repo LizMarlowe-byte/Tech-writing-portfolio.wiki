@@ -610,49 +610,47 @@ This system deletes the Space, including all of its pages, comments, attachments
 
 # Managing groups
 
-_Groups_ allow you to manage user permissions for multiple users simultaneously. Instead of assigning roles and privileges to individual users, assign them to a group, simplifying access control across your workspace.
+Create _Groups_, which allow you to manage user permissions for multiple users simultaneously. Instead of assigning roles and privileges to individual users, assign them to a Group, simplifying access control across your Workspace.
 
-All users are assigned to a default group called **Everyone**.
+All users are assigned to a default Group called **Everyone**.
 
 > [!NOTE]
-> Only users with **Admin** or **Owner** roles can manage groups, including creating, editing and deleting groups.
+> Only users with **Admin** or **Owner** roles can create, edit, and delete Groups.
 
 **Topics**:
 
-* [Create a group](#create-a-group)
-* [Edit group settings](#edit-group-settings)
-* [Grant group access to a space](#grant-group-access-to-a-space)
-* [Add a member to a group](#add-a-member-to-a-group)
-* [Remove a member from a group](#remove-a-member-from-a-group)
-* [Delete a group](#delete-a-group)
+* [Create a Group](#create-a-Group)
+* [Edit Group settings](#edit-Group-settings)
+* [Grant Group access to a Space](#grant-Group-access-to-a-Space)
+* [Add a member to a Group](#add-a-member-to-a-Group)
+* [Remove a member from a Group](#remove-a-member-from-a-Group)
+* [Delete a Group](#delete-a-Group)
 
-## Create a group
+## Create a Group
 
-Create a group to manage user permissions for multiple users simultaneously.
+Create a Group to manage user permissions for multiple users simultaneously.
 
 **Procedure**
 
-1. From your workspace drop-down menu, select **Workspace settings**.
+1. From your Workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, select **Groups**.
 
 3. From **Groups**, select **Create group**.
 
-4. On the **Create group** screen:
+4. From the **Create group** screen:
 
-   1. In the **Group name** field, type the name of the group. For example: **Core Engineering Team**.
+   1. In the **Group name** field, type the name of the Group. For example: **Core Engineering Team**.
 
-   2. In the **Group description** field, type a description for the group. For example: **Developers working on the core features for the NovaBuild release.**
+   2. In the **Group description** field, type a description for the Group. For example: **Developers working on the core features for the NovaBuild release.**
 
-   3. In the **Add group members** field, search for and enter the members you want to add to the group. (You can also add members at a later time.)
+   3. In the **Add group members** field, search for and enter the members you want to add to the Group. (You can also add members at a later time.)
 
    4. Select **Create**.
 
 ---
 
-
-![Create group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost47.png "Create group")
-
+![Create Group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost47.png "Create Group")
 
 ---
 
