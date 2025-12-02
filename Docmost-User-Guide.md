@@ -13,7 +13,7 @@ This user guide is based on a real open-source application and was created exclu
 
 # Introduction to Docmost
 
-Document is an open-source collaborative wiki that provides easy and robust content creation and real-time collaboration.
+_Docmost_ is an open-source collaborative wiki that provides easy and robust content creation and real-time collaboration.
 
 **Topics**:
 
