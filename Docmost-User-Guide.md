@@ -608,7 +608,7 @@ If you no longer need a Space, you can delete it. For example, you created a Spa
 
 This system deletes the Space, including all of its pages, comments, attachments and permissions.
 
-# Managing groups
+# Managing Groups
 
 Create _Groups_, which allow you to manage user permissions for multiple users simultaneously. Instead of assigning roles and privileges to individual users, assign them to a Group, simplifying access control across your Workspace.
 
@@ -654,35 +654,31 @@ Create a Group to manage user permissions for multiple users simultaneously.
 
 ---
 
-On the **Manage Group** screen, the system displays the group.
+On the **Manage Group** screen, the system displays the Group.
 
 ---
-
 
 ![Group created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost48.png "Group created")
 
-
 ---
 
-## Edit group settings
+## Edit Group settings
 
-After creating a group, you can edit the group's name and description. This is helpful if the name or purpose of the group changed after you created it.
+After creating a Group, you can edit the Group's name and description. This is helpful if the name or purpose of the Group changed after you created it.
 
 **Procedure**
 
-1. From your workspace drop-down menu, select **Workspace settings**.
+1. From your Workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, select **Groups**.
 
-3. From **Groups**, select the group you want.
+3. From **Groups**, select the Group you want.
 
 4. On the **Manage Group** screen, from the three dots (...) on the top right, select **Edit group**.
 
 ---
 
-
-![Edit group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost49.png "Edit group")
-
+![Edit Group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost49.png "Edit Group")
 
 ---
 
@@ -690,172 +686,160 @@ After creating a group, you can edit the group's name and description. This is h
 
 ---
 
-
-![Edit group name and description](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost50.png "Edit group name and description")
-
+![Edit Group name and description](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost50.png "Edit Group name and description")
 
 ---
 
 The system saves your updates.
 
-## Grant group access to a space
+## Grant Group access to a Space
 
-Instead of adding _individual_ members to a space, you can add _groups_. Assign a specific set of permissions to the entire group. This functionality makes it easy to grant multiple users access and ensure they have the correct permissions for working in the space.
+Instead of adding _individual_ members to a Space, you can add _Groups_. Assign a specific set of permissions to the entire Group. This functionality makes it easy to grant multiple users access and ensure they have the correct permissions for working in the Space.
 
 **Procedure**
 
-1. From your workspace drop-down menu, select **Workspace settings**.
+1. From your Workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space for which you want to grant group access.
+3. From the **Spaces** screen, select the Space for which you want to grant Group access.
 
 4. From the **Members** tab, select **Add space members**.
 
-5. On the **Add space members** screen:
+5. From the **Add space members** screen:
 
-   1. From the **Add members** field, search for and select the group to which you want to grant access to the space.
+   1. From the **Add members** field, search for and select the Group to which you want to grant access to the Space.
  
    2. From the **Select role** field, select one of the following permission levels:
 
-      - **Full access**: Has administrative access to all space settings and pages, and full editing privileges.
+      - **Full access**: Has administrative access to all Space settings and Pages, and full editing privileges.
 
-      - **Can edit**: Can create and edit pages in the space, but _cannot_ access space settings.
+      - **Can edit**: Can create and edit Pages in the space, but _cannot_ access Space settings.
 
-      - **Can view**: Can view all page content but _cannot_ edit any content.
+      - **Can view**: Can view all Page content but _cannot_ edit any content.
 
    3. Select **Add**.
 
 ---
 
-
-![Add space members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost51.png "Add space members")
-
+![Add Space members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost51.png "Add Space members")
 
 ---
 
-  The system adds the group as a member to the space.
+  The system adds the Group as a member to the Space.
 
 ---
 
-
-![Group added as a space member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost52.png "Group added as a space member")
-
+![Group added as a Space member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost52.png "Group added as a Space member")
 
 ---
 
 >[!NOTE]
-> If a user has been added as an individual member and as a group member to the same space with different permission levels, the highest permission level applies. For example,  Alex Smith has been added as a member to the space, **Research & Development**, with **Can View** permissions. Alex has also been added to the group, **Core Engineering Team**, which has **Can Edit** permissions to this space. Therefore, Alex has edit privileges for this space. 
+> If a user has been added as an individual member _and_ as a Group member to the _same_ Space with _different_ permission levels, the highest permission level applies. For example,  Alex Smith has been added as a member to the Space, **Research & Development**, with **Can View** permissions. Alex has also been added to the Group, **Core Engineering Team**, which has **Can Edit** permissions to this Space. Therefore, Alex has edit privileges for this Space. 
 
-## Add a member to a group
+## Add a member to a Group
 
-After creating a group, you can easily add a member to the group.
+After creating a Group, you can easily add a member to the Group.
 
 **Procedure**
 
-1. From your workspace drop-down menu, select **Workspace settings**.
+1. From your Workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, select **Groups**.
 
-3. From **Groups**, select the group you want.
+3. From **Groups**, select the Group you want.
 
 4. On the **Manage Group** screen, select **Add group members**.
 
-5. From the **Add group members** field, search for and enter the users you want to add to the group.
+5. From the **Add group members** field, search for and enter the users you want to add to the Group.
 
 6. Select **Add**.
 
 ---
 
-
-![Add group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost53.png "Add group member")
-
+![Add Group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost53.png "Add Group member")
 
 ---
 
-The system adds the member to the group.
+The system adds the member to the Group.
 
-## Remove a member from a group
+## Remove a member from a Group
 
-If needed, you can easily remove a member from the group.
+If needed, you can easily remove a member from the Group.
 
 **Procedure**
 
-1. From your workspace drop-down menu, select **Workspace settings**.
+1. From your Workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, select **Groups**.
 
-3. From **Groups**, select the group you want.
+3. From **Groups**, select the Group you want.
 
 4. On the **Manage Group** screen, find the member you want to remove.
 
 5. From the three dots (**...**) next to their name, select **Remove group member**.
 
-6. To confirm removing the member from the group, select **Delete**.
+6. To confirm removing the member from the Group, select **Delete**.
 
 ---
 
-
-![Remove group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost54.png "Remove group member")
-
+![Remove Group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost54.png "Remove Group member")
 
 ---
 
-The system removes the member from the group.
+The system removes the member from the Group.
 
-## Delete a group
+## Delete a Group
 
-If needed, you can delete a group.
+If needed, you can delete a Group.
 
 **Procedure**
 
-1. From your workspace drop-down menu, select **Workspace settings**.
+1. From your Workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, select **Groups**.
 
-3. From **Groups**, select the group you want to delete.
+3. From **Groups**, select the Group you want to delete.
 
 4. On the **Manage Group** screen, from the three dots (...) on the top right, select **Delete group**.
 
 ---
 
 
-![Delete group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost55.png "Delete group")
+![Delete Group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost55.png "Delete Group")
 
 
 ---
 
-5. To confirm deleting the group, select **Delete**.
+5. To confirm deleting the Group, select **Delete**.
 
 
-The system deletes the group.
+The system deletes the Group.
 
 
 
-# Managing pages
+# Managing Pages
 
-Within a space, you can create and manage individual documents, or **_pages_**, which contain the content itself. Each page should contain specific content for the space, such as a department's budget, project roadmap, or annual goals.
+Within a Space, you can create and manage individual documents, or **_Pages_**, which contain the content itself. Each Page contains specific content for the Space, such as a department's budget, project roadmap, or annual goals.
 
 **Topics**:
 
-* [Create a page](#Create-a-page)
-* [Move a page to a different space](#move-a-page-to-a-different-space)
-* [Copy a page to a different space](#copy-a-page-to-a-different-space)
-* [Duplicate a page in the same space](#duplicate-a-page-in-the-same-space)
-* [Import a page](#Import-a-page)
-* [Export a page](#Import-a-page)
+* [Create a Page](#Create-a-Page)
+* [Move a Page to a different Space](#move-a-Page-to-a-different-Space)
+* [Copy a Page to a different Space](#copy-a-Page-to-a-different-Space)
+* [Duplicate a Page in the same Space](#duplicate-a-Page-in-the-same-Space)
+* [Import a Page](#Import-a-Page)
+* [Export a Page](#Import-a-Page)
 
-## Create a page
+## Create a Page
 
-Create a page, which contains content within a space. For example, for the Human Resources space, you can create a page that describes the department's annual goals.
+Create a Page, which contains content within a Space. For example, for the Human Resources Space, create a Page that describes the department's annual goals.
 
-1. From the Home page, select the space for which you want to create a page.
+1. From the Home page, select the Space for which you want to create a Page.
 
 ---
 
-
-![Select space to create a page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost32.png "Select space to create a page")
-
+![Select Space to create a Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost32.png "Select Space to create a Page")
 
 ---
 
@@ -863,161 +847,141 @@ Create a page, which contains content within a space. For example, for the Human
 
 ---
 
-
-![New page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost33.png "New page")
-
+![New Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost33.png "New Page")
 
 ---
 
-3. On the new page, type a title for the page, such as **Annual Goals**.
+3. On the new Page, type a title for the Page, such as **Annual Goals**.
 
-4. Add content to the page. You can use the editing bar to apply headings, alignment, text formatting, links and comments.  
-
----
-
-
-![Add content to the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost34.png "Add content to the page")
-
+4. Add content to the Page. You can use the editing bar to apply headings, alignment, text formatting, links and comments.  
 
 ---
 
-5. Once you have added content, you can share the page with other members of the space, manage comments, and do other actions related to the page (including but not limited to move, export, print, and view page history).
+![Add content to the Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost34.png "Add content to the Page")
 
 ---
 
+5. Once you have added content, you can share the Page with other members of the Space, manage comments, and do other actions related to the Page (including but not limited to move, export, print, and view Page history).
 
-![Manage the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost35b.png "Manage the page")
+---
 
+![Manage the Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost35b.png "Manage the Page")
 
 ---
 
 |Number|Description|
 |:-----|:----------| 
-|1     |Sets the page edit mode, as described in [Set your profile settings and preferences](#Set-your-profile-settings-and-preferences).
-|2     |Shares the page with other members of the space.
+|1     |Sets the Page edit mode, as described in [Set your profile settings and preferences](#Set-your-profile-settings-and-preferences).
+|2     |Shares the Page with other members of the Space.
 |3     |Displays the **Comments** pane.
-|4     |Displays the Table of Contents of the page (defined by applied headings).
-|5     |Provides additional options, including: <ul><li>**Copy link**: Copies the link to the page for sharing with other users.</li><li>**Full width**: Toggles to the full page width.</li><li>**Page history**: Displays a history of page versions.</li><li>**Move**: Moves the page to another space.</li><li>**Export**: Exports the page to an external file.</li><li>**Print PDF**: Prints a PDF of the page.</li><li>**Move to trash**: Deletes the page (moves to Trash).</li></ul>  
-|6     |Displays **Open** and **Resolved** comments on the page.
-|7     |Allows you to **Edit**, **Resolve**, and **Delete** comments on the page.
+|4     |Displays the Table of Contents of the Page (defined by applied headings).
+|5     |Provides additional options, including: <ul><li>**Copy link**: Copies the link to the Page for sharing with other users.</li><li>**Full width**: Toggles to the full Page width.</li><li>**Page history**: Displays a history of Page versions.</li><li>**Move**: Moves the Page to another Space.</li><li>**Export**: Exports the Page to an external file.</li><li>**Print PDF**: Prints a PDF of the Page.</li><li>**Move to trash**: Deletes the Page (moves to Trash).</li></ul>  
+|6     |Displays **Open** and **Resolved** comments on the Page.
+|7     |Allows you to **Edit**, **Resolve**, and **Delete** comments on the Page.
 
-## Move a page to a different space
+## Move a Page to a different Space
 
-You can easily move a page to a different space. This is helpful if the content on the page is more suitable for a different space. 
-
-**Procedure**
-
-1. From the Home page, select the space for which you want to move a page.
-
-2. From the list of pages displayed in the space, select the page you want to move.
-
-3. From the left pane, hover the mouse over the page, select the three dots and select **Move**.
-
----
-
-
-![Move the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost37.png "Move the page")
-
-
----
-
-4. From **Move page**, select the space to which you want to move the page and select **Move**.
-
----
-
-
-![Select the space to move the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost38.png "Select the space to move the page")
-
-
----
-
-   The system moves the page to the selected space.
-
-## Copy a page to a different space
-
-You can easily copy a page to a different space. This allows you to include the same content in multiple spaces, if needed.
+You can easily move a Page to a different Space. This is helpful if the content on the Page is more suitable for a different Space. 
 
 **Procedure**
 
-1. From the Home page, select the space for which you want to copy a page.
+1. From the Home page, select the Space for which you want to move a Page.
 
-2. From the list of pages displayed in the space, select the page you want to copy.
+2. From the list of Pages displayed in the Space, select the Page you want to move.
 
-3. From the left pane, hover the mouse over the page, select the three dots and select **Copy to space**.
-
----
-
-
-![Copy to space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost39.png "Copy to space")
-
+3. From the left pane, hover the mouse over the Page, select the three dots, and select **Move**.
 
 ---
 
-4. From **Copy page**, select the space to which you want to copy the page and select **Copy**.
+![Move the Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost37.png "Move the Page")
 
 ---
 
-
-![Select the space to copy the page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost40.png "Select the space to copy the page")
-
+4. From **Move page**, select the Space to which you want to move the Page and select **Move**.
 
 ---
 
-   The system copies the page to the selected space.
+![Select the Space to move the Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost38.png "Select the Space to move the Page")
 
-## Duplicate a page to the same space
+---
 
-You can duplicate a page to the same space. This is helpful if you want to create a page that is similar to an existing page with some slight modifications. Duplicate the page, and then modify the duplicated page as needed.
+   The system moves the Page to the selected Space.
+
+## Copy a Page to a different Space
+
+You can easily copy a Page to a different Space. This allows you to include the same content in multiple Spaces, if needed.
 
 **Procedure**
 
-1. From the Home page, select the space for which you want to duplicate a page.
+1. From the Home page, select the Space for which you want to copy a Page.
 
-2. From the list of pages displayed in the space, select the page you want to duplicate.
+2. From the list of Pages displayed in the Space, select the Page you want to copy.
 
-3. From the left pane, hover the mouse over the page, select the three dots and select **Duplicate**.
-
----
-
-
-![Duplicate page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost41.png "Duplicate page")
-
+3. From the left pane, hover the mouse over the Page, select the three dots and select **Copy to space**.
 
 ---
 
-   The system duplicates the page in the same space, naming it: **Copy of <page name>**. For example, if you duplicated a page called **Annual Goals**, the duplicated page is named: **Copy of Annual Goals**.
+![Copy to Space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost39.png "Copy to Space")
 
 ---
 
-
-![Copy page to the same space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost42.png "Copy page to the same space")
-
+4. From **Copy page**, select the Space to which you want to copy the Page and select **Copy**.
 
 ---
 
-## Import a page
+![Select the Space to copy the Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost40.png "Select the Space to copy the Page")
 
-You can import pages to a specific space in HTML and Markdown formats. You can also import pages from Notion and Confluence. This allows you to add pages sourced from external content in your space, and share the content with all space members.
+---
+
+   The system copies the Page to the selected Space.
+
+## Duplicate a Page to the same Space
+
+You can duplicate a Page to the same Space. This is helpful if you want to create a Page that is similar to an existing Page with modifications. Duplicate the Page, and then modify the duplicated Page as needed.
 
 **Procedure**
 
-1. From the Home page, select the space for which you want to import a file.
+1. From the Home page, select the Space for which you want to duplicate a Page.
+
+2. From the list of Pages displayed in the Space, select the Page you want to duplicate.
+
+3. From the left pane, hover the mouse over the Page, select the three dots and select **Duplicate**.
+
+---
+
+![Duplicate Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost41.png "Duplicate Page")
+
+---
+
+   The system duplicates the Page in the same Space, naming it: **Copy of <page name>**. For example, if you duplicated a Page called **Annual Goals**, the duplicated Page is named: **Copy of Annual Goals**.
+
+---
+
+![Copy Page to the same Space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost42.png "Copy Page to the same Space")
+
+---
+
+## Import a Page
+
+You can import Pages to a specific Space in HTML and Markdown formats. You can also import Pages from Notion and Confluence. This allows you to add Pages sourced from external content in your Space, and share the content with all Space members.
+
+**Procedure**
+
+1. From the Home page, select the Space for which you want to import a file.
 
 2. From the left pane, hover the mouse over the **Pages** heading, select the three dots and select **Import pages**.
 
 ---
 
-
-![Import pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost45.png "Import pages")
-
+![Import Pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost45.png "Import Pages")
 
 ---
 
-3. From **Import pages**, select the type of page you want to import:
+3. From **Import pages**, select the type of Page you want to import:
 
-   - **Markdown**: Imports a page in Markdown format.
+   - **Markdown**: Imports a Page in Markdown format.
 
-   - **HTML**: Imports a page in HTML format.
+   - **HTML**: Imports a Page in HTML format.
 
    - **Notion**: Imports a Notion page.
 
@@ -1027,31 +991,27 @@ You can import pages to a specific space in HTML and Markdown formats. You can a
 
 ---
 
-
 ![Upload file](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost46.png "Upload file")
-
 
 ---
 
-   The system imports the file into the selected space.
+   The system imports the file into the selected Space.
 
-## Export a page
+## Export a Page
 
-You can export a page in either Markdown or HTML format for external use. You can select whether to include all subpages and attachments in the exported file.
+You can export a Page in either Markdown or HTML format for external use. You can select whether to include all subpages and attachments in the exported file.
 
 **Procedure**
 
-1. From the Home page, select the space for which you want to export a page.
+1. From the Home page, select the Space for which you want to export a Page.
 
-2. From the list of pages displayed in the space, select the page you want to export.
+2. From the list of Pages displayed in the space, select the Page you want to export.
 
-3. From the left pane, hover the mouse over the page, select the three dots and select **Export page**.
+3. From the left pane, hover the mouse over the Page, select the three dots and select **Export page**.
 
 ---
 
-
-![Export page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost43.png "Export page")
-
+![Export Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost43.png "Export Page")
 
 ---
 
@@ -1067,9 +1027,7 @@ You can export a page in either Markdown or HTML format for external use. You ca
 
 ---
 
-
-![Select options for exported page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Select options for exported page")
-
+![Select options for exported Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost44.png "Select options for exported Page")
 
 ---
 
