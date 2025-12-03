@@ -917,7 +917,7 @@ You can easily copy a Page to a different Space. This allows you to include the 
 
 2. From the list of Pages displayed in the Space, select the Page you want to copy.
 
-3. From the left pane, hover the mouse over the Page, select the three dots and select **Copy to space**.
+3. From the left pane, hover the mouse over the Page, select the three dots, and select **Copy to space**.
 
 ---
 
@@ -969,7 +969,7 @@ You can import Pages to a specific Space in HTML and Markdown formats. You can a
 
 1. From the Home page, select the Space for which you want to import a file.
 
-2. From the left pane, hover the mouse over the **Pages** heading, select the three dots and select **Import pages**.
+2. From the left pane, hover the mouse over the **Pages** heading, select the three dots, and select **Import pages**.
 
 ---
 
@@ -983,11 +983,11 @@ You can import Pages to a specific Space in HTML and Markdown formats. You can a
 
    - **HTML**: Imports a Page in HTML format.
 
-   - **Notion**: Imports a Notion page.
+   - **Notion**: Imports a Notion Page.
 
-   - **Confluence**: Imports a Confluence page.
+   - **Confluence**: Imports a Confluence Page.
 
-4. Select **Upload file**, and select the page you want to upload (in the selected format).
+4. Select **Upload file**, and select the Page you want to upload (in the selected format).
 
 ---
 
@@ -1005,9 +1005,9 @@ You can export a Page in either Markdown or HTML format for external use. You ca
 
 1. From the Home page, select the Space for which you want to export a Page.
 
-2. From the list of Pages displayed in the space, select the Page you want to export.
+2. From the list of Pages displayed in the Space, select the Page you want to export.
 
-3. From the left pane, hover the mouse over the Page, select the three dots and select **Export page**.
+3. From the left pane, hover the mouse over the Page, select the three dots, and select **Export page**.
 
 ---
 
@@ -1019,9 +1019,9 @@ You can export a Page in either Markdown or HTML format for external use. You ca
 
    1. From **Format**, select whether to export the file in **Markdown** or **HTML** format.
 
-   2. From **Include subpages**, to include all subpages in the exported file, toggle to **On**. 
+   2. From **Include subpages**, to include all subpages in the exported file, toggle to the **On** position. 
    
-   3. From **Include attachments**, to include all attachments in the exported file, toggle to **On**.
+   3. From **Include attachments**, to include all attachments in the exported file, toggle to the **On** position.
 
    4. Select **Export**.
 
