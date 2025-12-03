@@ -814,7 +814,7 @@ If needed, you can delete a Group.
 5. To confirm deleting the Group, select **Delete**.
 
 
-The system deletes the Group.
+   The system deletes the Group.
 
 
 
