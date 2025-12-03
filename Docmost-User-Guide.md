@@ -779,15 +779,15 @@ If needed, you can easily remove a member from the Group.
 
 5. From the three dots (**...**) next to their name, select **Remove group member**.
 
-6. To confirm removing the member from the Group, select **Delete**.
-
 ---
 
 ![Remove Group member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost54.png "Remove Group member")
 
 ---
 
-The system removes the member from the Group.
+6. To confirm removing the member from the Group, select **Delete**.
+
+   The system removes the member from the Group.
 
 ## Delete a Group
 
