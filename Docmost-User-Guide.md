@@ -133,7 +133,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
    - In the **Password** field, update your password.
 
-   - In the **2-step verification** field, select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.
+   - _Optional_. In the **2-step verification** field, select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.
 
 ---
 
