@@ -278,7 +278,9 @@ Invite people to collaborate in your Workspace. Assign the invited members to ei
 |...            |Resend or revoke the invitation for the invited member.
 
 
+
  6. From the **Members** page, on the **Members** tab, view all invited members who have accepted their invitation.
+
 
 ---
 
