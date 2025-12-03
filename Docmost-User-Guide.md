@@ -249,8 +249,7 @@ Invite people to collaborate in your Workspace. Assign the invited members to ei
 
     - In the **Add to groups** field, enter the Groups for which you want the invited members to have access. (If you have _not_ created any Groups yet, leave this field blank. You can add members to Groups at a later time.)
 
-> [!NOTE]
-> If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role.
+> 💡 **Tip:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role.
 
 ---
 
@@ -450,8 +449,8 @@ After creating a Space, you can easily edit the settings of a Space.
 
 Add individual members to a Space for collaboration. Set specific permission levels for each member.
 
-> [!NOTE]
-> If you want to add multiple users to a Space simultaneously, [create a Group](#create-a-Group) and then [add the entire Group as a Space member](#grant-Group-access-to-a-Space).
+> 💡 **Tip:** If you want to add multiple users to a Space simultaneously, [create a Group](#create-a-Group) and then [add the entire Group as a Space member](#grant-Group-access-to-a-Space).
+
 
 **Procedure**
 
