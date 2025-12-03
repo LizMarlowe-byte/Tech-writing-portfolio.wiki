@@ -99,7 +99,7 @@ Set up your account for Docmost, which provides you with web-based, thin client 
 
 ---
 
-![Select Create workspace](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png "Select Create workspace")
+![Create workspace](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost2.png "Create workspace")
 
 ---
 
