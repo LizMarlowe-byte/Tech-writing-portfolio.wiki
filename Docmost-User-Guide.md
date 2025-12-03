@@ -107,7 +107,7 @@ As soon as you create your workspace, the system displays the Docmost Home scree
 
 ---
 
-![Docmost Home screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost1.png "Docmost Home screen")
+![Default Space on Docmost Home screen](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost1.png "Default Space on Docmost Home screen")
 
 ---
 
