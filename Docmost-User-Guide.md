@@ -528,7 +528,7 @@ You can remove a member from a Space.
 
 ## Export a Space
 
-You can export a Space in both Markdown and HTML formats for backup, migration, or offline use. Exporting a Space allows you to have external access to all content within a space, including all pages and attachments.
+You can export a Space in both Markdown and HTML formats for backup, migration, or offline use. Exporting a Space allows you to have external access to all content within a Space, including all pages and attachments.
 
 **Procedure**
 
