@@ -490,8 +490,7 @@ Add individual members to a Space for collaboration. Set specific permission lev
 
    The system adds the selected users as members to the Space with the defined role. 
 
-> [!NOTE]
-> If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+> 💡 **Tip:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
 
 
 ## Remove a member from a Space
