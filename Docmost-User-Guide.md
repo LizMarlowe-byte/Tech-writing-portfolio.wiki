@@ -694,7 +694,7 @@ The system saves your updates.
 
 ## Grant Group access to a Space
 
-Instead of adding _individual_ members to a Space, you can add _Groups_. Assign a specific set of permissions to the entire Group. This functionality makes it easy to grant multiple users access and ensure they have the correct permissions for working in the Space.
+Instead of adding _individual_ members to a Space, you can add _Groups_. Assign a specific set of permissions to the entire Group. Groups make it easy to grant multiple users access at the same time. In addition, creating Groups ensures members have the correct permissions for working in the Space.
 
 **Procedure**
 
