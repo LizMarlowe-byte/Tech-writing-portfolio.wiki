@@ -853,7 +853,7 @@ Create a Page, which contains content within a Space. For example, for the Human
 
 3. On the new Page, type a title for the Page, such as **Annual Goals**.
 
-4. Add content to the Page. You can use the editing bar to apply headings, alignment, text formatting, links and comments.  
+4. Add content to the Page. You can use the editing bar to apply headings, alignment, text formatting, links, and comments.  
 
 ---
 
