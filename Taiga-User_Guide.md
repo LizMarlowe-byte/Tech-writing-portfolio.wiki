@@ -60,7 +60,7 @@ Set up your account for Taiga, which provides you with web-based, thin client ac
 
 ---
 
-
+![Create your Taiga account](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga1.png "Create your Taiga account")
 
 ---
 
