@@ -406,7 +406,7 @@ Within your Workspace, create a new Space to group together documents, permissio
 
 ---
 
-![System creates the Space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost21.png "System creates the Space")
+![Space created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost21.png "Space created")
 
 ---
 
