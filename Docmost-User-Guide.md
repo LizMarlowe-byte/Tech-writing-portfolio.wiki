@@ -820,7 +820,7 @@ If needed, you can delete a Group.
 
 # Managing Pages
 
-Within a Space, you can create and manage individual documents, or **_Pages_**, which contain the content itself. Each Page contains specific content for the Space, such as a department's budget, project roadmap, or annual goals.
+Within a Space, create and manage individual documents, or **_Pages_**, which contain the content itself. Each Page contains specific content for the Space, such as a department's budget, project roadmap, or annual goals.
 
 **Topics**:
 
