@@ -40,9 +40,9 @@ _Taiga_ is {describe in 1-2 sentences what the application is and what it's used
 
 This guide is designed for {type of users the guide is for - such as: "users who want to create and share content in a wiki format and collaborate with other users."}
 
-# Getting started with {Name of application}
+# Getting started with Taiga
 
-{1-2 sentences that describe how to get started using this application, such as set up your account, profile and preferences, etc.]
+Set up your account for the cloud-hosted version of Taiga. Then, set up your profile and preferences.
 
 **Topics**:
 
@@ -51,12 +51,18 @@ This guide is designed for {type of users the guide is for - such as: "users who
 * [Set your preferences](#Set-your-preferences)
 
 ## Set up your account
-{1-2 sentences that describe the task.}
+
+Set up your account for Taiga, which provides you with web-based, thin client access through your browser. 
 
 **Procedure**
 
-{Numbered steps}
+1. To create your Taiga account, go to the [Taiga register account page](https://tree.taiga.io/register).
 
+---
+
+![Create your Taiga account](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga1.png "Create your Taiga account")
+
+---
 
 ## Set up your profile
 {1-2 sentences that describe the task.}
