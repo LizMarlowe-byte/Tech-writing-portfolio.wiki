@@ -58,6 +58,20 @@ Set up your account for Taiga, which provides you with web-based, thin client ac
 
 1. To create your Taiga account, go to the [Taiga register account page](https://tree.taiga.io/register).
 
+2. From the [Taiga register account page](https://tree.taiga.io/register):
+
+   1. In the first field, type a username.
+   
+   2. In the second field, type your full name.
+
+   3. In the third field, type your email address.
+
+   4. In the last field, enter a password. (It is case sensitive.)
+
+   5. Select the checkbox: **When creating a new account, you agree to your terms of service and privacy policy.**
+
+   6. Select **Sign Up**.
+
 ---
 
 ![Create your Taiga account](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga1.png "Create your Taiga account")
