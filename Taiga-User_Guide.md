@@ -1,0 +1,104 @@
+:warning: **DISCLAIMER**  
+This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application.
+
+***
+
+# Table of Contents
+1. [Introduction to Taiga](#introduction-to-Taiga)
+2. [Getting started with Taiga](#getting-started-with-Taiga)
+3. [Group of similar tasks 1](#group-of-similar=-tasks-1)
+4. [Group of similar tasks 2](#group-of-similar=-tasks-2)
+5. [Group of similar tasks 3](#group-of-similar=-tasks-3)
+6. [Group of similar tasks 4](#group-of-similar=-tasks-4)
+
+# Introduction to Taiga
+
+_Taiga_ is {describe in 1-2 sentences what the application is and what it's used for.}
+
+**Topics**:
+
+* [Overview](#overview)
+* [Heading 2a Concept topic](#heading-2a-Concept-topic)
+* [Key features](#Key-features)
+* [Target audience](#Target-audience)
+
+## Overview
+
+{Name of application} {describe what the application does, what it allows users to do, highlighted features, etc.}.
+
+## Heading 2a Concept topic
+
+{Optional topic that provides additional conceptual information that the user needs to understand about the application, including use cases, examples, etc.}
+
+## Key features
+
+- **Short description of feature**: Feature details.
+- **Short description of feature**: Feature details.
+- **Short description of feature**: Feature details.
+
+## Target audience
+
+This guide is designed for {type of users the guide is for - such as: "users who want to create and share content in a wiki format and collaborate with other users."}
+
+# Getting started with {Name of application}
+
+{1-2 sentences that describe how to get started using this application, such as set up your account, profile and preferences, etc.]
+
+**Topics**:
+
+* [Set up your account](#set-up-your-account)
+* [Set your profile](#Set-your-profile)
+* [Set your preferences](#Set-your-preferences)
+
+## Set up your account
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+
+## Set up your profile
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Set up your preferences
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+# Group of similar tasks 1
+
+{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+
+**Topics**:
+
+* [Task 1](#task-1)
+* [Task 2](#task-2)
+* [Task 3](#task-3)
+
+## Task 1
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Task 2
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Task 3
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
