@@ -159,9 +159,9 @@ After setting up your Docmost account, define your profile settings and preferen
 
    4. In the **Default page edit mode** field, select one of the following:
 
-     - **Edit**: Opens every page in **Edit** mode by default.
+      - **Edit**: Opens every page in **Edit** mode by default.
 
-     - **Read**: Opens every page in **Read** mode by default. To make any edits on a page, change the mode to **Edit**.
+      - **Read**: Opens every page in **Read** mode by default. To make any edits on a page, change the mode to **Edit**.
 
 ---
 
