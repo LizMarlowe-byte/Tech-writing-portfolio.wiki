@@ -605,7 +605,7 @@ If you no longer need a Space, you can delete it. For example, you created a Spa
 
 6. At the system prompt, type the name of the Space you want to delete and select **Confirm** to delete the Space.
 
-   This system deletes the Space, including all of its pages, comments, attachments, and permissions.
+   This system deletes the Space, including all of its Pages, comments, attachments, and permissions.
 
 # Managing Groups
 
