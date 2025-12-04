@@ -265,7 +265,7 @@ Invite people to collaborate in your Workspace. Assign the invited members to ei
 
 ---
 
-![View all invited members who need to accept the invitation](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost17.png "View all invited members who need to accept the invitation")
+![View all invited members who have not yet accepted the invitation](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost17.png "View all invited members who have not yet accepted the invitation")
 
 ---
 
