@@ -257,11 +257,11 @@ Invite people to collaborate in your Workspace. Assign the invited members to ei
 
 ---
 
-   4. Select **Send invitation**.
+4. Select **Send invitation**.
 
-      The system sends an email invite to all valid email addresses.
+   The system sends an email invite to all valid email addresses.
 
-4. From the **Members** page, on the **Pending** tab, view all invited members who still need to accept their invitation.
+5. From the **Members** page, on the **Pending** tab, view all invited members who still need to accept their invitation.
 
 ---
 
@@ -278,7 +278,7 @@ Invite people to collaborate in your Workspace. Assign the invited members to ei
 
 
 
- 5. From the **Members** page, on the **Members** tab, view all invited members who have accepted their invitation.
+ 6. From the **Members** page, on the **Members** tab, view all invited members who have accepted their invitation.
 
 ---
 
