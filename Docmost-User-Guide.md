@@ -18,7 +18,7 @@ _Docmost_ is an open-source collaborative wiki that provides easy and robust con
 **Topics**:
 
 * [Overview](#overview)
-* [Workspaces, spaces, and pages](#workspaces-spaces-and-pages)
+* [Workspaces, Spaces, and Pages](#Workspaces-Spaces-and-Pages)
 * [Key features](#key-features)
 * [Target audience](#target-audience)
 
