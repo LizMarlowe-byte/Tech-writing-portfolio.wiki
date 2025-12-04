@@ -127,13 +127,13 @@ After setting up your Docmost account, define your profile settings and preferen
 
 2. From the **My Profile** page:
 
-   - In the **Name** field, type your profile name.
+   1. In the **Name** field, type your profile name.
 
-   - In the **Email** field, type your email address.
+   2. In the **Email** field, type your email address.
 
-   - In the **Password** field, update your password.
+   3. In the **Password** field, update your password.
 
-   - _Optional_. In the **2-step verification** field, select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.
+   4. _Optional_. In the **2-step verification** field, select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.
 
 ---
 
@@ -151,13 +151,13 @@ After setting up your Docmost account, define your profile settings and preferen
 
 4. From the **My Preferences** page:
 
-   - In the **Theme** field, select the color scheme used in the application: **Light**, **Dark**, or **System settings** (default color scheme).
+   1. In the **Theme** field, select the color scheme used in the application: **Light**, **Dark**, or **System settings** (default color scheme).
 
-   - In the **Language** field, set the language used on the user interface. Docmost supports 12 languages.
+   2. In the **Language** field, set the language used on the user interface. Docmost supports 12 languages.
 
-   - In the **Full Page Width** field, set the page width of the application.
+   3. In the **Full Page Width** field, set the page width of the application.
 
-   - In the **Default page edit mode** field, select one of the following:
+   4. In the **Default page edit mode** field, select one of the following:
 
      - **Edit**: Opens every page in **Edit** mode by default.
 
@@ -239,29 +239,29 @@ Invite people to collaborate in your Workspace. Assign the invited members to ei
 
 3. From the **Invite new members** screen:
 
-   - In the **Invite by email** field, enter the email addresses of the people with whom you want to collaborate. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
+   1. In the **Invite by email** field, enter the email addresses of the people with whom you want to collaborate. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
 
-   - In the **Select role** field, select one of the following roles for all selected users:
+   2. In the **Select role** field, select one of the following roles for all selected users:
 
-     - **Admin**: Can invite and delete members, edit Workspace settings, manage Spaces and users within the Workspace, and assign roles to all members. The Admin role _cannot_ delete the Workspace.
+      - **Admin**: Can invite and delete members, edit Workspace settings, manage Spaces and users within the Workspace, and assign roles to all members. The Admin role _cannot_ delete the Workspace.
 
-     - **Member**: Has access to assigned Spaces and can contribute content based on specific permissions. 
+      - **Member**: Has access to assigned Spaces and can contribute content based on specific permissions. 
 
-    - In the **Add to groups** field, enter the Groups for which you want the invited members to have access. (If you have _not_ created any Groups yet, leave this field blank. You can add members to Groups at a later time.)
+    3. In the **Add to groups** field, enter the Groups for which you want the invited members to have access. (If you have _not_ created any Groups yet, leave this field blank. You can add members to Groups at a later time.)
 
 > 💡 **Tip:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role.
+
+    4. Select **Send invitation**.
+
+       The system sends an email invite to all valid email addresses.
 
 ---
 
 ![Invite new members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png "Invite new members")
 
 ---
-          
- 4. Select **Send invitation**.
 
-    The system sends an email invite to all valid email addresses.
-
- 5. From the **Members** page, on the **Pending** tab, view all invited members who still need to accept their invitation.
+ 4. From the **Members** page, on the **Pending** tab, view all invited members who still need to accept their invitation.
 
 ---
 
@@ -278,8 +278,7 @@ Invite people to collaborate in your Workspace. Assign the invited members to ei
 
 
 
- 6. From the **Members** page, on the **Members** tab, view all invited members who have accepted their invitation.
-
+ 5. From the **Members** page, on the **Members** tab, view all invited members who have accepted their invitation.
 
 ---
 
@@ -521,7 +520,7 @@ You can remove a member from a Space.
 
 ---
 
-4. At the system prompt, select **Remove** to confirm removing the member from the Space.
+6. At the system prompt, select **Remove** to confirm removing the member from the Space.
 
    The system removes the member from the Space. They no longer appear under the **Members** tab.
 
@@ -606,7 +605,7 @@ If you no longer need a Space, you can delete it. For example, you created a Spa
 
 6. At the system prompt, type the name of the Space you want to delete and select **Confirm** to delete the Space.
 
-This system deletes the Space, including all of its pages, comments, attachments, and permissions.
+   This system deletes the Space, including all of its pages, comments, attachments, and permissions.
 
 # Managing Groups
 
@@ -805,9 +804,7 @@ If needed, you can delete a Group.
 
 ---
 
-
 ![Delete Group](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost55.png "Delete Group")
-
 
 ---
 
