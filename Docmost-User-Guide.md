@@ -363,7 +363,7 @@ You can delete a member from a Workspace.
 
 # Managing Spaces
 
-Create multiple **_Spaces_**, which are dedicated, organized areas within your Workspace that group together documents, permissions, and collaborators by project, team, or purpose. You can add members to Spaces and manage their permissions. You can also export Spaces for backup, migration, or offline use.
+Create **_Spaces_**, which are dedicated, organized areas within your Workspace that group together documents, permissions, and collaborators by project, team, or purpose. You can add members to Spaces and manage their permissions. You can also export Spaces for backup, migration, or offline use.
 
 **Topics**:
 
