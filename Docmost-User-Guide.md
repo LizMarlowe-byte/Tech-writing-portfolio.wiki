@@ -251,17 +251,17 @@ Invite people to collaborate in your Workspace. Assign the invited members to ei
 
 > 💡 **Tip:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role.
 
-    4. Select **Send invitation**.
-
-       The system sends an email invite to all valid email addresses.
-
 ---
 
 ![Invite new members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png "Invite new members")
 
 ---
 
- 4. From the **Members** page, on the **Pending** tab, view all invited members who still need to accept their invitation.
+   4. Select **Send invitation**.
+
+      The system sends an email invite to all valid email addresses.
+
+4. From the **Members** page, on the **Pending** tab, view all invited members who still need to accept their invitation.
 
 ---
 
