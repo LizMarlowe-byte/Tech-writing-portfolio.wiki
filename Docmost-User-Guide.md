@@ -610,7 +610,7 @@ This system deletes the Space, including all of its pages, comments, attachments
 
 # Managing Groups
 
-Create _Groups_, which allow you to manage user permissions for multiple users simultaneously. Instead of assigning roles and privileges to individual users, assign them to a Group, simplifying access control across your Workspace.
+Create **_Groups_**, which allow you to manage user permissions for multiple users simultaneously. Instead of assigning roles and privileges to individual users, assign them to a Group, simplifying access control across your Workspace.
 
 All users are assigned to a default Group called **Everyone**.
 
