@@ -53,7 +53,7 @@ There are two main types of deployment options:
 
     For a minimal fee of $10 per month and for teams of less than 20 people, the **Automated-Hosting** option is optimal, providing a fully managed download, installation and upgrade process, and enterprise-grade security. 
 
-    For larger teams of more than 25 people and for premium support, check out the **Managed for You** option. Install this version behind your own firewall and VPN. In addition, installation and upgrades are fully managed and supported.
+    For larger teams of more than 25 people and for premium support, check out the **Managed for You** option. Install this version behind your own firewall and VPN. Installation and upgrades are fully managed and supported.
 
 ---
 
