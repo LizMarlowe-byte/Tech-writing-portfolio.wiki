@@ -45,7 +45,11 @@ NOTE: Pricing information for all deployment options are provided here: Link to 
 
 Show two types of Taiga Cloud deployment options: Taiga Cloud Basic and Taiga Cloud with Premium Support.
 
+---
 
+![Taiga Cloud deployment options](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_Cloud_deployments.png "Taiga Cloud deployment options")
+
+---
 
 ### Taiga Self-hosted deployment options
 
