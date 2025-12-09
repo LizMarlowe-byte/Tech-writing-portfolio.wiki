@@ -47,7 +47,7 @@ There are two main types of deployment options:
 
 ---
 
-![Taiga Self-hosted deployments](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_Self-hosted.png "Taiga Self-hosted deployments")
+![Taiga Self-hosted deployments](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_Self_hosted.png "Taiga Self-hosted deployments")
 
 ---
 
