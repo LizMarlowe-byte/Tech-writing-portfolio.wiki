@@ -37,9 +37,9 @@ There are two main types of deployment options:
 
 - **Taiga Cloud deployment**: Download and install the Cloud-based version of Taiga from their [website](https://taiga.io/ "Taiga's website") for free. 
 
-    The **Taiga Cloud Basic** deployment is completely free. For technical support, you can tap into the wealth of help articles, troubleshooting tips, and FAQs on the [Taiga Community page](https://community.taiga.io/ "Taiga Community page"). 
+    The **Taiga Cloud Basic** deployment is completely free. For technical support, tap into the wealth of help articles, troubleshooting tips, and FAQs on the [Taiga Community page](https://community.taiga.io/ "Taiga Community page"). 
 
-    For dedicated, hands-on support from Taiga, you can purchase **Taiga Cloud with Premium Support** for $70 per month. 
+    For dedicated, hands-on support from Taiga, purchase **Taiga Cloud with Premium Support** for $70 per month. 
 
 ---
 
@@ -47,13 +47,13 @@ There are two main types of deployment options:
 
 ---
 
-- **Taiga Self-hosted deployment**: Host Taiga on your own or a third-party platform with varying levels of support.
+- **Taiga Self-hosted deployment**: Host Taiga on your own or using a third-party platform with varying levels of support.
 
-    If you or members of your team have Linux and Docker experience and you want to host Taiga on your own platform, the **Self-Managed** hosted deployment is for you. This is completely free and is ideal for teams of less than 10 people. This option provides an easy self-download, installation, and upgrade process. 
+    If you or members of your team have Linux and Docker experience and you want to host Taiga on your own platform, the **Self-Managed** hosted deployment is for you. It is completely free, ideal for teams of less than 10 people, and provides an easy self-download, installation, and upgrade process. 
 
-    For a minimal fee of $10 per month and for teams of less than 20 people, the **Automated-Hosting** option is optimal. This option provides a fully managed download, installation and upgrade process, and enterprise-grade security. 
+    For a minimal fee of $10 per month and for teams of less than 20 people, the **Automated-Hosting** option is optimal, providing a fully managed download, installation and upgrade process, and enterprise-grade security. 
 
-    For larger teams of more than 25 people and for premium support, check out the **Managed for You** option. You can install this version behind your own firewall and VPN, and installation and upgrades are fully managed and supported.
+    For larger teams of more than 25 people and for premium support, check out the **Managed for You** option. Install this version behind your own firewall and VPN. In addition, installation and upgrades are fully managed and supported.
 
 ---
 
@@ -62,8 +62,6 @@ There are two main types of deployment options:
 ---
 
 > **Note:** For updated pricing information for all deployment options, see [Taiga's website](https://taiga.io/ "Taiga's website").
-
-
 
 
 ## Key features
