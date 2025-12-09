@@ -13,7 +13,7 @@ This user guide is based on a real open-source application and was created exclu
 
 # Introduction to Taiga
 
-_Taiga_ is an open-source project management tool that supports Scrum and Kanban boards, backlog management, issue tracking, and integrations with GitHub, GitLab, and other tools.
+_Taiga_ is an open-source project management tool with an intuitive interface and comprehensive support for Agile methodologies, including Scrum and Kanban.
 
 **Topics**:
 
@@ -24,7 +24,9 @@ _Taiga_ is an open-source project management tool that supports Scrum and Kanban
 
 ## Overview
 
-Taiga allows project managers . It is an open-source project management tool that provides an alternative to Jira or Trello. You can use Taiga to manage Projects in an Agile scrum environment or on a Kanban board
+Taiga helps project managers organize, track, and prioritize work using Agile methodologies, including Scrum and Kanban frameworks. It is an open-source project management tool that provides an alternative to Jira or Trello. Use Taiga to define, align, and prioritize deliverables with your team, and provide greater transparency and visibility of ongoing activities and resource allocation.
+
+Taiga allows you to easily conduct and manage daily stand-up meetings with your entire team 
 
 
 ## Taiga deployment options
