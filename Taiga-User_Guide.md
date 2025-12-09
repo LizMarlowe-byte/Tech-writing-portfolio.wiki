@@ -18,7 +18,7 @@ _Taiga_ is {describe in 1-2 sentences what the application is and what it's used
 **Topics**:
 
 * [Overview](#overview)
-* [Heading 2a Concept topic](#heading-2a-Concept-topic)
+* [Taiga deployment options](#Taiga-deployment-options)
 * [Key features](#Key-features)
 * [Target audience](#Target-audience)
 
