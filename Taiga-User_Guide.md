@@ -37,9 +37,7 @@ There are two main types of deployment options:
 
 - **Taiga Cloud deployment**: Download and install the Cloud-based version from [Taiga's website](https://taiga.io/ "Taiga's website"). 
 
-    The **Taiga Cloud Basic** deployment is free. For technical support, tap into the wealth of help articles, troubleshooting tips, and FAQs on the [Taiga Community page](https://community.taiga.io/ "Taiga Community page"). 
-
-    For dedicated, hands-on support from Taiga, purchase **Taiga Cloud with Premium Support** for $70 per month. 
+    The **Taiga Cloud Basic** deployment is free. For technical support, tap into the wealth of help articles, troubleshooting tips, and FAQs on the [Taiga Community page](https://community.taiga.io/ "Taiga Community page"). For dedicated, hands-on support from Taiga, purchase **Taiga Cloud with Premium Support** for $70 per month. 
 
 ---
 
