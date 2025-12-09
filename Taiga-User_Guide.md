@@ -28,7 +28,7 @@ Taiga helps project managers organize, track, and prioritize work using Agile me
 
 Easily manage daily stand-up meetings. Create user stories that capture all required tasks, and include attachments, story points, internal requirements, client requests, and dependencies. Generate individual or bulk tasks and drag them into clear status swim lanes on the Sprint Taskboard. Story points, due dates, and blocked tasks are prominently displayed, making it simple to track high-priority items and assist team members facing blockers.
 
-Taiga also offers robust customization options, including configurable epics, user stories, tasks, issue workflows, priorities, severities, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. A unique Team page highlights member skills and contributions, such as nominating a “Bug Hunter” for issue reporting, fostering team collaboration and engagement. In addition, powerful search capabilities make it easy to find any type of data across your project.
+Taiga also offers robust customization options, including configurable epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. To foster team collaboration and engagement, highlight team member skills and contributions on the unique Team page, such as nominating a “Bug Hunter” for issue reporting. In addition, use Taiga's powerful search capabilities to find any type of data across your project.
 
 
 ## Taiga deployment options
