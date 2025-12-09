@@ -13,7 +13,7 @@ This user guide is based on a real open-source application and was created exclu
 
 # Introduction to Taiga
 
-_Taiga_ is {describe in 1-2 sentences what the application is and what it's used for.}
+_Taiga_ is an open-source project management tool that supports Scrum and Kanban boards, backlog management, issue tracking, and integrations with GitHub, GitLab, and other tools.
 
 **Topics**:
 
@@ -24,7 +24,8 @@ _Taiga_ is {describe in 1-2 sentences what the application is and what it's used
 
 ## Overview
 
-{Name of application} {describe what the application does, what it allows users to do, highlighted features, etc.}.
+Taiga allows project managers . It is an open-source project management tool that provides an alternative to Jira or Trello. You can use Taiga to manage Projects in an Agile scrum environment or on a Kanban board
+
 
 ## Taiga deployment options
 
