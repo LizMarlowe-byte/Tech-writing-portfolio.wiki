@@ -24,11 +24,11 @@ _Taiga_ is an open-source project management tool with an intuitive interface an
 
 ## Overview
 
-Taiga helps project managers organize, track, and prioritize work using Agile methodologies, including Scrum and Kanban frameworks. As a powerful alternative to Jira or Trello, Taiga enables teams to define deliverables, align priorities, and maintain transparency across ongoing activities and resource allocation.
+Taiga helps project managers organize, track, and prioritize work using Agile methodologies, including Scrum and Kanban frameworks. As a powerful alternative to Jira or Trello, Taiga helps teams define deliverables, align priorities, and maintain transparency across ongoing activities and resource allocation.
 
-Easily manage daily stand-up meetings. Create user stories that capture all required tasks, and include attachments, story points, internal requirements, client requests, and dependencies. Generate individual or bulk tasks and drag them into clear status swim lanes on the Sprint Taskboard. Story points, due dates, and blocked tasks are prominently displayed, making it simple to track high-priority items and assist team members facing blockers.
+Using Taiga, you can easily manage daily stand-up meetings with your team. Create user stories that capture all required tasks, and include attachments, story points, internal requirements, client requests, and dependencies. Generate individual or bulk tasks and drag them into clear status swim lanes on the Sprint Taskboard. Story points, due dates, and blocked tasks are prominently displayed, making it simple to track high-priority items and assist team members facing blockers.
 
-Taiga also offers robust customization options, including configurable epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. To foster team collaboration and engagement, highlight team member skills and contributions on the unique Team page, such as nominating a “Bug Hunter” for issue reporting. In addition, use Taiga's powerful search capabilities to find any type of data across your project.
+As Taiga also offers robust customization options, you can easily configure and customize epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. To encourage team collaboration and engagement, highlight team member skills and contributions on the unique Team page, such as nominating a _Bug Hunter_ for issue reporting. In addition, use Taiga's powerful search capabilities to find any type of data across your project.
 
 
 ## Taiga deployment options
