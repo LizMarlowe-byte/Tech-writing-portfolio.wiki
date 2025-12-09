@@ -37,18 +37,23 @@ There are two main types of deployment options:
 
 - Taiga Cloud
 
+---
+
+![Taiga Cloud deployments](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_Cloud.png "Taiga Cloud deployments")
+
+---
+
 - Self-hosted
 
-NOTE: Pricing information for all deployment options are provided here: Link to website.
+---
 
-### Taiga Cloud deployment options
+![Taiga Self-hosted deployments](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_Self-hosted.png "Taiga Self-hosted deployments")
 
-Show two types of Taiga Cloud deployment options: Taiga Cloud Basic and Taiga Cloud with Premium Support.
+---
+
+> **Note:** For the most updated pricing information for all deployment options, see Link to website.
 
 
-### Taiga Self-hosted deployment options
-
-Show three types of Self-hosted options: Self-managed, Automated-hosting and Managed for You.
 
 
 ## Key features
