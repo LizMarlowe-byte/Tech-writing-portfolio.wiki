@@ -24,9 +24,11 @@ _Taiga_ is an open-source project management tool with an intuitive interface an
 
 ## Overview
 
-Taiga helps project managers organize, track, and prioritize work using Agile methodologies, including Scrum and Kanban frameworks. It is an open-source project management tool that provides an alternative to Jira or Trello. Use Taiga to define, align, and prioritize deliverables with your team, and provide greater transparency and visibility of ongoing activities and resource allocation.
+Taiga helps project managers organize, track, and prioritize work using Agile methodologies, including Scrum and Kanban frameworks. As a powerful alternative to Jira or Trello, Taiga enables teams to define deliverables, align priorities, and maintain transparency across ongoing activities and resource allocation.
 
-Taiga allows you to easily conduct and manage daily stand-up meetings with your entire team 
+Easily manage daily stand-up meetings, create user stories that capture all required tasks, and include attachments, story points, internal requirements, client requests, and dependencies. Generate individual or bulk tasks and drag them into clear status swim lanes on the Sprint Taskboard. Story points, due dates, and blocked tasks are prominently displayed, making it simple to track high-priority items and assist team members facing blockers.
+
+Taiga also offers robust customization options, including configurable epics, user stories, tasks, issue workflows, priorities, severities, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. A unique Team page highlights member skills and contributions, such as nominating a “Bug Hunter” for issue reporting, fostering team collaboration and engagement. In addition, powerful search capabilities make it easy to find any type of data across your project.
 
 
 ## Taiga deployment options
@@ -55,7 +57,7 @@ Show three types of Self-hosted options: Self-managed, Automated-hosting and Man
 
 ## Target audience
 
-This guide is designed for {type of users the guide is for - such as: "users who want to create and share content in a wiki format and collaborate with other users."}
+This guide is designed for project managers who manage work using Agile methodologies, including Scrum and Kanban frameworks.
 
 # Getting started with Taiga
 
