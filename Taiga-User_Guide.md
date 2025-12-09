@@ -35,7 +35,7 @@ As Taiga offers robust customization options, you can easily configure and custo
 
 There are two main types of deployment options:
 
-- **Taiga Cloud deployment**: Download and install the Cloud-based version of Taiga from their [website](https://taiga.io/ "Taiga's website") for free. The **Taiga Cloud Basic** deployment is completely free. For technical support, you can tap into the wealth of help articles, troubleshooting tips, and FAQs on the [Taiga Community page](https://community.taiga.io/ "Taiga Community page"). For extra support, you can purchase **Taiga Cloud with Premium Support** for $70 per month. 
+- **Taiga Cloud deployment**: Download and install the Cloud-based version of Taiga from their [website](https://taiga.io/ "Taiga's website") for free. The **Taiga Cloud Basic** deployment is completely free. For technical support, you can tap into the wealth of help articles, troubleshooting tips, and FAQs on the [Taiga Community page](https://community.taiga.io/ "Taiga Community page"). For dedicated, hands-on support from Taiga, you can purchase **Taiga Cloud with Premium Support** for $70 per month. 
 
 ---
 
@@ -43,7 +43,7 @@ There are two main types of deployment options:
 
 ---
 
-- **Taiga Self-hosted deployment**
+- **Taiga Self-hosted deployment**: If you or members of your team have Linux and Docker experience and you want to host Taiga on your own platform, the **Self-Managed** hosted deployment is for you. This is completely free and is ideal for teams of less than 10 people. This option provides an easy self-download, installation, and upgrade process. For a minimal fee of $10 per month and for teams of less than 20 people, the **Automated-Hosting** option is optimal. This option provides a fully managed download, installation and upgrade process, and enterprise-grade security. For larger teams of more than 25 people and for premium support, check out the **Managed for You** option. You can install this version behind your own firewall and VPN, and installation and upgrades are fully managed and supported.
 
 ---
 
@@ -51,7 +51,7 @@ There are two main types of deployment options:
 
 ---
 
-> **Note:** For the most updated pricing information for all deployment options, see Link to website.
+> **Note:** For updated pricing information for all deployment options, see [Taiga's website](https://taiga.io/ "Taiga's website").
 
 
 
