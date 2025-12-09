@@ -26,9 +26,23 @@ _Taiga_ is {describe in 1-2 sentences what the application is and what it's used
 
 {Name of application} {describe what the application does, what it allows users to do, highlighted features, etc.}.
 
-## Heading 2a Concept topic
+## Taiga deployment options
 
-{Optional topic that provides additional conceptual information that the user needs to understand about the application, including use cases, examples, etc.}
+There are two main types of deployment options:
+
+- Taiga Cloud
+
+- Self-hosted
+
+NOTE: Pricing information for all deployment options are provided here: Link to website.
+
+### Taiga Cloud deployment options
+
+Show two types of Taiga Cloud deployment options: Taiga Cloud Basic and Taiga Cloud with Premium Support
+
+### Taiga Self-hosted deployment options
+
+Show three types of Self-hosted options: Self-managed, Automated-hosting and Managed for You.
 
 ## Key features
 
