@@ -35,7 +35,7 @@ As Taiga offers robust customization options, you can easily configure and custo
 
 There are two main types of deployment options:
 
-- **Taiga Cloud deployment**: Download and install the Cloud-based version of Taiga from the [Taiga website](#https://taiga.io/) for free.
+- **Taiga Cloud deployment**: Download and install the Cloud-based version of Taiga from the [Taiga website](https://taiga.io/ "Taiga's website") for free.
 
 ---
 
