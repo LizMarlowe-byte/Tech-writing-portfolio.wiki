@@ -37,7 +37,7 @@ There are two main types of deployment options:
 
 - **Taiga Cloud deployment**: Download and install the Cloud-based version from [Taiga's website](https://taiga.io/ "Taiga's website"). 
 
-    The **Taiga Cloud Basic** deployment is completely free. For technical support, tap into the wealth of help articles, troubleshooting tips, and FAQs on the [Taiga Community page](https://community.taiga.io/ "Taiga Community page"). 
+    The **Taiga Cloud Basic** deployment is free. For technical support, tap into the wealth of help articles, troubleshooting tips, and FAQs on the [Taiga Community page](https://community.taiga.io/ "Taiga Community page"). 
 
     For dedicated, hands-on support from Taiga, purchase **Taiga Cloud with Premium Support** for $70 per month. 
 
@@ -49,7 +49,7 @@ There are two main types of deployment options:
 
 - **Taiga Self-hosted deployment**: Host Taiga on your own or using a third-party platform with varying levels of support.
 
-    If you or members of your team have Linux and Docker experience and you want to host Taiga on your own platform, the **Self-Managed** hosted deployment is for you. It is completely free, ideal for teams of less than 10 people, and provides an easy self-download, installation, and upgrade process. 
+    If you or members of your team have Linux and Docker experience and you want to host Taiga on your own platform, the **Self-Managed** hosted deployment is for you. It is free, ideal for teams of less than 10 people, and provides an easy self-download, installation, and upgrade process. 
 
     For a minimal fee of $10 per month and for teams of less than 20 people, the **Automated-Hosting** option is optimal, providing a fully managed download, installation and upgrade process, and enterprise-grade security. 
 
