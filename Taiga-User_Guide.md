@@ -56,17 +56,18 @@ This guide is designed for {type of users the guide is for - such as: "users who
 
 # Getting started with Taiga
 
-Set up your account for the cloud-hosted version of Taiga. Then, set up your profile and preferences.
+Create your account for the Taiga Cloud Basic deployment option. Then, set up your first project in Taiga.
 
 **Topics**:
 
-* [Set up your account](#set-up-your-account)
-* [Set your profile](#Set-your-profile)
-* [Set your preferences](#Set-your-preferences)
+* [Create your account](#create-your-account)
+* [Create a Project](#create-a-project)
 
-## Set up your account
+## Create your account
 
-Set up your account for Taiga, which provides you with web-based, thin client access through your browser. 
+Create your account for the Taiga Cloud Basic deployment option.
+
+> **Note:** For more information about other types of deployment options, see [Taiga deployment options](#Taiga-deployment-options).
 
 **Procedure**
 
