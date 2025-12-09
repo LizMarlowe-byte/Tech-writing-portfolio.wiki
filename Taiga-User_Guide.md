@@ -33,6 +33,8 @@ As Taiga offers robust customization options, you can easily configure and custo
 
 ## Taiga deployment options
 
+When considering the best type of deployment option for your team, consider your team size, Linux and Docker knowledge, and the level of technical support your team requires. 
+
 There are two main types of deployment options:
 
 - **Taiga Cloud deployment**: Download and install the Cloud-based version from [Taiga's website](https://taiga.io/ "Taiga's website"). 
