@@ -6,10 +6,10 @@ This user guide is based on a real open-source application and was created exclu
 # Table of Contents
 1. [Introduction to Taiga](#introduction-to-Taiga)
 2. [Getting started with Taiga](#getting-started-with-Taiga)
-3. [Group of similar tasks 1](#group-of-similar=-tasks-1)
-4. [Group of similar tasks 2](#group-of-similar=-tasks-2)
-5. [Group of similar tasks 3](#group-of-similar=-tasks-3)
-6. [Group of similar tasks 4](#group-of-similar=-tasks-4)
+3. [Defining Project settings](#defining-project-settings)
+4. [Setting up a Project](#setting-up-a-project)
+5. [Managing a project](#managing-a-project)
+6. [Advanced project settings](#advanced-project-settings)
 
 # Introduction to Taiga
 
