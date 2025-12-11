@@ -33,7 +33,7 @@ As Taiga offers robust customization options, you can easily configure and custo
 
 ## Taiga deployment options
 
-When considering the best type of deployment option for your team, consider your team size, Linux and Docker knowledge, and the level of technical support your team requires. 
+When choosing the best deployment option, consider your team’s size, familiarity with Linux and Docker, and the required level of technical support.
 
 There are two main types of deployment options:
 
