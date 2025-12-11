@@ -66,9 +66,13 @@ There are two main types of deployment options:
 
 ## Key features
 
-- **Short description of feature**: Feature details.
-- **Short description of feature**: Feature details.
-- **Short description of feature**: Feature details.
+- **Intuitive project management tool for Agile methodologies**: Organize, track, and prioritize work based on Agile entities using a user-friendly, intuitive user interface.
+- **Daily team stand-up management**: Drag and drop stories and tasks into clear status swim lanes on a Sprint Taskboard or Kanban board.
+- **Detailed, granular Agile entity creation**: Create user stories with attachments, story points, internal requirements, client requests, and dependencies. Create tasks with attachments, due dates, and priorities.
+- **High visibility of urgent and blocked work**: Urgent and blocked tasks and stories are clearly marked, making it simple to track high-priority items and assist team members facing blockers.
+- **Customizable Agile entities**: Customize epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins.
+- **Wiki content management**: Add content to a wiki, including documentation, specs, and out-of-the-box project information.
+- **Team collaboration and engagement**: Highlight team member skills and contributions on the unique Team page, such as nominating a _Bug Hunter_ for issue reporting.
 
 ## Target audience
 
