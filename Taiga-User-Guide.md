@@ -99,13 +99,13 @@ Create your account for the Taiga Cloud Basic deployment option.
 
 2. From the [Taiga register account page](https://tree.taiga.io/register):
 
-   1. In the first field, type a username.
+   1. In the first field, type a **username**.
    
-   2. In the second field, type your full name.
+   2. In the second field, type your **full name**.
 
-   3. In the third field, type your email address.
+   3. In the third field, type your **email address**.
 
-   4. In the last field, enter a password. (It is case sensitive.)
+   4. In the last field, enter a **password**. (It is case sensitive.)
 
    5. Select the checkbox: **When creating a new account, you agree to your terms of service and privacy policy.**
 
@@ -120,47 +120,83 @@ Create your account for the Taiga Cloud Basic deployment option.
 
 ---
 
-## Set up your profile
+## Create a Project
 {1-2 sentences that describe the task.}
 
 **Procedure**
 
 {Numbered steps}
 
-## Set up your preferences
-{1-2 sentences that describe the task.}
 
-**Procedure**
 
-{Numbered steps}
-
-# Group of similar tasks 1
+# Defining Project settings
 
 {1-2 sentences that summarize the tasks that you're doing within this heading 1.]
 
 **Topics**:
 
-* [Task 1](#task-1)
-* [Task 2](#task-2)
-* [Task 3](#task-3)
+* [Update Project details](#update-project-details)
+* [Add new members to a Project](#add-new-members-to-a-project)
+* [Define Project modules](#define-project-modules)
+* [Add new story points](#add-new-story-points)
+* [Create a custom field](#create-a-custom-field)
+* [Define role permissions](#define-role-permissions)
 
-## Task 1
+## Update Project details
 {1-2 sentences that describe the task.}
 
 **Procedure**
 
 {Numbered steps}
 
-## Task 2
+## Add new members to a Project
 {1-2 sentences that describe the task.}
 
 **Procedure**
 
 {Numbered steps}
 
-## Task 3
+## Define Project modules
 {1-2 sentences that describe the task.}
 
 **Procedure**
 
 {Numbered steps}
+
+## Add new story points
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Create a custom field
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Define role permissions
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+# Setting up a Project
+
+{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+
+**Topics**:
+
+* [Project workflow](#project-workflow)
+* [Create an epic](#create-an-epic)
+* [Create a user story](#create-a-user-story)
+* [Create a sprint](#create-a-sprint)
+* [Create a task](#create-a-task)
+
+## Project workflow
+{1-2 sentences that describe the workflow.}
+
+
