@@ -197,6 +197,105 @@ Create your account for the Taiga Cloud Basic deployment option.
 * [Create a task](#create-a-task)
 
 ## Project workflow
-{1-2 sentences that describe the workflow.}
+{Describe the workflow, including the logical, sequential steps needed to set up Agile project entities: epic, story from the backlog, sprint and tasks.}
+
+## Create an epic
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Create a user story
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Create a sprint
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Create a task
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+# Managing a Project
+
+{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+
+**Topics**:
+
+* [Manage Sprint Taskboard](#manage-sprint-dashboard)
+* [Create an issue](#create-an-issue)
+* [Create wiki content](#create-wiki-content)
+* [Manage the Team](#manage-the-team)
+
+## Manage Sprint Taskboard
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Create an issue
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Create wiki content
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Manage the Team
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+# Advanced Project settings
+
+{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+
+**Topics**:
+
+* [Set up Project integrations](#set-up-project-integrations)
+* [Set up Project plugins](#set-up-project-plugins)
+* [Set up a Kanban Board](#set-up-a-kanban-board)
+
+## Set up Project integrations
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Set up Project plugins
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
+## Set up up a Kanban Board
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
+
 
 
