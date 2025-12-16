@@ -1,6 +1,3 @@
-# OpenWeather API Guide
-
-***
 
 # Table of Contents
 1. [Overview](#overview)
