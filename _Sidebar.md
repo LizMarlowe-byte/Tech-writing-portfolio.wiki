@@ -7,7 +7,7 @@
 - [User Guide 3](User-Guide-3)
 
 ## 🔗 API Docs
-- [API Doc 1](API-Doc-1)
+- [OpenWeather API Guide](OpenWeather-API-Guide)
 - [API Doc 2](API-Doc-2)
 - [API Doc 3](API-Doc-3)
 
