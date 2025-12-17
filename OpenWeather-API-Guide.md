@@ -393,11 +393,11 @@ For example:
 curl "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
 
 ```
-If you want to be explicit, you can include -X GET but it's not mandatory:
+If you want to be explicit, you can include **-X GET** but it's _not_ mandatory:
 
 ```
 
-curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API
+curl **-X GET** "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
 
 ```
 
