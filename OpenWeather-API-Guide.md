@@ -417,7 +417,7 @@ API requests related to retrieving current and forecast weather data. You can re
 - [Get Hourly Forecast Data](#get-hourly-forecast-data)
 - [Get Daily Forecast Data](#get-daily-forecast-data)
 
-#### Get Current Weather Data
+### Get Current Weather Data
 
 **Description:** Use geographical coordinates (latitude and longitude) to retrieve current weather data for any location on Earth. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
 
@@ -429,7 +429,7 @@ API requests related to retrieving current and forecast weather data. You can re
 
 ```
 
-https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API key}
+https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API key}&mode={mode}&units={units]&lang={lang}
 
 ```
 
@@ -442,26 +442,68 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
 |`mode`         |Format of the response.                                                                  |string|optional|Valid values: `xml` or `html`.   If you do not use the `mode` parameter, the response is in JSON format by default.
 |`units`        |Units of measurement displayed in the response.                                          |string|optional|Valid values: `standard`, `metric`, and `imperial`. If you do not use the `units` parameter, `standard` units are applied by default.
-|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is "en".
+|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is `en`.
 
 
 **Sample Request**
 
+```
 
+https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API key}
 
+```
 
 **Sample Response**
 
+```
 
-
+{
+   "coord": {
+      "lon": 7.367,
+      "lat": 45.133
+   },
+   "weather": [
+      {
+         "id": 501,
+         "main": "Rain",
+         "description": "moderate rain"
+      }
+   ],
+   "main": {
+      "temp": 284.2,
+      "feels_like": 282.93,
+      "temp_min": 283.06,
+      "temp_max": 286.82,
+      "pressure": 1021,
+      "humidity": 60,
+      "sea_level": 1021,
+      "grnd_level": 910
+   },
+   "visibility": 10000,
+   "wind": {
+      "speed": 4.09,
+      "deg": 121,
+      "gust": 3.47
+   },
+   "rain": {
+      "1h": 2.73
+   },
+   "clouds": {
+      "all": 83
+   },
+   "timezone": 7200
+}                    
 
 **Response Elements**
 
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|Element        |Description                                                                               |Type    |Notes|
+|:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
+|`coord`        |Top-level coordinates key.                                                                |string  |      |
+|`coord.lon`    |Longitude of the location for which you want to retrieve current weather data.            |number  |      |
+|`coord.lat`    |Latitude of the location for which you want to retrieve current weather data.             |number  |      |
+|`weather`      |Top-level weather key.                                                                    |string  |      |
+|`weather.id`   |ID of the weather condition.                                                              |integer |      |
+|`weather.main` |Group of weather parameters.                                                              |string  |Valid values: "Rain", "Snow", "Clouds".
+|`weather.description`|Weather condition within the group of weather parameters.                           |string|Valid values
 
 
