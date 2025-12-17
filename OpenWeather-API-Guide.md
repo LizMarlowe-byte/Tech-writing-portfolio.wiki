@@ -49,7 +49,7 @@ https://sandbox.api.openweathermap.org
 
 # Authentication
 
-The OpenWeatherMap API uses [API keys](#get-an-api-key) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
+The OpenWeatherMap API uses [API keys](#create-more-api-keys) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
 
 ## Headers
 
