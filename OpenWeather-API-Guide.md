@@ -82,7 +82,7 @@ These headers are included in every response to help you monitor your current qu
 - `x-ratelimit-used`: Number of requests you have made in the current rate limit window.
 - `x-ratelimit-reset`: Time at which the current rate limit window resets, in UTC epoch seconds.
 
-### Example 429 Error Response:
+### Example 429 Error Response
 
 ```json
 {
