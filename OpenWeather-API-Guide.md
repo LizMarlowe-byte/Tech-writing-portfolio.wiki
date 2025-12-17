@@ -381,7 +381,7 @@ A successful response returns a 201 Created status code and a JSON object contai
 
 The API Reference provides detailed information about each API call, grouped by collection. Each API call includes query parameters, request and response formats, and example payloads.
 
-### Note On HTTP Methods in OpenWeatherMap 
+### HTTP Methods in OpenWeatherMap 
 
 All OpenWeatherMap API endpoints are designed for data retrieval _only_, so they use **HTTP GET** requests by default. There are no POST, PUT, or DELETE methods because the API does _not_ allow creating, updating, or deleting resources—only retrieving weather data.
 
@@ -420,9 +420,9 @@ API calls related to retrieving current and forecast weather data. You can retri
 
 ### Get Current Weather Data
 
-**Description:** Retrieve current weather data for any location on earth. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
+**Description:** Use geographical coordinates (latitude and longitude) to retrieve current weather data for any location on Earth. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
 
-**Method:** GET (see [Note On HTTP Methods in OpenWeatherMap](#note-on-http-methods-in-openweathermap)).
+**Method:** GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 **URL:** https://api.openweathermap.org/data/2.5/weather
 
@@ -436,31 +436,14 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 
 ## Query Parameters
 
-|Parameter      |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
-
-## Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-
+|Parameter      |Description                                                                              |Type  |Required|Notes                     |
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
+|`lat`          |Latitude coordinate of the location for which you want to retrieve current weather data. |Number|Required|
+|`lon`          |Longitude coordinate of the location for which you want to retrieve current weather data.|Number|Required|                                                                                 
+|`appid`        |Your unique API key, which you can access on your account page.                          |string|Required|
+|`mode`         |Format of the response. Valid values: `xml` or `html`.                                   |string|Optional|If you do not use the `mode` parameter, the response is in JSON format by default.
+|`units`        |
+|`lang`         |
 
 ### Sample Request
 
