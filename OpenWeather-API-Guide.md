@@ -379,7 +379,7 @@ A successful response returns a 201 Created status code and a JSON object contai
 
 ## API Reference
 
-The API Reference provides detailed information about each endpoint, grouped by functionality. Each endpoint includes query parameters, request and response formats, and example payloads.
+The API Reference provides detailed information about each API call, grouped by collection. Each API call includes query parameters, request and response formats, and example payloads.
 
 ### Note On HTTP Methods in OpenWeatherMap 
 
@@ -401,11 +401,11 @@ curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOU
 
 ```
 
-## Endpoints by Function
+## API Collections
 
-- [Function 1](#Function-1)
-- [Function 2](#Function-2)
-- [Function 3](#Function-3)
+- [Current and Forecast Weather Data](#current-and-forecast-weather-data)
+- [Historical Weather Data](#historical-weather-data)
+- [Bulk Download of Weather Data](#bulk-download-of-weather-data)
 
 ## Function 1, such as Managing Access Tokens
 
