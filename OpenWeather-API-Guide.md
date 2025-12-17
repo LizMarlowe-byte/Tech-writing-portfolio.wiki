@@ -237,11 +237,19 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 To get started using the OpenWeather API, you can use your API key and test it with curl.
 
+**Before you begin**
+
+Verify that curl (Client URL) is installed on your computer:
+
+- For _macOS/Linux_, it is usually pre-installed. 
+- For _Windows_, [download and install curl](https://curl.se/windows/) or use Git Bash.
+
+
 **Procedure**:
 
 1. From your [account page](https://home.openweathermap.org/api_keys), copy your API key.
 
-2. Test it with curl using the Current Weather Data endpoint:
+2. From a CLI, test it with curl using the Current Weather Data endpoint:
 
 ```
 
