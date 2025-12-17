@@ -19,9 +19,9 @@ This API guide is based on a real open-source application and was created exclus
 
 ## Overview
 
-The _OpenWeather_ API allows you to retrieve comprehensive weather data sourced from global and local models, satellites, radars, and weather stations. You can use the OpenWeather API to get the current weather data for any location, a four-day hourly forecast, a 16-day daily forecast, and a bulk list of a variety of weather forecasts in multiple locations.
+The _OpenWeatherMap_ API allows you to retrieve comprehensive weather data sourced from global and local models, satellites, radars, and weather stations. You can use the OpenWeatherMap API to get the current weather data for any location, a four-day hourly forecast, a 16-day daily forecast, and a bulk list of a variety of weather forecasts in multiple locations.
 
-The OpenWeather API is organized around REST. It has resource-oriented URLs, form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and authentication. Data is available in JSON, XML, or HTML formats.
+The OpenWeatherMap API is organized around REST. It has resource-oriented URLs, form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and authentication. Data is available in JSON, XML, or HTML formats.
 
 ---
 
@@ -49,7 +49,7 @@ https://sandbox.api.openweathermap.org
 
 ## Authentication
 
-The OpenWeather API uses [API keys](#get-an-api-key) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
+The OpenWeatherMap API uses [API keys](#get-an-api-key) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
 
 ### Headers
 
@@ -71,7 +71,7 @@ Where **appid=<YOUR_API_KEY>** is your dedicated API key.
 
 A rate limit is the number of requests the API can receive in a specific time period. Rate limiting ensures efficient API performance and prevents abuse. Once the limit is reached, API requests from the client will fail.
 
-For authenticated users, the rate limit is 100 requests per minute per token (unless otherwise configured).
+For authenticated users, the rate limit for the OpenWeatherMap API is 100 requests per minute per token (unless otherwise configured).
 
 ### Rate Limit Headers
 
@@ -134,7 +134,7 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 
 ## Pagination
 
-Pagination allows you to retrieve large sets of data in smaller, manageable chunks by using `limit` and `page` or cursor-based navigation.
+Pagination allows you to retrieve large sets of data in smaller, manageable chunks. For the OpenWeatherMap API, you can use `limit` and `page` or cursor-based navigation in your requests to retrieve a smaller dataset.
 
 ### Offset Pagination
 
@@ -190,21 +190,21 @@ GET /v1/widgets?limit=50&cursor=c_abc
 
 ## Getting Started
 
-Create an account, which generates your API key. You can create additional API keys on your account page, and edit, delete, or deactivate your keys. To test that you're all set up with OpenWeather, use your API key and test it with curl using the Current Weather Data endpoint.
+Create an account, which generates your API key. You can create additional API keys on your account page, and edit, delete, or deactivate your keys. To test that you're all set up with OpenWeatherMap, use your API key and test it with curl using the Current Weather Data endpoint.
 
 **Topics**:
 
 - [Create an account](#create-an-account)
 - [Create more API keys](#create-more-api-keys)
-- [Get started using the OpenWeather API](#get-started-using-the-OpenWeather-API)
+- [Get started using the OpenWeatherMap API](#get-started-using-the-OpenWeather-API)
 
 ### Create an account
 
-To get started using the OpenWeather API, create an account. Upon account creation, the system generates your API key.
+To get started using the OpenWeatherMap API, create an account. Upon account creation, the system generates your API key.
 
 **Procedure**:
 
-1. Go to the OpenWeather [Create New Account](https://home.openweathermap.org/users/sign_up) page.
+1. Go to the OpenWeatherMap [Create New Account](https://home.openweathermap.org/users/sign_up) page.
 
 2. On the **Create New Account** page, fill in your username, email address, and password.
 
@@ -247,9 +247,9 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 ---
 
-### Get started using the OpenWeather API
+### Get started using the OpenWeatherMap API
 
-To get started using the OpenWeather API, you can use your API key and test it with curl (Client URL). 
+To get started using the OpenWeatherMap API, you can use your API key and test it with curl (Client URL). 
 
 > Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
 
@@ -296,7 +296,7 @@ Where the response elements are:
 - `"weather": [ { "description": "light rain" } ]`: Current weather conditions, which are "light rain." Typical for London!
 - `main": { "temp": 12.34, "humidity": 81 }`: Temperature (in Celsius) and the relative humidity of the air is 81%.
 
-If you get a similar response, you're all set up with the OpenWeather API.
+If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 ---
 
@@ -380,6 +380,8 @@ A successful response returns a 201 Created status code and a JSON object contai
 ## API Reference
 
 The API Reference provides detailed information about each endpoint, grouped by functionality. Each endpoint includes supported HTTP methods, query parameters, request and response formats, and example payloads.
+
+> All OpenWeatherMap API endpoints are designed for data retrieval only, so they use HTTP GET requests by default. There are no POST, PUT, or DELETE methods because the API does not allow creating, updating, or deleting resources—only retrieving weather data.
 
 ## Endpoints by Function
 
