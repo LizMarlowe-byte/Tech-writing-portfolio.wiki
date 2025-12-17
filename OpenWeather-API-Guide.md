@@ -1,6 +1,19 @@
 :warning: **DISCLAIMER**  
 This API guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the API.
 
+
+| Field       | Example JSON Value                          |
+|-------------|---------------------------------------------|
+| `coord`     | ```json
+{ "lon": -0.1257, "lat": 51.5085 }
+``` |
+| `weather`   | ```json
+[ { "description": "light rain" } ]
+``` |
+| `main`     | `main`      | ```json
+{ "temp": 12.34, "humidity": 81 }
+
+
 ***
 
 # Table of Contents
