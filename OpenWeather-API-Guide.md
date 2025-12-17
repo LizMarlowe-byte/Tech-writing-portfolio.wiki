@@ -190,7 +190,25 @@ To get started using the OpenWeather API, create an account.
 
 1. Go to the OpenWeather [Create New Account](https://home.openweathermap.org/users/sign_up) page.
 
+2. On the **Create New Account** page, fill in your username, email address, and password.
 
+3. Select **Create Account**.
+
+4. On the next page, complete the **Company** and **Purpose** fields and select **Save**.
+
+5. From your email account, select to verify your email address.
+
+   After your email address has been successfully confirmed, you will receive another email with your API key and a link to your account.
+
+> **Note:** Always make sure to use your API key in every API call. You can create more API keys on your account page. 
+
+---
+
+
+![OpenWeather Account Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_1.png "OpenWeather Account Page")
+
+
+---
 
 
 ### Get an API key
