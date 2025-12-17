@@ -190,7 +190,9 @@ GET /v1/widgets?limit=50&cursor=c_abc
 
 ## Getting Started
 
-To get started using the OpenWeather API, do the following:
+Create an account, which generates your API key. You can create additional API keys on your account page, and edit, delete, or deactivate your keys. To test that you're all set up with OpenWeather, use your API key and test it with curl using the Current Weather Data endpoint.
+
+**Topics**:
 
 - [Create an account](#create-an-account)
   
