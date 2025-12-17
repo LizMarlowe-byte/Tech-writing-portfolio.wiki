@@ -258,7 +258,7 @@ Verify that curl is installed on your computer:
 curl "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
 
 ```
-Where:
+Where the query parameters are:
 
 - `q=London`: City in which you want to get data on the current weather.
 - `appid=<YOUR_API_KEY>`: Your authentication key
@@ -276,7 +276,7 @@ Where:
 }
 
 ```
-Where:
+Where the response elements are:
 
 - `"coord": { "lon": -0.1257, "lat": 51.5085 }`: Latitude 51.5085 N and longitude -0.1257 W coordinates point to London, England.
 - `"weather": [ { "description": "light rain" } ]`: Current weather conditions, which are "light rain." Typical for London!
