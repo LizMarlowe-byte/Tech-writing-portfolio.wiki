@@ -182,6 +182,8 @@ To get started using the OpenWeather API, do the following:
   
 - [Create more API keys](#create-more-api-keys)
 
+- [Get started using the OpenWeather API}(#get-started-using-the-OpenWeather-API)
+
 ### Create an account
 
 To get started using the OpenWeather API, create an account. Upon account creation, the system generates your API key.
@@ -231,7 +233,18 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 ---
 
+### Get started using the OpenWeather API
 
+To get started using the OpenWeather API, you can use your API key and test it with curl.
+
+**Procedure**:
+
+1. From your [account page](https://home.openweathermap.org/api_keys), copy your API key.
+
+2. Test it with curl using the Current Weather Data endpoint:
+
+
+curl "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
 
 
 
