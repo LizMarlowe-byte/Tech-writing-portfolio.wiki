@@ -407,18 +407,18 @@ curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOU
 - [Historical Weather Data](#historical-weather-data)
 - [Bulk Download of Weather Data](#bulk-download-of-weather-data)
 
-## Function 1, such as Managing Access Tokens
+## Current and Forecast Weather Data
 
-Endpoints related to {describe what the endpoints are used for}. For example: _Endpoints related to obtaining and managing access tokens._
+API calls related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
 
-**Endpoints:**
+**API Calls:**
 
-- [{Method}{Endpoint}](#-{Method]-{Endpoint])
-- [{Method}{Endpoint}](#-{Method]-{Endpoint])
-- [{Method}{Endpoint}](#-{Method]-{Endpoint])
+- [Get Current Weather Data](#get-current-weather-data)
+- [Get Hourly Forecast Data](#get-hourly-forecast-data)
+- [Get Daily Forecast Data](#get-daily-forecast-data)
 
 
-### {Method}{Endpoint} Example: POST /v1/auth/token
+### Get Current Weather Data
 
 **Description:** {Goal of the function.} For example: _Generate an access token for API requests._
 
