@@ -223,7 +223,7 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 3. Select **Generate**.
 
-   The system adds the new API key to your account.
+   The system adds the new API key to your account. You can edit, delete, or deactivate any API key on this page.
 
 ---
 
