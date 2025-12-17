@@ -248,7 +248,30 @@ To get started using the OpenWeather API, you can use your API key and test it w
 curl "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
 
 ```
+Where:
 
+- `q=London`: City in which you want to get data on the current weather.
+- `appid=<YOUR_API_KEY>`: Your authentication key
+- `units=metric`: Optional (for Celsius)
+
+3. View the response, which should contain data on the current weather in London:
+
+```json
+
+
+{
+  "coord": { "lon": -0.1257, "lat": 51.5085 },
+  "weather": [ { "description": "light rain" } ],
+  "main": { "temp": 12.34, "humidity": 81 },
+  "name": "London"
+}
+
+```
+Where:
+
+- `"coord": { "lon": -0.1257, "lat": 51.5085 }`: Coordinates latitude 51.5085 N and longitude -0.1257 W point to London, England.
+- `"weather": [ { "description": "light rain" } ]`: Current weather conditions, which are "light rain." Typical for London!
+- `main": { "temp": 12.34, "humidity": 81 }`: Temperature (in Celsius) and humidity readings.
 ---
 
 ## Tutorials
