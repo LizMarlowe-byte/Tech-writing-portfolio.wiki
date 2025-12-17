@@ -235,11 +235,13 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 ### Get started using the OpenWeather API
 
-To get started using the OpenWeather API, you can use your API key and test it with curl.
+To get started using the OpenWeather API, you can use your API key and test it with curl (Client URL). 
+
+> Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
 
 **Before you begin**
 
-Verify that curl (Client URL) is installed on your computer:
+Verify that curl is installed on your computer:
 
 - For _macOS/Linux_, it is usually pre-installed. 
 - For _Windows_, [download and install curl](https://curl.se/windows/) or use Git Bash.
@@ -278,7 +280,10 @@ Where:
 
 - `"coord": { "lon": -0.1257, "lat": 51.5085 }`: Latitude 51.5085 N and longitude -0.1257 W coordinates point to London, England.
 - `"weather": [ { "description": "light rain" } ]`: Current weather conditions, which are "light rain." Typical for London!
-- `main": { "temp": 12.34, "humidity": 81 }`: Temperature (in Celsius) and humidity reading.
+- `main": { "temp": 12.34, "humidity": 81 }`: Temperature (in Celsius) and the relative humidity of the air is 81%.
+
+If you get a similar response, you're all set up with the OpenWeather API.
+
 ---
 
 ## Tutorials
