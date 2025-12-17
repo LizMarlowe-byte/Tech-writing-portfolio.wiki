@@ -420,9 +420,9 @@ API calls related to retrieving current and forecast weather data. You can retri
 
 ### Get Current Weather Data
 
-**Description:** {Goal of the function.} For example: _Generate an access token for API requests._
+**Description:** Retrieve current weather data for any location on earth. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
 
-**Method:** {Method, such as GET, POST, PUT, DELETE, etc.}
+**Method:** GET (see [Note On HTTP Methods in OpenWeatherMap](#note-on-http-methods-in-openweathermap)).
 
 **URL:** {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
 
