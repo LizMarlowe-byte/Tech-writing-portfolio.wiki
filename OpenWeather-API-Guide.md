@@ -243,10 +243,11 @@ To get started using the OpenWeather API, you can use your API key and test it w
 
 2. Test it with curl using the Current Weather Data endpoint:
 
+```
 
 curl "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
 
-
+```
 
 ---
 
