@@ -182,7 +182,7 @@ To get started using the OpenWeather API, do the following:
   
 - [Create more API keys](#create-more-api-keys)
 
-- [Get started using the OpenWeather API}(#get-started-using-the-OpenWeather-API)
+- [Get started using the OpenWeather API](#get-started-using-the-OpenWeather-API)
 
 ### Create an account
 
@@ -254,10 +254,9 @@ Where:
 - `appid=<YOUR_API_KEY>`: Your authentication key
 - `units=metric`: Optional (for Celsius)
 
-3. View the response, which should contain data on the current weather in London:
+3. View the response, which should contain data about the current weather in London:
 
 ```json
-
 
 {
   "coord": { "lon": -0.1257, "lat": 51.5085 },
@@ -269,9 +268,9 @@ Where:
 ```
 Where:
 
-- `"coord": { "lon": -0.1257, "lat": 51.5085 }`: Coordinates latitude 51.5085 N and longitude -0.1257 W point to London, England.
+- `"coord": { "lon": -0.1257, "lat": 51.5085 }`: Latitude 51.5085 N and longitude -0.1257 W coordinates point to London, England.
 - `"weather": [ { "description": "light rain" } ]`: Current weather conditions, which are "light rain." Typical for London!
-- `main": { "temp": 12.34, "humidity": 81 }`: Temperature (in Celsius) and humidity readings.
+- `main": { "temp": 12.34, "humidity": 81 }`: Temperature (in Celsius) and humidity reading.
 ---
 
 ## Tutorials
