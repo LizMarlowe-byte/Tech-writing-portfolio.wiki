@@ -229,7 +229,7 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 ---
 
-![Add API Key](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_2.png "Add API Key")
+![Add API Key](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_2a.png "Add API Key")
 
 ---
 
