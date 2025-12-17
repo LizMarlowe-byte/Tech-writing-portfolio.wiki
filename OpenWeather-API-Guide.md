@@ -178,13 +178,13 @@ GET /v1/widgets?limit=50&cursor=c_abc
 
 To get started using the OpenWeather API, do the following:
 
-- [Set up your account](#set-up-your-account)
+- [Create an account](#create-an-account)
   
-- [Get an API key](#get-an-api-key)
+- [Create more API keys](#create-more-api-keys)
 
-### Set up your account
+### Create an account
 
-To get started using the OpenWeather API, create an account.
+To get started using the OpenWeather API, create an account. Upon account creation, the system generates your API key.
 
 **Procedure**:
 
@@ -204,15 +204,36 @@ To get started using the OpenWeather API, create an account.
 
 ---
 
-![OpenWeather Account Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_1.png "OpenWeather Account Page")
+![OpenWeatherMap Account Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_1.png "OpenWeatherMap Account Page")
 
 ---
 
-> **Note:** Always make sure to use your API key in every API call. You can create more API keys on your account page. 
+> **Note:** Always make sure to use your API key in every API call.
 
 
-### Get an API key
-{Describes how to get an API key.}
+### Create more API keys
+
+When you created your account, the OpenWeatherMap API generated a default API key for you. If needed, you can create additional API keys.
+
+**Procedure**:
+
+1. Access your [account page](https://home.openweathermap.org/api_keys).
+
+2. In the **Create key** field, enter an API key name for the new API key you want to create.
+
+3. Select **Generate**.
+
+   The system adds the new API key to your account.
+
+---
+
+![Add API Key](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_2.png "Add API Key")
+
+---
+
+
+
+
 
 ---
 
