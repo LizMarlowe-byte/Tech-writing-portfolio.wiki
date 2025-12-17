@@ -49,25 +49,7 @@ https://sandbox.api.openweathermap.org
 
 ## Authentication
 
-Describe the authentication method(s) used for the API, such as an API key, OAuth, or Bearer token.
-
-**Example 1:**
-The {Name of API} uses [API keys](#get-an-api-key) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
-
-**Example 2:**
-All requests require a **Bearer token** in the `Authorization` header. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without an `Authorization` header will fail.
-
-**Header:**
-```
-Authorization: Bearer <YOUR_TOKEN>
-```
-
-Include:
-- `Authorization` header on every request
-- `Content-Type: application/json` for requests with JSON bodies
-- `Accept: application/json` to request JSON responses
-
-To obtain a token, refer to your account or developer portal. Tokens typically have an expiration. Handle refresh per your authentication system.
+The OpenWeather API uses [API keys](#get-an-api-key) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
 
 ---
 
@@ -75,25 +57,16 @@ To obtain a token, refer to your account or developer portal. Tokens typically h
 
 A rate limit is the number of requests the API can receive in a specific time period. Rate limiting ensures efficient API performance and prevents abuse. Once the limit is reached, API requests from the client will fail.
 
-**Example 1:**
-
-The rate limits are different, depending on whether you are an authenticated or unauthenticated user:
-
-- Rate limit for _authenticated_ users: You can use a personal access token to make API requests. Additionally, you can authorize an OAuth app to make API requests on your behalf. When using a personal access token, you have a personal rate limit of 6,000 requests per hour. Requests made on your behalf have a higher rate limit of 16,000 requests per hour.
-  
-- Rate limit for _unauthenticated_ users: You can only make unauthenticated requests if you are only retrieving public data. The primary rate limit for unauthenticated requests is 50 requests per hour.
-
-**Example 2:**
-
-Default quota: 100 requests per minute per token (unless otherwise configured)
+For authenticated users, the rate limit is 100 requests per minute per token (unless otherwise configured).
 
 ### Rate Limit Headers
 
 These headers are included in every response to help you monitor your current quota and plan retries if needed.
 
-- `X-RateLimit-Limit`: Total quota
-- `X-RateLimit-Remaining`: Remaining quota in the current window
-- `X-RateLimit-Reset`: UNIX timestamp when the window resets
+- `x-ratelimit-limit`: Maximum number of requests that you can make per hour.
+- `x-ratelimit-remaining`: Number of requests remaining in the current rate limit window.
+- `x-ratelimit-used`: Number of requests you have made in the current rate limit window.
+- `x-ratelimit-reset`: Time at which the current rate limit window resets, in UTC epoch seconds.
 
 ### Example 429 Error Response:**
 
@@ -203,14 +176,22 @@ GET /v1/widgets?limit=50&cursor=c_abc
 
 ## Getting Started
 
-To get started using the <Name of API>, do the following:
+To get started using the OpenWeather API, do the following:
 
 - [Set up your account](#set-up-your-account)
   
-- [Get an API Key](#get-an-api-key)
+- [Get an API key](#get-an-api-key)
 
 ### Set up your account
-{Describes how to set up your account, either free or fee-based, in order to use the API.}
+
+To get started using the OpenWeather API, create an account.
+
+**Procedure**:
+
+1. Go to the OpenWeather [Create New Account](https://home.openweathermap.org/users/sign_up) page.
+
+
+
 
 ### Get an API key
 {Describes how to get an API key.}
