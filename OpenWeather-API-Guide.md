@@ -19,12 +19,9 @@ This API guide is based on a real open-source application and was created exclus
 
 ## Overview
 
-The {Name of API} allows you to {describe what it allows you to do}. You can use the {Name of API} to {describe examples, use cases, etc.}. 
+The _OpenWeather_ API allows you to retrieve comprehensive weather data sourced from global and local models, satellites, radars, and weather stations. You can use the OpenWeather API to get the current weather data for any location, a four-day hourly forecast, a 16-day daily forecast, and a bulk list of a variety of weather forecasts in multiple locations.
 
-For example: The Widgets API allows you to create, retrieve, update, and delete widgets. It supports pagination, filtering, and authentication via Bearer tokens.
-
-For REST APIs:
-The {Name of API} is organized around REST. It has resource-oriented URLs, form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and authentication.
+The OpenWeather API is organized around REST. It has resource-oriented URLs, form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and authentication. Data is available in JSON, XML, or HTML formats.
 
 ---
 
@@ -36,7 +33,7 @@ All API requests are made to the following base URL. When constructing requests,
 
 ```
 
-https://api.example.com
+https://api.openweathermap.org
 
 ```
 
@@ -44,7 +41,7 @@ https://api.example.com
 
 ```
 
-https://sandbox.api.example.com
+https://sandbox.api.openweathermap.org
 
 ```
 
