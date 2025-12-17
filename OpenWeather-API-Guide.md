@@ -195,9 +195,7 @@ Create an account, which generates your API key. You can create additional API k
 **Topics**:
 
 - [Create an account](#create-an-account)
-  
 - [Create more API keys](#create-more-api-keys)
-
 - [Get started using the OpenWeather API](#get-started-using-the-OpenWeather-API)
 
 ### Create an account
