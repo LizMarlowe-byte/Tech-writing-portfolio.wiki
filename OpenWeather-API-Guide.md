@@ -17,7 +17,7 @@ This API guide is based on a real open-source application and was created exclus
 
 ---
 
-## Overview
+# Overview
 
 The _OpenWeatherMap_ API allows you to retrieve comprehensive weather data sourced from global and local models, satellites, radars, and weather stations. You can use the OpenWeatherMap API to get the current weather data for any location, a four-day hourly forecast, a 16-day daily forecast, and a bulk list of a variety of weather forecasts in multiple locations.
 
@@ -25,7 +25,7 @@ The OpenWeatherMap API is organized around REST. It has resource-oriented URLs, 
 
 ---
 
-## Base URL
+# Base URL
 
 All API requests are made to the following base URL. When constructing requests, append the endpoint paths to this root URL. For security, the API is served over **HTTPS**, and all endpoints are versioned.
 
@@ -47,11 +47,11 @@ https://sandbox.api.openweathermap.org
 
 ---
 
-## Authentication
+# Authentication
 
 The OpenWeatherMap API uses [API keys](#get-an-api-key) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
 
-### Headers
+## Headers
 
 Instead of using a dedicated header for authentication, you can enter your API key as a query parameter in requests.
 
@@ -67,13 +67,13 @@ Where **appid=<YOUR_API_KEY>** is your dedicated API key.
 
 ---
 
-## Rate Limits
+# Rate Limits
 
 A rate limit is the number of requests the API can receive in a specific time period. Rate limiting ensures efficient API performance and prevents abuse. Once the limit is reached, API requests from the client will fail.
 
 For authenticated users, the rate limit for the OpenWeatherMap API is 100 requests per minute per token (unless otherwise configured).
 
-### Rate Limit Headers
+## Rate Limit Headers
 
 These headers are included in every response to help you monitor your current quota and plan retries if needed.
 
@@ -82,7 +82,7 @@ These headers are included in every response to help you monitor your current qu
 - `x-ratelimit-used`: Number of requests you have made in the current rate limit window.
 - `x-ratelimit-reset`: Time at which the current rate limit window resets, in UTC epoch seconds.
 
-### Example 429 Error Response
+## Example 429 Error Response
 
 ```json
 {
@@ -97,10 +97,10 @@ These headers are included in every response to help you monitor your current qu
 
 ---
 
-## Status and Error Codes
+# Status and Error Codes
 Errors and statuses are returned with appropriate HTTP status codes and a structured JSON body.
 
-### Example: JSON Error Response
+## Example: JSON Error Response
 
 ```json
 {
@@ -115,7 +115,7 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 }
 ```
 
-### Common HTTP Status Codes
+## Common HTTP Status Codes
 
 |Code           |Description|When It Occurs|
 |:--------------|:----------|:-------------|
@@ -132,11 +132,11 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 
 ---
 
-## Pagination
+# Pagination
 
 Pagination allows you to retrieve large sets of data in smaller, manageable chunks. For the OpenWeatherMap API, you can use `limit` and `page` or cursor-based navigation in your requests to retrieve a smaller dataset.
 
-### Offset Pagination
+## Offset Pagination
 
 In the request, specify a limit (number of items per page) and an offset or page number. For example, you can use the query parameters **limit=50&page=2** to limit the response to 50 items a page, starting with page 2.
 
@@ -161,7 +161,7 @@ GET /v1/widgets?limit=50&page=2
 }
 ```
 
-### Cursor pagination
+## Cursor pagination
 
 In the request, specify a cursor or token representing a position in the dataset. You pass the cursor to get to the next page. For example, you can use the query parameters **limit=50&cursor=c_abc** to limit the response to 50 items a page, starting with the position c_abc in the dataset.
 
@@ -188,7 +188,7 @@ GET /v1/widgets?limit=50&cursor=c_abc
 
 ---
 
-## Getting Started
+# Getting Started
 
 Create an account, which generates your API key. You can create additional API keys on your account page, and edit, delete, or deactivate your keys. To test that you're all set up with OpenWeatherMap, use your API key and test it with curl using the Current Weather Data endpoint.
 
@@ -198,7 +198,7 @@ Create an account, which generates your API key. You can create additional API k
 - [Create more API keys](#create-more-api-keys)
 - [Get started using the OpenWeatherMap API](#get-started-using-the-OpenWeather-API)
 
-### Create an account
+## Create an account
 
 To get started using the OpenWeatherMap API, create an account. Upon account creation, the system generates your API key.
 
@@ -227,7 +227,7 @@ To get started using the OpenWeatherMap API, create an account. Upon account cre
 > **Note:** Always make sure to use your API key in every API call.
 
 
-### Create more API keys
+## Create more API keys
 
 When you created your account, the OpenWeatherMap API generated a default API key for you. If needed, you can create additional API keys.
 
@@ -247,7 +247,7 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 ---
 
-### Get started using the OpenWeatherMap API
+## Get started using the OpenWeatherMap API
 
 To get started using the OpenWeatherMap API, you can use your API key and test it with curl (Client URL). 
 
@@ -300,19 +300,19 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 ---
 
-## Tutorials
+# Tutorials
 
-### {Tutorial Title, such as Add Your First User to the Database}
+## {Tutorial Title, such as Add Your First User to the Database}
 
-**Introduction**
+## Introduction**
 
 {Describe the goal of the tutorial. For example: _This tutorial describes how to set up your authentication, send a `POST` request, and verify that a new user has been successfully added to your database._)
 
-**Prerequisites**
+## Prerequisites**
 
 {Define what the user needs before starting, with a link to the necessary tools or resources. For example: _1. An API Key (obtain from your developer dashboard). 2. A command-line tool like curl or an API client like Postman._}
 
-**Step 1: {Title of Step 1}. For example: _Authenticate Your Request_.**
+## Step 1: {Title of Step 1}. For example: _Authenticate Your Request_.**
 
 Set up the `Authorization` header to `Bearer YOUR_API_KEY.`:
 
@@ -322,7 +322,7 @@ Authorization: Bearer YOUR_API_KEY
 
 ```
 
-**Step 2: {Title of Step 2}. For example: _Format the Request Body_.**
+## Step 2: {Title of Step 2}. For example: _Format the Request Body_.**
 
 Create a JSON object with required user details:
 
@@ -334,7 +334,7 @@ Create a JSON object with required user details:
 }
 ```
 
-**Step 3: {Title of Step 3}. For example: _Structure and Send the Request_.**
+## Step 3: {Title of Step 3}. For example: _Structure and Send the Request_.**
 
 Use curl to send the POST request to the endpoint:
 
@@ -355,7 +355,7 @@ curl -X POST https://api.example.com/v1/users \
 
 ```
 
-**Step 4: {Title of Step 4}. For example: _Verify the response_.**
+## Step 4: {Title of Step 4}. For example: _Verify the response_.**
 
 Verify that the response is successful. 
 
@@ -377,11 +377,11 @@ A successful response returns a 201 Created status code and a JSON object contai
 
 ---
 
-## API Reference
+# API Reference
 
 The API Reference provides detailed information about each API call, grouped by collection. Each API call includes query parameters, request and response formats, and example payloads.
 
-### HTTP Methods in OpenWeatherMap 
+## HTTP Methods in OpenWeatherMap 
 
 All OpenWeatherMap API endpoints are designed for data retrieval _only_, so they use **HTTP GET** requests by default. There are no POST, PUT, or DELETE methods because the API does _not_ allow creating, updating, or deleting resources—only retrieving weather data.
 
@@ -407,18 +407,17 @@ curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOU
 - [Historical Weather Data](#historical-weather-data)
 - [Bulk Download of Weather Data](#bulk-download-of-weather-data)
 
-## Current and Forecast Weather Data
+### Current and Forecast Weather Data
 
-API calls related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
+API requests related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
 
-**API Calls:**
+**API Requests:**
 
 - [Get Current Weather Data](#get-current-weather-data)
 - [Get Hourly Forecast Data](#get-hourly-forecast-data)
 - [Get Daily Forecast Data](#get-daily-forecast-data)
 
-
-### Get Current Weather Data
+#### Get Current Weather Data
 
 **Description:** Use geographical coordinates (latitude and longitude) to retrieve current weather data for any location on Earth. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
 
@@ -426,7 +425,7 @@ API calls related to retrieving current and forecast weather data. You can retri
 
 **URL:** https://api.openweathermap.org/data/2.5/weather
 
-#### Request Syntax
+**Request Syntax**
 
 ```
 
@@ -434,7 +433,7 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 
 ```
 
-## Query Parameters
+**Query Parameters**
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
@@ -445,17 +444,17 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 |`units`        |
 |`lang`         |
 
-### Sample Request
+**Sample Request**
 
 
 
 
-## Sample Response
+**Sample Response**
 
 
 
 
-## Response Elements
+**Response Elements**
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
