@@ -5,7 +5,7 @@ This user guide is based on a real open-source application and was created exclu
 
 # Table of Contents
 1. [Introduction to Docmost](#introduction-to-docmost)
-2. [Getting started with Docmost](#getting-started-with-docmost)
+2. [Getting Started](#getting-started)
 3. [Managing Workspaces](#managing-Workspaces)
 4. [Managing Spaces](#managing-Spaces)
 5. [Managing Groups](#managing-Groups)
@@ -72,7 +72,7 @@ Here's what you can do:
 
 This guide is designed for users who want to create and share content in a wiki format and collaborate with other users.
 
-# Getting started with Docmost
+# Getting Started
 
 Set up your account for the cloud-hosted version of Docmost. Then, set up your profile and preferences.
 
