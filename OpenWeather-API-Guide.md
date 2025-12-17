@@ -51,6 +51,8 @@ https://sandbox.api.openweathermap.org
 
 The OpenWeather API uses [API keys](#get-an-api-key) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
 
+### Headers
+
 Instead of using a dedicated header for authentication, you can enter your API key as a query parameter in requests.
 
 For example:
