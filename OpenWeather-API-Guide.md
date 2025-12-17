@@ -379,9 +379,27 @@ A successful response returns a 201 Created status code and a JSON object contai
 
 ## API Reference
 
-The API Reference provides detailed information about each endpoint, grouped by functionality. Each endpoint includes supported HTTP methods, query parameters, request and response formats, and example payloads.
+The API Reference provides detailed information about each endpoint, grouped by functionality. Each endpoint includes query parameters, request and response formats, and example payloads.
 
-> All OpenWeatherMap API endpoints are designed for data retrieval only, so they use HTTP GET requests by default. There are no POST, PUT, or DELETE methods because the API does not allow creating, updating, or deleting resources—only retrieving weather data.
+### Note On HTTP Methods in OpenWeatherMap 
+
+All OpenWeatherMap API endpoints are designed for data retrieval _only_, so they use **HTTP GET** requests by default. There are no POST, PUT, or DELETE methods because the API does _not_ allow creating, updating, or deleting resources—only retrieving weather data.
+
+When using curl, you don’t need to specify **-X GET** because it’s the default method. 
+
+For example:
+
+```
+curl "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
+
+```
+If you want to be explicit, you can include -X GET but it's not mandatory:
+
+```
+
+curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API
+
+```
 
 ## Endpoints by Function
 
