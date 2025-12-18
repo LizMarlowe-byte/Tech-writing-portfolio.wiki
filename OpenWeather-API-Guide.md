@@ -427,9 +427,11 @@ Use geographical coordinates (latitude and longitude) to retrieve current weathe
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-**URL:** https://api.openweathermap.org/data/2.5/weather
+### URL
 
-**Request Syntax**
+https://api.openweathermap.org/data/2.5/weather
+
+### Request Syntax
 
 ```
 
@@ -437,7 +439,7 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 
 ```
 
-**Query Parameters**
+### Query Parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
@@ -449,14 +451,14 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 |`lang`         |Language in which the response is displayed.                                             |string|optional|Default is `en`.
 
 
-**Sample Request**
+### Sample Request
 
 ```
 https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API key}
 
 ```
 
-**Sample Response (JSON)**
+### Sample Response (JSON)
 
 ```
 
@@ -493,13 +495,12 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
    },
    "clouds": {
       "all": 83
-   },
-   "timezone": 7200
+   }
 }      
 
 ```              
 
-**Response Elements**
+### Response Elements
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
@@ -510,24 +511,24 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
-|`main`| Top-level temperature description key.                                                            |string|         |
+|`main`| Top-level temperature key.                                                            |string|         |
 |`main.temp`| Current exact temperature of the location.                                                   |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit         |
 |`main.feels_like`| Current temperature of the location as it feels to most people.                        |number| Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit           |
 |`main.temp_min`| Current minimum temperature of the location.                                             |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).           |
 |`main.temp.max`| Current maximum temperature of the location.                                             |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).          |    
 |`main.pressure`| Current atmospheric pressure at sea level.                                               |number|          |
 |`main.humidity`| Current percentage of humidity in the air.                                               |number|          |
-|`main.sea_level`| Atmospheric pressure at sea level.                                                      |number|          |
-|`main.grnd_level`| Atmospheric pressure at ground level.                                                  |number|          |
-|`visibility`| 
-|`wind`|
-|`wind.speed`|
-|`wind.deg`|
-|`wind.gust`|
-|`rain`|
-|`rain.1h`|
-|`clouds`|
-|`clouds.all`|
-|`timezone`|                                              
+|`main.sea_level`| Current atmospheric pressure at sea level.                                                      |number|          |
+|`main.grnd_level`| Current atmospheric pressure at ground level.                                                  |number|          |
+|`visibility`| Current visibility factor, measured in kilometers (km).                                             |number|Maximum value: 10 km
+|`wind`| Top-level wind key.                                                                                |string|                  |
+|`wind.speed`| Current wind speed.                                                                          |number| Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`wind.deg`| Current wind direction.                                                                        |number| Value is in meteorological degrees.
+|`wind.gust`| Current wind gust.                                                                            |number|Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`rain`| Top-level rain key.                                                                                |string|
+|`rain.1h`| Current amount of precipitation.                                                                |number| Unit of measurement is mm/h.|
+|`clouds`| Top-level clouds key.                                                                            |string|
+|`clouds.all`| Current percentage of cloudiness.                                                            |number|
+                                            
 
 
