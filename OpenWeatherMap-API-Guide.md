@@ -512,21 +512,21 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
 |`main`| Top-level `temperature` key.                                                            |string|         |
-|`main.temp`| Current exact temperature of the location.                                                   |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit         |
-|`main.feels_like`| Current temperature of the location as it feels to most people.                        |number| Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit           |
-|`main.temp_min`| Current minimum temperature of the location.                                             |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).           |
-|`main.temp.max`| Current maximum temperature of the location.                                             |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).          |    
+|`main.temp`| Current exact temperature of the location.                                                   |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
+|`main.feels_like`| Current temperature of the location as it feels to most people.                        |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
+|`main.temp_min`| Current minimum temperature of the location.                                             |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
+|`main.temp.max`| Current maximum temperature of the location.                                             |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).          |    
 |`main.pressure`| Current atmospheric pressure at sea level.                                               |number|          |
 |`main.humidity`| Current percentage of humidity in the air.                                               |number|          |
 |`main.sea_level`| Current atmospheric pressure at sea level.                                                      |number|          |
 |`main.grnd_level`| Current atmospheric pressure at ground level.                                                  |number|          |
-|`visibility`| Current visibility factor, measured in kilometers (km).                                             |number|Maximum value: 10 km
+|`visibility`| Current visibility factor, measured in kilometers (km).                                             |number|Maximum value: **10 km**
 |`wind`| Top-level `wind` key.                                                                                |string|                  |
-|`wind.speed`| Current wind speed.                                                                          |number| Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`wind.speed`| Current wind speed.                                                                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`wind.deg`| Current wind direction.                                                                        |number| Value is in meteorological degrees.
-|`wind.gust`| Current wind gust.                                                                            |number|Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`wind.gust`| Current wind gust.                                                                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`rain`| Top-level `rain` key.                                                                                |string|
-|`rain.1h`| Current amount of precipitation.                                                                |number| Unit of measurement is mm/h.|
+|`rain.1h`| Current amount of precipitation.                                                                |number| Unit of measurement is **mm/h**.|
 |`clouds`| Top-level `clouds` key.                                                                            |string|
 |`clouds.all`| Current percentage of cloudiness.                                                            |number|
                                             
@@ -542,7 +542,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### URL
 
-https://api.openweathermap.org/data/2.5/weather
+https://api.openweathermap.org/data/2.5/forecast/hourly
 
 ### Request Syntax
 
@@ -742,10 +742,10 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list`         |Top-level `list` key.                                                                     |string| |
 |`list.dt`      |Forecast for the specified hour                                                           |string| |Values are in UTC time zone.|
 |`list.main`| Top-level of the list for the specified hourly forecast.                                     |string|         |
-|`list.main.temp`| Forecasted temperature of the location for the specified hour.                          |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit         |
-|`list.main.feels_like`| Forecasted temperature of the location for the specified hour as it feels to most people.|number| Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit           |
-|`list main.temp_min`| Forecasted minimum temperature of the location for the specified hour.              |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).           |
-|`list.main.temp.max`| Forecasted maximum temperature of the location for the specified hour.              |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).          |    
+|`list.main.temp`| Forecasted temperature of the location for the specified hour.                          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.         |
+|`list.main.feels_like`| Forecasted temperature of the location for the specified hour as it feels to most people.|number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.           |
+|`list main.temp_min`| Forecasted minimum temperature of the location for the specified hour.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
+|`list.main.temp.max`| Forecasted maximum temperature of the location for the specified hour.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).          |    
 |`list.main.pressure`| Forecasted atmospheric pressure at sea level of the location for the specified hour.    |number|          |
 |`list.main.humidity`| Forecasted percentage of humidity in the air of the location for the specified hour.    |number|          |
 |`list.main.sea_level`| Forecasted atmospheric pressure at sea level of the location for the specified hour.   |number|          |
@@ -758,17 +758,17 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.clouds`| Top-level `clouds` key for the specified hourly forecast.                                  |string|                   |
 |`list.clouds.all`| Current percentage of cloudiness for the specified hourly forecast.                    |number|                   |
 |`list.wind`| Top-level `wind` key for the specified hourly forecast.                                      |string|                  |
-|`list.wind.speed`| Forecasted wind speed of the location for the specified hour.                          |number| Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`list.wind.speed`| Forecasted wind speed of the location for the specified hour.                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`list.wind.deg`| Forecasted wind direction of the location for the specified hour.                        |number| Value is in meteorological degrees.
-|`list.wind.gust`| Forecasted wind gust of the location for the specified hour.                            |number|Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`list.wind.gust`| Forecasted wind gust of the location for the specified hour.                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`list.rain`| Top-level `rain` key for the specified hourly forecast.                                      |string|
-|`list.rain.1h`| Forecasted volume of precipitation of the location for the specified hour.                |number| Unit of measurement is mm/h.|
+|`list.rain.1h`| Forecasted volume of precipitation of the location for the specified hour.                |number| Unit of measurement is **mm/h**.|
 |`list.snow`| Top-level `snow` key for the specified hourly forecast.                                      |string|                     |
-|`list.snow.1h`| Forecasted volume of snow of the location for the specified hour.                         |number| Unit of measurement is mm/h.|
-|`list.visibility`| Forecasted visibility factor of the location for the specified hour, measured in kilometers (km). |number|Maximum value: 10 km
-|`list.pop`| Probability of precipitation of the location for the specified hour.                            |number| Valid values: 0 and 1, where 0=0%, and 1=100%.
+|`list.snow.1h`| Forecasted volume of snow of the location for the specified hour.                         |number| Unit of measurement is **mm/h**.|
+|`list.visibility`| Forecasted visibility factor of the location for the specified hour, measured in kilometers (km). |number|Maximum value: **10 km**.
+|`list.pop`| Probability of precipitation of the location for the specified hour.                            |number| Valid values: **0** and **1**, where **0**=0%, and **1**=100%.
 |`list.sys`| Top-level `sys` key for the specified hourly forecast.                                        |string|                    |
-|`list.sys.pod`| Part of the day for the specified hourly forecast.                                        |string| Valid values: n and d, where n=night and d=day.|
+|`list.sys.pod`| Part of the day for the specified hourly forecast.                                        |string| Valid values: **n** and **d**, where **n**=night and **d**=day.|
 |`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone.|
 
 
