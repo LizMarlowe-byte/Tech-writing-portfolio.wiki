@@ -984,7 +984,7 @@ API requests related to retrieving historical weather data. You can retrieve hou
 
 ### Description
 
-Use geographical coordinates (latitude and longitude) to retrieve hourly historical weather data for any location on the globe. Using another API, you can download this data in JSON or CSV formats.
+Use geographical coordinates (latitude and longitude) to retrieve hourly historical weather data for any location on the globe. You can also download this data in JSON or CSV formats - see the [History Bulk](https://openweathermap.org/history-bulk) and the [History Forecast Bulk](https://openweathermap.org/api/history-forecast-bulk) APIs. 
 
 ### Method
 
