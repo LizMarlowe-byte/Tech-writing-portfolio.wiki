@@ -943,7 +943,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`cnt`          |Number of days returned in the API response.                                              |integer |      |
 |`list`         |Top-level `list` key.                                                                     |string| |
 |`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |string| |Values are in UTC time zone.|
-|`list.temp`| Top-level of the list for the specified daily forecast.                                     |string|         |
+|`list.temp`| Top-level `temp` key for the specified daily forecast.                                     |string|         |
 |`list.temp.day`| Forecasted temperature at 12:00 local time for the specified date.                                  |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). |
 |`list.temp_min`| Forecasted minimum temperature of the location for the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
 |`list.temp.max`| Forecasted maximum temperature of the location for the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). 
