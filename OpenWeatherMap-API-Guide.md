@@ -978,7 +978,8 @@ API requests related to retrieving historical weather data. You can retrieve hou
 
 - [Get Hourly Historical Weather Data](#get-hourly-historical-weather-data)
 - [Get Aggregated Annual Statistical Weather Data](#get-aggregated-annual-statistical-weather-data)
-- [Get Accumulated Weather Data](#get-accumulated-weather-data)
+- [Get Accumulated Temperature Data](#get-accumulated-temperature-data)
+- [Get Accumulated Precipitation Data](#get-accumulated-precipitation-data)
 
 ### Get Hourly Historical Weather Data
 
@@ -1278,15 +1279,11 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 |`result.precipitation.num`| Number of measurements.                                                                             |number|            |
 
 
-### Get Accumulated Weather Data
+### Get Accumulated Temperature Data
 
 ### Description
 
-Use geographical coordinates (latitude and longitude) to retrieve accumulated temperature and precipitation for a specific location within a specified date range. 
-
-Accumulated _temperature_ is the sum, measured in degrees, by which the actual air temperature rises above or falls below a threshold level during the specified date range. 
-
-Accumulated _precipitation_ is the sum, measured in millimeters, of daily precipitation during the specified date range.
+Use geographical coordinates (latitude and longitude) to retrieve accumulated temperature data for a specific location within a specified date range. Accumulated _temperature_ is the sum, measured in degrees, by which the actual air temperature rises above or falls below a threshold level during the specified date range. 
 
 ### Method
 
@@ -1308,12 +1305,12 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
-|`lat`          |Latitude coordinate of the location for which you want to retrieve accumulated weather data. |number|required|    |
-|`lon`          |Longitude coordinate of the location for which you want to retrieve accumulated weather data.|number|required|    |                                                                             
+|`lat`          |Latitude coordinate of the location for which you want to retrieve accumulated temperature data. |number|required|    |
+|`lon`          |Longitude coordinate of the location for which you want to retrieve accumulated temperature data.|number|required|    |                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 |`start`        |Start date of the specified date range.                                                  |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        |
 |`end`          |End date of the specified date range.                                                    |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        |
-|`threshold`    |Minimum temperature by which to retrieve accumulated weather data.            |number|optional| All values smaller than the set value for `threshold` are not included in the accumulated weather data.       |
+|`threshold`    |Minimum temperature by which to retrieve accumulated temperature data.            |number|optional| All values smaller than the set value for `threshold` are not included in the accumulated temperature data.       |
 
 ### Sample Request
 
@@ -1327,7 +1324,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 ```                   
               
 {
-  "date": "2020-4-17",
+  "date": "2025-4-17",
   "temp": 574.37,
   "count": 2
 },
@@ -1339,4 +1336,66 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
+|`date`         |Date of the accumulated temperature data.                                                 |string  |      |
+|`temp`         |Temperature based on accumulated indicators on the specified date.                        |number  |The unit of measurement is **Kelvin**.|
+|`count`        |Number of data measurements used in the accumulation of this data.                        |integer|               |
 
+### Get Accumulated Precipitation Data
+
+### Description
+
+Use geographical coordinates (latitude and longitude) to retrieve accumulated precipitation for a specific location within a specified date range. Accumulated _precipitation_ is the sum, measured in millimeters, of daily precipitation during the specified date range.
+
+### Method
+
+GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+
+### URL
+
+https://history.openweathermap.org/data/2.5/history/accumulated_precipitation
+
+### Request Syntax
+
+```
+
+http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat={lat}&lon={lon}&start={start}&end={end}&appid={API key}
+
+```
+
+### Query Parameters
+
+|Parameter      |Description                                                                              |Type  |Required|Notes
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
+|`lat`          |Latitude coordinate of the location for which you want to retrieve accumulated precipitation data. |number|required|    |
+|`lon`          |Longitude coordinate of the location for which you want to retrieve accumulated precipitation data.|number|required|    |                                                                             
+|`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
+|`start`        |Start date of the specified date range.                                                  |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        |
+|`end`          |End date of the specified date range.                                                    |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        |
+
+### Sample Request
+
+```
+http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat=51.51&lon=-0.12&start=1586853378&end=1589445367&appid={API key}
+
+```
+
+### Sample Response (JSON)
+
+```                                       
+{
+  "date": "2025-4-15",
+  "rain": 0.6,
+  "count": 2
+},  
+                                                   
+```              
+
+### Response Elements
+
+|Element        |Description                                                                               |Type    |Notes|
+|:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
+|`date`         |Date of the accumulated precipitation data.                                               |string  |      |
+|`temp`         |Precipitation based on accumulated indicators on the specified date.                      |number  |The unit of measurement is **mm**.|
+|`count`        |Number of data measurements used in the accumulation of this data.                        |integer|               |
+
+> The `threshold` parameter is not used. The whole amount of precipitation data is provided for a specific period.
