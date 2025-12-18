@@ -766,7 +766,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.snow`| Top-level `snow` key for the specified hourly forecast.                                      |string|                     |
 |`list.snow.1h`| Forecasted volume of snow of the location for the specified hour.                         |number| Unit of measurement is **mm/h**.|
 |`list.visibility`| Forecasted visibility factor of the location for the specified hour, measured in kilometers (km). |number|Maximum value: **10 km**.
-|`list.pop`| Probability of precipitation of the location for the specified hour.                            |number| Valid values: **0** and **1**, where **0**=0%, and **1**=100%.
+|`list.pop`| Probability of precipitation of the location for the specified hour.                            |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation for the specified hour.
 |`list.sys`| Top-level `sys` key for the specified hourly forecast.                                        |string|                    |
 |`list.sys.pod`| Part of the day for the specified hourly forecast.                                        |string| Valid values: **n** and **d**, where **n**=night and **d**=day.|
 |`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone.|
@@ -944,7 +944,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`list`         |Top-level `list` key.                                                                     |string| |
 |`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |string| |Values are in UTC time zone.|
 |`list.temp`| Top-level of the list for the specified daily forecast.                                     |string|         |
-|`list.temp.day| Forecasted temperature at 12:00 local time for the specified date.                                  |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). |
+|`list.temp.day`| Forecasted temperature at 12:00 local time for the specified date.                                  |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). |
 |`list.temp_min`| Forecasted minimum temperature of the location for the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
 |`list.temp.max`| Forecasted maximum temperature of the location for the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). 
 |`list.temp.night`| Forecasted temperature at 00:00 local time for the specified date.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
@@ -968,4 +968,4 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`list.clouds`| Percentage of cloudiness for the specified day.                                      |number|                   |
 |`list.rain`|Forecasted volume of precipitation of the location for the specified day.                |number| Unit of measurement is **mm/h**.|
 |`list.snow`| Forecasted volume of snow of the location for the specified day.                         |number| Unit of measurement is **mm/h**.|
-|`list.pop`| Probability of precipitation of the location for the specified day.                       |number| Valid values: **0** and **1**, where **0**=0%, and **1**=100%.
+|`list.pop`| Probability of precipitation of the location for the specified day.                       |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation for the specified day.
