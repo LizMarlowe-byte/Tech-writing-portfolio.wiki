@@ -977,7 +977,7 @@ API requests related to retrieving historical weather data. You can retrieve hou
 **API Requests:**
 
 - [Get Hourly Historical Weather Data](#get-hourly-historical-weather-data)
-- [Get Statistical Weather Data](#get-statistical-weather-data)
+- [Get Aggregated Annual Statistical Weather Data](#get-aggregated-annual-statistical-weather-data)
 - [Get Accumulated Weather Data](#get-accumulated-weather-data)
 
 ### Get Hourly Historical Weather Data
@@ -1093,3 +1093,169 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
 |`weather icon`|ID of the weather icon.|number|          |
+
+### Get Aggregated Annual Statistical Weather Data
+
+### Description
+
+Use geographical coordinates (latitude and longitude) to retrieve aggregated statistical data for a specific location in the current year. This is useful when analyzing climate indicators and formulating a statistical approach to weather forecasting. 
+
+Using this endpoint, you can request basic statistical data for the following weather characteristics:
+
+* Temperature
+* Pressure
+* Humidity
+* Wind
+* Precipitation
+* Clouds
+
+All statistical weather data can only be obtained in JSON format. The frequency of the data update is 1 hour.
+
+> This API endpoint does _not_ return real historical data. It returns statistically calculated data based on real historical data for a specific period of time.
+
+### Method
+
+GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+
+### URLs
+
+https://history.openweathermap.org/data/2.5/aggregated/year
+
+### Request Syntax
+
+```
+
+https://history.openweathermap.org/data/2.5/aggregated/year?lat={lat}&lon={lon}&appid={API key}
+
+```
+
+### Query Parameters
+
+|Parameter      |Description                                                                              |Type  |Required|Notes                     |
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
+|`lat`          |Latitude coordinate of the location for which you want to retrieve annual statistical historical weather data. |number|required|
+|`lon`          |Longitude coordinate of the location for which you want to retrieve annual statistical data.|number|required|                                                                             
+|`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
+
+### Sample Request
+
+```
+https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid={API key}
+
+```
+
+### Sample Response (JSON)
+
+```                   
+                     
+{
+"result":[
+   {
+      "month": 1,
+      "day": 1,
+      "temp":{
+         "record_min":274.44,
+         "record_max":290.45,
+         "average_min":276.79,
+         "average_max":286.5,
+         "median":281.26,
+         "mean":281.29,
+         "p25":278.57,
+         "p75":283.83,
+         "st_dev":3.69,
+         "num":136
+      },
+      "pressure":{
+         "min":1014,
+         "max":1026,
+         "median":1021,
+         "mean":1020.5,
+         "p25":1019,
+         "p75":1023,
+         "st_dev":3.25,
+         "num":135
+      },
+      "humidity":{
+         "min":23,
+         "max":100,
+         "median":70,
+         "mean":65.88,
+         "p25":47,
+         "p75":82,
+         "st_dev":20.63,
+         "num":133
+      },
+      "wind":{
+         "min":0,
+         "max":10,
+         "median":1,
+         "mean":2.36,
+         "p25":1,
+         "p75":3,
+         "st_dev":2.3,
+         "num":136
+      },
+      "precipitation":{
+         "min":0,
+         "max":0.3,
+         "median":0,
+         "mean":0.01,
+         "p25":0,
+         "p75":0,
+         "st_dev":0.04,
+         "num":136
+      },
+      "clouds":{
+         "min":0,
+         "max":90,
+         "median":1,
+         "mean":20.18,
+         "p25":1,
+         "p75":40,
+         "st_dev":31.91,
+         "num":136
+      }
+   },
+   .....
+ ]
+}
+                                      
+```              
+
+### Response Elements
+
+|Element        |Description                                                                               |Type    |Notes|
+|:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
+|`result`       |Top-level `result` key.                                                                   |string|        |
+|`result.month` |Month in the current year of the statistical data.                                        |integer|       |
+|`result.day`   |Day of the month in the current year of the statistical data.                             |integer|       |
+|`result.temp`  |Top-level `temp` key.                                                                     |string|        |
+|`result.temp.record_min`|Absolute minimum temperature on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
+|`result.temp.record_max`|Absolute maximum temperature on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
+|`result.temp.average_min`|Average of all minimum temperature values for this date.                        |number| Value is in the **Kelvin** unit of measurement.|
+|`result.temp.average_max`|Average of all maximum temperature values for this date.                        |number| Value is in the **Kelvin** unit of measurement.|
+|`result.temp.median` | Median value of the temperature for this date.                                                 |number| For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
+|`result.temp.mean`|Average of all temperature measurements for this date.                                             |number| Value is in the **Kelvin** unit of measurement.|
+|`result.temp.p25`| First quartile value of the temperature.                                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.temp.p75`| Third quartile value of the temperature.                                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.temp.st_dev`| Standard deviation of the temperature.                                                           |number| For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
+|`result.temp.num`| Number of measurements.                                                                             |number|                 |
+|`result.pressure`  |Top-level `pressure` key.                                                                          |string|        |
+|`result.pressure.min`|Absolute minimum pressure on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
+|`result.pressure.max`|Absolute maximum pressure on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
+|`result.pressure.median` | Median value of the pressure for this date.                                                 |number| For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
+|`result.pressure.mean`|Average of all pressure measurements for this date.                                             |number| Value is in the **Kelvin** unit of measurement.|
+|`result.pressure.p25`|First quartile value of the pressure.                                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.pressure.p75`|Third quartile value of the pressure.                                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.pressure.st_dev`| Standard deviation of the pressure.                                                           |number| For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
+|`result.pressure.num`| Number of measurements.                                                                          |number|                    |
+|`result.humidity`  |Top-level `humidity` key.                                                                          |string|        |
+|`result.humidity.min`|Absolute minimum humidity on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
+|`result.humidity.max`|Absolute maximum humidity on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
+|`result.humidity.median` | Median value of the humidity for this date.                                                 |number| For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
+|`result.humidity.mean`|Average of all humidity measurements for this date.                                             |number| Value is in the **Kelvin** unit of measurement.|
+|`result.humidity.p25`| First quartile value of the humidity.                                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.humidity.p75`| Third quartile value of the humidity.                                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.humidity.st_dev`| Standard deviation of the humidity.                                                           |number| For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
+|`result.humidity.num`| Number of measurements.                                                                          |number|                    |
+
