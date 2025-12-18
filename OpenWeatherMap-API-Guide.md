@@ -505,8 +505,8 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
 |`coord`        |Top-level `coordinates` key.                                                                |string  |      |
-|`coord.lon`    |Longitude of the location for which you want to retrieve current weather data.            |number  |      |
-|`coord.lat`    |Latitude of the location for which you want to retrieve current weather data.             |number  |      |
+|`coord.lon`    |Longitude of the location of the current weather data.                                      |number  |      |
+|`coord.lat`    |Latitude of the location of the current weather data.                                       |number  |      |
 |`weather`      |Top-level `weather` key.                                                                    |string  |      |
 |`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
@@ -738,9 +738,9 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
-|`cnt`          |Number of timestamps returned by this API request.                                        |integer |      |
+|`cnt`          |Number of timestamps returned in the API response.                                        |integer |      |
 |`list`         |Top-level `list` key.                                                                     |string| |
-|`list.dt`      |Forecast for the specified hour                                                           |string| |Values are in UTC time zone.|
+|`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |string| |Values are in UTC time zone.|
 |`list.main`| Top-level of the list for the specified hourly forecast.                                     |string|         |
 |`list.main.temp`| Forecasted temperature of the location for the specified hour.                          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.         |
 |`list.main.feels_like`| Forecasted temperature of the location for the specified hour as it feels to most people.|number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.           |
@@ -798,8 +798,8 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat={lat}&lon={lon}&appid
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
-|`lat`          |Latitude coordinate of the location for which you want to retrieve hourly weather data. |number|required|
-|`lon`          |Longitude coordinate of the location for which you want to retrieve hourly weather data.|number|required|                                                                                 
+|`lat`          |Latitude coordinate of the location for which you want to retrieve daily weather data. |number|required|
+|`lon`          |Longitude coordinate of the location for which you want to retrieve daily weather data.|number|required|                                                                                 
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
 |`mode`         |Format of the response.                                                                  |string|optional|Valid values: `xml` or `json`.   If you do not use the `mode` parameter, the response is in JSON format by default.
 |`cnt`          |Limits the number of days returned in the response.                               |integer|optional|For more information, see [Limitation of results](https://openweathermap.org/api/hourly-forecast#limit).                           |
@@ -935,35 +935,37 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
-|`cnt`          |Number of timestamps returned by this API request.                                        |integer |      |
+|`city`         |Top-level 'city` key for the location of the forecast.                                    |string|        |
+|`city.coord`   |Top-level `coord` key for the coordinates of the location of the forecast.                |string|        |
+|`city.coord.lat`|Latitude of the location of the forecast.                                                |number|        |
+|`city.coord.lon`|Longitude of the location of the forecast.                                               |number|        |
+|`timezone`| Time zone of the location of the forecast.                                                    |string| Time zone is displayed in relation to UTC time zone (shift in seconds).
+|`cnt`          |Number of days returned in the API response.                                              |integer |      |
 |`list`         |Top-level `list` key.                                                                     |string| |
-|`list.dt`      |Forecast for the specified hour                                                           |string| |Values are in UTC time zone.|
-|`list.main`| Top-level of the list for the specified hourly forecast.                                     |string|         |
-|`list.main.temp`| Forecasted temperature of the location for the specified hour.                          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.         |
-|`list.main.feels_like`| Forecasted temperature of the location for the specified hour as it feels to most people.|number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.           |
-|`list main.temp_min`| Forecasted minimum temperature of the location for the specified hour.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
-|`list.main.temp.max`| Forecasted maximum temperature of the location for the specified hour.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).          |    
-|`list.main.pressure`| Forecasted atmospheric pressure at sea level of the location for the specified hour.    |number|          |
-|`list.main.humidity`| Forecasted percentage of humidity in the air of the location for the specified hour.    |number|          |
-|`list.main.sea_level`| Forecasted atmospheric pressure at sea level of the location for the specified hour.   |number|          |
-|`list.main.grnd_level`| Forecasted atmospheric pressure at ground level of the location for the specified hour.|number|          |
-|`list.weather`      |Top-level `weather` key of the list for the specified hourly forecast.               |string  |      |
-|`list.weather.id`   |ID of the weather condition group for the specified hourly forecast.                 |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
-|`list.weather.main` |Group of weather conditions for the specified hourly forecast.                       |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
-|`list.weather.description`|Description of the weather condition group for the specified hourly forecast.  |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
-|`list.weather.icon`| ID of the weather icon for the specified hourly forecast.                            |string|                   |
-|`list.clouds`| Top-level `clouds` key for the specified hourly forecast.                                  |string|                   |
-|`list.clouds.all`| Current percentage of cloudiness for the specified hourly forecast.                    |number|                   |
-|`list.wind`| Top-level `wind` key for the specified hourly forecast.                                      |string|                  |
-|`list.wind.speed`| Forecasted wind speed of the location for the specified hour.                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
-|`list.wind.deg`| Forecasted wind direction of the location for the specified hour.                        |number| Value is in meteorological degrees.
-|`list.wind.gust`| Forecasted wind gust of the location for the specified hour.                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
-|`list.rain`| Top-level `rain` key for the specified hourly forecast.                                      |string|
-|`list.rain.1h`| Forecasted volume of precipitation of the location for the specified hour.                |number| Unit of measurement is **mm/h**.|
-|`list.snow`| Top-level `snow` key for the specified hourly forecast.                                      |string|                     |
-|`list.snow.1h`| Forecasted volume of snow of the location for the specified hour.                         |number| Unit of measurement is **mm/h**.|
-|`list.visibility`| Forecasted visibility factor of the location for the specified hour, measured in kilometers (km). |number|Maximum value: **10 km**.
-|`list.pop`| Probability of precipitation of the location for the specified hour.                            |number| Valid values: **0** and **1**, where **0**=0%, and **1**=100%.
-|`list.sys`| Top-level `sys` key for the specified hourly forecast.                                        |string|                    |
-|`list.sys.pod`| Part of the day for the specified hourly forecast.                                        |string| Valid values: **n** and **d**, where **n**=night and **d**=day.|
-|`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone.|
+|`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |string| |Values are in UTC time zone.|
+|`list.temp`| Top-level of the list for the specified daily forecast.                                     |string|         |
+|`list.temp.day| Forecasted temperature at 12:00 local time for the specified date.                                  |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). |
+|`list.temp_min`| Forecasted minimum temperature of the location for the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
+|`list.temp.max`| Forecasted maximum temperature of the location for the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). 
+|`list.temp.night`| Forecasted temperature at 00:00 local time for the specified date.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
+|`list.temp.eve`| Forecasted temperature at 18:00 local time for the specified date.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
+|`list.temp.morn`| Forecasted temperature at 06:00 local time for the specified date.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
+|`list.feels_like`| Top-level `list.feels_like` key.                                                           |string| 
+|`list.feels_like.day| Forecasted temperature at 12:00 local time for the specified date. This temperature parameter accounts for the human perception of weather.|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
+|`list.feels_like.night| Forecasted temperature at 00:00 local time for the specified date. This temperature parameter accounts for the human perception of weather.|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
+|`list.feels_like.eve| Forecasted temperature at 18:00 local time for the specified date. This temperature parameter accounts for the human perception of weather.|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
+|`list.feels_like.morn| Forecasted temperature at 06:00 local time for the specified date. This temperature parameter accounts for the human perception of weather.|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
+|`list.pressure`| Forecasted atmospheric pressure at sea level of the location for the specified day.    |number|          |
+|`list.humidity`| Forecasted percentage of humidity in the air of the location for the specified day.    |number|          |
+|`list.weather`      |Top-level `weather` key of the list for the specified daily forecast.               |string  |      |
+|`list.weather.id`   |ID of the weather condition group for the specified daily forecast.                 |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
+|`list.weather.main` |Group of weather conditions for the specified daily forecast.                       |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
+|`list.weather.description`|Description of the weather condition group for the specified daily forecast.  |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
+|`list.weather.icon`| ID of the weather icon for the specified daily forecast.                            |string|                   |
+|`list.speed`| Forecasted maximum wind speed of the location for the specified day.                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`list.deg`| Forecasted wind direction of the location for the specified day.                        |number| Value is in meteorological degrees.
+|`list.gust`| Forecasted wind gust of the location for the specified day.                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`list.clouds`| Percentage of cloudiness for the specified day.                                      |number|                   |
+|`list.rain`|Forecasted volume of precipitation of the location for the specified day.                |number| Unit of measurement is **mm/h**.|
+|`list.snow`| Forecasted volume of snow of the location for the specified day.                         |number| Unit of measurement is **mm/h**.|
+|`list.pop`| Probability of precipitation of the location for the specified day.                       |number| Valid values: **0** and **1**, where **0**=0%, and **1**=100%.
