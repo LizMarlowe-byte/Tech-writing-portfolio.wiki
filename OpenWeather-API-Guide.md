@@ -452,7 +452,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 
 ```
 
-**Sample Response**
+**Sample Response (JSON)**
 
 ```
 
@@ -507,7 +507,23 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
 |`main`| Top-level temperature description key.                                                            |string|         |
-|`main.temp`| Current temperature of the location.                                                         |number|         |
-|`main.feels_like`|                                               
+|`main.temp`| Current exact temperature of the location.                                                   |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit         |
+|`main.feels_like`| Current temperature of the location as it feels to most people.                        |number| Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit           |
+|`main.temp_min`| Current minimum temperature of the location.                                             |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).           |
+|`main.temp.max`| Current maximum temperature of the location.                                             |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).          |    
+|`main.pressure`| Current atmospheric pressure at sea level.                                               |number|          |
+|`main.humidity`| Current percentage of humidity in the air.                                               |number|          |
+|`main.sea_level`| Atmospheric pressure at sea level.                                                      |number|          |
+|`main.grnd_level`| Atmospheric pressure at ground level.                                                  |number|          |
+|`visibility`| 
+|`wind`|
+|`wind.speed`|
+|`wind.deg`|
+|`wind.gust`|
+|`rain`|
+|`rain.1h`|
+|`clouds`|
+|`clouds.all`|
+|`timezone`|                                              
 
 
