@@ -969,3 +969,127 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`list.rain`|Forecasted volume of precipitation of the location for the specified day.                |number| Unit of measurement is **mm/h**.|
 |`list.snow`| Forecasted volume of snow of the location for the specified day.                         |number| Unit of measurement is **mm/h**.|
 |`list.pop`| Probability of precipitation of the location for the specified day.                       |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation for the specified day.
+
+### Historical Weather Data
+
+API requests related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve statistical data for a specific date or month of the year, or for the entire year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific date range in the past.
+
+**API Requests:**
+
+- [Get Hourly Historical Weather Data](#get-hourly-historical-weather-data)
+- [Get Statistical Weather Data](#get-statistical-weather-data)
+- [Get Accumulated Weather Data](#get-accumulated-weather-data)
+
+### Get Hourly Historical Weather Data
+
+### Description
+
+Use geographical coordinates (latitude and longitude) to retrieve hourly historical weather data for any location on the globe. Using another API, you can download this data in JSON or CSV formats.
+
+### Method
+
+GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+
+### URL
+
+https://history.openweathermap.org/data/2.5/history/city
+
+### Request Syntax
+
+```
+
+https://history.openweathermap.org/data/2.5/history/city?lat={lat}&lon={lon}&appid={API key}&type=hour&start={start_date}&end={end_date}&cnt={timestamps_limit}
+
+```
+
+### Query Parameters
+
+|Parameter      |Description                                                                              |Type  |Required|Notes                     |
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
+|`lat`          |Latitude coordinate of the location for which you want to retrieve hourly historical weather data. |number|required|
+|`lon`          |Longitude coordinate of the location for which you want to retrieve hourly historical data.|number|required| 
+|`type`         |Type of historical data you want to retrieve.                                            |string| required| The value for this parameter should be: `hour`.|                                                                                
+|`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
+|`start`         |Start date of the date range for which you want to retrieve data.                       |string|optional|Dates are in unix time, UTC time zone. For example: 1369728000.
+|`end`        |End date of the date range for which you want to retrieve data.                       |string|optional|Dates are in unix time, UTC time zone. For example: 1369728000.
+|`cnt`         |Number of timestamps returned in the API response.                                    |string|optional|Displays one item of data per hour. Can be used instead of the parameter, `end`.
+
+
+### Sample Request
+
+```
+https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&appid={API key}
+
+```
+
+### Sample Response (JSON)
+
+```                   
+{
+   "cnt": 24,
+   "list": [
+   {
+   "dt": 1578384000,
+   "main": {
+     "temp": 275.45,
+     "feels_like": 271.7,
+     "pressure": 1014,
+     "humidity": 74,
+     "temp_min": 274.26,
+     "temp_max": 276.48
+   },
+   "wind": {
+     "speed": 2.16,
+     "deg": 87
+   },
+   "clouds": {
+     "all": 90
+   },
+   "weather": [
+     {
+       "id": 501,
+       "main": "Rain",
+       "description": "moderate rain",
+       "icon": "10n"
+     }
+   ],
+   "rain": {
+     "1h": 0.9
+   }
+ },
+}      
+
+```              
+
+### Response Elements
+
+|Element        |Description                                                                               |Type    |Notes|
+|:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
+|`cnt`        |Number of timestamps returned in the API response.                                          |integer| For example, if `cnt`= 24, 24 timestamps, or historical hourly data for 24 hours (1 day), are returned in the response.     |
+|`list`    |Top-level `list` key.                                                                           |string|      |
+|`dt`    |Timestamp (date and time) of the historical data.                                                 |string| |Values are in UTC time zone.|
+|`main`| Top-level `temperature` key.                                                                       |string|         |
+|`main.temp`| Temperature of the location for the specified timestamp.                                      |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
+|`main.feels_like`| Temperature of the location for the specified timestamp. This temperature parameter accounts for the human perception of weather.                       |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
+|`main.pressure`| Atmospheric pressure at sea level for the specified timestamp.                           |number|          |
+|`main.humidity`| Percentage of humidity in the air for the specified timestamp.                           |number|          |
+|`main.temp_min`| Minimum temperature of the location for the specified timestamp.                         |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
+|`main.temp.max`| Maximum temperature of the location for the specified timestamp.                         |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).          |    
+|`main.sea_level`| Atmospheric pressure at sea level for the specified timestamp.                          |number|          |
+|`main.grnd_level`| Atmospheric pressure at ground level for the specified timestamp.                      |number|          |
+|`wind`| Top-level `wind` key.                                                                             |string|                  |
+|`wind.speed`| Wind speed for the specified timestamp.                                                     |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`wind.deg`| Wind direction for the specified timestamp.                                                   |number| Value is in meteorological degrees.|
+|`clouds`| Top-level `clouds` key.                                                                         |string|
+|`clouds.all`| Percentage of cloudiness for the specified timestamp.                                       |number|
+|`rain`| Top-level `rain` key.                                                                                |string|
+|`rain.1h`| Volume of precipitation for the last hour for the specified timestamp.                         |number| Unit of measurement is **mm/h**.|
+|`rain.3h`| Volume of precipitation for the last 3 hours for the specified timestamp.                      |number| Unit of measurement is **mm/h**.|
+|`snow`| Top-level `snow` key.                                                                             |string|
+|`snow.1h`| Volume of snow for the last hour for the specified timestamp.                         |number| Unit of measurement is **mm/h**.|
+|`snow.3h`| Volume of snow for the last 3 hours for the specified timestamp.                      |number| Unit of measurement is **mm/h**.|
+|`weather`      |Top-level `weather` key.                                                                 |string  |      |
+|`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
+|`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
+|`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
+|`weather icon`|ID of the weather icon.|number|          |
