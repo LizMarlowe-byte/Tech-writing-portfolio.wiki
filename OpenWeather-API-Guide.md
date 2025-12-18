@@ -503,8 +503,8 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`coord.lon`    |Longitude of the location for which you want to retrieve current weather data.            |number  |      |
 |`coord.lat`    |Latitude of the location for which you want to retrieve current weather data.             |number  |      |
 |`weather`      |Top-level weather key.                                                                    |string  |      |
-|`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, see [Weather Conditions](https://openweathermap.org/weather-conditions).                
-|`weather.main` |Group of weather parameters.                                                              |string  |Valid values: "Rain", "Snow", "Clouds".
-|`weather.description`|Weather condition within the group of weather parameters.                           |string|Valid values
+|`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
+|`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
+|`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
 
 
