@@ -419,9 +419,13 @@ API requests related to retrieving current and forecast weather data. You can re
 
 ### Get Current Weather Data
 
-**Description:** Use geographical coordinates (latitude and longitude) to retrieve current weather data for any location on Earth. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
+### Description
 
-**Method:** GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+Use geographical coordinates (latitude and longitude) to retrieve current weather data for any location on Earth. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
+
+### Method
+
+GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 **URL:** https://api.openweathermap.org/data/2.5/weather
 
