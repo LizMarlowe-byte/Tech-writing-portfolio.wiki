@@ -435,6 +435,361 @@ https://api.openweathermap.org/data/2.5/weather
 
 ```
 
+https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API key}&mode={mode}&units={units}&lang={lang}
+
+```
+
+### Query Parameters
+
+|Parameter      |Description                                                                              |Type  |Required|Notes                     |
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
+|`lat`          |Latitude coordinate of the location for which you want to retrieve current weather data. |number|required|
+|`lon`          |Longitude coordinate of the location for which you want to retrieve current weather data.|number|required|                                                                                 
+|`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
+|`mode`         |Format of the response.                                                                  |string|optional|Valid values: `xml` or `html`.   If you do not use the `mode` parameter, the response is in JSON format by default.
+|`units`        |Units of measurement displayed in the response.                                          |string|optional|Valid values: `standard`, `metric`, and `imperial`. If you do not use the `units` parameter, `standard` units are applied by default.
+|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is `en`.
+
+
+### Sample Request
+
+```
+https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API key}
+
+```
+
+### Sample Response (JSON)
+
+```
+
+{
+   "coord": {
+      "lon": 7.367,
+      "lat": 45.133
+   },
+   "weather": [
+      {
+         "id": 501,
+         "main": "Rain",
+         "description": "moderate rain"
+      }
+   ],
+   "main": {
+      "temp": 284.2,
+      "feels_like": 282.93,
+      "temp_min": 283.06,
+      "temp_max": 286.82,
+      "pressure": 1021,
+      "humidity": 60,
+      "sea_level": 1021,
+      "grnd_level": 910
+   },
+   "visibility": 10000,
+   "wind": {
+      "speed": 4.09,
+      "deg": 121,
+      "gust": 3.47
+   },
+   "rain": {
+      "1h": 2.73
+   },
+   "clouds": {
+      "all": 83
+   }
+}      
+
+```              
+
+### Response Elements
+
+|Element        |Description                                                                               |Type    |Notes|
+|:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
+|`coord`        |Top-level `coordinates` key.                                                                |string  |      |
+|`coord.lon`    |Longitude of the location for which you want to retrieve current weather data.            |number  |      |
+|`coord.lat`    |Latitude of the location for which you want to retrieve current weather data.             |number  |      |
+|`weather`      |Top-level `weather` key.                                                                    |string  |      |
+|`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
+|`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
+|`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
+|`main`| Top-level `temperature` key.                                                            |string|         |
+|`main.temp`| Current exact temperature of the location.                                                   |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit         |
+|`main.feels_like`| Current temperature of the location as it feels to most people.                        |number| Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit           |
+|`main.temp_min`| Current minimum temperature of the location.                                             |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).           |
+|`main.temp.max`| Current maximum temperature of the location.                                             |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).          |    
+|`main.pressure`| Current atmospheric pressure at sea level.                                               |number|          |
+|`main.humidity`| Current percentage of humidity in the air.                                               |number|          |
+|`main.sea_level`| Current atmospheric pressure at sea level.                                                      |number|          |
+|`main.grnd_level`| Current atmospheric pressure at ground level.                                                  |number|          |
+|`visibility`| Current visibility factor, measured in kilometers (km).                                             |number|Maximum value: 10 km
+|`wind`| Top-level `wind` key.                                                                                |string|                  |
+|`wind.speed`| Current wind speed.                                                                          |number| Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`wind.deg`| Current wind direction.                                                                        |number| Value is in meteorological degrees.
+|`wind.gust`| Current wind gust.                                                                            |number|Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`rain`| Top-level `rain` key.                                                                                |string|
+|`rain.1h`| Current amount of precipitation.                                                                |number| Unit of measurement is mm/h.|
+|`clouds`| Top-level `clouds` key.                                                                            |string|
+|`clouds.all`| Current percentage of cloudiness.                                                            |number|
+                                            
+### Get Hourly Forecast Data
+
+### Description
+
+Use geographical coordinates (latitude and longitude) to retrieve hourly forecast data for any location on Earth. You can search weather forecast data for four days in advance with data for every hour during that time. Data is available in JSON and XML formats.
+
+### Method
+
+GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+
+### URL
+
+https://api.openweathermap.org/data/2.5/weather
+
+### Request Syntax
+
+```
+
+https://api.openweathermap.org/data/2.5/forecast/hourly?lat={lat}&lon={lon}&appid={API key}&mode={mode}&cnt={timestamp_limit}&lang={lang}
+
+```
+
+### Query Parameters
+
+|Parameter      |Description                                                                              |Type  |Required|Notes                     |
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
+|`lat`          |Latitude coordinate of the location for which you want to retrieve hourly weather data. |number|required|
+|`lon`          |Longitude coordinate of the location for which you want to retrieve hourly weather data.|number|required|                                                                                 
+|`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
+|`mode`         |Format of the response.                                                                  |string|optional|Valid values: `xml` or `json`.   If you do not use the `mode` parameter, the response is in JSON format by default.
+|`cnt`          |Limits the number of timestamps displayed in the response.                               |integer|optional|For more information, see [Limitation of results](https://openweathermap.org/api/hourly-forecast#limit).                           |
+|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is `en`.          |
+
+
+### Sample Request
+
+```
+https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appid={API key}
+
+```
+
+### Sample Response (JSON)
+
+```
+                    
+{
+  "cnt": 96,
+  "list": [
+    {
+      "dt": 1661875200,
+      "main": {
+        "temp": 296.34,
+        "feels_like": 296.02,
+        "temp_min": 296.34,
+        "temp_max": 298.24,
+        "pressure": 1015,
+        "humidity": 50,
+        "sea_level": 1015,
+        "grnd_level": 933      
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10d"
+        }
+      ],
+      "clouds": {
+        "all": 97
+      },
+      "wind": {
+        "speed": 1.06,
+        "deg": 66,
+        "gust": 2.16
+      },
+      "visibility": 10000,
+      "pop": 0.32,
+      "rain": {
+        "1h": 0.13
+      },
+      "sys": {
+        "pod": "d"
+      },
+      "dt_txt": "2022-08-30 16:00:00"
+    },
+    {
+      "dt": 1661878800,
+      "main": {
+        "temp": 296.31,
+        "feels_like": 296.07,
+        "temp_min": 296.2,
+        "temp_max": 296.31,
+        "pressure": 1015,
+        "humidity": 53,
+        "sea_level": 1015,
+        "grnd_level": 932   
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10d"
+        }
+      ],
+      "clouds": {
+        "all": 95
+      },
+      "wind": {
+        "speed": 1.58,
+        "deg": 103,
+        "gust": 3.52
+      },
+      "visibility": 10000,
+      "pop": 0.4,
+      "rain": {
+        "1h": 0.24
+      },
+      "sys": {
+        "pod": "d"
+      },
+      "dt_txt": "2022-08-30 17:00:00"
+    },
+    {
+      "dt": 1661882400,
+      "main": {
+        "temp": 294.94,
+        "feels_like": 294.74,
+        "temp_min": 292.84,
+        "temp_max": 294.94,
+        "pressure": 1015,
+         "humidity": 60,
+        "sea_level": 1015,
+        "grnd_level": 931   
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10n"
+        }
+      ],
+      "clouds": {
+        "all": 93
+      },
+      "wind": {
+        "speed": 1.97,
+        "deg": 157,
+        "gust": 3.39
+      },
+      "visibility": 10000,
+      "pop": 0.33,
+      "rain": {
+        "1h": 0.2
+      },
+      "sys": {
+        "pod": "n"
+      },
+      "dt_txt": "2022-08-30 18:00:00"
+    },
+    {
+      "dt": 1662217200,
+      "main": {
+        "temp": 294.14,
+        "feels_like": 293.99,
+        "temp_min": 294.14,
+        "temp_max": 294.14,
+        "pressure": 1014,
+        "humidity": 65,
+        "sea_level": 1014,
+        "grnd_level": 931
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "clouds": {
+        "all": 100
+      },
+      "wind": {
+        "speed": 0.91,
+        "deg": 104,
+        "gust": 1.92
+      },
+      "visibility": 10000,
+      "pop": 0.53,
+      "sys": {
+        "pod": "d"
+      },
+      "dt_txt": "2022-09-03 15:00:00"
+    }
+  ]
+
+  }
+}
+                                      
+```              
+
+### Response Elements
+
+|Element        |Description                                                                               |Type    |Notes|
+|:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
+|`cnt`          |Number of timestamps returned by this API request.                                        |integer |      |
+|`list`         |Top-level `list` key.                                                                     |string| |
+|`list.dt`      |Forecast for the specified hour                                                           |string| |Values are in UTC time zone.|
+|`list.main`| Top-level of the list for the specified hourly forecast.                                     |string|         |
+|`list.main.temp`| Forecasted temperature of the location for the specified hour.                          |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit         |
+|`list.main.feels_like`| Forecasted temperature of the location for the specified hour as it feels to most people.|number| Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit           |
+|`list main.temp_min`| Forecasted minimum temperature of the location for the specified hour.              |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).           |
+|`list.main.temp.max`| Forecasted maximum temperature of the location for the specified hour.              |number|Unit default value: Kelvin, Metric: Celsius, Imperial: Fahrenheit. For more information, see [Min/max temperature in Current Weather API(https://openweathermap.org/current#min).          |    
+|`list.main.pressure`| Forecasted atmospheric pressure at sea level of the location for the specified hour.    |number|          |
+|`list.main.humidity`| Forecasted percentage of humidity in the air of the location for the specified hour.    |number|          |
+|`list.main.sea_level`| Forecasted atmospheric pressure at sea level of the location for the specified hour.   |number|          |
+|`list.main.grnd_level`| Forecasted atmospheric pressure at ground level of the location for the specified hour.|number|          |
+|`list.weather`      |Top-level `weather` key of the list for the specified hourly forecast.               |string  |      |
+|`list.weather.id`   |ID of the weather condition group for the specified hourly forecast.                 |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
+|`list.weather.main` |Group of weather conditions for the specified hourly forecast.                       |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
+|`list.weather.description`|Description of the weather condition group for the specified hourly forecast.  |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
+|`list.weather.icon`| ID of the weather icon for the specified hourly forecast.                            |string|                   |
+|`list.clouds`| Top-level `clouds` key for the specified hourly forecast.                                  |string|                   |
+|`list.clouds.all`| Current percentage of cloudiness for the specified hourly forecast.                    |number|                   |
+|`list.wind`| Top-level `wind` key for the specified hourly forecast.                                      |string|                  |
+|`list.wind.speed`| Forecasted wind speed of the location for the specified hour.                          |number| Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`list.wind.deg`| Forecasted wind direction of the location for the specified hour.                        |number| Value is in meteorological degrees.
+|`list.wind.gust`| Forecasted wind gust of the location for the specified hour.                            |number|Unit default: meters per second, Metric: meters per second, Imperial: miles per hour.|
+|`list.rain`| Top-level `rain` key for the specified hourly forecast.                                      |string|
+|`list.rain.1h`| Forecasted volume of precipitation of the location for the specified hour.                |number| Unit of measurement is mm/h.|
+|`list.snow`| Top-level `snow` key for the specified hourly forecast.                                      |string|                     |
+|`list.snow.1h`| Forecasted volume of snow of the location for the specified hour.                         |number| Unit of measurement is mm/h.|
+|`list.visibility`| Forecasted visibility factor of the location for the specified hour, measured in kilometers (km). |number|Maximum value: 10 km
+|`list.pop`| Probability of precipitation of the location for the specified hour.                            |number| Valid values: 0 and 1, where 0=0%, and 1=100%.
+|`list.sys`| Top-level `sys` key for the specified hourly forecast.                                        |string|                    |
+|`list.sys.pod`| Part of the day for the specified hourly forecast.                                        |string| Valid values: n and d, where n=night and d=day.|
+|`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone.|
+
+
+### Get Current Weather Data
+
+### Description
+
+Use geographical coordinates (latitude and longitude) to retrieve current weather data for any location on Earth. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
+
+### Method
+
+GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+
+### URL
+
+https://api.openweathermap.org/data/2.5/weather
+
+### Request Syntax
+
+```
+
 https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API key}&mode={mode}&units={units]&lang={lang}
 
 ```
@@ -528,7 +883,5 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`rain`| Top-level rain key.                                                                                |string|
 |`rain.1h`| Current amount of precipitation.                                                                |number| Unit of measurement is mm/h.|
 |`clouds`| Top-level clouds key.                                                                            |string|
-|`clouds.all`| Current percentage of cloudiness.                                                            |number|
-                                            
-
+|`clouds.all`| Current percentage of cloudiness. 
 
