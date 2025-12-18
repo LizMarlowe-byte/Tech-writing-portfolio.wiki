@@ -1117,7 +1117,7 @@ All statistical weather data can only be obtained in JSON format. The frequency 
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URLs
+### URL
 
 https://history.openweathermap.org/data/2.5/aggregated/year
 
@@ -1292,25 +1292,28 @@ Accumulated _precipitation_ is the sum, measured in millimeters, of daily precip
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URLs
+### URL
 
-https://history.openweathermap.org/data/2.5/aggregated/year
+https://history.openweathermap.org/data/2.5/history/accumulated_temperature
 
 ### Request Syntax
 
 ```
 
-https://history.openweathermap.org/data/2.5/aggregated/year?lat={lat}&lon={lon}&appid={API key}
+https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat={lat}&lon={lon}&start={start_date}&end={end_date}&threshold={threshold_temp}&appid={API key}
 
 ```
 
 ### Query Parameters
 
-|Parameter      |Description                                                                              |Type  |Required|
-|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------| 
-|`lat`          |Latitude coordinate of the location for which you want to retrieve annual statistical historical weather data. |number|required|
-|`lon`          |Longitude coordinate of the location for which you want to retrieve annual statistical data.|number|required|                                                                             
-|`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
+|Parameter      |Description                                                                              |Type  |Required|Notes
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
+|`lat`          |Latitude coordinate of the location for which you want to retrieve accumulated weather data. |number|required|    |
+|`lon`          |Longitude coordinate of the location for which you want to retrieve accumulated weather data.|number|required|    |                                                                             
+|`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
+|`start`        |Start date of the specified date range.                                                  |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        |
+|`end`          |End date of the specified date range.                                                    |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        |
+|`threshold`    |Minimum temperature by which to retrieve accumulated weather data.            |number|optional| All values smaller than the set value for `threshold` are not included in the accumulated weather data.       |
 
 ### Sample Request
 
