@@ -1328,10 +1328,9 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
   "temp": 574.37,
   "count": 2
 },
-    
-> This sample response shows an example object that returns the response elements for this API request. In the actual JSON response, multiple date objects within the specified date range are returned. For example, if the date range is 4/1/2025-4/15/2025, the JSON response includes 15 objects with accumulated temperature data for each date from 4/1/2025-4/15/2025.
                                                    
-```              
+```     
+> This sample response shows an example object that returns the response elements for this API request. In the actual JSON response, multiple date objects within the specified date range are returned. For example, if the date range is 4/1/2025-4/15/2025, the JSON response includes 15 objects with accumulated temperature data for each date from 4/1/2025-4/15/2025.         
 
 ### Response Elements
 
@@ -1388,10 +1387,9 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
   "rain": 0.6,
   "count": 2
 },  
-
-> This sample response shows an example object that returns the response elements for this API request. In the actual JSON response, multiple date objects within the specified date range are returned. For example, if the date range is 4/1/2025-4/15/2025, the JSON response includes 15 objects with accumulated precipitation data for each date from 4/1/2025-4/15/2025.
                                                    
-```              
+```    
+> This sample response shows an example object that returns the response elements for this API request. In the actual JSON response, multiple date objects within the specified date range are returned. For example, if the date range is 4/1/2025-4/15/2025, the JSON response includes 15 objects with accumulated precipitation data for each date from 4/1/2025-4/15/2025.          
 
 ### Response Elements
 
