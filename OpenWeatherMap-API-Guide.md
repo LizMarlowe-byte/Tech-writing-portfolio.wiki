@@ -1318,140 +1318,25 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 ### Sample Request
 
 ```
-https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid={API key}
+http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=51.51&lon=-0.13&start=1586853378&end=1589445367&threshold=284&appid={API key}
 
 ```
 
 ### Sample Response (JSON)
 
 ```                   
-                     
+              
 {
-"result":[
-   {
-      "month": 1,
-      "day": 1,
-      "temp":{
-         "record_min":274.44,
-         "record_max":290.45,
-         "average_min":276.79,
-         "average_max":286.5,
-         "median":281.26,
-         "mean":281.29,
-         "p25":278.57,
-         "p75":283.83,
-         "st_dev":3.69,
-         "num":136
-      },
-      "pressure":{
-         "min":1014,
-         "max":1026,
-         "median":1021,
-         "mean":1020.5,
-         "p25":1019,
-         "p75":1023,
-         "st_dev":3.25,
-         "num":135
-      },
-      "humidity":{
-         "min":23,
-         "max":100,
-         "median":70,
-         "mean":65.88,
-         "p25":47,
-         "p75":82,
-         "st_dev":20.63,
-         "num":133
-      },
-      "wind":{
-         "min":0,
-         "max":10,
-         "median":1,
-         "mean":2.36,
-         "p25":1,
-         "p75":3,
-         "st_dev":2.3,
-         "num":136
-      },
-      "precipitation":{
-         "min":0,
-         "max":0.3,
-         "median":0,
-         "mean":0.01,
-         "p25":0,
-         "p75":0,
-         "st_dev":0.04,
-         "num":136
-      },
-      "clouds":{
-         "min":0,
-         "max":90,
-         "median":1,
-         "mean":20.18,
-         "p25":1,
-         "p75":40,
-         "st_dev":31.91,
-         "num":136
-      }
-   },
-   .....
- ]
-}
-                                      
+  "date": "2020-4-17",
+  "temp": 574.37,
+  "count": 2
+},
+    
+                                                   
 ```              
 
 ### Response Elements
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
-|`result`       |Top-level `result` key.                                                                   |string|        |
-|`result.month` |Month in the current year of the statistical data.                                        |integer|       |
-|`result.day`   |Day of the month in the current year of the statistical data.                             |integer|       |
-|`result.temp`  |Top-level `temp` key.                                                                     |string|        |
-|`result.temp.record_min`|Absolute minimum temperature on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
-|`result.temp.record_max`|Absolute maximum temperature on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
-|`result.temp.average_min`|Average of all minimum temperature values for this date.                        |number| Value is in the **Kelvin** unit of measurement.|
-|`result.temp.average_max`|Average of all maximum temperature values for this date.                        |number| Value is in the **Kelvin** unit of measurement.|
-|`result.temp.median` | Median value of the temperature for this date.                                     |number| For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
-|`result.temp.mean`|Average of all temperature measurements for this date.                                             |number| Value is in the **Kelvin** unit of measurement.|
-|`result.temp.p25`| First quartile value of the temperature.                                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.temp.p75`| Third quartile value of the temperature.                                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.temp.st_dev`| Standard deviation of the temperature.                                                           |number| For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
-|`result.temp.num`| Number of measurements.                                                                             |number|                 |
-|`result.pressure`  |Top-level `pressure` key.                                                                          |string|        |
-|`result.pressure.min`|Absolute minimum pressure on this date based on all historical measurements.  |number| Value is in the **hPa (hectopascal)** unit of measurement.|
-|`result.pressure.max`|Absolute maximum pressure on this date based on all historical measurements.  |number| Value is in the **hPa (hectopascal)** unit of measurement.|
-|`result.pressure.median` | Median value of the pressure for this date.                              |number| Value is in the **hPa (hectopascal)** unit of measurement. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
-|`result.pressure.mean`|Average of all pressure measurements for this date.                                             |number| Value is in the **hPa (hectopascal)** unit of measurement.|
-|`result.pressure.p25`|First quartile value of the pressure.                                                            |number| Value is in the **hPa (hectopascal)** unit of measurement. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.pressure.p75`|Third quartile value of the pressure.                                                            |number| Value is in the **hPa (hectopascal)** unit of measurement. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.pressure.st_dev`| Standard deviation of the pressure.                                                           |number| Value is in the **hPa (hectopascal)** unit of measurement.For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
-|`result.pressure.num`| Number of measurements.                                                                          |number|                    |
-|`result.humidity`  |Top-level `humidity` key.                                                                          |string|        |
-|`result.humidity.min`|Absolute minimum percentage of humidity on this date based on all historical measurements.  |number|                |
-|`result.humidity.max`|Absolute maximum percentage of humidity on this date based on all historical measurements.  |number|                |
-|`result.humidity.median` | Median value percentage of humidity for this date.                                     |number| For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
-|`result.humidity.mean`|Average percentage of all humidity measurements for this date.                              |number|             |
-|`result.humidity.p25`| First quartile value of the humidity percentage.                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.humidity.p75`| Third quartile value of the humidity percentage.                                             |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.humidity.st_dev`| Standard deviation of the humidity percentage.                                            |number| For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
-|`result.humidity.num`| Number of measurements.                                                                          |number|                    |
-|`result.wind`  |Top-level `wind` key.                                                                          |string|        |
-|`result.wind.min`|Absolute minimum wind speed on this date based on all historical measurements.  |number| The unit of measurement is **meters per seconds**.|
-|`result.wind.max`|Absolute maximum wind speed on this date based on all historical measurements.  |number| The unit of measurement is **meters per seconds**.|
-|`result.wind.median` | Median value of the wind speed for this date.                                                 |number| The unit of measurement is **meters per seconds**. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
-|`result.wind.mean`|Average of all wind speed measurements for this date.                                             |number| The unit of measurement is **meters per seconds**.|
-|`result.wind.p25`| First quartile value of the wind speed.                                                            |number| The unit of measurement is **meters per seconds**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.wind.p75`| Third quartile value of the wind speed.                                                            |number| The unit of measurement is **meters per seconds**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.wind.st_dev`| Standard deviation of the wind speed.                                                           |number| The unit of measurement is **meters per seconds**. For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
-|`result.wind.num`| Number of measurements. 
-|`result.precipitation`  |Top-level `precipitation` key.                                                                          |string|        |
-|`result.precipitation.min`|Absolute minimum precipitation on this date based on all historical measurements.  |number| The unit of measurement is **mm**.|
-|`result.precipitation.max`|Absolute maximum precipitation on this date based on all historical measurements.  |number| The unit of measurement is **mm**.|
-|`result.precipitation.median` | Median value of the wind speed for this date.                                 |number| The unit of measurement is **mm**. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
-|`result.precipitation.mean`|Average of all wind speed measurements for this date.                             |number| The unit of measurement is **mm**.|
-|`result.precipitation.p25`| First quartile value of the wind speed.                                                            |number| The unit of measurement is **mm**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.precipitation.p75`| Third quartile value of the wind speed.                                                            |number| The unit of measurement is **mm**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.precipitation.st_dev`| Standard deviation of the wind speed.                                                           |number| The unit of measurement is **mm**. For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
-|`result.precipitation.num`| Number of measurements.                                                                             |number|            |
 
