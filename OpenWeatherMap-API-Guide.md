@@ -1284,7 +1284,9 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 
 Use geographical coordinates (latitude and longitude) to retrieve accumulated temperature and precipitation for a specific location within a specified date range. 
 
-Accumulated _temperature_ is the sum, measured in degrees, by which the actual air temperature rises above or falls below a threshold level during the specified date range. Accumulated _precipitation_ is the sum, measured in millimeters, of daily precipitation during the specified date range.
+Accumulated _temperature_ is the sum, measured in degrees, by which the actual air temperature rises above or falls below a threshold level during the specified date range. 
+
+Accumulated _precipitation_ is the sum, measured in millimeters, of daily precipitation during the specified date range.
 
 ### Method
 
