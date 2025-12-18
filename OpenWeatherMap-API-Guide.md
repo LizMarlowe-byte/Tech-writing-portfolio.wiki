@@ -803,7 +803,7 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat={lat}&lon={lon}&appid
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
 |`mode`         |Format of the response.                                                                  |string|optional|Valid values: `xml` or `json`.   If you do not use the `mode` parameter, the response is in JSON format by default.
 |`cnt`          |Limits the number of days returned in the response.                               |integer|optional|For more information, see [Limitation of results](https://openweathermap.org/api/hourly-forecast#limit).                           |
-|`units`        |Unit of measurement applied to values returned in the response.                   |string| Valid values: `standard`, `metric`, and `imperial`. If you do not use the '`units` parameter, the `standard` unit of measurement is applied by default.
+|`units`        |Unit of measurement applied to values returned in the response.                   |string| optional|Valid values: `standard`, `metric`, and `imperial`. If you do not use the '`units` parameter, the `standard` unit of measurement is applied by default.
 |`lang`         |Language in which the response is displayed.                                             |string|optional|Default is `en`.          |
 
 
