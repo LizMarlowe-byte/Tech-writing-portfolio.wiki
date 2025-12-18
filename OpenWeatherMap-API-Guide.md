@@ -1131,8 +1131,8 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat={lat}&lon={lon}&
 
 ### Query Parameters
 
-|Parameter      |Description                                                                              |Type  |Required|Notes                     |
-|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
+|Parameter      |Description                                                                              |Type  |Required|
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------| 
 |`lat`          |Latitude coordinate of the location for which you want to retrieve annual statistical historical weather data. |number|required|
 |`lon`          |Longitude coordinate of the location for which you want to retrieve annual statistical data.|number|required|                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
