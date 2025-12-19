@@ -147,58 +147,24 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 
 # Pagination
 
-Pagination allows you to retrieve large sets of data in smaller, manageable chunks. For the OpenWeatherMap API, you can use `limit` and `page` or cursor-based navigation in your requests to retrieve a smaller dataset.
+The OpenWeatherMap API does _not_ support traditional pagination mechanisms, such as `limit`, `offset`, or `page` parameters. Instead, it provides a simple way to control the number of results returned using the `cnt` parameter on certain endpoints.
 
-## Offset Pagination
+How `cnt` Works
 
-In the request, specify a limit (number of items per page) and an offset or page number. For example, you can use the query parameters **limit=50&page=2** to limit the response to 50 items a page, starting with page 2.
+The `cnt` parameter specifies the maximum number of data points to return in the response. 
 
-**Request:** 
+It is commonly used in the following forecast endpoints:
 
-```
+- **Hourly Forecast** (/forecast/hourly): `cnt` limits the number of hourly entries. (For example, **`cnt`=24** returns 24 hours of data.)
+- **Daily Forecast** (/forecast/daily): `cnt` limits the number of daily entries. (For example, **`cnt`=5** returns 5 days of data.)
 
-GET /v1/widgets?limit=50&page=2
-
-```
-
-**Response:**
-
-```json
-{
-  "items": [
-    { "id": "w_12345", "name": "Example Widget" }
-  ],
-  "page": 2,
-  "limit": 50,
-  "total": 317
-}
-```
-
-## Cursor pagination
-
-In the request, specify a cursor or token representing a position in the dataset. You pass the cursor to get to the next page. For example, you can use the query parameters **limit=50&cursor=c_abc** to limit the response to 50 items a page, starting with the position c_abc in the dataset.
-
-**Request:** 
+For example, the following API request returns 24 hourly forecast entries for London:
 
 ```
-
-GET /v1/widgets?limit=50&cursor=c_abc
-
-```
-
-**Response:**
-
-```json
-{
-  "items": [
-    { "id": "w_12345", "name": "Example Widget" }
-  ],
-  "next_cursor": "c_def",
-  "prev_cursor": "c_xyz"
-}
+GET https://api.openweathermap.org/data/2.5/forecast/hourly?q=London&cnt=24&appid=YOUR_API_KEY
 
 ```
-
+> `cnt` does _not_ implement true pagination. For example, you cannot request "page 2" or use offsets. If you need more data than `cnt` allows, you must construct additional requests with different query parameters (for example, for different time ranges or locations). There is no `limit` parameter in this API.
 ---
 
 # Getting Started
