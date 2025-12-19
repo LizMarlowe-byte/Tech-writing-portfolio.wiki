@@ -84,30 +84,73 @@ Where **appid=<YOUR_API_KEY>** is your dedicated API key.
 
 A rate limit is the number of requests the API can receive in a specific time period. Rate limiting ensures efficient API performance and prevents abuse. Once the limit is reached, API requests from the client will fail.
 
-For authenticated users, the rate limit for the OpenWeatherMap API is 100 requests per minute per token (unless otherwise configured).
+For authenticated users, the rate limit for the OpenWeatherMap API is 1,000 API requests per day at no cost. If you exceed this daily quota, you will be charged **.0015** per request.
 
-## Rate Limit Headers
+## Subscription Plans
 
-These headers are included in every response to help you monitor your current quota and plan retries if needed.
+Each tier offers specific rate limits and monthly quotas:
 
-- `x-ratelimit-limit`: Maximum number of requests that you can make per hour.
-- `x-ratelimit-remaining`: Number of requests remaining in the current rate limit window.
-- `x-ratelimit-used`: Number of requests you have made in the current rate limit window.
-- `x-ratelimit-reset`: Time at which the current rate limit window resets, in UTC epoch seconds.
+|Plan           |Calls Per Minute|Monthly Call Limit|
+|:--------------|:-----------------------|:-------------|
+|Startup        |600 calls/minute        |10 million calls|
+|Developer      |3,000 calls/minute      |100 million calls|
+|Professional   |30,000 calls/minute     |1 billion calls  |
+|Expert         |100,000 calls/minute    |3 billion calls  |
+|Enterprise     |200,000 calls/minute    |5 billion calls  |
 
-## Example 429 Error Response
 
-```json
-{
-  "error": {
-    "code": "rate_limited",
-    "message": "Too many requests. Try again later.",
-    "retry_after": 30,
-    "request_id": "req_xR72m3"
-  }
-}
+## Handling 429 Errors (Too Many Requests)
+
+If your application exceeds per‑minute or daily quotas, the API responds with HTTP 429. Implement exponential backoff and, when available, honor the `Retry-After` header. Consider caching frequently requested data, batching requests, and choosing a subscription tier aligned with your expected load. If repeated 429s occur, reduce call frequency or upgrade your plan.
+
+### Example: 429 Error Response
+
 ```
+import time
+import requests
 
+API_KEY = "YOUR_API_KEY"
+BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
+PARAMS = {"q": "London", "appid": API_KEY}
+
+def call_owm_with_backoff(url, params, max_retries=5, base_delay=1.0):
+    """Call OWM with exponential backoff on 429. Stops on non-retryable errors."""
+    attempt = 0
+
+    while True:
+        resp = requests.get(url, params=params, timeout=10)
+        if resp.status_code == 200:
+            return resp.json()
+
+        if resp.status_code == 429:
+            # Try to honor Retry-After if server provides it
+            retry_after = resp.headers.get("Retry-After")
+            if retry_after is not None:
+                delay = float(retry_after)
+            else:
+                # Exponential backoff with jitter
+                delay = base_delay * (2 ** attempt) + (0.25 * time.time() % 0.25)
+
+            attempt += 1
+            if attempt > max_retries:
+                raise RuntimeError(
+                    f"Rate limit exceeded: too many 429 responses (attempts={attempt})."
+                )
+
+            print(f"Received 429. Backing off for {delay:.2f}s (attempt {attempt}/{max_retries})...")
+            time.sleep(delay)
+            continue
+
+        # For other HTTP errors, raise with details
+        resp.raise_for_status()
+
+# Usage
+try:
+    data = call_owm_with_backoff(BASE_URL, PARAMS)
+    print("Weather:", data.get("weather"))
+except Exception as e:
+
+```
 ---
 
 # Status and Error Codes
