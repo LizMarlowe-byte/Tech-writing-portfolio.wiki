@@ -1468,11 +1468,138 @@ where **{BULK_FILE_NAME}** is one of the following five files that contain curre
 |4   |weather_zip.us.json.gz| 41,959 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
 |5   |weather_zip.uk.json.gz| 15,225 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
 
-2. Unpack the downloaded file by using any suitable archiver software.
-   You will then have a JSON or CSV formatted file that is ready to use.
+2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
 
-> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **weather_16.json.gz** and the **CSV** filename for the same data is **weather_16.csv.gz**.
+> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **weather_16.json.gz**, and the **CSV** filename for the same data is **weather_16.csv.gz**.
 
-3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time** in the table in step #1. 
+3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
+   Weather data is updated in these files on a regular basis.
+
+### Get Forecasted Weather Data in Bulk
+
+### Description
+
+You can retrieve and download updated forecasted weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats. 
+
+### Method
+
+GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+
+### URL
+
+https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}
+
+### Request Syntax
+
+```
+
+https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
+
+```
+
+### Query Parameters
+
+|Parameter      |Description                                                                              |Type  |Required|Notes
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
+|`{BULK_FILE-NAME}`|Filename of the file that contains current weather data for the bulk list of locations you want. |number|required|For the list of files, from the [Bulk Download](https://openweathermap.org/bulk#types) page, under **Types of bulk files**, see **Current weather bulks**.   |                                                                         
+|`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
+
+### Sample Request
+
+```
+
+https://bulk.openweathermap.org/snapshot/weather_14.json.gz?appid={API key}
+
+```
+
+### Download the Bulk File
+
+1. As described in [Request Syntax](#request-syntax), construct the API request:
+
+```
+
+https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
+
+```
+
+where **{BULK_FILE_NAME}** is one of the following five files that contain current weather data:
+
+|Seq.|Filename       |Number of Locations      |Updated by UTC Time|Notes
+|:---|:--------------|:------------------------|:------------------|-----------------|
+|1   |weather_14.json.gz| 22,635 cities        |1 time/hour (00:10, 01:10, 02:10,...)|For a list of all cities included in the file, see [Consolidated City List](https://bulk.openweathermap.org/sample/current.city.list.json.gz).|
+|2   |weather_16.json.gz| 209,579 cities       |1 time/hour (00:20, 01:20, 02:20,...)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).|
+|3   |weather_zip.eu.json.gz| 153, 952 EU zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
+|4   |weather_zip.us.json.gz| 41,959 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
+|5   |weather_zip.uk.json.gz| 15,225 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
+
+2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
+
+> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **weather_16.json.gz**, and the **CSV** filename for the same data is **weather_16.csv.gz**.
+
+3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
+   Weather data is updated in these files on a regular basis.
+
+### Get 7-day Archived Weather Data in Bulk
+
+### Description
+
+You can retrieve and download updated 7-day archived weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats. 
+
+### Method
+
+GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+
+### URL
+
+https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}
+
+### Request Syntax
+
+```
+
+https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
+
+```
+
+### Query Parameters
+
+|Parameter      |Description                                                                              |Type  |Required|Notes
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
+|`{BULK_FILE-NAME}`|Filename of the file that contains current weather data for the bulk list of locations you want. |number|required|For the list of files, from the [Bulk Download](https://openweathermap.org/bulk#types) page, under **Types of bulk files**, see **Current weather bulks**.   |                                                                         
+|`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
+
+### Sample Request
+
+```
+
+https://bulk.openweathermap.org/snapshot/weather_14.json.gz?appid={API key}
+
+```
+
+### Download the Bulk File
+
+1. As described in [Request Syntax](#request-syntax), construct the API request:
+
+```
+
+https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
+
+```
+
+where **{BULK_FILE_NAME}** is one of the following five files that contain current weather data:
+
+|Seq.|Filename       |Number of Locations      |Updated by UTC Time|Notes
+|:---|:--------------|:------------------------|:------------------|-----------------|
+|1   |weather_14.json.gz| 22,635 cities        |1 time/hour (00:10, 01:10, 02:10,...)|For a list of all cities included in the file, see [Consolidated City List](https://bulk.openweathermap.org/sample/current.city.list.json.gz).|
+|2   |weather_16.json.gz| 209,579 cities       |1 time/hour (00:20, 01:20, 02:20,...)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).|
+|3   |weather_zip.eu.json.gz| 153, 952 EU zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
+|4   |weather_zip.us.json.gz| 41,959 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
+|5   |weather_zip.uk.json.gz| 15,225 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
+
+2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
+
+> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **weather_16.json.gz**, and the **CSV** filename for the same data is **weather_16.csv.gz**.
+
+3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
    Weather data is updated in these files on a regular basis.
 
