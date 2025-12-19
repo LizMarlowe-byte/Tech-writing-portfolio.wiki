@@ -664,9 +664,9 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 |`lat`          |Latitude coordinate of the location for which you want to retrieve current weather data. |number|required|
 |`lon`          |Longitude coordinate of the location for which you want to retrieve current weather data.|number|required|                                                                                 
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
-|`mode`         |Format of the response.                                                                  |string|optional|Valid values: `xml` or `html`.   If you do not use the `mode` parameter, the response is in JSON format by default.
-|`units`        |Units of measurement displayed in the response.                                          |string|optional|Valid values: `standard`, `metric`, and `imperial`. If you do not use the `units` parameter, `standard` units are applied by default.
-|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is `en`.
+|`mode`         |Format of the response.                                                                  |string|optional|Valid values: **xml** or **html**.   If you do not use the `mode` parameter, the response is in JSON format by default.
+|`units`        |Units of measurement displayed in the response.                                          |string|optional|Valid values: **standard**, **metric**, and **imperial**. If you do _not_ use the `units` parameter, **standard** units are applied by default.
+|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.
 
 
 ### Sample Request
