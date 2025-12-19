@@ -62,11 +62,11 @@ https://sandbox.api.openweathermap.org
 
 # Authentication
 
-The OpenWeatherMap API uses [API keys](#create-more-api-keys) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
+The OpenWeatherMap API uses [API keys](#create-more-api-keys) to authenticate requests. All API requests _must_ be made over HTTPS. Calls made over plain HTTP and API requests without authentication _will fail_.
 
 ## Headers
 
-Instead of using a dedicated header for authentication, you can enter your API key as a query parameter in requests.
+Instead of using a dedicated header for authentication, enter your API key as a query parameter in requests.
 
 For example:
 
@@ -88,7 +88,7 @@ For authenticated users, the rate limit for the OpenWeatherMap API is 1,000 API 
 
 ## Subscription Plans
 
-Each tier offers specific rate limits and monthly quotas:
+Each tier offers specific rate limits and monthly quotas for API calls:
 
 |Plan           |Calls Per Minute|Monthly Call Limit|
 |:--------------|:-----------------------|:-------------|
@@ -101,7 +101,7 @@ Each tier offers specific rate limits and monthly quotas:
 
 ## Handling 429 Errors (Too Many Requests)
 
-If your application exceeds per‑minute or daily quotas, the API responds with HTTP 429. Implement exponential backoff and, when available, honor the `Retry-After` header. Consider caching frequently requested data, batching requests, and choosing a subscription tier aligned with your expected load. If repeated 429s occur, reduce call frequency or upgrade your plan.
+If your application exceeds per‑minute or daily quotas, the API responds with an HTTP 429 error response. Implement exponential backoff and honor the `Retry-After` header (when available). Consider caching frequently requested data and batching requests. In addition, select a subscription tier aligned with your expected load. If repeated 429s occur, reduce call frequency or upgrade your plan.
 
 ### Example: 429 Error Response
 
@@ -207,7 +207,7 @@ For example, the following API request returns 24 hourly forecast entries for Lo
 GET https://api.openweathermap.org/data/2.5/forecast/hourly?q=London&cnt=24&appid=YOUR_API_KEY
 
 ```
-> `cnt` does _not_ implement true pagination. For example, you cannot request "page 2" or use offsets. If you need more data than `cnt` allows, you must construct additional requests with different query parameters (for example, for different time ranges or locations). There is no `limit` parameter in this API.
+> **Note:** `cnt` does _not_ implement true pagination. For example, you cannot request "page 2" or use offsets. If you need more data than `cnt` allows, you must construct additional requests with different query parameters (for example, for different time ranges or locations). There is no `limit` parameter in this API.
 ---
 
 # Getting Started
