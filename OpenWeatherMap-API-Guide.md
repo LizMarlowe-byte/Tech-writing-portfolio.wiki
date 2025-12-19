@@ -1437,7 +1437,7 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
-|`{BULK_FILE-NAME}`|Filename of the file that contains current weather data for the bulk list of locations you want. |number|required|For the list of files, from the [Bulk Download](https://openweathermap.org/bulk#types) page, under **Types of bulk files**, see **Current weather bulks**.   |                                                                         
+|`{BULK_FILE-NAME}`|Filename of the file that contains current weather data for the bulk list of locations you want. |number|required|For the list of files, see [Current weather bulks](https://openweathermap.org/bulk#bulk_current).   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
 ### Sample Request
@@ -1501,14 +1501,14 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
-|`{BULK_FILE-NAME}`|Filename of the file that contains current weather data for the bulk list of locations you want. |number|required|For the list of files, from the [Bulk Download](https://openweathermap.org/bulk#types) page, under **Types of bulk files**, see **Current weather bulks**.   |                                                                         
+|`{BULK_FILE-NAME}`|Filename of the file that contains forecasted weather data for the bulk list of locations you want. |number|required|For the list of files, see [Forecast bulks](https://openweathermap.org/bulk#forecasts).   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
 ### Sample Request
 
 ```
 
-https://bulk.openweathermap.org/snapshot/weather_14.json.gz?appid={API key}
+https://bulk.openweathermap.org/snapshot/hourly1h_zip.eu.json.gz?appid={API key}
 
 ```
 
@@ -1522,19 +1522,19 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 ```
 
-where **{BULK_FILE_NAME}** is one of the following five files that contain current weather data:
+where **{BULK_FILE_NAME}** is one of the following five files that contain forecasted weather data:
 
 |Seq.|Filename       |Number of Locations      |Updated by UTC Time|Notes
 |:---|:--------------|:------------------------|:------------------|-----------------|
-|1   |weather_14.json.gz| 22,635 cities        |1 time/hour (00:10, 01:10, 02:10,...)|For a list of all cities included in the file, see [Consolidated City List](https://bulk.openweathermap.org/sample/current.city.list.json.gz).|
-|2   |weather_16.json.gz| 209,579 cities       |1 time/hour (00:20, 01:20, 02:20,...)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).|
-|3   |weather_zip.eu.json.gz| 153, 952 EU zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
-|4   |weather_zip.us.json.gz| 41,959 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
-|5   |weather_zip.uk.json.gz| 15,225 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
+|1   |hourly1h_14.json.gz| 22,635 cities        |4 times/day (03:00, 09:00, 15:00, 21:00)|For a list of all cities included in the file, see [Consolidated City List](https://bulk.openweathermap.org/sample/current.city.list.json.gz).|
+|2   |hourly1h_16.json.gz| 209,579 cities       |4 times/day (03:00, 09:00, 15:00, 21:00)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).|
+|3   |hourly1h_zip.eu.json.gz| 153, 952 EU zip codes|2 times/day (08:00, 20:00)|
+|4   |hourly1h_zip.us.json.gz| 41,959 US zip codes|2 times/day (08:00, 20:00)|
+|5   |hourly1h_zip.uk.json.gz| 15,225 US zip codes|2 times/day (08:00, 20:00)|
 
 2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
 
-> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **weather_16.json.gz**, and the **CSV** filename for the same data is **weather_16.csv.gz**.
+> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **hourly1h_14.json.gz**, and the **CSV** filename for the same data is **hourly1h_14.csv.gz**.
 
 3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
    Weather data is updated in these files on a regular basis.
@@ -1543,7 +1543,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contain curre
 
 ### Description
 
-You can retrieve and download updated 7-day archived weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats. 
+You can retrieve and download updated 7-day archived weather data (current and forecasted) for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats. 
 
 ### Method
 
@@ -1551,13 +1551,13 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### URL
 
-https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}
+https://bulk.openweathermap.org/archive/{BULK_FILE_NAME}
 
 ### Request Syntax
 
 ```
 
-https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
+https://bulk.openweathermap.org/archive/{BULK_FILE_NAME}?appid={API key}
 
 ```
 
@@ -1565,14 +1565,14 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
-|`{BULK_FILE-NAME}`|Filename of the file that contains current weather data for the bulk list of locations you want. |number|required|For the list of files, from the [Bulk Download](https://openweathermap.org/bulk#types) page, under **Types of bulk files**, see **Current weather bulks**.   |                                                                         
+|`{BULK_FILE-NAME}`|Filename of the file that contains archived weather data for the bulk list of locations you want. |number|required|For the list of files, see [7-day archive of current and forecast weather bulks files](https://openweathermap.org/bulk#bulk_archive).   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
 ### Sample Request
 
 ```
 
-https://bulk.openweathermap.org/snapshot/weather_14.json.gz?appid={API key}
+https://bulk.openweathermap.org/archive/weather_zip_uk_011020_2000.csv.gz?appid={API key}
 
 ```
 
@@ -1586,20 +1586,12 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 ```
 
-where **{BULK_FILE_NAME}** is one of the following five files that contain current weather data:
+where **{BULK_FILE_NAME}** is one of the files that contains a [7-day archive](https://openweathermap.org/bulk#bulk_archive) of current and forecast weather data.
 
-|Seq.|Filename       |Number of Locations      |Updated by UTC Time|Notes
-|:---|:--------------|:------------------------|:------------------|-----------------|
-|1   |weather_14.json.gz| 22,635 cities        |1 time/hour (00:10, 01:10, 02:10,...)|For a list of all cities included in the file, see [Consolidated City List](https://bulk.openweathermap.org/sample/current.city.list.json.gz).|
-|2   |weather_16.json.gz| 209,579 cities       |1 time/hour (00:20, 01:20, 02:20,...)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).|
-|3   |weather_zip.eu.json.gz| 153, 952 EU zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
-|4   |weather_zip.us.json.gz| 41,959 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
-|5   |weather_zip.uk.json.gz| 15,225 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
 
 2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
 
-> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **weather_16.json.gz**, and the **CSV** filename for the same data is **weather_16.csv.gz**.
+> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **hourly1h_zip_eu_011025_2015.json.gz**, and the **CSV** filename for the same data is **hourly1h_zip_eu_011025_2015.csv.gz**.
 
-3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
-   Weather data is updated in these files on a regular basis.
+3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Available data per day, UTC time**, in the table on the page, [7-day archive of current and forecast weather bulks files](https://openweathermap.org/bulk#bulk_archive). Weather data is updated in these files on a regular basis.
 
