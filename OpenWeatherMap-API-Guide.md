@@ -302,11 +302,11 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 # Tutorial: Get a 5-Day Forecast for a City
 
-## Introduction**
+## Introduction
 
 This tutorial describes how to retrieve a 5-day forecast for a specific city. It involves sending a GET request and verifying that the OpenWeatherMap API returns a valid response.
 
-## Prerequisites**
+## Prerequisites
 
 Verify that you've completed all of the [Getting Started](#getting-started) tasks, including creating an account and getting an API key.
 
