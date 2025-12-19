@@ -314,7 +314,7 @@ Verify that you've completed all of the [Getting Started](#getting-started) task
 
 To retrieve any type of weather data, the OpenWeatherMap API requires that you specify the location by geographic coordinates (latitude and longitude) and not by location name. 
 
-Since most people do not know the geographic coordinates of locations by memory, the OpenWeatherMap API supports an API call that allows you to retrieve this data for any location. To limit the number of locations with the same name returned in the API response, use the `limit` parameter.
+Since most people do not know the geographic coordinates of locations by memory, there is an API call that allows you to retrieve this data for any location. To limit the number of locations with the same name returned in the API response, use the `limit` parameter.
 
 For this purpose, use the following API request syntax:
 
@@ -329,7 +329,7 @@ http://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{country
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
 |`q`          |City name, state code (only for the US), and country code, divided by a comma. |string|required|
-|`limit`      |Maximum number of locations returned in the API response.|number|required|                                                                                 
+|`limit`      |Maximum number of locations with the same name returned in the API response.|number|required|                                                                                 
 |`appid`      |Your unique API key, which you can access on your account page.                          |string|optional|
 
 
@@ -374,7 +374,7 @@ Based on this response, the geographic coordinates for London, England are: `lat
 
 ## Step 2: Retrieve a 5-Day Forecast for London, England
 
-Now that you know the geographic coordinates for the location for which you want to retrieve weather forecast data, construct another API request that specifies retrieving the 5-day forecast for this location.
+Now that you know the geographic coordinates you need, construct another API request that specifies retrieving the 5-day forecast for this location.
 
 For example:
 
