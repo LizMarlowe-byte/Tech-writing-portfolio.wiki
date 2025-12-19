@@ -1,5 +1,5 @@
 :warning: **DISCLAIMER**  
-This API guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current or complete functionality. For comprehensive, accurate and up-to-date information, refer to the official project repository and documentation for the API.
+This API guide is based on a real commercial API and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current or complete functionality. For comprehensive, accurate and up-to-date information, refer to the official project repository and documentation for the API.
 
 ***
 
@@ -19,11 +19,22 @@ This API guide is based on a real open-source application and was created exclus
 
 # Overview
 
-The _OpenWeatherMap_ API is an open-source weather data application that allows you to retrieve comprehensive weather data sourced from global and local models, satellites, radars, and weather stations. You can use the OpenWeatherMap API to get all types of weather data for any location on the globe, including current weather, hourly and daily forecasts, historical weather data, and a bulk list of a variety of weather forecasts in multiple locations.
+The _OpenWeatherMap_ API is a weather data service that provides access to comprehensive data sourced from global and local models, satellites, radars, and weather stations. Developers can use the API to retrieve current weather conditions, hourly and daily forecasts, historical data, and bulk weather information for multiple locations worldwide.
 
-You can use the data retrieved from OpenWeatherMap to build real-time weather dashboards for websites or applications, check weather forecasts for outdoor events and trigger contingency plans if extreme conditions are predicted, monitor temperature, precipitation, and humidity for crop management, optimize delivery routes considering weather hazards for transportation, adjust energy consumption based on temperature trends, and send alerts for severe weather conditions (such as storms, hurricanes, and floods) for emergency and safety systems.
+## Common Use Cases
 
-The OpenWeatherMap API is organized around REST. It has resource-oriented URLs, form-encoded request bodies, returns JSON-encoded responses, and uses standard HTTP response codes and authentication. Data is available in JSON, XML, or HTML formats.
+- Build real-time weather dashboards for websites or applications.
+- Check weather forecasts for outdoor events and trigger contingency plans for extreme conditions.
+- Monitor temperature, precipitation, and humidity for agriculture and crop management.
+- Optimize delivery routes considering weather hazards for transportation.
+- Adjust energy consumption based on temperature trends.
+- Send emergency alerts for severe weather conditions, such as storms, hurricanes, and floods.
+
+## Technical Details
+
+- Organized around REST principles with resource-oriented URLs.
+- Supports JSON by default, with optional XML and HTML formats.
+- Uses form-encoded request bodies, standard HTTP response codes and API key-based authentication.
 
 ---
 
