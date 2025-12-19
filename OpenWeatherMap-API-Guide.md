@@ -149,7 +149,7 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 
 The OpenWeatherMap API does _not_ support traditional pagination mechanisms, such as `limit`, `offset`, or `page` parameters. Instead, it provides a simple way to control the number of results returned using the `cnt` parameter on certain endpoints.
 
-How `cnt` Works
+## How `cnt` Works
 
 The `cnt` parameter specifies the maximum number of data points to return in the response. 
 
