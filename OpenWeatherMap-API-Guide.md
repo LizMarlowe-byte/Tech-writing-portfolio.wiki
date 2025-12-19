@@ -959,7 +959,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`cnt`          |Number of timestamps returned in the API response.                                        |integer |      |
 |`list`         |Top-level `list` key.                                                                     |string| |
 |`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |string| |Values are in UTC time zone.|
-|`list.main`| Top-level of the list for the specified hourly forecast.                                     |string|         |
+|`list.main`| Top-level `main` key.                                                                        |string|         |
 |`list.main.temp`| Forecasted temperature of the location for the specified hour.                          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.         |
 |`list.main.feels_like`| Forecasted temperature of the location for the specified hour. This temperature parameter accounts for the human perception of weather. |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.           |
 |`list main.temp_min`| Forecasted minimum temperature of the location for the specified hour.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
@@ -968,24 +968,24 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.main.humidity`| Forecasted percentage of humidity in the air of the location for the specified hour.    |number|          |
 |`list.main.sea_level`| Forecasted atmospheric pressure at sea level of the location for the specified hour.   |number|          |
 |`list.main.grnd_level`| Forecasted atmospheric pressure at ground level of the location for the specified hour.|number|          |
-|`list.weather`      |Top-level `weather` key of the list for the specified hourly forecast.               |string  |      |
+|`list.weather`      |Top-level `weather` key.                                                               |string  |      |
 |`list.weather.id`   |ID of the weather condition group for the specified hourly forecast.                 |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`list.weather.main` |Group of weather conditions for the specified hourly forecast.                       |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`list.weather.description`|Description of the weather condition group for the specified hourly forecast.  |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
 |`list.weather.icon`| ID of the weather icon for the specified hourly forecast.                            |string|                   |
-|`list.clouds`| Top-level `clouds` key for the specified hourly forecast.                                  |string|                   |
+|`list.clouds`| Top-level `clouds` key.                                  |string|                   |
 |`list.clouds.all`| Current percentage of cloudiness for the specified hourly forecast.                    |number|                   |
-|`list.wind`| Top-level `wind` key for the specified hourly forecast.                                      |string|                  |
+|`list.wind`| Top-level `wind` key.                                      |string|                  |
 |`list.wind.speed`| Forecasted wind speed of the location for the specified hour.                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`list.wind.deg`| Forecasted wind direction of the location for the specified hour.                        |number| Value is in meteorological degrees.
 |`list.wind.gust`| Forecasted wind gust of the location for the specified hour.                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
-|`list.rain`| Top-level `rain` key for the specified hourly forecast.                                      |string|
+|`list.rain`| Top-level `rain` key.                                      |string|
 |`list.rain.1h`| Forecasted volume of precipitation of the location for the specified hour.                |number| Unit of measurement is **mm/h**.|
-|`list.snow`| Top-level `snow` key for the specified hourly forecast.                                      |string|                     |
+|`list.snow`| Top-level `snow` key.                                      |string|                     |
 |`list.snow.1h`| Forecasted volume of snow of the location for the specified hour.                         |number| Unit of measurement is **mm/h**.|
 |`list.visibility`| Forecasted visibility factor of the location for the specified hour, measured in kilometers (km). |number|Maximum value: **10 km**.
 |`list.pop`| Probability of precipitation of the location for the specified hour.                            |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation for the specified hour.
-|`list.sys`| Top-level `sys` key for the specified hourly forecast.                                        |string|                    |
+|`list.sys`| Top-level `sys` key.                                        |string|                    |
 |`list.sys.pod`| Part of the day for the specified hourly forecast.                                        |string| Valid values: **n** and **d**, where **n**=night and **d**=day.|
 |`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone.|
 
