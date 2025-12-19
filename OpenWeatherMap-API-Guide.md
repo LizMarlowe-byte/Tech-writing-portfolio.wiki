@@ -300,17 +300,15 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 ---
 
-# Tutorials
-
-## {Tutorial Title, such as Add Your First User to the Database}
+# Tutorial: Get Current Weather for a City
 
 ## Introduction**
 
-{Describe the goal of the tutorial. For example: _This tutorial describes how to set up your authentication, send a `POST` request, and verify that a new user has been successfully added to your database._)
+This tutorial describes how to retrieve the current weather for a specific city. It involves sending a GET request and verifying that the OpenWeatherMap API returns a valid response.
 
 ## Prerequisites**
 
-{Define what the user needs before starting, with a link to the necessary tools or resources. For example: _1. An API Key (obtain from your developer dashboard). 2. A command-line tool like curl or an API client like Postman._}
+Verify that you've completed all of the [Getting Started](#getting-started) tasks, including creating an account and getting an API key.
 
 ## Step 1: {Title of Step 1}. For example: _Authenticate Your Request_.**
 
