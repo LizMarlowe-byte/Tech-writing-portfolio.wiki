@@ -1437,7 +1437,7 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
-|`{BULK_FILE-NAME`|Name of the file name that contains current weather data for the bulk list of locations you want. |number|required|From the [Bulk Download](https://openweathermap.org/bulk#types) page, under **Types of bulk files**, see **Current weather bulks**.   |                                                                         
+|`{BULK_FILE-NAME}`|Filename of the file that contains current weather data for the bulk list of locations you want. |number|required|For the list of files, from the [Bulk Download](https://openweathermap.org/bulk#types) page, under **Types of bulk files**, see **Current weather bulks**.   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
 ### Sample Request
@@ -1462,8 +1462,8 @@ where **{BULK_FILE_NAME}** is one of the following five files that contain curre
 
 |Seq.|Filename       |Number of Locations      |Updated by UTC Time|Notes
 |:---|:--------------|:------------------------|:------------------|-----------------|
-|1   |weather_14.json.gz| 22,635 cities        |1 time/hour (00:10, 01:10, 02:10,...)|For a list of all cities included in the file, see [Consolidated City List](https://bulk.openweathermap.org/sample/current.city.list.json.gz).
-|2   |weather_16.json.gz| 209,579 cities       |1 time/hour (00:20, 01:20, 02:20,...)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).
+|1   |weather_14.json.gz| 22,635 cities        |1 time/hour (00:10, 01:10, 02:10,...)|For a list of all cities included in the file, see [Consolidated City List](https://bulk.openweathermap.org/sample/current.city.list.json.gz).|
+|2   |weather_16.json.gz| 209,579 cities       |1 time/hour (00:20, 01:20, 02:20,...)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).|
 |3   |weather_zip.eu.json.gz| 153, 952 EU zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
 |4   |weather_zip.us.json.gz| 41,959 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
 |5   |weather_zip.uk.json.gz| 15,225 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
