@@ -300,80 +300,267 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 ---
 
-# Tutorial: Get Current Weather for a City
+# Tutorial: Get a 5-Day Forecast for a City
 
 ## Introduction**
 
-This tutorial describes how to retrieve the current weather for a specific city. It involves sending a GET request and verifying that the OpenWeatherMap API returns a valid response.
+This tutorial describes how to retrieve a 5-day forecast for a specific city. It involves sending a GET request and verifying that the OpenWeatherMap API returns a valid response.
 
 ## Prerequisites**
 
 Verify that you've completed all of the [Getting Started](#getting-started) tasks, including creating an account and getting an API key.
 
-## Step 1: {Title of Step 1}. For example: _Authenticate Your Request_.**
+## Step 1: Get Geographic Coordinates of a Location
 
-Set up the `Authorization` header to `Bearer YOUR_API_KEY.`:
+To retrieve any type of weather data, the OpenWeatherMap API requires that you specify the location by geographic coordinates (latitude and longitude) and not by location name. 
+
+Since most people do not know the geographic coordinates of locations by memory, the OpenWeatherMap API supports an API call that allows you to retrieve this data for any location. To limit the number of locations with the same name returned in the API response, use the `limit` parameter.
+
+For this purpose, use the following API request syntax:
 
 ```
 
-Authorization: Bearer YOUR_API_KEY
+http://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{country code}&limit={limit}&appid={API key}
 
 ```
 
-## Step 2: {Title of Step 2}. For example: _Format the Request Body_.**
+**Query Parameters**
 
-Create a JSON object with required user details:
+|Parameter      |Description                                                                              |Type  |Required|Notes                     |
+|:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
+|`q`          |City name, state code (only for the US), and country code, divided by a comma. |string|required|
+|`limit`      |Maximum number of locations returned in the API response.|number|required|                                                                                 
+|`appid`      |Your unique API key, which you can access on your account page.                          |string|optional|
 
-```json
+
+**Sample Request**
+
+For example, to retrieve the geographic coordinates for the city of London in England, construct the following API request:
+
+```
+
+http://api.openweathermap.org/geo/1.0/direct?q=London&limit=5&appid={API key}
+
+```
+
+The API response will be similar to the following:
+
+```
+                
+[
+   {
+      "name":"London",
+      "local_names":{
+         "ms":"London",
+         "gu":"લંડન"
+      },
+      {
+      "lat":51.5156177,
+      "lon":-0.0919983,
+      "country":"GB",
+      "state":"England"
+   },
+   {
+      "name":"London",
+      "lat":37.1289771,
+      "lon":-84.0832646,
+      "country":"US",
+      "state":"Kentucky"
+   }
+]
+
+```
+Based on this response, the geographic coordinates for London, England are: `lat`:**51.5156177** and `lon`:**-0.0919983**.
+
+## Step 2: Retrieve a 5-Day Forecast for London, England
+
+Now that you know the geographic coordinates for the location for which you want to retrieve weather forecast data, construct another API request that specifies retrieving the 5-day forecast for this location.
+
+For example:
+
+```
+api.openweathermap.org/data/2.5/forecast?lat=51.5156177&lon=-0.0919983&cnt=5&appid={API key}
+
+```
+
+Where:
+
+- `lat`: Latitude for London (51.5156177).
+- `lon`: Longitude for London (-0.0919983).
+- `cnt`: Number of timestamps returned in the API response. (Since we want to retrieve a 5-day forecast, we are specifying to receive 5 timestamps or 5 days of weather data.)
+- `appid`: Your unique API key.
+
+
+## Step 3: Verify that the Response is Successful
+
+A successful response returns a 200 HTTP status code and JSON objects containing the 5-day forecast data:
+
+```
+      
 {
-   "name": "Jane Doe",
-
-  "email": "jane@example.com"
+   
+   "cnt": 05,
+  "list": [
+    {
+      "dt": 1661871600,
+      "main": {
+        "temp": 296.76,
+        "feels_like": 296.98,
+        "temp_min": 296.76,
+        "temp_max": 297.87,
+        "pressure": 1015,
+        "sea_level": 1015,
+        "grnd_level": 933,
+        "humidity": 69,
+        "temp_kf": -1.11
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10d"
+        }
+      ],
+      "clouds": {
+        "all": 100
+      },
+      "wind": {
+        "speed": 0.62,
+        "deg": 349,
+        "gust": 1.18
+      },
+      "visibility": 10000,
+      "pop": 0.32,
+      "rain": {
+        "3h": 0.26
+      },
+      "sys": {
+        "pod": "d"
+      },
+      "dt_txt": "2022-08-30 15:00:00"
+    },
+    {
+      "dt": 1661882400,
+      "main": {
+        "temp": 295.45,
+        "feels_like": 295.59,
+        "temp_min": 292.84,
+        "temp_max": 295.45,
+        "pressure": 1015,
+        "sea_level": 1015,
+        "grnd_level": 931,
+        "humidity": 71,
+        "temp_kf": 2.61
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10n"
+        }
+      ],
+      "clouds": {
+        "all": 96
+      },
+      "wind": {
+        "speed": 1.97,
+        "deg": 157,
+        "gust": 3.39
+      },
+      "visibility": 10000,
+      "pop": 0.33,
+      "rain": {
+        "3h": 0.57
+      },
+      "sys": {
+        "pod": "n"
+      },
+      "dt_txt": "2022-08-30 18:00:00"
+    },
+    {
+      "dt": 1661893200,
+      "main": {
+        "temp": 292.46,
+        "feels_like": 292.54,
+        "temp_min": 290.31,
+        "temp_max": 292.46,
+        "pressure": 1015,
+        "sea_level": 1015,
+        "grnd_level": 931,
+        "humidity": 80,
+        "temp_kf": 2.15
+      },
+      "weather": [
+        {
+          "id": 500,
+          "main": "Rain",
+          "description": "light rain",
+          "icon": "10n"
+        }
+      ],
+      "clouds": {
+        "all": 68
+      },
+      "wind": {
+        "speed": 2.66,
+        "deg": 210,
+        "gust": 3.58
+      },
+      "visibility": 10000,
+      "pop": 0.7,
+      "rain": {
+        "3h": 0.49
+      },
+      "sys": {
+        "pod": "n"
+      },
+      "dt_txt": "2022-08-30 21:00:00"
+    },
+    ....
+    {
+      "dt": 1662292800,
+      "main": {
+        "temp": 294.93,
+        "feels_like": 294.83,
+        "temp_min": 294.93,
+        "temp_max": 294.93,
+        "pressure": 1018,
+        "sea_level": 1018,
+        "grnd_level": 935,
+        "humidity": 64,
+        "temp_kf": 0
+      },
+      "weather": [
+        {
+          "id": 804,
+          "main": "Clouds",
+          "description": "overcast clouds",
+          "icon": "04d"
+        }
+      ],
+      "clouds": {
+        "all": 88
+      },
+      "wind": {
+        "speed": 1.14,
+        "deg": 17,
+        "gust": 1.57
+      },
+      "visibility": 10000,
+      "pop": 0,
+      "sys": {
+        "pod": "d"
+      },
+      "dt_txt": "2022-09-04 12:00:00"
+    }
+  ]
+  }
 }
+        
 ```
-
-## Step 3: {Title of Step 3}. For example: _Structure and Send the Request_.**
-
-Use curl to send the POST request to the endpoint:
-
-```
-
-curl -X POST https://api.example.com/v1/users \
-
--H "Authorization: Bearer YOUR_API_KEY" \
-
--H "Content-Type: application/json" \
-
--d '{
-
-      "name": "Jane Doe",
-
-      "email": "jane@example.com"
-}'
-
-```
-
-## Step 4: {Title of Step 4}. For example: _Verify the response_.**
-
-Verify that the response is successful. 
-
-A successful response returns a 201 Created status code and a JSON object containing the new user's ID:
-
-```json
-{
-
-   "id": "user_abc123",
-   "name": "Jane Doe",
-   "email": "jane@example.com"
-}
-
-```
-
-**Next Steps**
-
-{Include a link to the next logical task, or to more complex functionality.}
-
----
+> For more information about each endpoint in the API response, see [API Reference](#api-reference).
 
 # API Reference
 
