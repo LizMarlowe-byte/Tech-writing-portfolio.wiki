@@ -777,9 +777,9 @@ https://api.openweathermap.org/data/2.5/forecast/hourly?lat={lat}&lon={lon}&appi
 |`lat`          |Latitude coordinate of the location for which you want to retrieve hourly weather data. |number|required|
 |`lon`          |Longitude coordinate of the location for which you want to retrieve hourly weather data.|number|required|                                                                                 
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
-|`mode`         |Format of the response.                                                                  |string|optional|Valid values: `xml` or `json`.   If you do not use the `mode` parameter, the response is in JSON format by default.
+|`mode`         |Format of the response.                                                                  |string|optional|Valid values: **xml** or **json**.   If you do not use the `mode` parameter, the response is in JSON format by default.
 |`cnt`          |Limits the number of timestamps (hourly forecasts) returned in the response.           |integer|optional|For more information, see [Limitation of results](https://openweathermap.org/api/hourly-forecast#limit).                           |
-|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is `en`.          |
+|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.          |
 
 
 ### Sample Request
