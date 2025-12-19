@@ -216,19 +216,19 @@ Create an account, which generates your API key. You can create additional API k
 
 **Topics**:
 
-- [Create an account](#create-an-account)
-- [Create more API keys](#create-more-api-keys)
-- [Get started using the OpenWeatherMap API](#get-started-using-the-OpenWeather-API)
+- [Create an Account](#create-an-account)
+- [Create More API Keys](#create-more-api-keys)
+- [Get Started Using the OpenWeatherMap API](#get-started-using-the-OpenWeather-API)
 
-## Create an account
+## Create an Account
 
-To get started using the OpenWeatherMap API, create an account. Upon account creation, the system generates your API key.
+To get started using the OpenWeatherMap API, create an account. Once your account is created, the system generates your default API key.
 
 **Procedure**:
 
 1. Go to the OpenWeatherMap [Create New Account](https://home.openweathermap.org/users/sign_up) page.
 
-2. On the **Create New Account** page, fill in your username, email address, and password.
+2. On the **Create New Account** page, enter your username, email address, and password.
 
 3. Select **Create Account**.
 
@@ -249,7 +249,7 @@ To get started using the OpenWeatherMap API, create an account. Upon account cre
 > **Note:** Always make sure to use your API key in every API call.
 
 
-## Create more API keys
+## Create More API Keys
 
 When you created your account, the OpenWeatherMap API generated a default API key for you. If needed, you can create additional API keys.
 
@@ -269,7 +269,7 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 ---
 
-## Get started using the OpenWeatherMap API
+## Get Started Using the OpenWeatherMap API
 
 To get started using the OpenWeatherMap API, you can use your API key and test it with curl (Client URL). 
 
@@ -582,11 +582,22 @@ A successful response returns a 200 HTTP status code and JSON objects containing
 }
         
 ```
-> For more information about each endpoint in the API response, see [API Reference](#api-reference).
+> **Note:** For more information about each endpoint in the API response, see [API Reference](#api-reference).
 
 # API Reference
 
-The API Reference provides detailed information about each API call, grouped by collection. Each API call includes query parameters, request and response formats, and example payloads.
+The API Reference provides detailed information about each API request, grouped by collection. 
+
+Each API request includes the following data:
+
+- Description or purpose of the API request
+- HTTP method (GET for all OpenWeatherMap API requests)
+- URL
+- Request syntax
+- Query parameters
+- Sample request
+- Sample response
+- Response elements
 
 ## HTTP Methods in OpenWeatherMap 
 
@@ -628,7 +639,7 @@ API requests related to retrieving current and forecast weather data. You can re
 
 ### Description
 
-Use geographical coordinates (latitude and longitude) to retrieve current weather data for any location on Earth. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
+Use geographical coordinates (latitude and longitude) to retrieve current weather data for any location on the globe. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
 
 ### Method
 
