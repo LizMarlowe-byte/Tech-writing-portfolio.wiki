@@ -1458,7 +1458,7 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 ```
 
-where **{BULK_FILE_NAME}** is one of the following five files that contain current weather data:
+where **{BULK_FILE_NAME}** is one of the following five files that contains current weather data:
 
 |Seq.|Filename       |Number of Locations      |Updated by UTC Time|Notes
 |:---|:--------------|:------------------------|:------------------|-----------------|
@@ -1522,7 +1522,7 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 ```
 
-where **{BULK_FILE_NAME}** is one of the following five files that contain forecasted weather data:
+where **{BULK_FILE_NAME}** is one of the following five files that contains forecasted weather data:
 
 |Seq.|Filename       |Number of Locations      |Updated by UTC Time|Notes
 |:---|:--------------|:------------------------|:------------------|-----------------|
