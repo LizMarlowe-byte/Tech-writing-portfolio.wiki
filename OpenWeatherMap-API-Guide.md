@@ -1183,7 +1183,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 
 ## Historical Weather Data
 
-API requests related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific past date range.
+API requests related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific time period in the past.
 
 ### API Requests
 
@@ -1216,12 +1216,12 @@ https://history.openweathermap.org/data/2.5/history/city?lat={lat}&lon={lon}&app
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
-|`lat`          |Latitude coordinate of the location for which you want to retrieve hourly historical weather data. |number|required|
-|`lon`          |Longitude coordinate of the location for which you want to retrieve hourly historical data.|number|required| 
+|`lat`          |Latitude coordinate of the location. |number|required|
+|`lon`          |Longitude coordinate of the location.|number|required| 
 |`type`         |Type of historical data you want to retrieve.                                            |string| required| The value for this parameter should be: `hour`.|                                                                                
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
-|`start`         |Start date of the date range for which you want to retrieve data.                       |string|optional|Dates are in unix time, UTC time zone. For example: 1369728000.
-|`end`        |End date of the date range for which you want to retrieve data.                       |string|optional|Dates are in unix time, UTC time zone. For example: 1369728000.
+|`start`         |Start date from which you want to retrieve data.                       |string|optional|Dates are in unix time, UTC time zone. For example: 1369728000.
+|`end`        |End date until which you want to retrieve data.                       |string|optional|Dates are in unix time, UTC time zone. For example: 1369728000.
 |`cnt`         |Number of timestamps returned in the API response.                                    |string|optional|Displays one item of data per hour. Can be used instead of the parameter, `end`.
 
 
@@ -1319,7 +1319,7 @@ Using this endpoint, you can request basic statistical data for the following we
 
 All statistical weather data can only be obtained in JSON format. The frequency of the data update is 1 hour.
 
-> This API endpoint does _not_ return real historical data. It returns statistically calculated data based on real historical data for a specific period of time.
+> **Note:** This API endpoint does _not_ return real historical data. It returns statistically calculated data based on real historical data for a specific period of time.
 
 ### Method
 
@@ -1341,8 +1341,8 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat={lat}&lon={lon}&
 
 |Parameter      |Description                                                                              |Type  |Required|
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------| 
-|`lat`          |Latitude coordinate of the location for which you want to retrieve annual statistical historical weather data. |number|required|
-|`lon`          |Longitude coordinate of the location for which you want to retrieve annual statistical data.|number|required|                                                                             
+|`lat`          |Latitude coordinate of the location. |number|required|
+|`lon`          |Longitude coordinate of the location.|number|required|                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
 
 ### Sample Request
@@ -1435,8 +1435,8 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
 |`result`       |Top-level `result` key.                                                                   |string|        |
-|`result.month` |Month in the current year of the statistical data.                                        |integer|       |
-|`result.day`   |Day of the month in the current year of the statistical data.                             |integer|       |
+|`result.month` |Number of the month for which you want to retrieve the statistical data.                  |integer|For example, to retrieve data for January, the value is **1**.      |
+|`result.day`   |Number of the day in the month for which you want to retrieve the statistical data.       |integer|For example, to retrieve data for the 14th day of the month, the value is **14**.         |
 |`result.temp`  |Top-level `temp` key.                                                                     |string|        |
 |`result.temp.record_min`|Absolute minimum temperature on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
 |`result.temp.record_max`|Absolute maximum temperature on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
@@ -1510,12 +1510,12 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
-|`lat`          |Latitude coordinate of the location for which you want to retrieve accumulated temperature data. |number|required|    |
-|`lon`          |Longitude coordinate of the location for which you want to retrieve accumulated temperature data.|number|required|    |                                                                             
+|`lat`          |Latitude coordinate of the location. |number|required|    |
+|`lon`          |Longitude coordinate of the location.|number|required|    |                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
-|`start`        |Start date of the specified date range.                                                  |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        |
-|`end`          |End date of the specified date range.                                                    |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        |
-|`threshold`    |Minimum temperature by which to retrieve accumulated temperature data.            |number|optional| All values smaller than the set value for `threshold` are not included in the accumulated temperature data.       |
+|`start`        |Start date from which you want to retrieve data.                                                  |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        |
+|`end`          |End date until which you want to retrieve data.                                                    |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        |
+|`threshold`    |Minimum temperature by which to retrieve accumulated temperature data.            |number|optional| All values smaller than the set value for `threshold` are _not_ included in the accumulated temperature data.       |
 
 ### Sample Request
 
@@ -1536,7 +1536,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 },
                                                    
 ```     
-> This sample response shows an example object within a larger JSON response. In the actual JSON response, multiple date objects within the specified date range are returned. For example, if the date range is 4/1/2025-4/15/2025, the JSON response includes 15 objects with accumulated temperature data for each date from 4/1/2025-4/15/2025.         
+> **Note:** This sample response shows an example object within a larger JSON response. In the actual JSON response, multiple date objects within the specified date range are returned. For example, if the date range is 4/1/2025-4/15/2025, the JSON response includes 15 objects with accumulated temperature data for each date from 4/1/2025-4/15/2025.         
 
 ### Response Elements
 
@@ -1570,11 +1570,11 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
-|`lat`          |Latitude coordinate of the location for which you want to retrieve accumulated precipitation data. |number|required|    |
-|`lon`          |Longitude coordinate of the location for which you want to retrieve accumulated precipitation data.|number|required|    |                                                                             
+|`lat`          |Latitude coordinate of the location. |number|required|    |
+|`lon`          |Longitude coordinate of the location.|number|required|    |                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
-|`start`        |Start date of the specified date range.                                                  |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        |
-|`end`          |End date of the specified date range.                                                    |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        |
+|`start`        |Start date from which you want to retrieve data.                                         |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        
+|`end`          |End date until which you want to retrieve data.                                          |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        
 
 ### Sample Request
 
@@ -1593,7 +1593,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 },  
                                                    
 ```    
-> This sample response shows an example object within a larger JSON response. In the actual JSON response, multiple date objects within the specified date range are returned. For example, if the date range is 4/1/2025-4/15/2025, the JSON response includes 15 objects with accumulated precipitation data for each date from 4/1/2025-4/15/2025.          
+> **Note:** This sample response shows an example object within a larger JSON response. In the actual JSON response, multiple date objects within the specified date range are returned. For example, if the date range is 4/1/2025-4/15/2025, the JSON response includes 15 objects with accumulated precipitation data for each date from 4/1/2025-4/15/2025.          
 
 ### Response Elements
 
@@ -1607,7 +1607,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 
 ## Bulk Download of Weather Data
 
-API requests related to retrieving and downloading updated current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.
+API requests related to retrieving and downloading up-to-date current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.
 
 ### API Requests
 
@@ -1672,14 +1672,14 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains curr
 
 2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
 
-> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **weather_16.json.gz**, and the **CSV** filename for the same data is **weather_16.csv.gz**.
+> **Note:** All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **weather_16.json.gz**, and the **CSV** filename for the same data is **weather_16.csv.gz**.
 
 3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
    Weather data is updated in these files on a regular basis.
 
 ### Get Forecasted Weather Data in Bulk
 
-You can retrieve and download updated forecasted weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats. 
+You can retrieve and download up-to-date forecasted weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats. 
 
 ### Method
 
@@ -1734,7 +1734,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains fore
 
 2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
 
-> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **hourly1h_14.json.gz**, and the **CSV** filename for the same data is **hourly1h_14.csv.gz**.
+> **Note:** All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **hourly1h_14.json.gz**, and the **CSV** filename for the same data is **hourly1h_14.csv.gz**.
 
 3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
    Weather data is updated in these files on a regular basis.
@@ -1789,7 +1789,7 @@ where **{BULK_FILE_NAME}** is one of the files that contains a [7-day archive](h
 
 2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
 
-> All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **hourly1h_zip_eu_011025_2015.json.gz**, and the **CSV** filename for the same data is **hourly1h_zip_eu_011025_2015.csv.gz**.
+> **Note:** All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **hourly1h_zip_eu_011025_2015.json.gz**, and the **CSV** filename for the same data is **hourly1h_zip_eu_011025_2015.csv.gz**.
 
 3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Available data per day, UTC time**, in the table on the page, [7-day archive of current and forecast weather bulks files](https://openweathermap.org/bulk#bulk_archive). Weather data is updated in these files on a regular basis.
 
