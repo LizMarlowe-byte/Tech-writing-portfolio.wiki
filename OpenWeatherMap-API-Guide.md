@@ -1022,7 +1022,7 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat={lat}&lon={lon}&appid
 |`mode`         |Format of the response.                                                                  |string|optional|Valid values: **xml** or **json**.   If you do _not_ use the `mode` parameter, the response is in JSON format by default.
 |`cnt`          |Limits the number of days returned in the response.                               |integer|optional|For more information, see [Limitation of results](https://openweathermap.org/api/hourly-forecast#limit).                           |
 |`units`        |Unit of measurement applied to values returned in the response.                   |string| optional|Valid values: **standard**, **metric**, and **imperial**. If you do _not_ use the '`units` parameter, the **standard** unit of measurement is applied by default.
-|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is `en`.          |
+|`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.          |
 
 
 ### Sample Request
@@ -1162,31 +1162,31 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`list`         |Top-level `list` key.                                                                     |string| |
 |`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |string| |Values are in UTC time zone.|
 |`list.temp`| Top-level `temp` key.                                     |string|         |
-|`list.temp.day`| Forecasted temperature at 12:00 local time.                                  |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). |
-|`list.temp_min`| Forecasted minimum temperature of the location.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
-|`list.temp.max`| Forecasted maximum temperature of the location.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). 
-|`list.temp.night`| Forecasted temperature at 00:00 local time.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
-|`list.temp.eve`| Forecasted temperature at 18:00 local time.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
-|`list.temp.morn`| Forecasted temperature at 06:00 local time.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
+|`list.temp.day`| Forecasted temperature at 12:00 local time on the specified day.                                  |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). |
+|`list.temp_min`| Forecasted minimum temperature of the location on the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
+|`list.temp.max`| Forecasted maximum temperature of the location on the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). 
+|`list.temp.night`| Forecasted temperature at 00:00 local time on the specified day.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
+|`list.temp.eve`| Forecasted temperature at 18:00 local time on the specified day.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
+|`list.temp.morn`| Forecasted temperature at 06:00 local time on the specified day.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
 |`list.feels_like`| Top-level `list.feels_like` key.                                                           |string| 
-|`list.feels_like.day`| Forecasted temperature at 12:00 local time. This temperature parameter accounts for the human perception of weather.|number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
-|`list.feels_like.night`| Forecasted temperature at 00:00 local time. This temperature parameter accounts for the human perception of weather.|number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
-|`list.feels_like.eve`| Forecasted temperature at 18:00 local time. This temperature parameter accounts for the human perception of weather.|number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
-|`list.feels_like.morn`| Forecasted temperature at 06:00 local time. This temperature parameter accounts for the human perception of weather.|number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
-|`list.pressure`| Forecasted atmospheric pressure at sea level.    |number|          |
-|`list.humidity`| Forecasted percentage of humidity in the air.    |number|          |
+|`list.feels_like.day`| Forecasted temperature at 12:00 local time on the specified day. This temperature parameter accounts for the human perception of weather.|number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
+|`list.feels_like.night`| Forecasted temperature at 00:00 local time on the specified day. This temperature parameter accounts for the human perception of weather.|number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
+|`list.feels_like.eve`| Forecasted temperature at 18:00 local time on the specified day. This temperature parameter accounts for the human perception of weather.|number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
+|`list.feels_like.morn`| Forecasted temperature at 06:00 local time on the specified day. This temperature parameter accounts for the human perception of weather.|number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
+|`list.pressure`| Forecasted atmospheric pressure at sea level on the specified day.    |number|          |
+|`list.humidity`| Forecasted percentage of humidity in the air on the specified day.    |number|          |
 |`list.weather`      |Top-level `weather` key.               |string  |      |
 |`list.weather.id`   |ID of the weather condition group.                 |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`list.weather.main` |Group of weather conditions.                       |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`list.weather.description`|Description of the weather condition group.  |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
 |`list.weather.icon`| ID of the weather icon.                            |string|                   |
-|`list.speed`| Forecasted maximum wind speed.                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
-|`list.deg`| Forecasted wind direction.                        |number| Value is in meteorological degrees.
-|`list.gust`| Forecasted wind gust.                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
-|`list.clouds`| Forecasted percentage of cloudiness.                                      |number|                   |
-|`list.rain`|Forecasted volume of precipitation.                |number| Unit of measurement is **mm/h**.|
-|`list.snow`| Forecasted volume of snow.                         |number| Unit of measurement is **mm/h**.|
-|`list.pop`| Probability of precipitation.                       |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation for the specified day.
+|`list.speed`| Forecasted maximum wind speed on the specified day.                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`list.deg`| Forecasted wind direction on the specified day.                        |number| Value is in meteorological degrees.
+|`list.gust`| Forecasted wind gust on the specified day.                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`list.clouds`| Forecasted percentage of cloudiness on the specified day.                                      |number|                   |
+|`list.rain`|Forecasted volume of precipitation on the specified day.                |number| Unit of measurement is **mm/h**.|
+|`list.snow`| Forecasted volume of snow on the specified day.                         |number| Unit of measurement is **mm/h**.|
+|`list.pop`| Probability of precipitation on the specified day.                       |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation for the specified day.
 
 ### Historical Weather Data
 
