@@ -586,7 +586,11 @@ A successful response returns a 200 HTTP status code and JSON objects containing
 
 # API Reference
 
-The API Reference provides detailed information about each API request, grouped by collection. 
+The API Reference provides detailed information about each API request, grouped by collection:
+
+- [Current and Forecast Weather Data](#current-and-forecast-weather-data)
+- [Historical Weather Data](#historical-weather-data)
+- [Bulk Download of Weather Data](#bulk-download-of-weather-data)
 
 Each API request includes the following data:
 
@@ -618,14 +622,7 @@ If you want to be explicit, you can include **-X GET** but it's _not_ mandatory:
 curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
 
 ```
-
-## API Collections
-
-- [Current and Forecast Weather Data](#current-and-forecast-weather-data)
-- [Historical Weather Data](#historical-weather-data)
-- [Bulk Download of Weather Data](#bulk-download-of-weather-data)
-
-### Current and Forecast Weather Data
+## Current and Forecast Weather Data
 
 API requests related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
 
@@ -748,7 +745,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`clouds`| Top-level `clouds` key.                                                                            |string|
 |`clouds.all`| Current percentage of cloudiness.                                                            |number|
                                             
-### Get Hourly Forecast Data
+## Get Hourly Forecast Data
 
 ### Description
 
@@ -990,7 +987,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone.|
 
 
-### Get Daily Forecast Data
+## Get Daily Forecast Data
 
 ### Description
 
