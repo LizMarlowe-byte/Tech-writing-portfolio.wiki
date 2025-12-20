@@ -1185,7 +1185,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 
 API requests related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific past date range.
 
-**API Requests:**
+### API Requests
 
 - [Get Hourly Historical Weather Data](#get-hourly-historical-weather-data)
 - [Get Aggregated Annual Statistical Weather Data](#get-aggregated-annual-statistical-weather-data)
@@ -1609,7 +1609,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 
 API requests related to retrieving and downloading updated current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.
 
-**API Requests:**
+### API Requests
 
 - [Get Current Weather Data in Bulk](#get-current-weather-data-in-bulk)
 - [Get Forecasted Weather Data in Bulk](#get-forecasted-weather-data-in-bulk)
