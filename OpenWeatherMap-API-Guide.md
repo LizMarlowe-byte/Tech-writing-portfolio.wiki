@@ -592,6 +592,8 @@ The API Reference provides detailed information about each API request, grouped 
 - [Historical Weather Data](#historical-weather-data)
 - [Bulk Download of Weather Data](#bulk-download-of-weather-data)
 
+## API Request Details
+
 Each API request includes the following data:
 
 - Description or purpose of the API request
@@ -626,7 +628,7 @@ curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOU
 
 API requests related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
 
-**API Requests:**
+### API Requests
 
 - [Get Current Weather Data](#get-current-weather-data)
 - [Get Hourly Forecast Data](#get-hourly-forecast-data)
