@@ -6,7 +6,7 @@ This API guide is based on a real commercial API and was created exclusively for
 # Table of Contents
 
 1. [Overview](#overview)
-2. [Base URL](#base-URL)
+2. [Base URL](#base-url)
 3. [Authentication](#authentication)
 4. [Rate Limits](#rate-limits)
 5. [Status and Error Codes](#status-and-error-codes)
@@ -291,9 +291,9 @@ From your [account page](https://home.openweathermap.org/api_keys), copy your AP
 
 To retrieve any type of weather data, the OpenWeatherMap API requires that you specify the location by geographic coordinates (latitude and longitude) and not by location name. 
 
-Since most people do not know the geographic coordinates of locations by memory, there is an API call that allows you to retrieve this data for any location. To limit the number of locations with the same name returned in the API response, use the `limit` parameter.
+Since most people do not know the geographic coordinates of locations by memory, there is an API request that allows you to retrieve this data for any location. To limit the number of locations with the same name returned in the API response, use the `limit` parameter.
 
-For this purpose, use the following API request syntax:
+Run the following request to get coordinates for your city:
 
 ```
 
@@ -312,7 +312,7 @@ http://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{country
 
 **Sample Request**
 
-For example, to retrieve the geographic coordinates for the city of London in England, construct the following API request:
+For example, to retrieve the geographic coordinates for the city of London in England, run the following request:
 
 ```
 
@@ -353,7 +353,7 @@ Based on this response, the geographic coordinates for London, England are: `lat
 
 ## Step 2: Retrieve Current Weather Data for London, England
 
-Now that you know the geographic coordinates you need, construct another API request that specifies retrieving the current weather for London, England.
+Now that you know the geographic coordinates you need, run another API request that specifies retrieving the current weather for London, England.
 
 For example:
 
@@ -371,7 +371,9 @@ Where the query parameters are:
 
 ## Step 3: Verify that the Response is Successful
 
-A successful response returns a 200 HTTP status code and JSON objects containing the current weather for London (using the geographic coordinates):
+A successful response returns a 200 HTTP status code and JSON objects containing the current weather for London (using the geographic coordinates).
+
+Verify that the response is successful:
 
 ```json
 
@@ -1347,7 +1349,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 },
                                                    
 ```     
-> **Note:** > This sample shows a subset of the full response. The actual response includes additional objects for the specified range.        
+> **Note:** This sample shows a subset of the full response. The actual response includes additional objects for the specified range.        
 
 ### Response Elements
 
