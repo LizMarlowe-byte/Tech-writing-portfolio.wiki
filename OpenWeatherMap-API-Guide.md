@@ -349,7 +349,7 @@ The API response will be similar to the following:
 ```
 Based on this response, the geographic coordinates for London, England are: `lat`:**51.5156177** and `lon`:**-0.0919983**.
 
-> **Note:** This example shows a few objects from a larger JSON response. The actual response includes more location objects with the same name (London).
+> **Note:** This sample shows a subset of the full response. The actual response includes additional objects for the specified range.
 
 ## Step 2: Retrieve Current Weather Data for London, England
 
@@ -1347,7 +1347,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 },
                                                    
 ```     
-> **Note:** This sample response shows a single object from a larger JSON response. The actual response includes multiple date objects for the specified date range. For example, if the range is 4/1/2025–4/15/2025, the response contains 15 objects with accumulated temperature data for each date in that range.         
+> **Note:** > This sample shows a subset of the full response. The actual response includes additional objects for the specified range.        
 
 ### Response Elements
 
@@ -1404,7 +1404,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 },  
                                                    
 ```    
-> **Note:** This sample response shows a single object from a larger JSON response. The actual response includes multiple date objects for the specified date range. For example, if the range is 4/1/2025–4/15/2025, the response contains 15 objects with accumulated precipitation data for each date in that range.        
+> **Note:** This sample shows a subset of the full response. The actual response includes additional objects for the specified range.        
 
 ### Response Elements
 
