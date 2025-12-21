@@ -322,7 +322,7 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 ---
 
-# Tutorial: Get a 5-Day Forecast for a City
+# Tutorial: Get Current Weather for a City
 
 This tutorial describes how to retrieve the current weather for a specific city. It involves using your API key and testing it with curl (Client URL) to verify that the OpenWeatherMap API returns a valid response.
 
