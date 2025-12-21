@@ -207,7 +207,7 @@ For example, the following API request returns 24 hourly forecast entries for Lo
 GET https://api.openweathermap.org/data/2.5/forecast/hourly?q=London&cnt=24&appid=YOUR_API_KEY
 
 ```
-> **Note:** `cnt` does _not_ implement true pagination. For example, you cannot request "page 2" or use offsets. If you need more data than `cnt` allows, you must construct additional requests with different query parameters (for example, for different time ranges or locations). There is no `limit` parameter in this API.
+> **Note:** `cnt` does _not_ implement true pagination. For example, you cannot request "page 2" or use offsets. If you need more data than `cnt` allows, you must construct additional requests with different query parameters (for example, for different time ranges or locations).
 ---
 
 # Getting Started
@@ -348,6 +348,8 @@ The API response will be similar to the following:
 
 ```
 Based on this response, the geographic coordinates for London, England are: `lat`:**51.5156177** and `lon`:**-0.0919983**.
+
+> **Note:** This example shows a few objects from a larger JSON response. The actual response includes more location objects with the same name (London).
 
 ## Step 2: Retrieve Current Weather Data for London, England
 
