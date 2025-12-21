@@ -12,7 +12,7 @@ This API guide is based on a real commercial API and was created exclusively for
 5. [Status and Error Codes](#status-and-error-codes)
 6. [Pagination](#pagination)
 7. [Getting Started](#getting-started)
-8. [Tutorial: Get a 5-Day Forecast for a City](#tutorial-get-a-5-day-forecast-for-a-city)
+8. [Tutorial: Get Current Weather for a City](#tutorial-get-current-weather-for-a-city)
 9. [API Reference](#api-reference)
 
 ---
