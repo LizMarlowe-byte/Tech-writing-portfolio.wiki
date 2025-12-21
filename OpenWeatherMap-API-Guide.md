@@ -324,15 +324,24 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 # Tutorial: Get a 5-Day Forecast for a City
 
-## Introduction
+This tutorial describes how to retrieve the current weather for a specific city. It involves using your API key and testing it with curl (Client URL) to verify that the OpenWeatherMap API returns a valid response.
 
-This tutorial describes how to retrieve a 5-day forecast for a specific city. It involves sending a GET request and verifying that the OpenWeatherMap API returns a valid response.
+> **Note:** Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
 
 ## Prerequisites
 
-Verify that you've completed all of the [Getting Started](#getting-started) tasks, including creating an account and getting an API key.
+- Complete all of the [Getting Started](#getting-started) tasks, including creating an account and getting an API key.
 
-## Step 1: Get Geographic Coordinates of a Location
+- Verify that curl is installed on your computer:
+
+   - For _macOS/Linux_, it is usually pre-installed. 
+   - For _Windows_, [download and install curl](https://curl.se/windows/) or use Git Bash.
+
+## Step 1: Copy Your API Key
+
+From your [account page](https://home.openweathermap.org/api_keys), copy your API key. You will need this key for all API requests.
+
+## Step 2: Get Geographic Coordinates of a Location
 
 To retrieve any type of weather data, the OpenWeatherMap API requires that you specify the location by geographic coordinates (latitude and longitude) and not by location name. 
 
@@ -394,194 +403,48 @@ The API response will be similar to the following:
 ```
 Based on this response, the geographic coordinates for London, England are: `lat`:**51.5156177** and `lon`:**-0.0919983**.
 
-## Step 2: Retrieve a 5-Day Forecast for London, England
+## Step 2: Retrieve Current Weather Data for London, England
 
-Now that you know the geographic coordinates you need, construct another API request that specifies retrieving the 5-day forecast for this location.
+Now that you know the geographic coordinates you need, construct another API request that specifies retrieving the current weather for London, England.
 
 For example:
 
 ```
-api.openweathermap.org/data/2.5/forecast?lat=51.5156177&lon=-0.0919983&cnt=5&appid={API key}
+
+https://api.openweathermap.org/data/2.5/weather?lat=51.5156177&lon=-0.0919983&appid={API key}
 
 ```
 
-Where:
+Where the query parameters are:
 
-- `lat`: Latitude for London (51.5156177).
-- `lon`: Longitude for London (-0.0919983).
-- `cnt`: Number of timestamps returned in the API response. (Since we want to retrieve a 5-day forecast, we are specifying to receive 5 timestamps or 5 days of weather data.)
-- `appid`: Your unique API key.
-
+- `lat`: Latitude coordinate of the location.
+- `lon`: Longitude coordinate of the location.
+- `appid=<YOUR_API_KEY>`: Your unique API key.
 
 ## Step 3: Verify that the Response is Successful
 
-A successful response returns a 200 HTTP status code and JSON objects containing the 5-day forecast data:
+A successful response returns a 200 HTTP status code and JSON objects containing the current weather for London (using the geographic coordinates):
+
+```json
+
+{
+  "coord": { "lon": -0.1257, "lat": 51.5085 },
+  "weather": { "description": "light rain" },
+  "main": { "temp": 12.34, "humidity": 81 },
+  "name": "London"
+}
 
 ```
-      
-{
-   
-   "cnt": 05,
-  "list": [
-    {
-      "dt": 1661871600,
-      "main": {
-        "temp": 296.76,
-        "feels_like": 296.98,
-        "temp_min": 296.76,
-        "temp_max": 297.87,
-        "pressure": 1015,
-        "sea_level": 1015,
-        "grnd_level": 933,
-        "humidity": 69,
-        "temp_kf": -1.11
-      },
-      "weather": [
-        {
-          "id": 500,
-          "main": "Rain",
-          "description": "light rain",
-          "icon": "10d"
-        }
-      ],
-      "clouds": {
-        "all": 100
-      },
-      "wind": {
-        "speed": 0.62,
-        "deg": 349,
-        "gust": 1.18
-      },
-      "visibility": 10000,
-      "pop": 0.32,
-      "rain": {
-        "3h": 0.26
-      },
-      "sys": {
-        "pod": "d"
-      },
-      "dt_txt": "2022-08-30 15:00:00"
-    },
-    {
-      "dt": 1661882400,
-      "main": {
-        "temp": 295.45,
-        "feels_like": 295.59,
-        "temp_min": 292.84,
-        "temp_max": 295.45,
-        "pressure": 1015,
-        "sea_level": 1015,
-        "grnd_level": 931,
-        "humidity": 71,
-        "temp_kf": 2.61
-      },
-      "weather": [
-        {
-          "id": 500,
-          "main": "Rain",
-          "description": "light rain",
-          "icon": "10n"
-        }
-      ],
-      "clouds": {
-        "all": 96
-      },
-      "wind": {
-        "speed": 1.97,
-        "deg": 157,
-        "gust": 3.39
-      },
-      "visibility": 10000,
-      "pop": 0.33,
-      "rain": {
-        "3h": 0.57
-      },
-      "sys": {
-        "pod": "n"
-      },
-      "dt_txt": "2022-08-30 18:00:00"
-    },
-    {
-      "dt": 1661893200,
-      "main": {
-        "temp": 292.46,
-        "feels_like": 292.54,
-        "temp_min": 290.31,
-        "temp_max": 292.46,
-        "pressure": 1015,
-        "sea_level": 1015,
-        "grnd_level": 931,
-        "humidity": 80,
-        "temp_kf": 2.15
-      },
-      "weather": [
-        {
-          "id": 500,
-          "main": "Rain",
-          "description": "light rain",
-          "icon": "10n"
-        }
-      ],
-      "clouds": {
-        "all": 68
-      },
-      "wind": {
-        "speed": 2.66,
-        "deg": 210,
-        "gust": 3.58
-      },
-      "visibility": 10000,
-      "pop": 0.7,
-      "rain": {
-        "3h": 0.49
-      },
-      "sys": {
-        "pod": "n"
-      },
-      "dt_txt": "2022-08-30 21:00:00"
-    },
-    ....
-    {
-      "dt": 1662292800,
-      "main": {
-        "temp": 294.93,
-        "feels_like": 294.83,
-        "temp_min": 294.93,
-        "temp_max": 294.93,
-        "pressure": 1018,
-        "sea_level": 1018,
-        "grnd_level": 935,
-        "humidity": 64,
-        "temp_kf": 0
-      },
-      "weather": [
-        {
-          "id": 804,
-          "main": "Clouds",
-          "description": "overcast clouds",
-          "icon": "04d"
-        }
-      ],
-      "clouds": {
-        "all": 88
-      },
-      "wind": {
-        "speed": 1.14,
-        "deg": 17,
-        "gust": 1.57
-      },
-      "visibility": 10000,
-      "pop": 0,
-      "sys": {
-        "pod": "d"
-      },
-      "dt_txt": "2022-09-04 12:00:00"
-    }
-  ]
-  }
-}
-        
-```
+Where the response elements are:
+
+- `"coord": { "lon": -0.1257, "lat": 51.5085 }: Latitude 51.5085 N and longitude -0.1257 W coordinates point to London, England.
+- `"weather": { "description": "light rain" }: Current weather conditions, which are "light rain." Typical for London!
+- `main": { "temp": 12.34, "humidity": 81 }: Temperature (in Celsius) and the relative humidity of the air is 81%.
+
+If you get a similar response, you're all set up with the OpenWeatherMap API.
+
+---
+
 > **Note:** For more information about each endpoint in the API response, see [API Reference](#api-reference).
 
 # API Reference
