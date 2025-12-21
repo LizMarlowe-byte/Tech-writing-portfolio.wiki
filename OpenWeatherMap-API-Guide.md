@@ -212,13 +212,12 @@ GET https://api.openweathermap.org/data/2.5/forecast/hourly?q=London&cnt=24&appi
 
 # Getting Started
 
-Create an account, which generates your API key. You can create additional API keys on your account page, and edit, delete, or deactivate your keys. To test that you're all set up with OpenWeatherMap, use your API key and test it with curl using the Current Weather Data endpoint.
+Create an account, which generates your API key. You can create additional API keys on your account page, and edit, delete, or deactivate your keys.
 
 **Topics**:
 
 - [Create an Account](#create-an-account)
 - [Create More API Keys](#create-more-api-keys)
-- [Get Started Using the OpenWeatherMap API](#get-started-using-the-OpenWeather-API)
 
 ## Create an Account
 
@@ -269,59 +268,6 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 ---
 
-## Get Started Using the OpenWeatherMap API
-
-To get started using the OpenWeatherMap API, you can use your API key and test it with curl (Client URL). 
-
-> Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
-
-**Before you begin**
-
-Verify that curl is installed on your computer:
-
-- For _macOS/Linux_, it is usually pre-installed. 
-- For _Windows_, [download and install curl](https://curl.se/windows/) or use Git Bash.
-
-
-**Procedure**:
-
-1. From your [account page](https://home.openweathermap.org/api_keys), copy your API key.
-
-2. From a CLI, test it with curl using the Current Weather Data endpoint:
-
-```
-
-curl "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
-
-```
-Where the query parameters are:
-
-- `q=London`: City in which you want to get data on the current weather.
-- `appid=<YOUR_API_KEY>`: Your authentication key
-- `units=metric`: Optional (for Celsius)
-
-3. View the response, which should contain data about the current weather in London:
-
-```json
-
-{
-  "coord": { "lon": -0.1257, "lat": 51.5085 },
-  "weather": [ { "description": "light rain" } ],
-  "main": { "temp": 12.34, "humidity": 81 },
-  "name": "London"
-}
-
-```
-Where the response elements are:
-
-- `"coord": { "lon": -0.1257, "lat": 51.5085 }`: Latitude 51.5085 N and longitude -0.1257 W coordinates point to London, England.
-- `"weather": [ { "description": "light rain" } ]`: Current weather conditions, which are "light rain." Typical for London!
-- `main": { "temp": 12.34, "humidity": 81 }`: Temperature (in Celsius) and the relative humidity of the air is 81%.
-
-If you get a similar response, you're all set up with the OpenWeatherMap API.
-
----
-
 # Tutorial: Get Current Weather for a City
 
 This tutorial describes how to retrieve the current weather for a specific city. It involves using your API key and testing it with curl (Client URL) to verify that the OpenWeatherMap API returns a valid response.
@@ -359,7 +305,7 @@ http://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{country
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
-|`q`          |City name, state code (only for the US), and country code, divided by a comma. |string|required|
+|`q`          |City name, state code (only for the US), or country code. |string|required|You do _not_ need to include all of this data. For example, you can only include the city name or only the country code. If you do include multiple attributes, they _must_ be separated by a comma.
 |`limit`      |Maximum number of locations with the same name returned in the API response.|number|required|                                                                                 
 |`appid`      |Your unique API key, which you can access on your account page.                          |string|optional|
 
