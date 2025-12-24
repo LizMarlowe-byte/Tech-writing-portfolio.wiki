@@ -18,25 +18,28 @@ This API guide is based on a real commercial API and was created exclusively for
 
 ## Overview
 
-The {Name of API} allows you to {describe what it allows you to do}. You can use the {Name of API} to {describe the type of data it provides, the sources, and in general, how developers can use it}. 
+_Strava_ is a popular app and online service for athletes that tracks physical activities, such as running, cycling, and swimming, using a GPS. It functions as both a fitness tracker and a social network, where users share workouts, follow friends, join challenges, and compete. It offers detailed performance data, route mapping, and community features to motivate users, with both free and paid subscription options for advanced analytics and features.
 
-For example: The Widgets API allows you to create, retrieve, update, and delete widgets. 
+The _Strava API_ is a publicly available interface that allows developers to access data from the Strava platform. It enables third-party developers to build new applications and create new hardware and services that enhance the user experience and interact with the Strava community and its rich dataset.
 
 ## Common Use Cases
 
-{Bulleted list of use cases for the API}
+- **Access data**: Developers can retrieve data on athletes, their activities (runs, rides, swims, etc.), segments, routes, clubs, and gear.
+
+- **Analyze data**: Developers can use custom analytics tools to create an in-depth analysis and visualization tools that go beyond Strava's built-in features.
+
+- **Integrate hardware**: Developers can connect fitness devices to automatically upload activity data to Strava.
+
+- **Build applications**: Developers can build unique applications that leverage the social and geographic data, such as finding points of interest along a route.
 
 ## Technical Details
 
-{Bulleted list that describes the features related to the API type. 
+- Resource-oriented endpoints under **https://www.strava.com/api/v3/**, such as /athlete, /activities/, /segments, /clubs, /routes, and /gear.
+- Supports standard HTTP methods: GET, POST, PUT, DELETE (201 on create; 429 when rate-limited).
+- JSON responses with `Content-Type`: **application/json**; **charset=utf-8** (UTF‑8 throughout). XML/HTML are not native response formats.
+- For authentication and authorization, utilizes OAuth 2.0 to allow applications to request permission to a user's data without handling sensitive login details. Athletes must explicitly grant consent for an application to access their information.
+- Uses webhooks to allow applications to receive real-time notifications about changes to athlete or activity data (such as when a new activity is created or deleted).
 
-For example:
-
-- Organized around REST principles with resource-oriented URLs.
-- Supports JSON by default, with optional XML and HTML formats.
-- Uses form-encoded request bodies, standard HTTP response codes and API key-based authentication.
-
-}
 ---
 
 ## Base URL
