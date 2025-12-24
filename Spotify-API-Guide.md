@@ -38,15 +38,12 @@ The _Spotify Web API_ allows developers to build applications that interact with
 
 ## Technical Details
 
-{Bulleted list that describes the features related to the API type. 
+- Resource-oriented endpoints under **https://api.spotify.com/v1/**.
+- Supports standard HTTP methods: GET, POST, PUT, DELETE (204 responses when applicable).
+- Exchanges data in UTF‑8 encoded JSON. Responses contain metadata for artists, tracks, playlists, playback state, etc.
+- Uses JSON exclusively; XML/HTML not natively supported.
+- For authentication and authorization, utilizes OAuth 2.0 with multiple flows, and requires the `Bearer` header with an access token.
 
-For example:
-
-- Organized around REST principles with resource-oriented URLs.
-- Supports JSON by default, with optional XML and HTML formats.
-- Uses form-encoded request bodies, standard HTTP response codes and API key-based authentication.
-
-}
 ---
 
 ## Base URL
