@@ -24,7 +24,17 @@ The _Spotify Web API_ allows developers to build applications that interact with
 
 ## Common Use Cases
 
-- Accessing catalog information
+- **Access catalog information**: Developers can retrieve metadata about artists, albums, tracks, and podcasts, including cover art, release dates, popularity ratings, and links to 30-second audio previews.
+
+- **Create music statistics trackers**: Third-party websites can analyze a user's listening habits and display their top tracks, artists and listening history.
+
+- **Automate playlist generation**: Applications can automatically create new playlists, add or remove items, reorder tracks, and even upload custom cover images.
+
+- **Create collaborative playlists**: Applications can facilitate the creation of shared playlists for events like parties or weddings, where multiple users can contribute songs.
+
+- **Control playback**: Applications can control the playback state (play, pause, skip, or seek), manage the playback queue, and transfer playback between different Spotify Connect devices (like speakers or a phone).
+
+- **Display profile data**: Users can authorize third-party web applications to display their personal profile information and playlists.
 
 ## Technical Details
 
