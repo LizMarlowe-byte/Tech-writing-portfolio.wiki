@@ -54,15 +54,7 @@ All API requests are made to the following base URL. When constructing requests,
 
 ```
 
-https://api.example.com
-
-```
-
-**Sandbox (for testing):** 
-
-```
-
-https://sandbox.api.example.com
+https://api.spotify.com/v1
 
 ```
 
