@@ -313,9 +313,12 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 ---
 
+
 ![Create New App - Add Redirect URIs](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_2.png "Create New App - Add Redirect URIs")
 
+
 ---
+
 
 
     6. Select the time of APIs/SDKs you are planning to use for the app.
@@ -325,9 +328,12 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
     8. Select **Save**.
 
 
+
 ---
 
+
 ![Save New App Settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_3.png "Save New App Settings")
+
 
 ---
 
@@ -337,7 +343,9 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 ---
 
+
 ![New App Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_4.png "New App Created")
+
 
 ---
 
