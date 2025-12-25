@@ -295,7 +295,7 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
    3. **Website**: _Optional_. Web domain or URL of the application, which allows users to get more information about your application.
 
-   4. **Redirect URLs**: One or more URIs where users can be redirected after authentication success or failure. These URIs enable the Spotify authentication service to automatically invoke your app every time the user logs in. For example: http://127.0.0.1:8080/. 
+   4. **Redirect URIs**: One or more URIs where users can be redirected after authentication success or failure. These URIs enable the Spotify authentication service to automatically invoke your app every time the user logs in. For example: http://127.0.0.1:8080/. 
 
       Note that on iOS apps, the redirect URI must adhere to the following:
       
@@ -305,7 +305,35 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
       - Prefix must only be used by your application for authenticating Spotify. If you already have a URL scheme handled by your application for other uses, do _not_ reuse it.
 
-       - Include a path after the first pair of forward slashes. For example, if your app name is _Get My Fav Music_, a good candidate for the redirect URI could be: `get-my-fav-music-login://callback`.
+       - Include a path after the first pair of forward slashes. For example, if your app name is _Get My Fav Music Stats_, a good candidate for the redirect URI could be: `get-my-fav-music-stats-login://callback`.
+
+   5. From the **Redirect URIs** field, select **Add**.
+
+      The application adds the Redirect URLs. You can also remove them, if needed.
+
+---
+
+![Create New App - Add Redirect URIs](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_2.png "Create New App - Add Redirect URIs")
+
+---
+
+    6. Select the time of APIs/SDKs you are planning to use for the app.
+
+    7. Select the terms of service.
+
+    8. Select **Save**.
+
+---
+
+![Save New App Settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_3.png "Save New App Settings")
+
+---
+
+     The application adds the app you created. 
+
+---
+
+![New App Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_4.png "New App Created")
 
 ---
 
