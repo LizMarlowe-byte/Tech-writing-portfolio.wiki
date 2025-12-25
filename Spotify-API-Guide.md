@@ -289,13 +289,13 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 2. On the **Create app** page, complete the following information:
 
-   1. **App name**: Name of the application.
+   - **App name**: Name of the application.
 
-   2. **App description**: Description of the application.
+   - **App description**: Description of the application.
 
-   3. **Website**: _Optional_. Web domain or URL of the application, which allows users to get more information about your application.
+   - **Website**: _Optional_. Web domain or URL of the application, which allows users to get more information about your application.
 
-   4. **Redirect URIs**: One or more URIs where users can be redirected after authentication success or failure. These URIs enable the Spotify authentication service to automatically invoke your app every time the user logs in. For example: http://127.0.0.1:8080/. 
+   - **Redirect URIs**: One or more URIs where users can be redirected after authentication success or failure. These URIs enable the Spotify authentication service to automatically invoke your app every time the user logs in. For example: http://127.0.0.1:8080/. 
 
       Note that on iOS apps, the redirect URI must adhere to the following:
       
@@ -307,9 +307,11 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
        - Include a path after the first pair of forward slashes. For example, if your app name is _Get My Fav Music Stats_, a good candidate for the redirect URI could be: `get-my-fav-music-stats-login://callback`.
 
-   5. From the **Redirect URIs** field, select **Add**.
+3. From the **Redirect URIs** field, select **Add**.
 
       The application adds the Redirect URLs. You can also remove them, if needed.
+
+
 
 ---
 
@@ -321,13 +323,11 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 
 
-    6. Select the time of APIs/SDKs you are planning to use for the app.
+4. Select the time of APIs/SDKs you are planning to use for the app.
 
-    7. Select the terms of service.
+5. Select the terms of service.
 
-    8. Select **Save**.
-
-
+6. Select **Save**.
 
 ---
 
