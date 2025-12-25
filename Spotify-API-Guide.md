@@ -309,7 +309,7 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 3. From the **Redirect URIs** field, select **Add**.
 
-      The application adds the Redirect URLs. You can also remove them, if needed.
+   The application adds the Redirect URLs. You can also remove them, if needed.
 
 
 
@@ -338,7 +338,7 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 ---
 
 
-     The application adds the app you created. 
+The application adds the app you created. 
 
 
 ---
