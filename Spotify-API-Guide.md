@@ -96,19 +96,22 @@ Use the information in the 429 response to slow down the number of API requests 
 
 For example, the following 429 response contains a `Retry-After` header set to 30 seconds:
 
-```json
-
-Retry-After: 30
-
+```
 {
-  "error": {
-    "code": "rate_limited",
-    "message": "Too many requests. Try again later.",
-    "request_id": "req_xR72m3"
+  "headers": {
+    "Retry-After": "30"
+  },
+  "body": {
+    "error": {
+      "code": "rate_limited",
+      "message": "Too many requests. Try again later.",
+      "request_id": "req_xR72m3"
+    }
   }
 }
 
 ```
+
 
 ### Rate Limit Quota Modes
 
