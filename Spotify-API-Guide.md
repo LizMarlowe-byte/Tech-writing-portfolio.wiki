@@ -235,14 +235,42 @@ GET /v1/widgets?limit=50&cursor=c_abc
 
 ## Getting Started
 
-To get started using the <Name of API>, do the following:
+To get started using the Spotify Web API, do the following:
 
 - [Set up your account](#set-up-your-account)
   
 - [Get an API Key](#get-an-api-key)
 
 ### Set up your account
-{Describes how to set up your account, either free or fee-based, in order to use the API.}
+
+Create your Spotify Web API account.
+
+**Procedure**
+
+1. Go to the [Spotify for Developers](https://developer.spotify.com/) page.
+
+2. Select **Log in**.
+
+3. Under **Don't have an account?**, select **Sign up**.
+
+4. Do one of the following:
+
+   - Type your email address and select **Next**.
+
+   - Select **Sign up with Google** and select an existing Google account.
+
+5. From the [Spotify for Developers](https://developer.spotify.com/) page, from your username, select **Dashboard**.
+
+6. Read the Spotify Developer Terms page and select **Accept the terms**.
+
+   The system displays the Dashboard page.
+
+---
+
+![New Account on the Spotify Dashboard Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_1.png "New Account on the Spotify Dashboard Page")
+
+---
+
 
 ### Get an API key
 {Describes how to get an API key.}
