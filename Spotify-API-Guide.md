@@ -90,18 +90,48 @@ A rate limit is the number of requests the API can receive in a specific time pe
 
 Spotify's rate limit is calculated based on the number of calls that your app makes to Spotify in a rolling 30-second window. If your app exceeds the defined rate limit, the Spotify Web API will send a 429 error response. 
 
-### Example 429 Error Response:**
+### 429 Error Response
+
+Use the information in the 429 response to slow down the number of API requests that it makes to the Web API. The header of the 429 response includes a `Retry_After` parameter with a value in seconds. Consider waiting for the number of seconds before your app calls the Web API again.
+
+For example, the following 429 response contains a `Retry-After` header set to 30 seconds:
 
 ```json
+
+Retry-After: 30
+
 {
   "error": {
     "code": "rate_limited",
     "message": "Too many requests. Try again later.",
-    "retry_after": 30,
     "request_id": "req_xR72m3"
   }
 }
+
 ```
+
+### Rate Limit Quota Modes
+
+The rate limit varies, depending on whether your app is in **Development mode** or **Extended quote mode**:
+
+- **Development mode**: Allows you to have up to 25 authenticated Spotify users use the app. When you first create an app from the Spotify Developer Dashboard, the default quota mode is **Development mode**. You can share your app with testers, friends, or fellow developers, who you define as authenticated users for that app on the dashboard.
+
+- **Extended quote mode**: Allows you to have an unlimited amount of users use the app. If you want your app to be used by many Spotify users at the same time, your organization can apply for this mode, which has a much higher rate limit than **Development mode**. To apply for this mode, your business or organization first needs to be an approved Spotify partner, which involves completing and submitting a Partner Application Form. Upon approval, you can then complete and submit a Quota Extension Request Form from the Developer Dashboard. The Spotify App Review Team reviews your request, tests your app and sends you feedback via email about your request.
+
+### Rate Limit Techniques
+
+- **Use extended quota mode**: If you want your app to be used by many Spotify users at the same time, apply for extended quota mode.
+
+- **Use batch APIs**: Some Spotify APIs, such as the Get Multiple Albums endpoint, allow you to fetch a batch of data in one API request. If you know you will need data from a set of objects, reduce your API requests by calling the batch APIs.
+
+- **Analyze your app request volume**: On the Developer Dashboard, on your app's detail page, a graph displays data about your API request volume over time. To avoid exceeding the rate limit, understand the anomalies in your API requests and the reasons for them. For example, if you notice that your website receives a surge in traffic after you send out your weekly newsletter, you can stagger the delivery of the emails over a longer period of time.
+
+- **Use _lazy loading_ features**: Make API calls conditional on user interactions, such as selecting a **Learn more** link or scrolling to a defined region of a web page. Most users do _not_ want to use every feature that is available to them on a web page or mobile app. This technique avoids making unnecessary API requests.
+
+
+
+
+
 The defined rate limit for every app that communicates with the Spotify Web API is unique. While building your app, consider the following rate limit techniques:
 
 - **Apply for extended quota mode**: By default, If your app will be used by many Spotify users at the same time, apply for extended quota mode.
