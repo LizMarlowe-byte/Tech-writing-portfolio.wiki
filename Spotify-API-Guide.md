@@ -265,7 +265,7 @@ Set up your Spotify Web API account on the Spotify Developer Dashboard.
 
 6. Read the Spotify Developer Terms page and select **Accept the terms**.
 
-   The system displays the Dashboard page. You can now create your first app.
+   The system displays the Dashboard page. You can now [create an app](#create-an-app).
 
 ---
 
@@ -285,7 +285,27 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 **Procedure**
 
-1. 
+1. From the [Spotify for Developers](https://developer.spotify.com/) page, select **Create app**.
+
+2. On the **Create app** page, complete the following information:
+
+   1. **App name**: Name of the application.
+
+   2. **App description**: Description of the application.
+
+   3. **Website**: _Optional_. Web domain or URL of the application, which allows users to get more information about your application.
+
+   4. **Redirect URLs**: One or more URIs where users can be redirected after authentication success or failure. These URIs enable the Spotify authentication service to automatically invoke your app every time the user logs in. For example: http://127.0.0.1:8080/. 
+
+      Note that on iOS apps, the redirect URI must adhere to the following:
+      
+      - All of the characters are lowercase.
+
+      - Prefix _must_ be unique to your application. (It cannot be a general prefix like http.)
+
+      - Prefix must only be used by your application for authenticating Spotify. If you already have a URL scheme handled by your application for other uses, do _not_ reuse it.
+
+       - Include a path after the first pair of forward slashes. For example, if your app name is _Get My Fav Music_, a good candidate for the redirect URI could be: `get-my-fav-music-login://callback`.
 
 ---
 
