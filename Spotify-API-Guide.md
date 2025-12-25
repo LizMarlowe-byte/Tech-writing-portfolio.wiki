@@ -239,11 +239,13 @@ To get started using the Spotify Web API, do the following:
 
 - [Set up your account](#set-up-your-account)
   
-- [Get an API Key](#get-an-api-key)
+- [Create an app](#create-an-app)
+
+- [Request an access token](#request-an-access-token)
 
 ### Set up your account
 
-Create your Spotify Web API account.
+Set up your Spotify Web API account on the Spotify Developer Dashboard.
 
 **Procedure**
 
@@ -263,7 +265,7 @@ Create your Spotify Web API account.
 
 6. Read the Spotify Developer Terms page and select **Accept the terms**.
 
-   The system displays the Dashboard page.
+   The system displays the Dashboard page. You can now create your first app.
 
 ---
 
@@ -271,9 +273,33 @@ Create your Spotify Web API account.
 
 ---
 
+### Create an app
 
-### Get an API key
-{Describes how to get an API key.}
+After you set up your account, you can create your first app on the Spotify Developer Dashboard. 
+
+An app provides the _Client ID_ and _Client Secret_ you need to request an access token, which is used to access any resource (such as artists, albums, or tracks) or user data (for example, your profile or playlists).
+
+**Before you begin**
+
+[Set up your account](#set-up-your-account)
+
+**Procedure**
+
+1. 
+
+---
+
+### Request an access token
+
+You can now request an _access token_, which is a string that contains the credentials and permissions that can be used to access a given resource (such as artists, albums, or tracks) or user data (for example, your profile or playlists).
+
+**Before you begin**
+
+[Create an app](#create-an-app)
+
+**Procedure**
+
+1. 
 
 ---
 
