@@ -317,11 +317,13 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 ---
 
+
     6. Select the time of APIs/SDKs you are planning to use for the app.
 
     7. Select the terms of service.
 
     8. Select **Save**.
+
 
 ---
 
@@ -329,7 +331,9 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 ---
 
+
      The application adds the app you created. 
+
 
 ---
 
