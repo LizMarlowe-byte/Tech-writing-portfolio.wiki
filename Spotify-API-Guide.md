@@ -121,6 +121,10 @@ The rate limit varies, depending on whether your app is in **Development mode** 
 
 - **Extended quote mode**: Allows you to have an unlimited amount of users use the app. If you want your app to be used by many Spotify users at the same time, your organization can apply for this mode, which has a much higher rate limit than **Development mode**. To apply for this mode, your business or organization first needs to be an approved Spotify partner, which involves completing and submitting a Partner Application Form. Upon approval, you can then complete and submit a Quota Extension Request Form from the Developer Dashboard. The Spotify App Review Team reviews your request, tests your app and sends you feedback via email about your request.
 
+#### Define Authenticated Users in Development Mode
+
+#### Apply for Extended Quota Mode
+
 ### Rate Limit Techniques
 
 - **Use extended quota mode**: If you want your app to be used by many Spotify users at the same time, apply for extended quota mode.
@@ -132,12 +136,6 @@ The rate limit varies, depending on whether your app is in **Development mode** 
 - **Use _lazy loading_ features**: Make API calls conditional on user interactions, such as selecting a **Learn more** link or scrolling to a defined region of a web page. Most users do _not_ want to use every feature that is available to them on a web page or mobile app. This technique avoids making unnecessary API requests.
 
 
-
-
-
-The defined rate limit for every app that communicates with the Spotify Web API is unique. While building your app, consider the following rate limit techniques:
-
-- **Apply for extended quota mode**: By default, If your app will be used by many Spotify users at the same time, apply for extended quota mode.
 ---
 
 ## Status and Error Codes
