@@ -353,6 +353,8 @@ The application adds the app you created.
 
 You can now request an _access token_, which is a string that contains the credentials and permissions that can be used to access a given resource (such as artists, albums, or tracks) or user data (for example, your profile or playlists).
 
+> **Note:** Spotify uses the OAuth2 standard for authorization, which defines four grant types (or flows) to request and get an access token. Spotify implements three of them: Authorization Code, Authorization Code with PKCE Extension, and Client Credentials. This getting started task utilizes the Client Credentials flow. For information on all Spotify's authorization grant types, see <x-ref>.
+
 **Before you begin**
 
 [Create an app](#create-an-app)
