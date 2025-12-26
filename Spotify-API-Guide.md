@@ -293,7 +293,7 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
    - **App description**: Description of the application.
 
-   - **Website**: _Optional_. Web domain or URL of the application, which allows users to get more information about your application.
+   - **Website**: _Optional_. Web domain or URL that allows users to get more information about your application.
 
    - **Redirect URIs**: One or more URIs where users can be redirected after authentication success or failure. These URIs enable the Spotify authentication service to automatically invoke your app every time the user logs in. For example: http://127.0.0.1:8080/. 
 
@@ -359,7 +359,33 @@ You can now request an _access token_, which is a string that contains the crede
 
 **Procedure**
 
-1. 
+1. From the [Dashboard](https://developer.spotify.com/dashboard), select the app you just created (in [Create an app](#create-an-app)).
+
+---
+
+
+![Select New App from Dashboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_5.png "Select New App from Dashboard")
+
+
+---
+
+2. From the **Basic Information** tab, access your client ID and client secret:
+
+   - **Client ID**: The client ID is displayed in the **Client ID** field. To copy it, click the copy icon in the corner.
+
+   - **Client Secret**: To view the client secret, select **View client secret**. To copy it, click the copy icon in the corner.
+
+---
+
+
+![View Client ID and Client Secret](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_6.png "View Client ID and Client Secret")
+
+
+---
+
+3. Using the Client Credentials authorization flow, send an API request with the following information - do the rest from https://developer.spotify.com/documentation/web-api/tutorials/getting-started:
+
+
 
 ---
 
