@@ -360,11 +360,10 @@ You can now request an _access token_, which is a string that contains the crede
 - [Create an app](#create-an-app)
 
 - Verify that curl is installed on your computer:
-
-Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
-
    - For _macOS/Linux_, it is usually pre-installed. 
    - For _Windows_, [download and install curl](https://curl.se/windows/) or use Git Bash.
+
+Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
 
 **Procedure**
 
@@ -446,14 +445,13 @@ Use the Spotify Desktop App and do the following:
 
    The Spotify ID is the value that comes right after the URI, `open.spotify.com/artist`.
 
-**Step 2: Start the API request with the **Get Artist** endpoint and the Spotify ID of the artist.**
+**Step 2: Start the API request with the **Get Artist** endpoint.**
 
-
+Use the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/**), appending the Spotify ID to it in your API request:
 
 ```
 
 curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
-   
 
 ```
 
