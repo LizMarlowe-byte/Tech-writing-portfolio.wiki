@@ -16,7 +16,7 @@ This API guide is based on a real commercial API and was created exclusively for
 
 ---
 
-## Overview
+# Overview
 
 _Spotify_ is a leading digital audio streaming service that gives you access to millions of songs, podcasts, and videos. Spotify is accessible for free with ads or through a paid Premium plan for ad-free listening, offline downloads, and higher audio quality. It allows users to create playlists, discover new music, and listen using various devices, including phones, computers, and tablets.
 
@@ -46,7 +46,7 @@ The _Spotify Web API_ allows developers to build applications that interact with
 
 ---
 
-## Base URL
+# Base URL
 
 All API requests are made to the following base URL. When constructing requests, append the endpoint paths to this root URL. For security, the API is served over **HTTPS**, and all endpoints are versioned.
 
@@ -60,7 +60,7 @@ https://api.spotify.com/v1
 
 ---
 
-## Authentication
+# Authentication
 
 Describe the authentication method(s) used for the API, such as an API key, OAuth, or Bearer token.
 
@@ -84,13 +84,13 @@ To obtain a token, refer to your account or developer portal. Tokens typically h
 
 ---
 
-## Rate Limits
+# Rate Limits
 
 A rate limit is the number of requests the API can receive in a specific time period. Rate limiting ensures efficient API performance and prevents abuse. Once the limit is reached, API requests from the client will fail.
 
 Spotify's rate limit is calculated based on the number of calls that your app makes to Spotify in a rolling 30-second window. If your app exceeds the defined rate limit, the Spotify Web API will send a 429 error response. 
 
-### 429 Error Response
+## 429 Error Response
 
 Use the information in the 429 response to slow down the number of API requests that it makes to the Web API. The header of the 429 response includes a `Retry_After` parameter with a value in seconds. Consider waiting for the number of seconds before your app calls the Web API again.
 
@@ -113,7 +113,7 @@ For example, the following 429 response contains a `Retry-After` header set to 3
 ```
 
 
-### Rate Limit Quota Modes
+## Rate Limit Quota Modes
 
 The rate limit varies, depending on whether your app is in **Development mode** or **Extended quote mode**:
 
@@ -121,11 +121,11 @@ The rate limit varies, depending on whether your app is in **Development mode** 
 
 - **Extended quote mode**: Allows you to have an unlimited amount of users use the app. If you want your app to be used by many Spotify users at the same time, your organization can apply for this mode, which has a much higher rate limit than **Development mode**. To apply for this mode, your business or organization first needs to be an approved Spotify partner, which involves completing and submitting a Partner Application Form. Upon approval, you can then complete and submit a Quota Extension Request Form from the Developer Dashboard. The Spotify App Review Team reviews your request, tests your app and sends you feedback via email about your request.
 
-#### Define Authenticated Users in Development Mode
+### Define Authenticated Users in Development Mode
 
-#### Apply for Extended Quota Mode
+### Apply for Extended Quota Mode
 
-### Rate Limit Techniques
+## Rate Limit Techniques
 
 - **Use extended quota mode**: If you want your app to be used by many Spotify users at the same time, apply for extended quota mode.
 
@@ -138,10 +138,10 @@ The rate limit varies, depending on whether your app is in **Development mode** 
 
 ---
 
-## Status and Error Codes
+# Status and Error Codes
 Errors and statuses are returned with appropriate HTTP status codes and a structured JSON body.
 
-### Example: JSON Error Response
+## Example: JSON Error Response
 
 ```json
 {
@@ -156,7 +156,7 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 }
 ```
 
-### Common HTTP Status Codes
+## Common HTTP Status Codes
 
 |Code           |Description|When It Occurs|
 |:--------------|:----------|:-------------|
@@ -173,7 +173,7 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 
 ---
 
-## Pagination
+# Pagination
 
 Pagination allows you to retrieve large sets of data in smaller, manageable chunks by using specific parameters to limit the amount of data sent in each API response. 
 
@@ -181,7 +181,7 @@ Pagination allows you to retrieve large sets of data in smaller, manageable chun
 
 For example:
 
-### Offset Pagination
+## Offset Pagination
 
 In the request, specify a limit (number of items per page) and an offset or page number. For example, you can use the query parameters **limit=50&page=2** to limit the response to 50 items a page, starting with page 2.
 
@@ -206,7 +206,7 @@ GET /v1/widgets?limit=50&page=2
 }
 ```
 
-### Cursor pagination
+## Cursor pagination
 
 In the request, specify a cursor or token representing a position in the dataset. You pass the cursor to get to the next page. For example, you can use the query parameters **limit=50&cursor=c_abc** to limit the response to 50 items a page, starting with the position c_abc in the dataset.
 
@@ -233,7 +233,7 @@ GET /v1/widgets?limit=50&cursor=c_abc
 
 ---
 
-## Getting Started
+# Getting Started
 
 To get started using the Spotify Web API, do the following:
 
@@ -243,7 +243,7 @@ To get started using the Spotify Web API, do the following:
 
 - [Request an access token](#request-an-access-token)
 
-### Set up your account
+## Set up your account
 
 Set up your Spotify Web API account on the Spotify Developer Dashboard.
 
@@ -273,7 +273,7 @@ Set up your Spotify Web API account on the Spotify Developer Dashboard.
 
 ---
 
-### Create an app
+## Create an app
 
 After you set up your account, you can create your first app on the Spotify Developer Dashboard. 
 
@@ -349,7 +349,7 @@ The application adds the app you created.
 
 ---
 
-### Request an access token
+## Request an access token
 
 You can now request an _access token_, which is a string that contains the credentials and permissions that can be used to access a given resource (such as artists, albums, or tracks) or user data (for example, your profile or playlists).
 
@@ -428,11 +428,11 @@ For example:
 ```
 ---
 
-## Tutorial: Request Artist Data
+# Tutorial: Request Artist Data
 
 This tutorial describes how to use the **Get Artist** endpoint to request information about an artist.
 
-**Step 1: Get the Spotify ID of an artist.**
+## Step 1: Get the Spotify ID of an artist.**
 
 According to the information in API Reference, the endpoint needs the **Spotify ID** of the artist. 
 
@@ -446,7 +446,7 @@ Use the Spotify Desktop App to get the **Spotify ID**:
 
    The Spotify ID is the value that comes right after the URI, `open.spotify.com/artist`.
 
-**Step 2: Start the API request with the **Get Artist** Endpoint.**
+## Step 2: Start the API request with the **Get Artist** Endpoint.**
 
 Use the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/**), and append the Spotify ID to it in your API request:
 
@@ -456,7 +456,7 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
 
 ```
 
-**Step 3: Include the Access Token in the API Request**
+## Step 3: Include the Access Token in the API Request**
 
 Before sending the API request, you _must_ include an access token (recently generated) using the `Authorization` header:
 
@@ -465,7 +465,7 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
      -H "Authorization: Bearer  BQDBKJ5eo5jxbtpWjVOj7ryS84khybFpP_lTqzV7uV-T_m0cTfwvdn5BnBSKPxKgEb11"
 ```
 
-**Step 3: Verify a Successful Response**
+**Step 4: Verify a Successful Response**
 
 The API should return a JSON response, similar to the following, which includes information about the artist with the Spotify ID you specified:
 
