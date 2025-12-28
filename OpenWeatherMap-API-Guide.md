@@ -371,7 +371,7 @@ Where the query parameters are:
 - `lon`: Longitude coordinate of the location.
 - `appid=<YOUR_API_KEY>`: Your unique API key.
 
-## Step 3: Verify that the Response is Successful
+## Step 3: Verify a Successful Response
 
 A successful response returns a 200 HTTP status code and JSON objects containing the current weather for London (using the geographic coordinates).
 
