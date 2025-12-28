@@ -423,34 +423,31 @@ For example:
 
 ---
 
-## Tutorial: {Name of Tutorial}
+## Tutorial: Request Artist Data
 
-{Describe the goal of the tutorial. For example: _This tutorial describes how to set up your authentication, send a `POST` request, and verify that a new user has been successfully added to your database._)
+This tutorial describes how to use the **Get Artist** endpoint to request information about an artist. According to the information in API Reference, the endpoint needs the **Spotify ID** of the artist.
 
-**Prerequisites**
+**Step 1: Get the Spotify ID of an artist.**
 
-{Define what the user needs before starting, with a link to the necessary tools or resources. For example: _1. An API Key (obtain from your developer dashboard). 2. A command-line tool like curl or an API client like Postman._}
+Use the Spotify Desktop App and do the following:
 
-**Step 1: {Title of Step 1}. For example: _Authenticate Your Request_.**
+1. Search for the artist.
 
-Set up the `Authorization` header to `Bearer YOUR_API_KEY.`:
+2. From the artist profile, click the 3 dots icon.
+
+3. Select **Share** > **Copy link to artist**. 
+
+   The Spotify ID is the value that comes right after the URI, `open.spotify.com/artist`.
+
+**Step 2: Start the API request with the **Get Artist** endpoint and the Spotify ID of the artist.**
+
+
 
 ```
 
-Authorization: Bearer YOUR_API_KEY
+curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
+   
 
-```
-
-**Step 2: {Title of Step 2}. For example: _Format the Request Body_.**
-
-Create a JSON object with required user details:
-
-```json
-{
-   "name": "Jane Doe",
-
-  "email": "jane@example.com"
-}
 ```
 
 **Step 3: {Title of Step 3}. For example: _Structure and Send the Request_.**
