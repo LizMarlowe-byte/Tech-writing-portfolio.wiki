@@ -357,7 +357,14 @@ You can now request an _access token_, which is a string that contains the crede
 
 **Before you begin**
 
-[Create an app](#create-an-app)
+- [Create an app](#create-an-app)
+
+- Verify that curl is installed on your computer:
+
+Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
+
+   - For _macOS/Linux_, it is usually pre-installed. 
+   - For _Windows_, [download and install curl](https://curl.se/windows/) or use Git Bash.
 
 **Procedure**
 
