@@ -363,11 +363,11 @@ You can now request an _access token_, which is a string that contains the crede
    - For _macOS/Linux_, it is usually pre-installed. 
    - For _Windows_, [download and install curl](https://curl.se/windows/) or use Git Bash.
 
-Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
+> **Note:** Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
 
 **Procedure**
 
-1. From the [Dashboard](https://developer.spotify.com/dashboard), select the app you just created (in [Create an app](#create-an-app)).
+1. From the [Dashboard](https://developer.spotify.com/dashboard), select the app you just created.
 
 ---
 
@@ -431,11 +431,13 @@ For example:
 
 ## Tutorial: Request Artist Data
 
-This tutorial describes how to use the **Get Artist** endpoint to request information about an artist. According to the information in API Reference, the endpoint needs the **Spotify ID** of the artist.
+This tutorial describes how to use the **Get Artist** endpoint to request information about an artist.
 
 **Step 1: Get the Spotify ID of an artist.**
 
-Use the Spotify Desktop App and do the following:
+According to the information in API Reference, the endpoint needs the **Spotify ID** of the artist. 
+
+Use the Spotify Desktop App to get the **Spotify ID**:
 
 1. Search for the artist.
 
@@ -445,9 +447,9 @@ Use the Spotify Desktop App and do the following:
 
    The Spotify ID is the value that comes right after the URI, `open.spotify.com/artist`.
 
-**Step 2: Start the API request with the **Get Artist** endpoint.**
+**Step 2: Start the API request with the **Get Artist** Endpoint.**
 
-Use the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/**), appending the Spotify ID to it in your API request:
+Use the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/**), and append the Spotify ID to it in your API request:
 
 ```
 
@@ -455,47 +457,62 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
 
 ```
 
-**Step 3: {Title of Step 3}. For example: _Structure and Send the Request_.**
+**Step 3: Include the Access Token in the API Request**
 
-Use curl to send the POST request to the endpoint:
-
-```
-
-curl -X POST https://api.example.com/v1/users \
-
--H "Authorization: Bearer YOUR_API_KEY" \
-
--H "Content-Type: application/json" \
-
--d '{
-
-      "name": "Jane Doe",
-
-      "email": "jane@example.com"
-}'
+Before sending the API request, you _must_ include an access token (recently generated) using the `Authorization` header:
 
 ```
+curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
+     -H "Authorization: Bearer  BQDBKJ5eo5jxbtpWjVOj7ryS84khybFpP_lTqzV7uV-T_m0cTfwvdn5BnBSKPxKgEb11"
+```
 
-**Step 4: {Title of Step 4}. For example: _Verify the response_.**
+**Step 3: Verify a Successful Response**
 
-Verify that the response is successful. 
+The API should return a JSON response, similar to the following, which includes information about the artist with the Spotify ID you specified:
 
-A successful response returns a 201 Created status code and a JSON object containing the new user's ID:
-
-```json
+```
 {
-
-   "id": "user_abc123",
-   "name": "Jane Doe",
-   "email": "jane@example.com"
+  "external_urls": {
+    "spotify": "https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb"
+  },
+  "followers": {
+    "href": null,
+    "total": 7625607
+  },
+  "genres": [
+    "alternative rock",
+    "art rock",
+    "melancholia",
+    "oxford indie",
+    "permanent wave",
+    "rock"
+  ],
+  "href": "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb",
+  "id": "4Z8W4fKeB5YxbusRsdQVPb",
+  "images": [
+    {
+      "height": 640,
+      "url": "https://i.scdn.co/image/ab6761610000e5eba03696716c9ee605006047fd",
+      "width": 640
+    },
+    {
+      "height": 320,
+      "url": "https://i.scdn.co/image/ab67616100005174a03696716c9ee605006047fd",
+      "width": 320
+    },
+    {
+      "height": 160,
+      "url": "https://i.scdn.co/image/ab6761610000f178a03696716c9ee605006047fd",
+      "width": 160
+    }
+  ],
+  "name": "Radiohead",
+  "popularity": 79,
+  "type": "artist",
+  "uri": "spotify:artist:4Z8W4fKeB5YxbusRsdQVPb"
 }
 
 ```
-
-**Next Steps**
-
-{Include a link to the next logical task, or to more complex functionality.}
-
 ---
 
 # API Reference
