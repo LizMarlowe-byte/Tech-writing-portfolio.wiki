@@ -401,7 +401,7 @@ curl -X POST "https://accounts.spotify.com/api/token" \
 
 ```
 
-The response returns an access token that is valid for 1 hour:
+The response returns an access token that is valid for 1 hour (or 3600 seconds). After that time, the token expires and you need to request a new one.
 
 ```
 
@@ -410,6 +410,14 @@ The response returns an access token that is valid for 1 hour:
   "token_type": "Bearer",
   "expires_in": 3600
 }
+
+```
+To use the access token, you must include the `Authorization` header in your API requests, where the value is the valid access token following the format: `Bearer <Access Token>`.
+
+For example: 
+
+```
+     -H "Authorization: Bearer  BQDBKJ5eo5jxbtpWjVOj7ryS84khybFpP_lTqzV7uV-T_m0cTfwvdn5BnBSKPxKgEb11"
 
 ```
 
