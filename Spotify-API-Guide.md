@@ -385,9 +385,33 @@ You can now request an _access token_, which is a string that contains the crede
 
 ---
 
-3. Using the Client Credentials authorization flow, send an API request with the following information - do the rest from https://developer.spotify.com/documentation/web-api/tutorials/getting-started:
+3. Using the Client Credentials authorization flow, send an API request with the following information:
 
+   - Send a POST request to the token endpoint URI
+   
+   - Add the `Content-Type` header set to the value: **application/x-www-form-urlencoded**.
 
+   - Add an HTTP body containing the Client ID and Client Secret, along with the `grant_type` parameter set to the value: **client_credentials**.
+
+```
+
+curl -X POST "https://accounts.spotify.com/api/token" \
+     -H "Content-Type: application/x-www-form-urlencoded" \
+     -d "grant_type=client_credentials&client_id=your-client-id&client_secret=your-client-secret"
+
+```
+
+The response returns an access token that is valid for 1 hour:
+
+```
+
+{
+  "access_token": "BQDBKJ5eo5jxbtpWjVOj7ryS84khybFpP_lTqzV7uV-T_m0cTfwvdn5BnBSKPxKgEb11",
+  "token_type": "Bearer",
+  "expires_in": 3600
+}
+
+```
 
 ---
 
