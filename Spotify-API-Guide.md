@@ -11,7 +11,7 @@ This API guide is based on a real commercial API and was created exclusively for
 5. [Status and Error Codes](#status-and-error-codes)
 6. [Pagination](#pagination)
 7. [Getting Started](#getting-started)
-8. [Tutorials](#tutorials)
+8. [Tutorial: Request Artist Data](#tutorial-request-artist-data)
 9. [API Reference](#api-reference)
 
 ---
@@ -426,7 +426,6 @@ For example:
      -H "Authorization: Bearer  BQDBKJ5eo5jxbtpWjVOj7ryS84khybFpP_lTqzV7uV-T_m0cTfwvdn5BnBSKPxKgEb11"
 
 ```
-
 ---
 
 ## Tutorial: Request Artist Data
