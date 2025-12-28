@@ -467,7 +467,7 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
 
 ## Step 4: Verify a Successful Response**
 
-The API should return a JSON response, similar to the following, which includes information about the artist with the Spotify ID you specified:
+The API should return a JSON response that includes information about the artist associated with the Spotify ID you specified, similar to the following:
 
 ```
 {
