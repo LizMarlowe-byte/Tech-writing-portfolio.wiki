@@ -8,7 +8,7 @@ This API guide is based on a real commercial API and was created exclusively for
 2. [Base URL](#base-URL)
 3. [Authentication](#authentication)
 4. [Rate Limits](#rate-limits)
-5. [Status and Error Codes](#status-and-error-codes)
+5. [HTTP Status and Error Codes](#http-status-and-error-codes)
 6. [Pagination](#pagination)
 7. [Getting Started](#getting-started)
 8. [Tutorial: Request Artist Data](#tutorial-request-artist-data)
@@ -203,38 +203,43 @@ To apply for this mode, your business or organization first needs to be an appro
 
 ---
 
-# Status and Error Codes
-Errors and statuses are returned with appropriate HTTP status codes and a structured JSON body.
+# HTTP Status and Error Codes
 
-## Example: JSON Error Response
-
-```json
-{
-  "error": {
-    "code": "invalid_request",
-    "message": "Field 'name' is required.",
-    "details": [
-      { "field": "name", "issue": "missing" }
-    ],
-    "request_id": "req_8fA7ka"
-  }
-}
-```
+Spotify's Web API follows standard HTTP status codes, paired with JSON responses. 
 
 ## Common HTTP Status Codes
 
-|Code           |Description|When It Occurs|
+|Code           |Description |When It Occurs|
 |:--------------|:----------|:-------------|
-|200            |OK         |Successful requests|
-|201            |Created    |Resource created (POST)  |
-|204            |No Content |Successful DELETE  |
-|400            |Bad Request|Validation errors, malformed JSON  |
-|401            |Unauthorized|Missing/invalid token|
-|403            |Forbidden   |Insufficient permissions|
+|200            |OK         |Successful GET requests, returns data|
+|201            |Created    |Successful POST creating a resource  |
+|202            |Accepted   |Request accepted, processing pending |
+|204            |No Content |Successful request with no body (such as DELETE)  |
+|304            |Not Modified |Caching: resource unchanged         |
+|400            |Bad Request |Malformed syntax or invalid data  |
+|401            |Unauthorized |Missing or invalid credentials|
+|403            |Forbidden   |Authenticated but lacks permissions|
 |404            |Not Found   |Resource does not exist|
-|409            |Conflict    |duplicate or version conflict|
-|429            |Too Many Requests|Rate limited|
-|500            |Server Error|Unexpected server-side error
+|429            |Too Many Requests |Rate limiting in effect|
+|500            |Internal Server Error |Server error - report if happens frequently |
+|502            |Bad Gateway           | Error from upstream server                 |
+|503            |Service Unavailable   | Temporary server unavailability            |
+
+## Error Response Format
+
+Most error codes (4xx or 5xx) adhere to this JSON format:
+
+
+```json
+
+{
+  "error": {
+    "status": 401,
+    "message": "Invalid access token"
+  }
+}
+
+```
 
 ---
 
