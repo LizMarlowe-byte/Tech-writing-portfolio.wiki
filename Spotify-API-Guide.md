@@ -116,13 +116,79 @@ For example, the following 429 response contains a `Retry-After` header set to 3
 
 The rate limit varies, depending on whether your app is in **Development mode** or **Extended quote mode**:
 
-- **Development mode**: Allows you to have up to 25 authenticated Spotify users use the app. When you first create an app from the Spotify Developer Dashboard, the default quota mode is **Development mode**. You can share your app with testers, friends, or fellow developers, who you define as authenticated users for that app on the dashboard.
+- **[Development mode](#define-authenticated-users-in-development-mode)** (default mode): Allows you to have up to 25 authenticated Spotify users use the app.
 
-- **Extended quote mode**: Allows you to have an unlimited amount of users use the app. If you want your app to be used by many Spotify users at the same time, your organization can apply for this mode, which has a much higher rate limit than **Development mode**. To apply for this mode, your business or organization first needs to be an approved Spotify partner, which involves completing and submitting a Partner Application Form. Upon approval, you can then complete and submit a Quota Extension Request Form from the Developer Dashboard. The Spotify App Review Team reviews your request, tests your app and sends you feedback via email about your request.
+- **[Extended quota mode](#apply-for-extended-quota-mode)**: Allows you to have an unlimited amount of users use the app. Your organization or business can apply for this mode, which has a much higher rate limit than the default **development mode**. Individuals _cannot_ apply for extended quota mode.
 
 ### Define Authenticated Users in Development Mode
 
+When you first create an app from the Spotify Developer Dashboard, the default quota mode is **Development mode**. You can share your app with testers, friends, or fellow developers, who you define as authenticated users for that app on the dashboard.
+
+## Before you begin
+
+Complete the [getting started](#getting-started) tasks: [set up your account](#set-up-your-account) and [create an app](#create-an-app).
+
+**Procedure**:
+
+1. From the [Dashboard](https://developer.spotify.com/dashboard) page, select the app for which you want to define authenticated users.
+
+2. On the next page, select the **User Management** tab.
+
+3. In the **Full Name** and **Email** fields, enter the name and email address of the first user you want to add, and select **Add user**.
+
+---
+
+![Add User to Authenticate with Your App](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_7.png "Add User to Authenticate with Your App")
+
+---
+
+The user you added can now authenticate with your app. You can define a total of 25 authenticated users in default development mode. To define an unlimited number of users, [apply for extended quota mode](#apply-for-extended-quota-mode).
+
+---
+
+![Authenticated User Added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_8.png "Authenticated User Added")
+
+---
+
 ### Apply for Extended Quota Mode
+
+If you want your app to be used by many Spotify users at the same time, your organization can apply for this mode, which has a much higher rate limit than **development mode**. 
+
+To apply for this mode, your business or organization first needs to be an approved Spotify partner, which involves completing and submitting a Partner Application Form. Upon approval, you can then complete and submit a Quota Extension Request Form from the Developer Dashboard. The Spotify App Review Team reviews your request, tests your app and sends you feedback via email about your request.
+
+## Before you begin
+
+- Complete the [getting started](#getting-started) tasks: [set up your account](#set-up-your-account) and [create an app](#create-an-app). When you first create an app, by default quota mode of the app is development mode. To change the quota mode for your app to extended quota mode, you need to become a partner and then submit a Quota Extension Request Form.
+
+- Verify that your organization or business:
+
+  - Is an established business entity (legally registered business or organization)
+
+  - Operates an active, launched service
+
+  - Maintains a minimum of at least 250K active users
+
+  - Is available in key Spotify markets
+
+**Procedure**:
+
+1. Complete the [Partner Application Form](https://docs.google.com/forms/d/1O87xdPP1zWUDyHnduwbEFpcjA57JOaefCgBShKjAqlo).
+
+   Spotify will review your submitted form and send a response by email. If Spotify approves your [Partner Application Form](https://docs.google.com/forms/d/1O87xdPP1zWUDyHnduwbEFpcjA57JOaefCgBShKjAqlo), continue to the next step.
+
+2. From the [Dashboard](https://developer.spotify.com/dashboard) page, select the app for which you want to request extended quota mode.
+
+3. From the **Quota Extension Request** tab, complete the Quota Extension Request Form, which includes four main sections.
+
+---
+
+![Quota Extension Request Form](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_9.png "Quota Extension Request Form")
+
+---
+
+4. When you have completed the form, select **Submit**.
+
+  If you have successfully submitted your app for review, **Sent** is displayed in blue on your app detail page. The app review team will review your form, evaluate it for compliance with Spotify's [Developer Policy](https://developer.spotify.com/policy), and send you feedback to the email address associated with your Spotify account. This review process can take up to 6 weeks.
 
 ## Rate Limit Techniques
 
@@ -437,7 +503,7 @@ This tutorial describes how to retrieve information about an artist. It involves
 
 > **Note:** The request includes using curl (Client URL) for the HTTP request.
 
-## Prerequisites 
+## Before you begin
 
 Complete all of the [Getting Started](#getting-started) tasks, including setting up an account, creating an app, and requesting an access token.
 
