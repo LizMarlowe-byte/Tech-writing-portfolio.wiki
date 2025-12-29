@@ -112,7 +112,6 @@ For example, the following 429 response contains a `Retry-After` header set to 3
 
 ```
 
-
 ## Rate Limit Quota Modes
 
 The rate limit varies, depending on whether your app is in **Development mode** or **Extended quote mode**:
