@@ -444,7 +444,9 @@ Complete all of the [Getting Started](#getting-started) tasks, including setting
 
 ## Step 1: Get the Spotify ID of an Artist
 
-For the **Get Artist** endpoint, which is used to retrieve information about an artist, you need the **Spotify ID** of the artist. Therefore, use the Spotify Desktop App to get the **Spotify ID**:
+For the **Get Artist** endpoint, you need the **Spotify ID** of the artist. 
+
+Use the Spotify Desktop App to get the **Spotify ID**:
 
 1. Search for the artist.
 
