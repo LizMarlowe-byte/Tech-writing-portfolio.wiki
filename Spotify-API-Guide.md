@@ -114,15 +114,15 @@ For example, the following 429 response contains a `Retry-After` header set to 3
 
 ## Rate Limit Quota Modes
 
-The rate limit varies, depending on whether your app is in **Development mode** or **Extended quote mode**:
+The rate limit varies, depending on the quota mode of the app:
 
-- **[Development mode](#define-authenticated-users-in-development-mode)** (default mode): Allows you to have up to 25 authenticated Spotify users use the app.
+- **[Development mode](#define-authenticated-users-in-development-mode)** (default mode): Allows up to 25 authenticated Spotify users use the app.
 
-- **[Extended quota mode](#apply-for-extended-quota-mode)**: Allows you to have an unlimited amount of users use the app. Your organization or business can apply for this mode, which has a much higher rate limit than the default **development mode**. Individuals _cannot_ apply for extended quota mode.
+- **[Extended quota mode](#apply-for-extended-quota-mode)**: Allows an unlimited amount of Spotify users use the app. Your organization or business can apply for this mode, which has a much higher rate limit than the default development mode. Individuals _cannot_ apply for extended quota mode.
 
 ### Define Authenticated Users in Development Mode
 
-When you first create an app from the Spotify Developer Dashboard, the default quota mode is **Development mode**. You can share your app with testers, friends, or fellow developers, who you define as authenticated users for that app on the dashboard.
+When you first create an app from the Spotify Developer Dashboard, the default quota mode is development mode. You can share your app with testers, friends, or fellow developers, who you define as authenticated users for that app on the dashboard.
 
 **Before you begin**
 
@@ -142,7 +142,7 @@ Complete the [getting started](#getting-started) tasks: [set up your account](#s
 
 ---
 
-The user you added can now authenticate with your app. You can define a total of 25 authenticated users in default development mode. To define an unlimited number of users, [apply for extended quota mode](#apply-for-extended-quota-mode).
+The user you added can now authenticate with your app. You can define a total of 25 authenticated users in development mode. To define an unlimited number of users, [apply for extended quota mode](#apply-for-extended-quota-mode).
 
 ---
 
@@ -152,13 +152,13 @@ The user you added can now authenticate with your app. You can define a total of
 
 ### Apply for Extended Quota Mode
 
-If you want your app to be used by many Spotify users at the same time, your organization can apply for this mode, which has a much higher rate limit than **development mode**. 
+If you want your app to be used by many Spotify users at the same time, your organization can apply for the _extended_ quota mode, which has a much higher rate limit than development mode. 
 
 To apply for this mode, your business or organization first needs to be an approved Spotify partner, which involves completing and submitting a Partner Application Form. Upon approval, you can then complete and submit a Quota Extension Request Form from the Developer Dashboard. The Spotify App Review Team reviews your request, tests your app and sends you feedback via email about your request.
 
 **Before you begin**
 
-- Complete the [getting started](#getting-started) tasks: [set up your account](#set-up-your-account) and [create an app](#create-an-app). When you first create an app, by default quota mode of the app is development mode. To change the quota mode for your app to extended quota mode, you need to become a partner and then submit a Quota Extension Request Form.
+- Complete the [getting started](#getting-started) tasks: [set up your account](#set-up-your-account) and [create an app](#create-an-app).
 
 - Verify that your organization or business:
 
