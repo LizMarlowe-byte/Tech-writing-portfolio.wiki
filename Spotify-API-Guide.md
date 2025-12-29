@@ -124,7 +124,7 @@ The rate limit varies, depending on whether your app is in **Development mode** 
 
 When you first create an app from the Spotify Developer Dashboard, the default quota mode is **Development mode**. You can share your app with testers, friends, or fellow developers, who you define as authenticated users for that app on the dashboard.
 
-## Before you begin
+**Before you begin**
 
 Complete the [getting started](#getting-started) tasks: [set up your account](#set-up-your-account) and [create an app](#create-an-app).
 
@@ -156,7 +156,7 @@ If you want your app to be used by many Spotify users at the same time, your org
 
 To apply for this mode, your business or organization first needs to be an approved Spotify partner, which involves completing and submitting a Partner Application Form. Upon approval, you can then complete and submit a Quota Extension Request Form from the Developer Dashboard. The Spotify App Review Team reviews your request, tests your app and sends you feedback via email about your request.
 
-## Before you begin
+**Before you begin**
 
 - Complete the [getting started](#getting-started) tasks: [set up your account](#set-up-your-account) and [create an app](#create-an-app). When you first create an app, by default quota mode of the app is development mode. To change the quota mode for your app to extended quota mode, you need to become a partner and then submit a Quota Extension Request Form.
 
