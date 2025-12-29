@@ -235,9 +235,9 @@ GET /v1/widgets?limit=50&cursor=c_abc
 
 # Getting Started
 
-Set up your account
+From the Spotify Developer Dashboard, set up your account. Then, create your first app, which provides you with the _Client ID_ and _Client Secret_. Finally, request an access token, which is a string that contains the credentials and permissions used to access a given resource. Every access token is valid for 1 hour. 
 
-To get started using the Spotify Web API, first set up your account. Once your account is set up, create an app to obtain the _Client ID_ and _Client Secret_. Using the Client ID and Client Secret, request an _access token_, which is a string that contains the credentials and permissions used to access a given resource. Every access token is valid for 1 hour. To use the access token, you must include the `Authorization` header in your API requests, where the value is the valid access token following the format: `Bearer <Access Token>`.
+To use the access token, you must include the `Authorization` header in your API requests, where the value is the valid access token following the format: `Bearer <Access Token>`.
 
 **Topics**:
 
