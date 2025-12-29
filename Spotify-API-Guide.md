@@ -116,13 +116,13 @@ For example, the following 429 response contains a `Retry-After` header set to 3
 
 The rate limit varies, depending on the quota mode of the app:
 
-- **[Development mode](#define-authenticated-users-in-development-mode)** (default mode): Allows up to 25 authenticated Spotify users use the app.
+- **[Development mode](#define-authenticated-users-in-development-mode)** (default mode): Allows up to 25 authenticated Spotify users.
 
-- **[Extended quota mode](#apply-for-extended-quota-mode)**: Allows an unlimited amount of Spotify users use the app. Your organization or business can apply for this mode, which has a much higher rate limit than the default development mode. Individuals _cannot_ apply for extended quota mode.
+- **[Extended quota mode](#apply-for-extended-quota-mode)**: Allows an unlimited amount of Spotify users. Your organization or business can apply for this mode, which has a much higher rate limit than the default development mode. Individuals _cannot_ apply for extended quota mode.
 
 ### Define Authenticated Users in Development Mode
 
-When you first create an app from the Spotify Developer Dashboard, the default quota mode is development mode. You can share your app with testers, friends, or fellow developers, who you define as authenticated users for that app on the dashboard.
+When you first create an app from the Spotify Developer Dashboard, the default quota mode is development mode. You can define authenticated users for the app, including testers, friends, or fellow developers.
 
 **Before you begin**
 
