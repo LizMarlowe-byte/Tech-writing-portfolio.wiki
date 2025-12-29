@@ -432,7 +432,7 @@ For example:
 
 This tutorial describes how to use the **Get Artist** endpoint to request information about an artist.
 
-## Step 1: Get the Spotify ID of an artist.**
+## Step 1: Get the Spotify ID of an Artist
 
 According to the information in API Reference, the endpoint needs the **Spotify ID** of the artist. 
 
@@ -446,7 +446,7 @@ Use the Spotify Desktop App to get the **Spotify ID**:
 
    The Spotify ID is the value that comes right after the URI, `open.spotify.com/artist`.
 
-## Step 2: Start the API request with the **Get Artist** Endpoint.**
+## Step 2: Start the API request with the **Get Artist** Endpoint
 
 Use the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/**), and append the Spotify ID to it in your API request:
 
@@ -456,7 +456,7 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
 
 ```
 
-## Step 3: Include the Access Token in the API Request**
+## Step 3: Include the Access Token in the API Request
 
 Before sending the API request, you _must_ include an access token (recently generated) using the `Authorization` header:
 
@@ -465,7 +465,7 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
      -H "Authorization: Bearer  BQDBKJ5eo5jxbtpWjVOj7ryS84khybFpP_lTqzV7uV-T_m0cTfwvdn5BnBSKPxKgEb11"
 ```
 
-## Step 4: Verify a Successful Response**
+## Step 4: Verify a Successful Response
 
 The API should return a JSON response that includes information about the artist associated with the Spotify ID you specified, similar to the following:
 
