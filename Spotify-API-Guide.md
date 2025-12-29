@@ -235,7 +235,11 @@ GET /v1/widgets?limit=50&cursor=c_abc
 
 # Getting Started
 
-To get started using the Spotify Web API, do the following:
+Set up your account
+
+To get started using the Spotify Web API, first set up your account. Once your account is set up, create an app to obtain the _Client ID_ and _Client Secret_. Using the Client ID and Client Secret, request an _access token_, which is a string that contains the credentials and permissions used to access a given resource. Every access token is valid for 1 hour. To use the access token, you must include the `Authorization` header in your API requests, where the value is the valid access token following the format: `Bearer <Access Token>`.
+
+**Topics**:
 
 - [Set up your account](#set-up-your-account)
   
@@ -351,7 +355,7 @@ The application adds the app you created.
 
 ## Request an access token
 
-You can now request an _access token_, which is a string that contains the credentials and permissions that can be used to access a given resource (such as artists, albums, or tracks) or user data (for example, your profile or playlists).
+You can now request an _access token_, which is a string that contains the credentials and permissions used to access a given resource (such as artists, albums, or tracks) or user data (for example, your profile or playlists).
 
 > **Note:** Spotify uses the OAuth2 standard for authorization, which defines four grant types (or flows) to request and get an access token. Spotify implements three of them: Authorization Code, Authorization Code with PKCE Extension, and Client Credentials. This getting started task utilizes the Client Credentials flow. For information on all Spotify's authorization grant types, see <x-ref>.
 
@@ -430,13 +434,17 @@ For example:
 
 # Tutorial: Request Artist Data
 
-This tutorial describes how to use the **Get Artist** endpoint to request information about an artist.
+This tutorial describes how to retrieve information about an artist. It involves appending the Spotify ID of the artist to the **Get Artist** endpoint, and including the access token using the `Authorization` header in the API request. 
+
+> **Note:** The request includes using curl (Client URL) for the HTTP request.
+
+## Prerequisites 
+
+Complete all of the [Getting Started](#getting-started) tasks, including setting up an account, creating an app, and requesting an access token.
 
 ## Step 1: Get the Spotify ID of an Artist
 
-According to the information in API Reference, the endpoint needs the **Spotify ID** of the artist. 
-
-Use the Spotify Desktop App to get the **Spotify ID**:
+For the **Get Artist** endpoint, which is used to retrieve information about an artist, you need the **Spotify ID** of the artist. Therefore, use the Spotify Desktop App to get the **Spotify ID**:
 
 1. Search for the artist.
 
@@ -448,7 +456,9 @@ Use the Spotify Desktop App to get the **Spotify ID**:
 
 ## Step 2: Start the API request with the **Get Artist** Endpoint
 
-Use the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/**), and append the Spotify ID to it in your API request:
+Append the Spotify ID to the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/<Spotify ID>**).
+
+For example:
 
 ```
 
@@ -458,7 +468,9 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
 
 ## Step 3: Include the Access Token in the API Request
 
-Before sending the API request, you _must_ include an access token (recently generated) using the `Authorization` header:
+Include an access token (recently generated) using the `Authorization` header.
+
+For example:
 
 ```
 curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
@@ -467,7 +479,9 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
 
 ## Step 4: Verify a Successful Response
 
-The API should return a JSON response that includes information about the artist associated with the Spotify ID you specified, similar to the following:
+Verify that the API returns a successful JSON response, which includes information about the artist.
+
+For example:
 
 ```
 {
