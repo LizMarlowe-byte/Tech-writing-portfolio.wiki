@@ -9,7 +9,7 @@ This API guide is based on a real commercial API and was created exclusively for
 2. [Base URL](#base-url)
 3. [Authentication](#authentication)
 4. [Rate Limits](#rate-limits)
-5. [Status and Error Codes](#status-and-error-codes)
+5. [HTTP Status and Error Codes](#http-status-and-error-codes)
 6. [Pagination](#pagination)
 7. [Getting Started](#getting-started)
 8. [Tutorial: Get Current Weather for a City](#tutorial-get-current-weather-for-a-city)
@@ -153,7 +153,8 @@ except Exception as e:
 ```
 ---
 
-# Status and Error Codes
+# HTTP Status and Error Codes
+
 Errors and statuses are returned with appropriate HTTP status codes and a structured JSON body.
 
 ## Example: JSON Error Response
