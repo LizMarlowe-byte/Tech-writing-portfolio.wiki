@@ -409,6 +409,9 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 The application adds the app you created. 
 
+By default, every app you create has the default rate limit quota mode called _development _mode. If you want to share your app with up to 25 users, [define the authenticated users in development mode](#define-authenticated-users-in-development-mode). 
+
+However, if you want to define an _unlimited_ number of users, your organization can apply for [Extended quota mode](#apply-for-extended-quota-mode). For details on both modes, see [Rate Limit Quota Modes](#rate-limit-quota-modes).
 
 ---
 
