@@ -72,7 +72,7 @@ Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) s
 
 ---
 
-![Spotify OAuth Flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_OAuth_flow.png "Spotify OAuth Flow")
+![Spotify OAuth Flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_OAuth_flow_new.png "Spotify OAuth Flow")
 
 ---
 
