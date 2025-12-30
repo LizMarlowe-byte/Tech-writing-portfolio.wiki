@@ -62,9 +62,7 @@ https://api.spotify.com/v1
 
 # Authentication and Authorization
 
-In the Spotify Web API, _authentication_ occurs when a user (or client device) has proven themselves to be _authentic_ by providing a valid Client ID, Client Secret or OAuth tokens to the API.
-
-In turn, _authorization_ occurs when the API grants a user or application access permissions to Spotify data and features (such as modifying a private playlist).
+In the Spotify Web API, the Spotify end user _authenticates_ specific clients, granting them access to protected resources (Spotify data and features). After validating the client's credentials (valid Client ID, Client Secret or OAuth tokens), the Spotify server returns the requested resources.
 
 ## OAuth Authorization Framework in Spotify
 
@@ -76,16 +74,12 @@ Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) s
 
 ---
 
-Where:
-
-- **My App** is a client mobile or web app that requests access to protected resources (such as playlists, personal information, etc.).
-
-- **End User** is the Spotify user who grants the app access to protected resources.
-
-- **Spotify Server** hosts the protected resources and provides authentication and authorization using the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) standard.
-
-
-
+|Seq. #|Source  |Target     |Description|
+|:-----|:-------|:----------|-----------|
+|1     |My App  |End User   |My App (client mobile or web app) requests access to protected resources (such as playlists, personal information, etc.).|
+|2     |End User |My App     |Spotify end user grants the app access to protected resources.|
+|3     |My App  |Spotify Server| My App sends credentials (valid Client ID, Client Secret or OAuth tokens) to get resources from the Spotify server.
+|4     |Spotify Server | My App| The Spotify server validates the credentials of the client device, and returns the requested data to the client.  |
 
 ## Spotify Implements Three OAuth Grant Types 
 
