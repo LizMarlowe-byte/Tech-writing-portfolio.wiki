@@ -86,16 +86,21 @@ Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) s
 
 ## Spotify Implements Three OAuth Grant Types 
 
-The [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) standard defines four grant types (or flows) to request and get an access token. 
+The [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) standard defines four grant types (or flows) for authentication. Spotify implements three of these grant types.
 
-Spotify implements three of these grant types: 
+Select the right grant type for the application you are building:
 
-- [Authorization Code](#authorization-code)
+- [Authorization Code](#authorization-code): When developing a long-running application, like a web app running on the server, use this grant type, in which the user grants permission only once and the client secret can be safely stored.
 
-- [Authorization Code with PKCE Extension](#authorization-code-with-PKCE-extension)
+- [Authorization Code with PKCE Extension](#authorization-code-with-PKCE-extension): When developing a desktop app, mobile app, or JavaScript web app that run in a browser, the client secret is _not_ safe. To provide protection against attacks where the authorization code can be intercepted, use this grant type.
 
-- [Client Credentials](#client-credentails)
+- [Client Credentials](#client-credentails): When developing applications that run on the backend, such as CLIs or daemons, the system authenticates and authorizes the app rather than the user. For these applications, Client Credentials is the typical choice. This grant type does _not_ include user authentication, so only endpoints that do _not_ request user information (such as profile data) can be accessed.
 
+|Grant Type |Access User Resources? |Requires Secret Key? |Access Token Refresh?|
+|:-------|:-------|:----------|-----------|
+|Authorization Code | Yes | Yes | Yes|
+|Authorization Code with PKCE | Yes | No | Yes |
+|Client Credentials | No | Yes| No|
 
 ## Authorization Code
 
