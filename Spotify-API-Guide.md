@@ -54,7 +54,7 @@ All API requests are made to the following base URL. When constructing requests,
 
 ```
 
-https://api.spotify.com/v1
+https://api.spotify.com
 
 ```
 
