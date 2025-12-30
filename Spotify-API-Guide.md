@@ -20,7 +20,7 @@ This API guide is based on a real commercial API and was created exclusively for
 
 _Spotify_ is a leading digital audio streaming service that gives you access to millions of songs, podcasts, and videos. Spotify is accessible for free with ads or through a paid Premium plan for ad-free listening, offline downloads, and higher audio quality. It allows users to create playlists, discover new music, and listen using various devices, including phones, computers, and tablets.
 
-The _Spotify Web API_ allows developers to build applications that interact with Spotify's music data and features, allowing them to retrieve music information, manage playlists, control playback, and access user data through standard web requests (RESTful). It provides access to Spotify's catalog (including artists, albums, and tracks), and user features, using authorization flows like Client Credentials for app data and Authorization Code for user-specific actions.
+The _Spotify Web API_ is a RESTful API with different endpoints that return JSON metadata about music artists, albums, and tracks, directly from the Spotify Data Catalog. It allows developers to build applications that interact with Spotify's music data and features, allowing them to retrieve music information, manage playlists, control playback, and access user data through standard web requests (RESTful). It provides access to Spotify's catalog (including artists, albums, and tracks), and user features, using authorization flows like Client Credentials for app data and Authorization Code for user-specific actions.
 
 ## Common Use Cases
 
@@ -38,7 +38,7 @@ The _Spotify Web API_ allows developers to build applications that interact with
 
 ## Technical Details
 
-- Resource-oriented endpoints under **https://api.spotify.com/v1/**, such as /albums, /artists, /tracks, and /playlists.
+- Resource-oriented endpoints under **https://api.spotify.com**, such as /albums, /artists, /tracks, and /playlists.
 - Supports standard HTTP methods: GET, POST, PUT, DELETE (204 responses when applicable).
 - Exchanges data in UTF‑8 encoded JSON. Responses contain metadata for artists, tracks, playlists, playback state, etc.
 - Uses JSON exclusively; XML/HTML not natively supported.
