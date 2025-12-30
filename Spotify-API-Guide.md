@@ -74,12 +74,12 @@ Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) s
 
 ---
 
-|Seq. # |Source  |Target     |Description|
-|:------|:-------|:----------|-----------|
-|1     |My App  |End User   |My App (client mobile or web app) requests access to protected resources (such as playlists, personal information, etc.).|
-|2     |End User |My App     |Spotify end user grants the app access to protected resources.|
-|3     |My App  |Spotify Server| My App sends credentials (valid Client ID, Client Secret or OAuth tokens) to get resources from the Spotify server.
-|4     |Spotify Server | My App| The Spotify server validates the credentials of the client device, and returns the requested data to the client.  |
+|Seq. #  |Source  |Target     |Description|
+|:-------|:-------|:----------|-----------|
+|1      |My App  |End User   |My App (client mobile or web app) requests access to protected resources (such as playlists, personal information, etc.).|
+|2      |End User |My App     |Spotify end user grants the app access to protected resources.|
+|3      |My App  |Spotify Server| My App sends credentials (valid Client ID, Client Secret or OAuth tokens) to get resources from the Spotify server.
+|4      |Spotify Server | My App| The Spotify server validates the credentials of the client device, and returns the requested data to the client.  |
 
 ## Spotify Implements Three OAuth Grant Types 
 
