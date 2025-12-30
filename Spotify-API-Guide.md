@@ -247,59 +247,55 @@ Most error codes (4xx or 5xx) adhere to this JSON format:
 
 Pagination allows you to retrieve large sets of data in smaller, manageable chunks by using specific parameters to limit the amount of data sent in each API response. 
 
-{Describe pagination for the specific API.}
+The Spotify Web API uses an _offset-based_ paging model for endpoints that return multiple items (such as tracks, artists, and playlists).
 
-For example:
+Responses include a **Paging** object with the following parameters:
 
-## Offset Pagination
+- `items`: Array of the current page's objects
 
-In the request, specify a limit (number of items per page) and an offset or page number. For example, you can use the query parameters **limit=50&page=2** to limit the response to 50 items a page, starting with page 2.
+- `limit`: Maximum number of items per page. (The maximum `limit` value is 50 for most endpoints.)
 
-**Request:** 
+- `offset`: Index where the page starts
+
+- `total`: Total count of all matching items
+
+- `next`: URL of the next page (or null)
+
+- `previous`: URL of the previous page (or null)
+
+Note the following:
+
+- Use the `next` and `previous` URLs instead of manually calculating offsets.
+
+- To retrieve more pages, request the URL provided by the `next` parameter. 
+
+- To control page size and the starting point, use the `limit` and `offset` parameters.
+
+## Example: API Request and Response Using Pagination
+
+Here’s how to request the second page of playlists and what the response looks like:
 
 ```
 
-GET /v1/widgets?limit=50&page=2
+curl "https://api.spotify.com/v1/me/playlists?offset=20&limit=20" \
+     -H "Authorization: Bearer <access_token>"
 
 ```
 
-**Response:**
-
-```json
+```
 {
-  "items": [
-    { "id": "w_12345", "name": "Example Widget" }
-  ],
-  "page": 2,
-  "limit": 50,
-  "total": 317
-}
-```
-
-## Cursor pagination
-
-In the request, specify a cursor or token representing a position in the dataset. You pass the cursor to get to the next page. For example, you can use the query parameters **limit=50&cursor=c_abc** to limit the response to 50 items a page, starting with the position c_abc in the dataset.
-
-**Request:** 
-
-```
-
-GET /v1/widgets?limit=50&cursor=c_abc
-
-```
-
-**Response:**
-
-```json
-{
-  "items": [
-    { "id": "w_12345", "name": "Example Widget" }
-  ],
-  "next_cursor": "c_def",
-  "prev_cursor": "c_xyz"
+  "href": "https://api.spotify.com/v1/me/playlists?offset=20&limit=20",
+  "items": [ ... ],
+  "limit": 20,
+  "next": "https://api.spotify.com/v1/me/playlists?offset=40&limit=20",
+  "offset": 20,
+  "previous": "https://api.spotify.com/v1/me/playlists?offset=0&limit=20",
+  "total": 85
 }
 
 ```
+
+> **Note:** If the response is null, you have reached the last page.
 
 ---
 
