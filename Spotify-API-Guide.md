@@ -635,6 +635,8 @@ The API Reference provides detailed information about each API request, grouped 
 - [API Collection 2](#api-collection-2)
 - [API Collection 3](#api-collection-3)
 
+> **Note:** This API Reference includes a curated selection of endpoints intended for portfolio purposes and does _not_ represent the full set of available endpoints in the API.
+
 ## API Request Details
 
 Each API request includes the following data:
