@@ -70,6 +70,12 @@ In turn, _authorization_ occurs when the API grants a user or application access
 
 Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) standard accordingly:
 
+---
+
+![Spotify OAuth Flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_OAuth_flow.png "Spotify OAuth Flow")
+
+---
+
 Where:
 
 - **My App** is a client mobile or web app that requests access to protected resources (such as playlists, personal information, etc.).
