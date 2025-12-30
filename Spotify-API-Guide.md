@@ -6,7 +6,7 @@ This API guide is based on a real commercial API and was created exclusively for
 # Table of Contents
 1. [Overview](#overview)
 2. [Base URL](#base-URL)
-3. [Authentication](#authentication)
+3. [Authentication and Authorization](#authentication-and-authorization)
 4. [Rate Limits](#rate-limits)
 5. [HTTP Status and Error Codes](#http-status-and-error-codes)
 6. [Pagination](#pagination)
