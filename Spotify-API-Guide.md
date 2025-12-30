@@ -62,11 +62,9 @@ https://api.spotify.com/v1
 
 # Authentication and Authorization
 
-In the Spotify Web API, the client application requests access to protected resources (Spotify data and features) from the Spotify end user by sending valid client credentials (client ID and client secret). In turn, the 
+In the Spotify Web API, the Spotify user grants access to protected resources (Spotify data and features) for specific clients. The clients send their valid client credentials (client IDs and client secrets) to the Spotify authentication server, requesting access to the protected resources. The server authenticates and authorizes the clients, and sends them access tokens, which are used by the clients to make API requests on behalf of the user or application.
 
-Spotify end user _authenticates_ specific clients based on valid client credentials (client ID and client secret)., granting them access to protected resources (Spotify data and features). After validating the client's credentials (valid Client ID, Client Secret or OAuth tokens), the Spotify server returns the requested resources.
-
-Access to protected resources is determined by one or several _scopes_. Scopes allow the application to access specific functionality (such as reading a playlist, modifying your library, or streaming) on behalf of a user. The set of scopes you set during authorization determines the access permissions that the user is asked to grant.
+Access to protected resources is determined by one or several _scopes_. Scopes allow the application to access specific functionality (such as reading a playlist, modifying your library, or streaming) on behalf of a user. The set of scopes set during authorization determines the access permissions that the user is asked to grant.
 
 ## OAuth Authorization Framework in Spotify
 
@@ -80,10 +78,11 @@ Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) s
 
 |Seq.#  |Source  |Target     |Description|
 |:-------|:-------|:----------|-----------|
-|1      |My App  |End User   |My App requests access to protected resources (Spotify data and features), sending valid client credentials, client ID and client secret, with the request.|
-|2      |End User |My App     |Spotify end user authenticates the client and grants access to the protected resources.|
-|3      |My App  |Spotify Server| Once authenticated, My App sends a request to the Spotify server to access specific resources.
-|4      |Spotify Server | My App| The Spotify server grants authorization and returns the requested data to the client.  |
+|1       |User    |Client     |The Spotify user grants access to protected resources (Spotify data and features) for the client. The client is provided with credentials (client ID and client secret).
+|2       |Client  |Spotify Server |To access the protected resources, the client first sends their credentials to the server.|
+|3       |Spotify Server| Client     |The Spotify Server authenticates the client, and sends the client an access token.|
+|4       |Client |Spotify Server| The client uses the access token to send a request to access specific resources on behalf of the user or application.|
+
 
 ## Spotify Implements Three OAuth Grant Types 
 
