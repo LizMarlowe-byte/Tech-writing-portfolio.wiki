@@ -62,7 +62,11 @@ https://api.spotify.com/v1
 
 # Authentication and Authorization
 
-In the Spotify Web API, the Spotify end user _authenticates_ specific clients, granting them access to protected resources (Spotify data and features). After validating the client's credentials (valid Client ID, Client Secret or OAuth tokens), the Spotify server returns the requested resources.
+In the Spotify Web API, the client application requests access to protected resources (Spotify data and features) from the Spotify end user by sending valid client credentials (client ID and client secret). In turn, the 
+
+Spotify end user _authenticates_ specific clients based on valid client credentials (client ID and client secret)., granting them access to protected resources (Spotify data and features). After validating the client's credentials (valid Client ID, Client Secret or OAuth tokens), the Spotify server returns the requested resources.
+
+Access to protected resources is determined by one or several _scopes_. Scopes allow the application to access specific functionality (such as reading a playlist, modifying your library, or streaming) on behalf of a user. The set of scopes you set during authorization determines the access permissions that the user is asked to grant.
 
 ## OAuth Authorization Framework in Spotify
 
