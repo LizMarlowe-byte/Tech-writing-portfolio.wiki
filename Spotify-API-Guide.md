@@ -60,27 +60,49 @@ https://api.spotify.com/v1
 
 ---
 
-# Authentication
+# Authentication and Authorization
 
-Describe the authentication method(s) used for the API, such as an API key, OAuth, or Bearer token.
+In the Spotify Web API, _authentication_ occurs when a user (or client device) has proven themselves to be _authentic_ by providing a valid Client ID, Client Secret or OAuth tokens to the API.
 
-**Example 1:**
-The {Name of API} uses [API keys](#get-an-api-key) to authenticate requests. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without authentication will fail.
+In turn, _authorization_ occurs when the API grants a user or application access permissions to Spotify data and features (such as modifying a private playlist).
 
-**Example 2:**
-All requests require a **Bearer token** in the `Authorization` header. All API requests must be made over HTTPS. Calls made over plain HTTP and API requests without an `Authorization` header will fail.
+## OAuth Authorization Framework in Spotify
 
-**Header:**
-```
-Authorization: Bearer <YOUR_TOKEN>
-```
+Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) standard accordingly:
 
-Include:
-- `Authorization` header on every request
-- `Content-Type: application/json` for requests with JSON bodies
-- `Accept: application/json` to request JSON responses
+Where:
 
-To obtain a token, refer to your account or developer portal. Tokens typically have an expiration. Handle refresh per your authentication system.
+- **My App** is a client mobile or web app that requests access to protected resources (such as playlists, personal information, etc.).
+
+- **End User** is the Spotify user who grants the app access to protected resources.
+
+- **Spotify Server** hosts the protected resources and provides authentication and authorization using the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) standard.
+
+
+
+
+## Spotify Implements Three OAuth Grant Types 
+
+The [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) standard defines four grant types (or flows) to request and get an access token. 
+
+Spotify implements three of these grant types: 
+
+- [Authorization Code](#authorization-code)
+
+- [Authorization Code with PKCE Extension](#authorization-code-with-PKCE-extension)
+
+- [Client Credentials](#client-credentails)
+
+
+## Authorization Code
+
+
+## Authorization Code with PKCE Extension
+
+
+## Client Credentials
+
+
 
 ---
 
