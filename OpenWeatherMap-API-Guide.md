@@ -408,6 +408,8 @@ The API Reference provides detailed information about each API request, grouped 
 - [Historical Weather Data](#historical-weather-data)
 - [Bulk Download of Weather Data](#bulk-download-of-weather-data)
 
+> **Note:** This API Reference includes a curated selection of endpoints intended for portfolio purposes and does _not_ represent the full set of available endpoints in the API.
+
 ## API Request Details
 
 Each API request includes the following data:
