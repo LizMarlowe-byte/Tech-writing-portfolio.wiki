@@ -398,7 +398,7 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 ---
 
-> **Note:** For more information about each endpoint in the API response, see [API Reference](#api-reference).
+> **Note:** For more information about each element in the API response, see [API Reference](#api-reference).
 
 # API Reference
 
