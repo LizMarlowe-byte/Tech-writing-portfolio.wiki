@@ -416,7 +416,7 @@ Each endpoint includes the following data:
 
 - Description or purpose of the endpoint
 - HTTP method (GET for all OpenWeatherMap API endpoints)
-- URL
+- Endpoint
 - Request syntax
 - Query parameters
 - Sample request
