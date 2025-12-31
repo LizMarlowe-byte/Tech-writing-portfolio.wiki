@@ -402,7 +402,7 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 # API Reference
 
-The API Reference provides detailed information about each API request, grouped by collection:
+The API Reference provides detailed information about each endpoint, grouped by resource group:
 
 - [Current and Forecast Weather Data](#current-and-forecast-weather-data)
 - [Historical Weather Data](#historical-weather-data)
@@ -412,10 +412,10 @@ The API Reference provides detailed information about each API request, grouped 
 
 ## API Request Details
 
-Each API request includes the following data:
+Each endpoint includes the following data:
 
-- Description or purpose of the API request
-- HTTP method (GET for all OpenWeatherMap API requests)
+- Description or purpose of the endpoint
+- HTTP method (GET for all OpenWeatherMap API endpoints)
 - URL
 - Request syntax
 - Query parameters
@@ -444,9 +444,9 @@ curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOU
 ```
 ## Current and Forecast Weather Data
 
-API requests related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
+Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
 
-### API Requests
+### Endpoints
 
 - [Get Current Weather Data](#get-current-weather-data)
 - [Get Hourly Forecast Data](#get-hourly-forecast-data)
@@ -460,7 +460,7 @@ Use geographical coordinates (latitude and longitude) to retrieve current weathe
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://api.openweathermap.org/data/2.5/weather
 
@@ -571,7 +571,7 @@ Use geographical coordinates (latitude and longitude) to retrieve hourly forecas
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://api.openweathermap.org/data/2.5/forecast/hourly
 
@@ -811,7 +811,7 @@ Use geographical coordinates (latitude and longitude) to retrieve daily forecast
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://api.openweathermap.org/data/2.5/forecast/daily
 
@@ -1001,9 +1001,9 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 
 ## Historical Weather Data
 
-API requests related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific time period in the past.
+Endpoints related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific time period in the past.
 
-### API Requests
+### Endpoints
 
 - [Get Hourly Historical Weather Data](#get-hourly-historical-weather-data)
 - [Get Aggregated Annual Statistical Weather Data](#get-aggregated-annual-statistical-weather-data)
@@ -1018,7 +1018,7 @@ Use geographical coordinates (latitude and longitude) to retrieve hourly histori
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://history.openweathermap.org/data/2.5/history/city
 
@@ -1137,13 +1137,13 @@ Using this endpoint, you can request basic statistical data for the following we
 
 All statistical weather data can only be obtained in JSON format. The frequency of the data update is 1 hour.
 
-> **Note:** This API endpoint does _not_ return real historical data. It returns statistically calculated data based on real historical data for a specific period of time.
+> **Note:** This endpoint does _not_ return real historical data. It returns statistically calculated data based on real historical data for a specific period of time.
 
 ### Method
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://history.openweathermap.org/data/2.5/aggregated/year
 
@@ -1312,7 +1312,7 @@ Use geographical coordinates (latitude and longitude) to retrieve accumulated te
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://history.openweathermap.org/data/2.5/history/accumulated_temperature
 
@@ -1372,7 +1372,7 @@ Use geographical coordinates (latitude and longitude) to retrieve accumulated pr
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://history.openweathermap.org/data/2.5/history/accumulated_precipitation
 
@@ -1425,9 +1425,9 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 
 ## Bulk Download of Weather Data
 
-API requests related to retrieving and downloading up-to-date current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.
+Endpoints related to retrieving and downloading up-to-date current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.
 
-### API Requests
+### Endpoints 
 
 - [Get Current Weather Data in Bulk](#get-current-weather-data-in-bulk)
 - [Get Forecasted Weather Data in Bulk](#get-forecasted-weather-data-in-bulk)
@@ -1441,7 +1441,7 @@ You can retrieve and download updated current weather data for numerous cities a
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}
 
@@ -1503,7 +1503,7 @@ You can retrieve and download up-to-date forecasted weather data for numerous ci
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}
 
@@ -1565,7 +1565,7 @@ You can retrieve and download updated 7-day archived weather data (current and f
 
 GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
-### URL
+### Endpoint
 
 https://bulk.openweathermap.org/archive/{BULK_FILE_NAME}
 
