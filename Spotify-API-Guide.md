@@ -866,7 +866,7 @@ Example:
 |{Text}         |{Text}     |{Text}  |{Text}|
 |{Text}         |{Text}     |{Text}  |{Text}|
 
-### Remove Users' Saved Albums
+### Save Albums for Current User
 
 {Goal of the function.} For example: _Generate an access token for API requests._
 
@@ -972,7 +972,7 @@ Example:
 |{Text}         |{Text}     |{Text}  |{Text}|
 |{Text}         |{Text}     |{Text}  |{Text}|
 
-### Get Album Tracks
+### Remove Users' Saved Albums
 
 {Goal of the function.} For example: _Generate an access token for API requests._
 
