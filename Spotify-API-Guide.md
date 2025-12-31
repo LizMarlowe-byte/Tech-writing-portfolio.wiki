@@ -697,49 +697,124 @@ curl --request GET \
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|Authorization  |Sends the access token to the API.|Required |Valid values are: **Bearer <Access Token>**, where **<Access Token>** is the alphanumeric token sent to the application.|
 
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
 
 ### Sample Request (JSON)
 
-```json
-
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+```
+curl --request GET \
+  --url https://api.spotify.com/v1/albums/4aawyAB9vmqN3uQ7FjRGTy \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
 
 ```
 
 ## Sample Response
 
-```json
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
 ```
 
-Example:
-
-```json
-
 {
-  "access_token": "abc123",
-  "expires_in": 3600
+  "album_type": "compilation",
+  "total_tracks": 9,
+  "available_markets": ["CA", "BR", "IT"],
+  "external_urls": {
+    "spotify": "string"
+  },
+  "href": "string",
+  "id": "2up3OPMp9Tb4dAKM2erWXQ",
+  "images": [
+    {
+      "url": "https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228",
+      "height": 300,
+      "width": 300
+    }
+  ],
+  "name": "string",
+  "release_date": "1981-12",
+  "release_date_precision": "year",
+  "restrictions": {
+    "reason": "market"
+  },
+  "type": "album",
+  "uri": "spotify:album:2up3OPMp9Tb4dAKM2erWXQ",
+  "artists": [
+    {
+      "external_urls": {
+        "spotify": "string"
+      },
+      "href": "string",
+      "id": "string",
+      "name": "string",
+      "type": "artist",
+      "uri": "string"
+    }
+  ],
+  "tracks": {
+    "href": "https://api.spotify.com/v1/me/shows?offset=0&limit=20",
+    "limit": 20,
+    "next": "https://api.spotify.com/v1/me/shows?offset=1&limit=1",
+    "offset": 0,
+    "previous": "https://api.spotify.com/v1/me/shows?offset=1&limit=1",
+    "total": 4,
+    "items": [
+      {
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "string"
+            },
+            "href": "string",
+            "id": "string",
+            "name": "string",
+            "type": "artist",
+            "uri": "string"
+          }
+        ],
+        "available_markets": ["string"],
+        "disc_number": 0,
+        "duration_ms": 0,
+        "explicit": false,
+        "external_urls": {
+          "spotify": "string"
+        },
+        "href": "string",
+        "id": "string",
+        "is_playable": false,
+        "linked_from": {
+          "external_urls": {
+            "spotify": "string"
+          },
+          "href": "string",
+          "id": "string",
+          "type": "string",
+          "uri": "string"
+        },
+        "restrictions": {
+          "reason": "string"
+        },
+        "name": "string",
+        "preview_url": "string",
+        "track_number": 0,
+        "type": "string",
+        "uri": "string",
+        "is_local": false
+      }
+    ]
+  },
+  "copyrights": [
+    {
+      "text": "string",
+      "type": "string"
+    }
+  ],
+  "external_ids": {
+    "isrc": "string",
+    "ean": "string",
+    "upc": "string"
+  },
+  "genres": [],
+  "label": "string",
+  "popularity": 0
 }
 
 ```
@@ -748,10 +823,44 @@ Example:
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|album_type     |Type of the album. |string  |Valid values: **album**, **single**, **compilation**. Example: **compilation**|
+|total_tracks   |Number of tracks in the album. |integer |Example: **9**|
+|available_markets |Markets in which the album is available: [ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).| array of strings  |An album is considered available in a market when at least 1 of its tracks is available in that market.|
+|external_urls    |Known external URLs for the ablum.|Object  |    |
+|external_urls.spotify| Spotify URL for the object.| string |For example: http://open.spotify.com/track/6rqhFgbbKwnb9MLmUQDhG6
+|href|
+|id|
+|images|
+|images.url|
+|images.height|
+|images.width|
+|name|
+|release_date|
+|release_date_precision|
+|restrictions|
+|restrictions.reason|
+|type|
+|uri|
+|artists|
+|artists.external_urls|
+|artists.href|
+|artists.id|
+|artists.name|
+|artists.type|
+|artists.uri|
+|tracks|
+|tracks.href|
+|tracks.limit|
+|tracks.next|
+|tracks.offset|
+|tracks.previous|
+|tracks.total|
+|copyrights|
+|copyrights.text|
+|copyrights.type|
+|label|
+|popularity|
+
 
 ### Get Album Tracks
 
