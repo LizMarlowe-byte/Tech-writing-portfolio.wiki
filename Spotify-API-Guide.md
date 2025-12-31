@@ -658,9 +658,13 @@ Endpoints related to music albums.
 
 Get Spotify catalog information for a single album.
 
-### Method: GET
+### Method
 
-### Endpoint: https://api.spotify.com/v1/albums/{id}
+GET
+
+### Endpoint
+
+https://api.spotify.com/v1/albums/{id}
 
 ### Request Syntax
 
@@ -686,7 +690,7 @@ curl --request GET \
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |id             |Spotify ID of the album.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of an album, from the Spotify Desktop Client, right-click on the album name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
-|market         |{Text}                      |string|Optional |{Text}|
+|market         |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
 
 
 ## Headers
