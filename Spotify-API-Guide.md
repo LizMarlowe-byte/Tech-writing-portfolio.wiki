@@ -621,44 +621,46 @@ For example:
 
 # API Reference
 
-The API Reference provides detailed information about each API request, grouped by collection:
+The API Reference provides detailed information about each endpoint, grouped by resource group:
 
-- [API Collection 1](#api-collection-1)
-- [API Collection 2](#api-collection-2)
-- [API Collection 3](#api-collection-3)
+- [Albums](#albums)
+- [Artists](#artists)
+- [Player](#player)
+- [Playlists](#playlists)
 
 > **Note:** This API Reference includes a curated selection of endpoints intended for portfolio purposes and does _not_ represent the full set of available endpoints in the API.
 
-## API Request Details
+## API Endpoint Details
 
-Each API request includes the following data:
+Each endpoint includes the following data:
 
-- Description or purpose of the API request
-- HTTP method (GET for all OpenWeatherMap API requests)
-- URL
+- Description or purpose of the endpoint
+- HTTP method 
+- Endpoint
 - Request syntax
 - Query parameters
 - Sample request
 - Sample response
 - Response elements
 
-## API Collection 2
+## Albums
 
-API requests related to {describe what the requests are used for}. For example: API requests related to obtaining and managing access tokens.
+Endpoints related to {describe what the requests are used for}.
 
-### API Requests:
+### Endpoints:
 
-- [API Request 1](#api-request-1)
-- [API Request 2](#api-request-2)
-- [API Request 3](#api-request-3)
+- [Get Album](#get-album)
+- [Get Album Tracks](#get-album-tracks)
+- [Save Albums for Current User](#save-ablums-for-current-user)
+- [Remove Users' Saved Albums](#remove-users-saved-albums)
 
-### API Request 1
+### Get Album
 
 {Goal of the function.} For example: _Generate an access token for API requests._
 
 ### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
 
-### URL: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
 
 ### Request Syntax
 
@@ -758,13 +760,13 @@ Example:
 |{Text}         |{Text}     |{Text}  |{Text}|
 |{Text}         |{Text}     |{Text}  |{Text}|
 
-### API Request 2
+### Get Album Tracks
 
 {Goal of the function.} For example: _Generate an access token for API requests._
 
 ### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
 
-### URL: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
 
 ### Request Syntax
 
@@ -864,13 +866,13 @@ Example:
 |{Text}         |{Text}     |{Text}  |{Text}|
 |{Text}         |{Text}     |{Text}  |{Text}|
 
-### API Request 3
+### Remove Users' Saved Albums
 
 {Goal of the function.} For example: _Generate an access token for API requests._
 
 ### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
 
-### URL: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
 
 ### Request Syntax
 
@@ -970,23 +972,13 @@ Example:
 |{Text}         |{Text}     |{Text}  |{Text}|
 |{Text}         |{Text}     |{Text}  |{Text}|
 
-## API Collection 1
-
-API requests related to {describe what the requests are used for}. For example: API requests related to obtaining and managing access tokens.
-
-### API Requests:
-
-- [API Request 1](#api-request-1)
-- [API Request 2](#api-request-2)
-- [API Request 3](#api-request-3)
-
-### API Request 1
+### Get Album Tracks
 
 {Goal of the function.} For example: _Generate an access token for API requests._
 
 ### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
 
-### URL: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
 
 ### Request Syntax
 
@@ -1085,219 +1077,3 @@ Example:
 |{Text}         |{Text}     |{Text}  |{Text}|
 |{Text}         |{Text}     |{Text}  |{Text}|
 |{Text}         |{Text}     |{Text}  |{Text}|
-
-### API Request 2
-
-{Goal of the function.} For example: _Generate an access token for API requests._
-
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
-
-### URL: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
-
-### Request Syntax
-
-```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
-
-Header1: Value1
-
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
-
-```
-
-### Query Parameters
-
-|Parameter      |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
-
-## Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-
-### Sample Request (JSON)
-
-```json
-
-Method http(s)://{domain}/resources?query1=value1&query2=value2
-
-```
-
-## Sample Response
-
-```json
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```json
-
-{
-  "access_token": "abc123",
-  "expires_in": 3600
-}
-
-```
-
-### Response Elements
-
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-### API Request 3
-
-{Goal of the function.} For example: _Generate an access token for API requests._
-
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
-
-### URL: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
-
-### Request Syntax
-
-```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
-
-Header1: Value1
-
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
-
-```
-
-### Query Parameters
-
-|Parameter      |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
-
-## Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-
-### Sample Request (JSON)
-
-```json
-
-Method http(s)://{domain}/resources?query1=value1&query2=value2
-
-```
-
-## Sample Response
-
-```json
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```json
-
-{
-  "access_token": "abc123",
-  "expires_in": 3600
-}
-
-```
-
-### Response Elements
-
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-
-
-
