@@ -651,7 +651,7 @@ Endpoints related to {describe what the requests are used for}.
 
 - [Get Album](#get-album)
 - [Get Album Tracks](#get-album-tracks)
-- [Save Albums for Current User](#save-ablums-for-current-user)
+- [Save Albums for Current User](#save-albums-for-current-user)
 - [Remove Users' Saved Albums](#remove-users-saved-albums)
 
 ### Get Album
