@@ -645,7 +645,7 @@ Each endpoint includes the following data:
 
 ## Albums
 
-Endpoints related to {describe what the requests are used for}.
+Endpoints related to music albums.
 
 ### Endpoints:
 
@@ -656,38 +656,28 @@ Endpoints related to {describe what the requests are used for}.
 
 ### Get Album
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Get Spotify catalog information for a single album.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method: GET
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+### Endpoint: https://api.spotify.com/v1/albums/{id}
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+GET https://api.spotify.com/v1/albums/{id}
 
-Header1: Value1
-
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
+Authorization: Bearer <Access Token>
 
 ```
 
 Example:
 
-```curl
+```
 
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
+curl --request GET \
+  --url https://api.spotify.com/v1/albums/4aawyAB9vmqN3uQ7FjRGTy \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
 
 ```
 
@@ -695,10 +685,9 @@ curl -X POST "https://api.example.com/v1/auth/token" \
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|id             |Spotify ID of the album.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of an album, from the Spotify Desktop Client, right-click on the album name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
+|market         |{Text}                      |string|Optional |{Text}|
+
 
 ## Headers
 
