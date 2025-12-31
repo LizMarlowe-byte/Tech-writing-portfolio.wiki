@@ -1078,16 +1078,17 @@ Example:
 |{Text}         |{Text}     |{Text}  |{Text}|
 |{Text}         |{Text}     |{Text}  |{Text}|
 
-## Artists
+## Player
 
 Endpoints related to {describe what the requests are used for}.
 
 ### Endpoints:
 
-- [Get Several Artists](#get-several-artists)
-- [Get Artist's Top Tracks](#get-artists-top-tracks)
+- [Get Available Devices](#get-available-devices)
+- [Pause Playback](#pause-playback)
+- [Skip to Next](#skip-to-next)
 
-### Get Several Artists
+### Get Available Devices
 
 {Goal of the function.} For example: _Generate an access token for API requests._
 
@@ -1193,7 +1194,122 @@ Example:
 |{Text}         |{Text}     |{Text}  |{Text}|
 |{Text}         |{Text}     |{Text}  |{Text}|
 
-### Get Artist's Top Tracks
+### Pause Playback
+
+{Goal of the function.} For example: _Generate an access token for API requests._
+
+### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+
+### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+
+### Request Syntax
+
+```
+Method http(s)://{domain}/resources?query1=value1&query2=value2
+
+Header1: Value1
+
+Header2: Value2
+
+{
+
+  "element1": "value1",
+  
+  "element2":  "value2"
+  
+}
+
+```
+
+Example:
+
+```curl
+
+curl -X POST "https://api.example.com/v1/auth/token" \
+  -H "Content-Type: application/json" \
+  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
+
+```
+
+### Query Parameters
+
+|Parameter      |Description|Type  |Required|Notes|
+|:--------------|:----------|:-----|:-------|-----| 
+|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+
+## Headers
+
+|Header Name    |Description|Required|Notes|
+|:--------------|:----------|:-------|-----| 
+|{Text}         |{Text}     |{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}  |{Text}|
+
+## POST or PUT Body
+
+|Element        |Description|Type  |Required|Notes|
+|:--------------|:----------|:-----|:-------|-----| 
+|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+
+### Sample Request (JSON)
+
+```json
+
+Method http(s)://{domain}/resources?query1=value1&query2=value2
+
+```
+
+## Sample Response
+
+```json
+
+{
+
+  "element1": "value1",
+  
+  "element2":  "value2"
+  
+}
+
+```
+
+Example:
+
+```json
+
+{
+  "access_token": "abc123",
+  "expires_in": 3600
+}
+
+```
+
+### Response Elements
+
+|Element        |Description|Type    |Notes|
+|:--------------|:----------|:-------|-----| 
+|{Text}         |{Text}     |{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}  |{Text}|
+|{Text}         |{Text}     |{Text}  |{Text}|
+
+## Artists
+
+Endpoints related to {describe what the requests are used for}.
+
+### Endpoints:
+
+- [Get Several Artists](#get-several-artists)
+- [Get Artist's Top Tracks](#get-artists-top-tracks)
+
+### Get Several Artists
 
 {Goal of the function.} For example: _Generate an access token for API requests._
 
