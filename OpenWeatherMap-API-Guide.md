@@ -410,7 +410,7 @@ The API Reference provides detailed information about each endpoint, grouped by 
 
 > **Note:** This API Reference includes a curated selection of endpoints intended for portfolio purposes and does _not_ represent the full set of available endpoints in the API.
 
-## API Request Details
+## API Endpoint Details
 
 Each endpoint includes the following data:
 
