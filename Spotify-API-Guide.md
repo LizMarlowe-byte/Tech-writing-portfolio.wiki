@@ -821,8 +821,8 @@ curl --request GET \
 
 ### Response Elements
 
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
+|Element        |Description                |Type    |Notes|
+|:--------------|:--------------------------|:-------|-----| 
 |album_type     |Type of the album. |string  |Valid values: **album**, **single**, **compilation**. Example: **compilation**|
 |total_tracks   |Number of tracks in the album. |integer |Example: **9**|
 |available_markets |Markets in which the album is available: [ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).| array of strings  |An album is considered available in a market when at least 1 of its tracks is available in that market.|
