@@ -858,7 +858,7 @@ curl --request GET \
 |copyrights| Copyright statements of the album. |array of copyright objects |   |
 |copyrights.text| Copyright text for this content. | string |     |
 |copyrights.type| Type of copyright. | string | Valid values: **C** (the copyright), **P** (sound recording or performance copyright)
-|label| Label associated with t he album. | string |     |
+|label| Label associated with the album. | string |     |
 |popularity| Popularity of the album. | integer | Valid values: 0-100, where 100 is the most popular.
 
 
