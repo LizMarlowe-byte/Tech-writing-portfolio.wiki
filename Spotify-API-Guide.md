@@ -838,28 +838,28 @@ curl --request GET \
 |release_date| Date the album was first released. | string | Example: **1981-12**
 |release_date_precision| Precision with which the release date is known. | string | Valid values: **year**, **month**, **day**. Example: **year**
 |restrictions| Included in the response when a content restriction is applied. | object| |
-|restrictions.reason| Reason for the restriction. | string | Albums can be restricted if the content is not available in a given market, or when the user's account is set to not play explicit content. Additional reasons might be added in the future. Valid values: **market**, **product**, **explicit**
-|type|
-|uri|
-|artists|
-|artists.external_urls|
-|artists.href|
-|artists.id|
-|artists.name|
-|artists.type|
-|artists.uri|
-|tracks|
-|tracks.href|
-|tracks.limit|
-|tracks.next|
-|tracks.offset|
-|tracks.previous|
-|tracks.total|
-|copyrights|
-|copyrights.text|
-|copyrights.type|
-|label|
-|popularity|
+|restrictions.reason| Reason for the restriction. | string | Albums can be restricted if the content is not available in a given market, or when the user's account is set to not play explicit content. Additional reasons might be added in the future. Valid values: **market**, **product**, **explicit** |
+|type| Object type | string | Valid values: **album** |
+|uri| Spotify URI for the album. | string | Example: **spotify:album:2up3OPMp9Tb4dAKM2erWXQ**
+|artists| Artists of the album.| array of artist objects | Each artist object includes a link in `href` to more detailed information about the artist.|
+|artists.external_urls|Known external URLs for the artist. | object |        |
+|artists.href| Link to the Web API endpoint, providing full details of the artist. | string |  |
+|artists.id| Spotify ID for the artist. | string |    |
+|artists.name| Name of the artist. | string |         |
+|artists.type| Object type. | string | Valid values: **artist** |
+|artists.uri| Spotify URI for the artist. | string |            |
+|tracks| Tracks of the album. | object |    |
+|tracks.href| Link to the Web API endpoint, returning the full result of the request. | string | Example: **https://api.spotify.com/v1/me/shows?offset=0&limit=20**
+|tracks.limit| Maximum number of items in the response (as set in the query or by default).| integer | Example: **20**
+|tracks.next| URL of the next page of items. | string | Example: **https://api.spotify.com/v1/me/shows?offset=1&limit=1**
+|tracks.offset| Offset of the items returned (as set in the query or by default).| integer | Example: **0**
+|tracks.previous| URL of the previous page of items. | string | Example: **https://api.spotify.com/v1/me/shows?offset=1&limit=1**
+|tracks.total| Total number of items available to return. | integer | Example: **4**
+|copyrights| Copyright statements of the album. |array of copyright objects |   |
+|copyrights.text| Copyright text for this content. | string |     |
+|copyrights.type| Type of copyright. | string | Valid values: **C** (the copyright), **P** (sound recording or performance copyright)
+|label| Label associated with t he album. | string |     |
+|popularity| Popularity of the album. | integer | Valid values: 0-100, where 100 is the most popular.
 
 
 ### Get Album Tracks
