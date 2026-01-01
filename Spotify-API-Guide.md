@@ -697,7 +697,7 @@ curl --request GET \
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|Authorization  |Sends the access token to the API.|Required |Valid values are: **Bearer <Access Token>**, where **<Access Token>** is the alphanumeric token sent to the application.|
+|Authorization  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 
 
 ### Sample Request (JSON)
