@@ -693,7 +693,7 @@ curl --request GET \
 |market         |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
 
 
-## Headers
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
@@ -709,7 +709,7 @@ curl --request GET \
 
 ```
 
-## Sample Response
+### Sample Response
 
 ```
 
@@ -827,18 +827,18 @@ curl --request GET \
 |total_tracks   |Number of tracks in the album. |integer |Example: **9**|
 |available_markets |Markets in which the album is available: [ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).| array of strings  |An album is considered available in a market when at least 1 of its tracks is available in that market.|
 |external_urls    |Known external URLs for the ablum.|Object  |    |
-|external_urls.spotify| Spotify URL for the object.| string |For example: http://open.spotify.com/track/6rqhFgbbKwnb9MLmUQDhG6
-|href|
-|id|
-|images|
-|images.url|
-|images.height|
-|images.width|
-|name|
-|release_date|
-|release_date_precision|
-|restrictions|
-|restrictions.reason|
+|external_urls.spotify| Spotify URL for the object.| string |Example: http://open.spotify.com/track/6rqhFgbbKwnb9MLmUQDhG6
+|href|Link to the Web API endpoint, providing full details of the album.| string |
+|id| Spotify ID of the album.| string | Example: **2up3OPMp9Tb4dAKM2erWXQ**
+|images| Cover art for the album in various sizes, widest first.| Array of image objects |   |
+|images.url| Source URL of the image. |string| Example: **https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228**
+|images.height| Image height in pixels. |integer | Example: **300**
+|images.width| Image width in pixels. | integer | Example: **300**
+|name| Name of the album. | string | The value could be an empty string.
+|release_date| Date the album was first released. | string | Example: **1981-12**
+|release_date_precision| Precision with which the release date is known. | string | Valid values: **year**, **month**, **day**. Example: **year**
+|restrictions| Included in the response when a content restriction is applied. | object| |
+|restrictions.reason| Reason for the restriction. | string | Albums can be restricted if the content is not available in a given market, or when the user's account is set to not play explicit content. Additional reasons might be added in the future. Valid values: **market**, **product**, **explicit**
 |type|
 |uri|
 |artists|
