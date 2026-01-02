@@ -1824,38 +1824,40 @@ For example:
 
 ### Remove Playlist Items
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Removes one or more items from a user's playlist.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+DELETE
+
+### Endpoint
+
+ttps://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+DELETE https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-Header1: Value1
+Authorization: Bearer <Access Token>
 
-Header2: Value2
+Content Type: application/json
 
 {
 
-  "element1": "value1",
+  "tracks": [
+
+      {
+
+         "uri": "string"
+
+      }
+
+   ],
   
-  "element2":  "value2"
+   "snapshot_id": "string"
   
 }
-
-```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
 
 ```
 
@@ -1863,70 +1865,50 @@ curl -X POST "https://api.example.com/v1/auth/token" \
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|`playlist_id`  |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
 
-## Headers
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
+|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid values: **application/json**, **text/html**
 
-## POST or PUT Body
+## DELETE Body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|`tracks`        |Array of objects containing Spotify URIs of the tracks or episodes to remove.   |array | Required |Example: { "tracks": [{ "uri": "spotify:track:4iV5W9uYEdYUVa79Axb7Rh" },{ "uri": "spotify:track:1301WleyT98MSxVHPZCA6M" }] }. A maximum of 100 objects can be sent at once.   |
+|`tracks.uri`    | Spotify URI.| string |Optional |    |
+|`snapshot_id`   | Snapshot ID of the playlist against which you want to make the changes. The API validates that the specified items exist in the specified positions, and then makes the updates, even if more recent updates have been made to the playlist.
 
 ### Sample Request (JSON)
 
-```json
-
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+```
+curl --request DELETE \
+  --url https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n/tracks \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "tracks": [
+        {
+            "uri": "string"
+        }
+    ],
+    "snapshot_id": "string"
+}'
 
 ```
 
-## Sample Response
+## Response
 
-```json
+The API returns the snapshot ID for the updated playlist.
 
+For example:
+
+```
 {
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
+  "snapshot_id": "abc"
 }
 
 ```
-
-Example:
-
-```json
-
-{
-  "access_token": "abc123",
-  "expires_in": 3600
-}
-
-```
-
-### Response Elements
-
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-
-
