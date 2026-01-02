@@ -1320,14 +1320,14 @@ curl --request GET \
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
 |`devices`         |array of device objects     |array of objects  |     |
-|`devices.id`         |{Text}     |{Text}  |{Text}|
-|`devices.is_active`         |{Text}     |{Text}  |{Text}|
-|`devices.is_private_session`|{Text}     |{Text}  |{Text}|
-|`devices.is_restricted`     |
-|`devices.name`              |
-|`devices.type`              |
-|`devices.volume_percent`    |
-|`devices.supports_volume`   | 
+|`devices.id`         |Unique ID of the device.     |string  |The ID is unique and persistent to some extent. However, this is not guaranteed and any cached `device_id` should periodically be cleared out and re-fetched, as required.|
+|`devices.is_active`         |Indicates whether the device is currently active.    |boolean |Valid values: **True**, **False**|
+|`devices.is_private_session`|Indicates whether the device is currently in a private session.    |boolean |Valid values: **True**, **False**|
+|`devices.is_restricted`     |Indicates whether controlling the device is restricted.    |boolean |Valid values: **True**, **False**. If **True**, no Web API commands will be accepted by this device.|
+|`devices.name`              |Human-readable name for the device.| string |Some devices have a name that the user can configure, and some devices have a generic name associated with the manufacturer or device model. Examples: **"Loudest speaker"** or **"Kitchen speaker"**
+|`devices.type`              |Type of the device. |string | Examples: **"computer"**, **"smartphone"**, or **"speaker"**
+|`devices.volume_percent`    |Current volume of the device. | integer | Valid values: **0-100**, where **100** is the loudest volume. Example: **59**
+|`devices.supports_volume`   | Indicates whether the device can be used to set the volume.    |boolean |Valid values: **True**, **False**|
 
 ### Pause Playback
 
