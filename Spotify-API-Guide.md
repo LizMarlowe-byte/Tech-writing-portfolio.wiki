@@ -877,7 +877,7 @@ Authorization: Bearer <Access Token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|ids            |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
+|`ids`            |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
 
 ### Headers
 
@@ -889,7 +889,7 @@ Authorization: Bearer <Access Token>
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|ids            |JSON array of Spotify IDs. |array of strings| Optional  |A maximum of 50 items can be specified in one request. Example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". If the `ids` parameter is present in the query string, any IDs listed here in the body are ignored. |
+|`ids`            |JSON array of Spotify IDs. |array of strings| Optional  |A maximum of 50 items can be specified in one request. Example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". If the `ids` parameter is present in the query string, any IDs listed here in the body are ignored. |
 
 
 ### Sample Request (JSON)
@@ -915,38 +915,23 @@ If successful (**200** status code), the album is saved.
 
 ### Remove Users' Saved Albums
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Remove one or more albums from the current users' music library.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+DELETE
+
+### Endpoint
+
+https://api.spotify.com/v1/me/albums
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
 
-Header1: Value1
+DELETE https://api.spotify.com/v1/me/albums/{id}
 
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
+Authorization: Bearer <Access Token>
 
 ```
 
@@ -954,70 +939,41 @@ curl -X POST "https://api.example.com/v1/auth/token" \
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|`ids`            |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
 
-## Headers
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.| Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 
-## POST or PUT Body
+## DELETE Body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|`ids`            |JSON array of Spotify IDs. |array of strings| Optional  |A maximum of 50 items can be specified in one request. Example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". If the `ids` parameter is present in the query string, any IDs listed here in the body are ignored. |
+
 
 ### Sample Request (JSON)
 
-```json
+```
 
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+curl --request DELETE \
+  --url 'https://api.spotify.com/v1/me/albums?ids=382ObEPsp2rxGrnsizN5TX%2C1A2GTWGtFfWp7KSQTwWOyo%2C2noRn2Aes5aoNVsU6iWThc' \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "ids": [
+        "string"
+    ]
+}'
 
 ```
 
-## Sample Response
+### Sample Response
 
-```json
+If successful (**200** status code), albums have been removed from the library.
 
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```json
-
-{
-  "access_token": "abc123",
-  "expires_in": 3600
-}
-
-```
-
-### Response Elements
-
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
 
 ## Artists
 
