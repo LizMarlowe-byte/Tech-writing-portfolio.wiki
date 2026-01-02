@@ -621,14 +621,12 @@ For example:
 
 # API Reference
 
-The API Reference provides detailed information about each endpoint, grouped by resource group:
+This section provides curated examples of Spotify Web API endpoints for portfolio purposes, grouped by the relevant resource groups:
 
 - [Albums](#albums)
 - [Artists](#artists)
 - [Player](#player)
 - [Playlists](#playlists)
-
-> **Note:** This API Reference includes a curated selection of endpoints, parameters, and elements intended for portfolio purposes and does _not_ represent comprehensive reference information for the API.
 
 ## API Endpoint Details
 
@@ -642,6 +640,15 @@ Each endpoint includes the following data:
 - Sample request
 - Sample response
 - Response elements
+
+## Headers
+
+The following headers are mandatory for authentication and authorization in all API requests:
+
+|Header Name    |Description|Required|Notes|
+|:--------------|:----------|:-------|-----| 
+|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
+|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid values: **application/json**, **text/html**
 
 ## Albums
 
@@ -681,15 +688,7 @@ Authorization: Bearer <Access Token>
 |`id`            |Spotify ID of the album.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of an album, from the Spotify Desktop Client, right-click on the album name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
 |`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
 
-
-### Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-
-
-### Sample Request (JSON)
+### Request Example
 
 ```
 curl --request GET \
@@ -828,7 +827,7 @@ curl --request GET \
 |`release_date_precision`| Precision with which the release date is known. | string | Valid values: **year**, **month**, **day**. Example: **year**|
 |`restrictions`| Included in the response when a content restriction is applied. | object| |
 |`restrictions.reason`| Reason for the restriction. | string | Albums can be restricted if the content is not available in a given market, or when the user's account is set to not play explicit content. Additional reasons might be added in the future. Valid values: **market**, **product**, **explicit** |
-|`type`| Object type | string | Valid values: **album** |
+|`type`| Object type. | string | Valid values: **album** |
 |`uri`| Spotify URI for the album. | string | Example: **spotify:album:2up3OPMp9Tb4dAKM2erWXQ**|
 |`artists`| Artists of the album.| array of artist objects | Each artist object includes a link in `href` to more detailed information about the artist.|
 |`artists.external_urls`|Known external URLs for the artist. | object |        |
@@ -879,12 +878,6 @@ Authorization: Bearer <Access Token>
 |:--------------|:----------|:-----|:-------|-----| 
 |`ids`            |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
 
-### Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.| Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-
 ## PUT Body
 
 |Element        |Description|Type  |Required|Notes|
@@ -892,7 +885,7 @@ Authorization: Bearer <Access Token>
 |`ids`            |JSON array of Spotify IDs. |array of strings| Optional  |A maximum of 50 items can be specified in one request. Example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". If the `ids` parameter is present in the query string, any IDs listed here in the body are ignored. |
 
 
-### Sample Request (JSON)
+### Request Example
 
 ```
 
@@ -941,12 +934,6 @@ Authorization: Bearer <Access Token>
 |:--------------|:----------|:-----|:-------|-----| 
 |`ids`            |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
 
-### Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.| Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-
 ## DELETE Body
 
 |Element        |Description|Type  |Required|Notes|
@@ -954,7 +941,7 @@ Authorization: Bearer <Access Token>
 |`ids`            |JSON array of Spotify IDs. |array of strings| Optional  |A maximum of 50 items can be specified in one request. Example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". If the `ids` parameter is present in the query string, any IDs listed here in the body are ignored. |
 
 
-### Sample Request (JSON)
+### Request Example
 
 ```
 
@@ -1007,15 +994,10 @@ Authorization: Bearer <Access Token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`ids`          |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 50. Example: `ids`= **2CIMQHirSU0MQqyYHq0eOx,57dN52uHvrHOxijzpIgu3E,1vCWHaC5f2uS3yhpwWbIA6**
+|`ids`          |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 50. Example: `ids`= **2CIMQHirSU0MQqyYHq0eOx,57dN52uHvrHOxijzpIgu3E,1vCWHaC5f2uS3yhpwWbIA6**|
 
-### Headers
 
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.| Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-
-### Sample Request (JSON)
+### Request Example
 
 ```
 
@@ -1111,14 +1093,7 @@ Authorization: Bearer <Access Token>
 |`id`            |Spotify ID of the album.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of an album, from the Spotify Desktop Client, right-click on the album name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
 |`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client. Example: `market`= **ES**|
 
-
-### Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-
-### Sample Request (JSON)
+### Request Example
 
 ```
 
@@ -1279,13 +1254,8 @@ Authorization: Bearer <Access Token>
 
 No query parameters are supported for this endpoint.
 
-### Headers
 
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-
-### Sample Request (JSON)
+### Request Example
 
 ```
 
@@ -1321,13 +1291,13 @@ curl --request GET \
 |:--------------|:----------|:-------|-----| 
 |`devices`         |array of device objects     |array of objects  |     |
 |`devices.id`         |Unique ID of the device.     |string  |The ID is unique and persistent to some extent. However, this is not guaranteed and any cached `device_id` should periodically be cleared out and re-fetched, as required.|
-|`devices.is_active`         |Indicates whether the device is currently active.    |boolean |Valid values: **True**, **False**|
-|`devices.is_private_session`|Indicates whether the device is currently in a private session.    |boolean |Valid values: **True**, **False**|
-|`devices.is_restricted`     |Indicates whether controlling the device is restricted.    |boolean |Valid values: **True**, **False**. If **True**, no Web API commands will be accepted by this device.|
+|`devices.is_active`         |Indicates whether the device is currently active.    |boolean |Valid values: **true**, **false**|
+|`devices.is_private_session`|Indicates whether the device is currently in a private session.    |boolean |Valid values: **true**, **false**|
+|`devices.is_restricted`     |Indicates whether controlling the device is restricted.    |boolean |Valid values: **true**, **false**. If **true**, no Web API commands will be accepted by this device.|
 |`devices.name`              |Human-readable name for the device.| string |Some devices have a name that the user can configure, and some devices have a generic name associated with the manufacturer or device model. Examples: **"Loudest speaker"** or **"Kitchen speaker"**
 |`devices.type`              |Type of the device. |string | Examples: **"computer"**, **"smartphone"**, or **"speaker"**
 |`devices.volume_percent`    |Current volume of the device. | integer | Valid values: **0-100**, where **100** is the loudest volume. Example: **59**
-|`devices.supports_volume`   | Indicates whether the device can be used to set the volume.    |boolean |Valid values: **True**, **False**|
+|`devices.supports_volume`   | Indicates whether the device can be used to set the volume.    |boolean |Valid values: **true**, **false**|
 
 ### Pause Playback
 
@@ -1355,13 +1325,8 @@ Authorization: Bearer <Access Token>
 |:--------------|:----------|:-----|:-------|-----| 
 |`device_id`    |ID of the device this command is targeting. |string |Optional  |If not supplied, this user's currently active device is the target. Example: `device_id`= **0d1841b0976bae2a3a310dd74c0f3df354899bc8** |
 
-### Headers
 
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-
-### Sample Request (JSON)
+### Request Example
 
 ```
 
@@ -1401,13 +1366,7 @@ Authorization: Bearer <Access Token>
 |:--------------|:----------|:-----|:-------|-----| 
 |`device_id`    |ID of the device this command is targeting. |string |Optional  |If not supplied, this user's currently active device is the target. Example: `device_id`= **0d1841b0976bae2a3a310dd74c0f3df354899bc8** |
 
-### Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-
-### Sample Request (JSON)
+### Request Example
 
 ```
 
@@ -1417,7 +1376,7 @@ curl --request POST \
 
 ```
 
-## Sample Response
+## Response
 
 If successful (**204** status code), the device skips to the next track in the queue.
 
@@ -1461,14 +1420,8 @@ Authorization: Bearer <Access Token>
 |`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
 |`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
 
-### Headers
 
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-
-
-### Sample Request (JSON)
+### Request Example
 
 ```
 
@@ -1625,7 +1578,7 @@ curl --request GET \
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
-|`collaborative`|Indicates whether the owner allows other users to modify the playlist. |boolean  |Valid values: **True** or **False**|
+|`collaborative`|Indicates whether the owner allows other users to modify the playlist. |boolean  |Valid values: **true**, **false**|
 |`description`  |Description of the playlist.    |string  |Only included in the response for modified, verified playlists. Otherwise, the value is **null**.|
 |`external_urls`|Known external URLs for this playlist     |object  |   |
 |`external_urls.spotify`         |Spotify URL for the object.    |string  |   |
@@ -1689,14 +1642,6 @@ Content Type: application/json
 |`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
 |`uris`         | Comma-separated list of Spotify URIs to update, which can be track or episode URIs.|string| Optional | Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be updated in one request.|
 
-
-### Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid values: **application/json**, **text/html**
-
 ## PUT Body
 
 |Element        |Description|Type  |Required|Notes|
@@ -1707,7 +1652,7 @@ Content Type: application/json
 |range_length        |Number of items to be reordered.    |integer|Optional  | Range of items to be reordered begins from the `range_start` position, and includes the `range_length` subsequent items. Example: To move the items at index 9-10 to the start of the playlist, set `range_start` to **9**, and `range_length` to **2**.|
 |snapshot_id         |Snapshot ID of the playlist against which you want to make the changes.|string |Optional|   |
 
-### Sample Request (JSON)
+### Request Example
 
 ```
 curl --request PUT \
@@ -1724,7 +1669,7 @@ curl --request PUT \
 
 ## Response
 
-The API returns the snapshot ID for the updated playlist.
+If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
 
 For example:
 
@@ -1778,22 +1723,14 @@ Content Type: application/json
 |`position`               | Position to insert the items, a zero-based index.| integer |Optional. |Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they are listed in the query string or request body. 
 |`uris`         | Comma-separated list of Spotify URIs to add, which can be track or episode URIs.|string| Optional | Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be added in one request. When adding a large number of items, it is recommended to pass them in the request body. For example: `uris`=**spotify%3Atrack%3A4iV5W9uYEdYUVa79Axb7Rh**,**spotify%3Atrack%3A1301WleyT98MSxVHPZCA6M** |
 
-
-### Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid values: **application/json**, **text/html**
-
-## POST Body
+### POST Body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`uris`        |Array of strings.   |array | Optional |Use to replace items, as either a query parameter or in the body of the request.   |
 |`position`    | Position to insert the items, a zero-based index.| integer |Optional | Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they appear in the uris array. For example: {"uris": ["spotify:track:4iV5W9uYEdYUVa79Axb7Rh","spotify:track:1301WleyT98MSxVHPZCA6M"], "position": 3}
 
-### Sample Request (JSON)
+### Request Example
 
 ```
 curl --request POST \
@@ -1811,7 +1748,7 @@ curl --request POST \
 
 ## Response
 
-The API returns the snapshot ID for the updated playlist.
+If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
 
 For example:
 
@@ -1867,13 +1804,6 @@ Content Type: application/json
 |:--------------|:----------|:-----|:-------|-----| 
 |`playlist_id`  |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
 
-### Headers
-
-|Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid values: **application/json**, **text/html**
-
 ## DELETE Body
 
 |Element        |Description|Type  |Required|Notes|
@@ -1882,7 +1812,7 @@ Content Type: application/json
 |`tracks.uri`    | Spotify URI.| string |Optional |    |
 |`snapshot_id`   | Snapshot ID of the playlist against which you want to make the changes. The API validates that the specified items exist in the specified positions, and then makes the updates, even if more recent updates have been made to the playlist.
 
-### Sample Request (JSON)
+### Request Example
 
 ```
 curl --request DELETE \
@@ -1902,7 +1832,7 @@ curl --request DELETE \
 
 ## Response
 
-The API returns the snapshot ID for the updated playlist.
+If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
 
 For example:
 
