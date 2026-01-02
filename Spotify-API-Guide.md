@@ -1331,215 +1331,96 @@ curl --request GET \
 
 ### Pause Playback
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Pause playback on a user's account. This API only works for users who have Spotify Premium. The order of execution is not guaranteed when you use this API with other Player API endpoints.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+PUT
+
+### Endpoint 
+
+https://api.spotify.com/v1/me/player/pause
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+PUT https://api.spotify.com/v1/me/player/pause
 
-Header1: Value1
-
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
+Authorization: Bearer <Access Token>
 
 ```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
-
-```
-
 ### Query Parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|`device_id`    |ID of the device this command is targeting. |string |Optional  |If not supplied, this user's currently active device is the target. Example: `device_id`= **0d1841b0976bae2a3a310dd74c0f3df354899bc8** |
 
-## Headers
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 
 ### Sample Request (JSON)
 
-```json
+```
 
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+curl --request PUT \
+  --url https://api.spotify.com/v1/me/player/pause \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
 
 ```
 
 ## Sample Response
 
-```json
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```json
-
-{
-  "access_token": "abc123",
-  "expires_in": 3600
-}
-
-```
-
-### Response Elements
-
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+If successful (**204** status code), playback on the device is paused.
 
 ### Skip to Next
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Skips to the next track in the user's queue. This This API only works for users who have Spotify Premium. The order of execution is not guaranteed when you use this API with other Player API endpoints.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+POST
+
+### Endpoint 
+
+https://api.spotify.com/v1/me/player/next
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+POST https://api.spotify.com/v1/me/player/next
 
-Header1: Value1
-
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
+Authorization: Bearer <Access Token>
 
 ```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
-
-```
-
 ### Query Parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|`device_id`    |ID of the device this command is targeting. |string |Optional  |If not supplied, this user's currently active device is the target. Example: `device_id`= **0d1841b0976bae2a3a310dd74c0f3df354899bc8** |
 
-## Headers
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 
 ### Sample Request (JSON)
 
-```json
+```
 
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+curl --request POST \
+  --url https://api.spotify.com/v1/me/player/next \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
 
 ```
 
 ## Sample Response
 
-```json
+If successful (**204** status code), the device skips to the next track in the queue.
 
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```json
-
-{
-  "access_token": "abc123",
-  "expires_in": 3600
-}
-
-```
-
-### Response Elements
-
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
 
 ## Playlists
 
