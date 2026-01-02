@@ -662,7 +662,7 @@ Endpoints related to retrieving metadata for a single or multiple music albums, 
 
 ### Get Album
 
-Get Spotify catalog information for a single album.
+Retrieves Spotify catalog information for a single album.
 
 ### Method
 
@@ -852,7 +852,7 @@ curl --request GET \
 
 ### Save Albums for Current User
 
-Save one or more albums to the current users' music library.
+Saves one or more albums to the current user's music library.
 
 ### Method
 
@@ -908,7 +908,7 @@ If successful (**200** status code), the album is saved.
 
 ### Remove Users' Saved Albums
 
-Remove one or more albums from the current users' music library.
+Removes one or more albums from the current user's music library.
 
 ### Method
 
@@ -973,7 +973,7 @@ Endpoints related to retrieving Spotify catalog information for a single or mult
 
 ### Get Several Artists
 
-Get Spotify catalog information for several artists based on their Spotify IDs.
+Retrieves Spotify catalog information for several artists based on their Spotify IDs.
 
 ### Method
 
@@ -1067,7 +1067,7 @@ curl --request GET \
 
 ### Get Artist's Top Tracks
 
-Get Spotify catalog information about an artist's top tracks by country.
+Retrieves Spotify catalog information about an artist's top tracks by country.
 
 ### Method
 
@@ -1230,7 +1230,7 @@ Endpoints related to performing playback actions on a specific device.
 
 ### Get Available Devices
 
-Get information about a user's available Spotify Connect devices. Some device models are _not_ supported and will not be listed in the API response.
+Retrieves information about a user's available Spotify Connect devices. Some device models are _not_ supported and will not be listed in the API response.
 
 ### Method
 
@@ -1301,7 +1301,7 @@ curl --request GET \
 
 ### Pause Playback
 
-Pause playback on a user's account. This API only works for users who have Spotify Premium. The order of execution is not guaranteed when you use this API with other Player API endpoints.
+Pauses playback on a user's account. This API only works for users who have Spotify Premium. The order of execution is not guaranteed when you use this API with other Player API endpoints.
 
 ### Method
 
@@ -1394,7 +1394,7 @@ Endpoints related to performing actions on a specific playlist owned by a Spotif
 
 ### Get Playlist
 
-Get a playlist owned by a Spotify user.
+Retrieves a playlist owned by a Spotify user.
 
 ### Method
 
@@ -1604,7 +1604,7 @@ curl --request GET \
 
 ### Update Playlist Items
 
-Reorder or replace items in a playlist, depending on the request's parameters. Replacing items in a playlist overwrites its existing items. This operation can be used for replacing or clearing items in a playlist.
+Reorders or replaces items in a playlist, depending on the request's parameters. Replacing items in a playlist overwrites its existing items. This operation can be used for replacing or clearing items in a playlist.
 
 ### Method
 
