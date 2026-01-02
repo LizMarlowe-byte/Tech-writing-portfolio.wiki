@@ -1687,7 +1687,7 @@ Content Type: application/json
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
-|`uris`         | Comma-separated list of Spotify URIs to update, which can be track or episode URIs.|string| Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be updated in one request.|
+|`uris`         | Comma-separated list of Spotify URIs to update, which can be track or episode URIs.|string| Optional | Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be updated in one request.|
 
 
 ### Headers
@@ -1705,7 +1705,7 @@ Content Type: application/json
 |range_start |Position of the first item to be reordered.     |integer|Optional  |Use to reorder items. |
 |insert_before |Position where the items should be inserted.     |integer|Optional  |To reorder the items to the end of the playlist, set `insert_before` to the position after the last item.|
 |range_length        |Number of items to be reordered.    |integer|Optional  | Range of items to be reordered begins from the `range_start` position, and includes the `range_length` subsequent items. Example: To move the items at index 9-10 to the start of the playlist, set `range_start` to **9**, and `range_length` to **2**.|
-|snapshot_id         |Snapshot ID of the playlist against which you want to make the changes.
+|snapshot_id         |Snapshot ID of the playlist against which you want to make the changes.|string |Optional|   |
 
 ### Sample Request (JSON)
 
@@ -1774,9 +1774,9 @@ Content Type: application/json
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
-|`position`               | Position to insert the items, a zero-based index.| integer |Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they are listed in the query string or request body. 
-|`uris`         | Comma-separated list of Spotify URIs to add, which can be track or episode URIs.|string| Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be added in one request. When adding a large number of items, it is recommended to pass them in the request body. For example: `uris`=**spotify%3Atrack%3A4iV5W9uYEdYUVa79Axb7Rh**,**spotify%3Atrack%3A1301WleyT98MSxVHPZCA6M** |
+|`playlist_id`  |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
+|`position`               | Position to insert the items, a zero-based index.| integer |Optional. |Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they are listed in the query string or request body. 
+|`uris`         | Comma-separated list of Spotify URIs to add, which can be track or episode URIs.|string| Optional | Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be added in one request. When adding a large number of items, it is recommended to pass them in the request body. For example: `uris`=**spotify%3Atrack%3A4iV5W9uYEdYUVa79Axb7Rh**,**spotify%3Atrack%3A1301WleyT98MSxVHPZCA6M** |
 
 
 ### Headers
@@ -1791,7 +1791,7 @@ Content Type: application/json
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`uris`        |Array of strings.   |array | Optional |Use to replace items, as either a query parameter or in the body of the request.   |
-|`position`    | Position to insert the items, a zero-based index.| integer |Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they appear in the uris array. For example: {"uris": ["spotify:track:4iV5W9uYEdYUVa79Axb7Rh","spotify:track:1301WleyT98MSxVHPZCA6M"], "position": 3}
+|`position`    | Position to insert the items, a zero-based index.| integer |Optional | Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they appear in the uris array. For example: {"uris": ["spotify:track:4iV5W9uYEdYUVa79Axb7Rh","spotify:track:1301WleyT98MSxVHPZCA6M"], "position": 3}
 
 ### Sample Request (JSON)
 
