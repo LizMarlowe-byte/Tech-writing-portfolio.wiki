@@ -1085,38 +1085,22 @@ curl --request GET \
 
 ### Get Artist's Top Tracks
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Get Spotify catalog information about an artist's top tracks by country.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+GET
+
+### Endpoint
+
+https://api.spotify.com/v1/artists/{id}/top-tracks
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+GET https://api.spotify.com/v1/artists/{id}/top-tracks
 
-Header1: Value1
-
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
+Authorization: Bearer <Access Token>
 
 ```
 
@@ -1124,70 +1108,140 @@ curl -X POST "https://api.example.com/v1/auth/token" \
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|`id`            |Spotify ID of the album.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of an album, from the Spotify Desktop Client, right-click on the album name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
+|`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client. Example: `market`= **ES**|
 
-## Headers
+
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 
 ### Sample Request (JSON)
 
-```json
+```
 
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+curl --request GET \
+  --url https://api.spotify.com/v1/artists/0TnOYISbd1XYRBk9myaseg/top-tracks \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
 
 ```
 
 ## Sample Response
 
-```json
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
 ```
-
-Example:
-
-```json
-
 {
-  "access_token": "abc123",
-  "expires_in": 3600
+  "tracks": [
+    {
+      "album": {
+        "album_type": "compilation",
+        "total_tracks": 9,
+        "available_markets": [
+          "CA",
+          "BR",
+          "IT"
+        ],
+        "external_urls": {
+          "spotify": "string"
+        },
+        "href": "string",
+        "id": "2up3OPMp9Tb4dAKM2erWXQ",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228",
+            "height": 300,
+            "width": 300
+          }
+        ],
+        "name": "string",
+        "release_date": "1981-12",
+        "release_date_precision": "year",
+        "restrictions": {
+          "reason": "market"
+        },
+        "type": "album",
+        "uri": "spotify:album:2up3OPMp9Tb4dAKM2erWXQ",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "string"
+            },
+            "href": "string",
+            "id": "string",
+            "name": "string",
+            "type": "artist",
+            "uri": "string"
+          }
+        ]
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "string"
+          },
+          "href": "string",
+          "id": "string",
+          "name": "string",
+          "type": "artist",
+          "uri": "string"
+        }
+      ],
+      "available_markets": [
+        "string"
+      ],
+      "disc_number": 0,
+      "duration_ms": 0,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "string",
+        "ean": "string",
+        "upc": "string"
+      },
+      "external_urls": {
+        "spotify": "string"
+      },
+      "href": "string",
+      "id": "string",
+      "is_playable": false,
+      "linked_from": {},
+      "restrictions": {
+        "reason": "string"
+      },
+      "name": "string",
+      "popularity": 0,
+      "preview_url": "string",
+      "track_number": 0,
+      "type": "track",
+      "uri": "string",
+      "is_local": false
+    }
+  ]
 }
-
 ```
 
 ### Response Elements
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|`tracks`               |Array of track objects. |array|   |
+|`tracks.album`         |Album on which the track appears.   |object|    |
+|`tracks.album.album_type` |Type of the album.    |string |Valid values: **"album"**, **"single"**, **"compilation"**. Example: **"compilation"** |
+|`tracks.album.total_tracks`|Number of the tracks in the album.  | integer| Example: **9**   |
+|`tracks.album.available_markets`        |Markets in which the album is available: [ISO 3166-1 alpha-2 country codes](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).         |array of strings |An album is considered available in a market when at least 1 of its tracks is available in that market. Example: **["CA","BR","IT"]**
+|`tracks.album.external_urls`       |Known external URLs for this album. |object |
+|`tracks.album.external_urls.spotify` |Spotify URL for the object. | string |    |
+|`tracks.album.href`             |Link to the Web API endpoint that provides full details of the album. | string |     |
+|`tracks.album.id`               |Spotify ID for the album. | string|      |
+|`tracks.album.images`           |Cover art for the album in various sizes, widest first. | array of image objects |       |
+|`tracks.album.images.url`            |Source URL of the image. | string | Example: **"https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228"** |
+|`tracks.album.images.height`         |Height of the image in pixels. | integer | Example: **300** |
+|`tracks.album.images.width`          |Width of the image in pixels. | integer | Example: **300** |
+|`tracks.album.name`                  |Name of the album. | string |      |
+|`tracks.album.release_date`          |Date the album was first released. | string| Example: **"1981-12"** |
+|`tracks.album.artists`               |Artists of the album. | array of artist objects| Each artist object includes a link in `href` to more detailed information about the artist.|
+|`tracks.artists`        | Artists who performed the track. |array of simplified artist objects |Each artist object includes a link in `href` to more detailed information about the artist.|
+
 
 ## Player
 
