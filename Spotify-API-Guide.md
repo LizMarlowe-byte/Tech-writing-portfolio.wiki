@@ -1424,7 +1424,7 @@ If successful (**204** status code), the device skips to the next track in the q
 
 ## Playlists
 
-Endpoints related to {describe what the requests are used for}.
+Endpoints related to performing actions on a specific playlist owned by a Spotify user.
 
 ### Endpoints:
 
@@ -1435,38 +1435,22 @@ Endpoints related to {describe what the requests are used for}.
 
 ### Get Playlist
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Get a playlist owned by a Spotify user.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+GET
+
+### Endpoint
+
+ https://api.spotify.com/v1/playlists/{playlist_id}
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+GET https://api.spotify.com/v1/playlists/{playlist_id}
 
-Header1: Value1
-
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
+Authorization: Bearer <Access Token>
 
 ```
 
@@ -1474,58 +1458,165 @@ curl -X POST "https://api.example.com/v1/auth/token" \
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
+|`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
 
-## Headers
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
 
 ### Sample Request (JSON)
 
-```json
+```
 
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+curl --request GET \
+  --url https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
 
 ```
 
 ## Sample Response
 
-```json
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
 ```
-
-Example:
-
-```json
-
 {
-  "access_token": "abc123",
-  "expires_in": 3600
+  "collaborative": false,
+  "description": "string",
+  "external_urls": {
+    "spotify": "string"
+  },
+  "href": "string",
+  "id": "string",
+  "images": [
+    {
+      "url": "https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228",
+      "height": 300,
+      "width": 300
+    }
+  ],
+  "name": "string",
+  "owner": {
+    "external_urls": {
+      "spotify": "string"
+    },
+    "href": "string",
+    "id": "string",
+    "type": "user",
+    "uri": "string",
+    "display_name": "string"
+  },
+  "public": false,
+  "snapshot_id": "string",
+  "tracks": {
+    "href": "https://api.spotify.com/v1/me/shows?offset=0&limit=20",
+    "limit": 20,
+    "next": "https://api.spotify.com/v1/me/shows?offset=1&limit=1",
+    "offset": 0,
+    "previous": "https://api.spotify.com/v1/me/shows?offset=1&limit=1",
+    "total": 4,
+    "items": [
+      {
+        "added_at": "string",
+        "added_by": {
+          "external_urls": {
+            "spotify": "string"
+          },
+          "href": "string",
+          "id": "string",
+          "type": "user",
+          "uri": "string"
+        },
+        "is_local": false,
+        "track": {
+          "album": {
+            "album_type": "compilation",
+            "total_tracks": 9,
+            "available_markets": [
+              "CA",
+              "BR",
+              "IT"
+            ],
+            "external_urls": {
+              "spotify": "string"
+            },
+            "href": "string",
+            "id": "2up3OPMp9Tb4dAKM2erWXQ",
+            "images": [
+              {
+                "url": "https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228",
+                "height": 300,
+                "width": 300
+              }
+            ],
+            "name": "string",
+            "release_date": "1981-12",
+            "release_date_precision": "year",
+            "restrictions": {
+              "reason": "market"
+            },
+            "type": "album",
+            "uri": "spotify:album:2up3OPMp9Tb4dAKM2erWXQ",
+            "artists": [
+              {
+                "external_urls": {
+                  "spotify": "string"
+                },
+                "href": "string",
+                "id": "string",
+                "name": "string",
+                "type": "artist",
+                "uri": "string"
+              }
+            ]
+          },
+          "artists": [
+            {
+              "external_urls": {
+                "spotify": "string"
+              },
+              "href": "string",
+              "id": "string",
+              "name": "string",
+              "type": "artist",
+              "uri": "string"
+            }
+          ],
+          "available_markets": [
+            "string"
+          ],
+          "disc_number": 0,
+          "duration_ms": 0,
+          "explicit": false,
+          "external_ids": {
+            "isrc": "string",
+            "ean": "string",
+            "upc": "string"
+          },
+          "external_urls": {
+            "spotify": "string"
+          },
+          "href": "string",
+          "id": "string",
+          "is_playable": false,
+          "linked_from": {},
+          "restrictions": {
+            "reason": "string"
+          },
+          "name": "string",
+          "popularity": 0,
+          "preview_url": "string",
+          "track_number": 0,
+          "type": "track",
+          "uri": "string",
+          "is_local": false
+        }
+      }
+    ]
+  },
+  "type": "string",
+  "uri": "string"
 }
 
 ```
@@ -1534,10 +1625,29 @@ Example:
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|`collaborative`|Indicates whether the owner allows other users to modify the playlist. |boolean  |Valid values: **True** or **False**|
+|`description`  |Description of the playlist.    |string  |Only included in the response for modified, verified playlists. Otherwise, the value is **null**.|
+|`external_urls`|Known external URLs for this playlist     |object  |   |
+|`external_urls.spotify`         |Spotify URL for the object.    |string  |   |
+|`href`             |Link to the Web API endpoint that provides full details of the playlist. | string |     |
+|`id`               |Spotify ID for the playlist. | string|      |
+|`images`           |Images for the playlist. | array of image objects | The array can be empty or contain up to three images. The images are returned by size in descending order. If returned, the source URL for the image is temporary and expires in less than a day.      |
+|`images.url`            |Source URL of the image. | string | Example: **"https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228"** |
+|`images.height`         |Height of the image in pixels. | integer | Example: **300** |
+|`images.width`          |Width of the image in pixels. | integer | Example: **300** |
+|`name`                  |Name of the playlist. | string |      |
+|`owner`                 |User who owns the playlist.| object |
+|`owner.external_urls`   |Known public external URLs for this user. | object |
+|`owner.external_urls.spotify` |Spotify URL for the object. | string |      |
+|`owner.href`                 |Link to the Web API endpoint for this user. | string |    |
+|`owner.id`              | Spotify user ID for this user. | string |          |
+|`owner.type`            | Object type. | string | Valid values: **"user"** |
+|`owner.uri`             | Spotify URI for this user. | string |            |
+|`owner.display_name`    | Name displayed on the user's profile.| string | If not available, the value is **null**.
+|`public`                | Indicates whether the status of the playlist is public or private (if added to the user's profile). | boolean | Valid values: **true** (public playlist), **false** (private playlist), **null **(playlist status is not relevant).
+|`snapshot_id`           | Version identifier for the current playlist. | string | Can be supplied in other requests to target a specific playlist version. 
+|`tracks`                | Tracks of the playlist.| object | |
+
 
 ### Update Playlist Items
 
