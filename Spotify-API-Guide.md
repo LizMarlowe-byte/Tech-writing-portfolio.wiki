@@ -645,7 +645,7 @@ Each endpoint includes the following data:
 
 ## Albums
 
-Endpoints related to music albums.
+Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.
 
 ### Endpoints:
 
@@ -671,16 +671,6 @@ https://api.spotify.com/v1/albums/{id}
 GET https://api.spotify.com/v1/albums/{id}
 
 Authorization: Bearer <Access Token>
-
-```
-
-Example:
-
-```
-
-curl --request GET \
-  --url https://api.spotify.com/v1/albums/4aawyAB9vmqN3uQ7FjRGTy \
-  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
 
 ```
 
