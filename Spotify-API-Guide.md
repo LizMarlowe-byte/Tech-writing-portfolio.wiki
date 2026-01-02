@@ -1458,7 +1458,7 @@ Authorization: Bearer <Access Token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
+|`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
 |`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
 
 ### Headers
@@ -1651,38 +1651,34 @@ curl --request GET \
 
 ### Update Playlist Items
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Reorder or replace items in a playlist, depending on the request's parameters. Replacing items in a playlist overwrites its existing items. This operation can be used for replacing or clearing items in a playlist.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+PUT
+
+### Endpoint
+
+https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+PUT https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-Header1: Value1
+Authorization: Bearer <Access Token>
 
-Header2: Value2
+Content Type: application/json
 
 {
 
-  "element1": "value1",
+  "range_start": 1,
   
-  "element2":  "value2"
+  "insert_before": 3,
+
+  "range_length": 2
   
 }
-
-```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
 
 ```
 
@@ -1690,58 +1686,47 @@ curl -X POST "https://api.example.com/v1/auth/token" \
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
+|`uris`         | Comma-separated list of Spotify URIs to set, which can be track or episode URIs.|string| Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be set in one request.|
 
-## Headers
+
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
+|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid values: **application/json**, **text/html**
 
-## POST or PUT Body
+## PUT Body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|uris        |Array of strings.   |array | Optional |Use to replace items, as either a query parameter or in the body of the request.   |
+|range_start |Position of the first item to be reordered.     |integer|Optional  |Use to reorder items. |
+|insert_before |Position where the items should be inserted.     |integer|Optional  |To reorder the items to the end of the playlist, set `insert_before` to the position after the last item.|
+|range_length        |Number of items to be reordered.    |integer|Optional  | Range of items to be reordered begins from the `range_start` position, and includes the `range_length` subsequent items. Example: To move the items at index 9-10 to the start of the playlist, set `range_start` to **9**, and `range_length` to **2**.|
+|snapshot_id         |Snapshot ID of the playlist against which you want to make the changes.
 
 ### Sample Request (JSON)
 
-```json
-
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+```
+curl --request PUT \
+  --url https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n/tracks \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "range_start": 1,
+    "insert_before": 3,
+    "range_length": 2
+}'
 
 ```
 
 ## Sample Response
 
-```json
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
 ```
-
-Example:
-
-```json
-
 {
-  "access_token": "abc123",
-  "expires_in": 3600
+  "snapshot_id": "abc"
 }
 
 ```
