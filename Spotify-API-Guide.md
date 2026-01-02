@@ -678,8 +678,8 @@ Authorization: Bearer <Access Token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|id             |Spotify ID of the album.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of an album, from the Spotify Desktop Client, right-click on the album name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
-|market         |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
+|`id`            |Spotify ID of the album.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of an album, from the Spotify Desktop Client, right-click on the album name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
+|`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
 
 
 ### Headers
@@ -812,43 +812,43 @@ curl --request GET \
 
 |Element        |Description                |Type    |Notes|
 |:--------------|:--------------------------|:-------|-----| 
-|album_type     |Type of the album. |string  |Valid values: **album**, **single**, **compilation**. Example: **compilation**|
-|total_tracks   |Number of tracks in the album. |integer |Example: **9**|
-|available_markets |Markets in which the album is available: [ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).| array of strings  |An album is considered available in a market when at least 1 of its tracks is available in that market.|
-|external_urls    |Known external URLs for the ablum.|Object  |    |
-|external_urls.spotify| Spotify URL for the object.| string |Example: http://open.spotify.com/track/6rqhFgbbKwnb9MLmUQDhG6
-|href|Link to the Web API endpoint, providing full details of the album.| string |
-|id| Spotify ID of the album.| string | Example: **2up3OPMp9Tb4dAKM2erWXQ**
-|images| Cover art for the album in various sizes, widest first.| Array of image objects |   |
-|images.url| Source URL of the image. |string| Example: **https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228**
-|images.height| Image height in pixels. |integer | Example: **300**
-|images.width| Image width in pixels. | integer | Example: **300**
-|name| Name of the album. | string | The value could be an empty string.
-|release_date| Date the album was first released. | string | Example: **1981-12**
-|release_date_precision| Precision with which the release date is known. | string | Valid values: **year**, **month**, **day**. Example: **year**
-|restrictions| Included in the response when a content restriction is applied. | object| |
-|restrictions.reason| Reason for the restriction. | string | Albums can be restricted if the content is not available in a given market, or when the user's account is set to not play explicit content. Additional reasons might be added in the future. Valid values: **market**, **product**, **explicit** |
-|type| Object type | string | Valid values: **album** |
-|uri| Spotify URI for the album. | string | Example: **spotify:album:2up3OPMp9Tb4dAKM2erWXQ**
-|artists| Artists of the album.| array of artist objects | Each artist object includes a link in `href` to more detailed information about the artist.|
-|artists.external_urls|Known external URLs for the artist. | object |        |
-|artists.href| Link to the Web API endpoint, providing full details of the artist. | string |  |
-|artists.id| Spotify ID for the artist. | string |    |
-|artists.name| Name of the artist. | string |         |
-|artists.type| Object type. | string | Valid values: **artist** |
-|artists.uri| Spotify URI for the artist. | string |            |
-|tracks| Tracks of the album. | object |    |
-|tracks.href| Link to the Web API endpoint, returning the full result of the request. | string | Example: **https://api.spotify.com/v1/me/shows?offset=0&limit=20**
-|tracks.limit| Maximum number of items in the response (as set in the query or by default).| integer | Example: **20**
-|tracks.next| URL of the next page of items. | string | Example: **https://api.spotify.com/v1/me/shows?offset=1&limit=1**
-|tracks.offset| Offset of the items returned (as set in the query or by default).| integer | Example: **0**
-|tracks.previous| URL of the previous page of items. | string | Example: **https://api.spotify.com/v1/me/shows?offset=1&limit=1**
-|tracks.total| Total number of items available to return. | integer | Example: **4**
-|copyrights| Copyright statements of the album. |array of copyright objects |   |
-|copyrights.text| Copyright text for this content. | string |     |
-|copyrights.type| Type of copyright. | string | Valid values: **C** (the copyright), **P** (sound recording or performance copyright)
-|label| Label associated with the album. | string |     |
-|popularity| Popularity of the album. | integer | Valid values: 0-100, where 100 is the most popular.
+|`album_type`     |Type of the album. |string  |Valid values: **album**, **single**, **compilation**. Example: **compilation**|
+|`total_tracks`   |Number of tracks in the album. |integer |Example: **9**|
+|`available_markets` |Markets in which the album is available: [ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).| array of strings  |An album is considered available in a market when at least 1 of its tracks is available in that market.|
+|`external_urls`    |Known external URLs for the ablum.|Object  |    |
+|`external_urls.spotify`| Spotify URL for the object.| string |Example: http://open.spotify.com/track/6rqhFgbbKwnb9MLmUQDhG6
+|`href`|Link to the Web API endpoint, providing full details of the album.| string |
+|`id`| Spotify ID of the album.| string | Example: **2up3OPMp9Tb4dAKM2erWXQ**
+|`images`| Cover art for the album in various sizes, widest first.| Array of image objects |   |
+|`images.url`| Source URL of the image. |string| Example: **https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228**
+|`images.height`| Image height in pixels. |integer | Example: **300**
+|`images.width`| Image width in pixels. | integer | Example: **300**
+|`name`| Name of the album. | string | The value could be an empty string.
+|`release_date`| Date the album was first released. | string | Example: **1981-12**
+|`release_date_precision`| Precision with which the release date is known. | string | Valid values: **year**, **month**, **day**. Example: **year**
+|`restrictions`| Included in the response when a content restriction is applied. | object| |
+|`restrictions.reason`| Reason for the restriction. | string | Albums can be restricted if the content is not available in a given market, or when the user's account is set to not play explicit content. Additional reasons might be added in the future. Valid values: **market**, **product**, **explicit** |
+|`type`| Object type | string | Valid values: **album** |
+|`uri`| Spotify URI for the album. | string | Example: **spotify:album:2up3OPMp9Tb4dAKM2erWXQ**
+|`artists`| Artists of the album.| array of artist objects | Each artist object includes a link in `href` to more detailed information about the artist.|
+|`artists.external_urls`|Known external URLs for the artist. | object |        |
+|`artists.href`| Link to the Web API endpoint, providing full details of the artist. | string |  |
+|`artists.id`| Spotify ID for the artist. | string |    |
+|`artists.name`| Name of the artist. | string |         |
+|`artists.type`| Object type. | string | Valid values: **artist** |
+|`artists.uri`| Spotify URI for the artist. | string |            |
+|`tracks`| Tracks of the album. | object |    |
+|`tracks.href`| Link to the Web API endpoint, returning the full result of the request. | string | Example: **https://api.spotify.com/v1/me/shows?offset=0&limit=20**
+|`tracks.limit`| Maximum number of items in the response (as set in the query or by default).| integer | Example: **20**
+|`tracks.next`| URL of the next page of items. | string | Example: **https://api.spotify.com/v1/me/shows?offset=1&limit=1**
+|`tracks.offset`| Offset of the items returned (as set in the query or by default).| integer | Example: **0**
+|`tracks.previous`| URL of the previous page of items. | string | Example: **https://api.spotify.com/v1/me/shows?offset=1&limit=1**
+|`tracks.total`| Total number of items available to return. | integer | Example: **4**
+|`copyrights`| Copyright statements of the album. |array of copyright objects |   |
+|`copyrights.text`| Copyright text for this content. | string |     |
+|`copyrights.type`| Type of copyright. | string | Valid values: **C** (the copyright), **P** (sound recording or performance copyright)
+|`label`| Label associated with the album. | string |     |
+|`popularity`| Popularity of the album. | integer | Valid values: 0-100, where 100 is the most popular.
 
 
 ### Save Albums for Current User
