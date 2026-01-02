@@ -977,7 +977,7 @@ If successful (**200** status code), albums have been removed from the library.
 
 ## Artists
 
-Endpoints related to {describe what the requests are used for}.
+Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.
 
 ### Endpoints:
 
@@ -986,97 +986,77 @@ Endpoints related to {describe what the requests are used for}.
 
 ### Get Several Artists
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Get Spotify catalog information for several artists based on their Spotify IDs.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+GET
+
+### Endpoint
+
+https://api.spotify.com/v1/artists
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+GET https://api.spotify.com/v1/artists
 
-Header1: Value1
-
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
+Authorization: Bearer <Access Token>
 
 ```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
-
-```
-
-### Query Parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|`ids`          |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 50. Example: `ids`= **2CIMQHirSU0MQqyYHq0eOx,57dN52uHvrHOxijzpIgu3E,1vCWHaC5f2uS3yhpwWbIA6**
 
-## Headers
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.| Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 
 ### Sample Request (JSON)
 
-```json
+```
 
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+curl --request GET \
+  --url 'https://api.spotify.com/v1/artists?ids=2CIMQHirSU0MQqyYHq0eOx%2C57dN52uHvrHOxijzpIgu3E%2C1vCWHaC5f2uS3yhpwWbIA6' \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
 
 ```
 
 ## Sample Response
 
-```json
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
 ```
-
-Example:
-
-```json
-
 {
-  "access_token": "abc123",
-  "expires_in": 3600
+  "artists": [
+    {
+      "external_urls": {
+        "spotify": "string"
+      },
+      "followers": {
+        "href": "string",
+        "total": 0
+      },
+      "genres": [
+        "Prog rock",
+        "Grunge"
+      ],
+      "href": "string",
+      "id": "string",
+      "images": [
+        {
+          "url": "https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228",
+          "height": 300,
+          "width": 300
+        }
+      ],
+      "name": "string",
+      "popularity": 0,
+      "type": "artist",
+      "uri": "string"
+    }
+  ]
 }
 
 ```
@@ -1085,10 +1065,23 @@ Example:
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|`artists`                       |Array of artist objects. |array|   |
+|`artists.external_urls`         |Known external URLs for this artist.   |object|    |
+|`artists.external_urls.spotify` |Spotify URL of the object.    |string |       |
+|`artists.followers`             |Information about the followers of the artist.  | object  |    |
+|`artists.followers.href`        |Currently not supported in the Web API.         |string |This parameter is always set to **null**.
+|`artists.followers.total`       |Total number of followers.                      |integer  |
+|`artists.genres`                |List of the genres with which the artist is associated. | array of strings | If not yet classified, the array is empty. Example: **["Prog rock","Grunge"]** |
+|`artists.href`                  |Link to the Web API endpoint that provides full details of the artist. | string |     |
+|`artists.id`                    |Spotify ID for the artist. | string|      |
+|`artists.images`                |Images of the artist in various sizes, widest first. | array of image objects |       |
+|`artists.images.url`            |Source URL of the image. | string | Example: **"https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228"** |
+|`artists.images.height`         |Height of the image in pixels. | integer | Example: **300** |
+|`artists.images.width`          |Width of the image in pixels. | integer | Example: **300** |
+|`artists.name`                  |Name of the artist. | string |      |
+|`artists.popularity`            |Popularity of the artist. | integer | Valid values: **0-100**, with **100** being the most popular. The artist's popularity is calculated from the popularity of all the artists' tracks. |
+|`artists.type`                  |Object type. | string | Valid values: **"artist"**
+|`artists.uri`                   |Spotify URI for the artist. | string |       |
 
 ### Get Artist's Top Tracks
 
