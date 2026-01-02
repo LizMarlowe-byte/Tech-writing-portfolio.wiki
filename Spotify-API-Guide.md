@@ -1687,7 +1687,7 @@ Content Type: application/json
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
-|`uris`         | Comma-separated list of Spotify URIs to set, which can be track or episode URIs.|string| Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be set in one request.|
+|`uris`         | Comma-separated list of Spotify URIs to update, which can be track or episode URIs.|string| Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be updated in one request.|
 
 
 ### Headers
@@ -1722,7 +1722,11 @@ curl --request PUT \
 
 ```
 
-## Sample Response
+## Response
+
+The API returns the snapshot ID for the updated playlist.
+
+For example:
 
 ```
 {
@@ -1731,49 +1735,38 @@ curl --request PUT \
 
 ```
 
-### Response Elements
-
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
 ### Add Items to Playlist
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Adds one or more items to a user's playlist.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+POST
+
+### Endpoint
+
+https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+POST https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-Header1: Value1
+Authorization: Bearer <Access Token>
 
-Header2: Value2
+Content Type: application/json
 
 {
 
-  "element1": "value1",
+  "uris": [
   
-  "element2":  "value2"
+      "string"
+ 
+    ],
+ 
+      "position":0
   
 }
-
-```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
 
 ```
 
@@ -1781,70 +1774,53 @@ curl -X POST "https://api.example.com/v1/auth/token" \
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+|`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
+|`position`               | Position to insert the items, a zero-based index.| integer |Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they are listed in the query string or request body. 
+|`uris`         | Comma-separated list of Spotify URIs to add, which can be track or episode URIs.|string| Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be added in one request. When adding a large number of items, it is recommended to pass them in the request body. For example: `uris`=**spotify%3Atrack%3A4iV5W9uYEdYUVa79Axb7Rh**,**spotify%3Atrack%3A1301WleyT98MSxVHPZCA6M** |
 
-## Headers
+
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
+|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid values: **application/json**, **text/html**
 
-## POST or PUT Body
+## POST Body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|`uris`        |Array of strings.   |array | Optional |Use to replace items, as either a query parameter or in the body of the request.   |
+|`position`    | Position to insert the items, a zero-based index.| integer |Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they appear in the uris array. For example: {"uris": ["spotify:track:4iV5W9uYEdYUVa79Axb7Rh","spotify:track:1301WleyT98MSxVHPZCA6M"], "position": 3}
 
 ### Sample Request (JSON)
 
-```json
-
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+```
+curl --request POST \
+  --url https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n/tracks \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z' \
+  --header 'Content-Type: application/json' \
+  --data '{
+    "uris": [
+        "string"
+    ],
+    "position": 0
+}'
 
 ```
 
-## Sample Response
+## Response
 
-```json
+The API returns the snapshot ID for the updated playlist.
 
+For example:
+
+```
 {
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
+  "snapshot_id": "abc"
 }
 
 ```
-
-Example:
-
-```json
-
-{
-  "access_token": "abc123",
-  "expires_in": 3600
-}
-
-```
-
-### Response Elements
-
-|Element        |Description|Type    |Notes|
-|:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
 
 ### Remove Playlist Items
 
