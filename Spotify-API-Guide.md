@@ -1245,7 +1245,7 @@ curl --request GET \
 
 ## Player
 
-Endpoints related to {describe what the requests are used for}.
+Endpoints related to performing playback actions on a specific device.
 
 ### Endpoints:
 
@@ -1255,97 +1255,62 @@ Endpoints related to {describe what the requests are used for}.
 
 ### Get Available Devices
 
-{Goal of the function.} For example: _Generate an access token for API requests._
+Get information about a user's available Spotify Connect devices. Some device models are _not_ supported and will not be listed in the API response.
 
-### Method: {Method, such as GET, POST, PUT, DELETE, etc.}
+### Method
 
-### Endpoint: {URL, in the format: https: / / {domain} / resources. Example: _https://api.example.com/v1/auth/token_}  
+GET
+
+### Endpoint
+
+https://api.spotify.com/v1/me/player/devices
 
 ### Request Syntax
 
 ```
-Method http(s)://{domain}/resources?query1=value1&query2=value2
 
-Header1: Value1
+GET https://api.spotify.com/v1/me/player/devices
 
-Header2: Value2
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
-```
-
-Example:
-
-```curl
-
-curl -X POST "https://api.example.com/v1/auth/token" \
-  -H "Content-Type: application/json" \
-  -d '{ "client_id": "<ID>", "client_secret": "<SECRET>" }'
+Authorization: Bearer <Access Token>
 
 ```
 
 ### Query Parameters
 
-|Parameter      |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |Valid values include:<ul><li>**Value**:{Description of value}</li><li>**Value**:{Description of value}</li><li>**Value**: {Description of value}</li></ul>
+No query parameters are supported for this endpoint.
 
-## Headers
+### Headers
 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-
-## POST or PUT Body
-
-|Element        |Description|Type  |Required|Notes|
-|:--------------|:----------|:-----|:-------|-----| 
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}|{Text}  |{Text}|
+|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 
 ### Sample Request (JSON)
 
-```json
+```
 
-Method http(s)://{domain}/resources?query1=value1&query2=value2
+curl --request GET \
+  --url https://api.spotify.com/v1/me/player/devices \
+  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
 
 ```
 
 ## Sample Response
 
-```json
-
-{
-
-  "element1": "value1",
-  
-  "element2":  "value2"
-  
-}
-
 ```
-
-Example:
-
-```json
-
 {
-  "access_token": "abc123",
-  "expires_in": 3600
+  "devices": [
+    {
+      "id": "string",
+      "is_active": false,
+      "is_private_session": false,
+      "is_restricted": false,
+      "name": "Kitchen speaker",
+      "type": "computer",
+      "volume_percent": 59,
+      "supports_volume": false
+    }
+  ]
 }
 
 ```
@@ -1354,10 +1319,15 @@ Example:
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
-|{Text}         |{Text}     |{Text}  |{Text}|
+|`devices`         |array of device objects     |array of objects  |     |
+|`devices.id`         |{Text}     |{Text}  |{Text}|
+|`devices.is_active`         |{Text}     |{Text}  |{Text}|
+|`devices.is_private_session`|{Text}     |{Text}  |{Text}|
+|`devices.is_restricted`     |
+|`devices.name`              |
+|`devices.type`              |
+|`devices.volume_percent`    |
+|`devices.supports_volume`   | 
 
 ### Pause Playback
 
