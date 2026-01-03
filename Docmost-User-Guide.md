@@ -1,11 +1,18 @@
 ## ℹ️ About This Guide
 
-As part of my portfolio, I created this user guide that describes Docmost, a real, open-source collaborative wiki platform, to demonstrate my ability to write clear, task-oriented instructions for end users. The guide describes how to accomplish essential tasks in the application, including creating and managing workspaces, spaces, groups, and pages.
+I created this user guide for _Docmost_, an open-source collaborative wiki platform. It provides step-by-step instructions for essential tasks, including creating content, collaborating, and sharing knowledge with other users. This writing sample reflects my ability to transform technical concepts into actionable, accessible instructions that elevate the user experience.
 
-I chose Docmost because it represents a modern, real-world application with functionality that requires structured, user-friendly documentation.
+I chose Docmost because it represents a modern, real-world application with functionality that requires structured, user-friendly, and task-oriented documentation for end users.
 
-:warning: **DISCLAIMER**  
-This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application.
+My approach focused on:
+
+- Applied best practices for user guides, including task-oriented content, clear headings, and value-added visuals.
+
+- Ensured consistency and accessibility through simplified English, alt text for images, and logical navigation.
+
+- Highlighted collaboration features to demonstrate efficient teamwork within the platform.
+
+> _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application._
 
 ***
 
