@@ -648,7 +648,7 @@ The following headers are mandatory for authentication and authorization in all 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
 |`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid values: **application/json**, **text/html**
+|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid value: **application/json**. Use when a body is present. Otherwise, the `Content-Type` header can be omitted.
 
 ## Albums
 
@@ -994,7 +994,7 @@ Authorization: Bearer <Access Token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`ids`          |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 50. Example: `ids`= **2CIMQHirSU0MQqyYHq0eOx,57dN52uHvrHOxijzpIgu3E,1vCWHaC5f2uS3yhpwWbIA6**|
+|`ids`          |Comma-separated list of Spotify artist IDs.|string|Required |Maximum number of IDs: 50. Example: `ids`= **2CIMQHirSU0MQqyYHq0eOx,57dN52uHvrHOxijzpIgu3E,1vCWHaC5f2uS3yhpwWbIA6**|
 
 
 ### Request Example
@@ -1090,7 +1090,7 @@ Authorization: Bearer <Access Token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`id`            |Spotify ID of the album.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of an album, from the Spotify Desktop Client, right-click on the album name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
+|`id`            |Spotify ID of the artist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an artist. To get the Spotify ID of an artist, from the Spotify Desktop Client, right-click on the artist name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
 |`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client. Example: `market`= **ES**|
 
 ### Request Example
@@ -1748,7 +1748,7 @@ curl --request POST \
 
 ## Response
 
-If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
+If successful (**201** status code), the API returns the snapshot ID for the updated playlist.
 
 For example:
 
@@ -1769,7 +1769,7 @@ DELETE
 
 ### Endpoint
 
-ttps://api.spotify.com/v1/playlists/{playlist_id}/tracks
+https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
 ### Request Syntax
 
