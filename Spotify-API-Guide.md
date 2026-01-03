@@ -637,8 +637,8 @@ Each endpoint includes the following data:
 - Endpoint
 - Request syntax
 - Query parameters
-- Sample request
-- Sample response
+- Request example
+- Response example
 - Response elements
 
 ## Headers
@@ -697,7 +697,7 @@ curl --request GET \
 
 ```
 
-### Sample Response
+### Response Example
 
 ```
 
@@ -901,7 +901,7 @@ curl --request PUT \
 
 ```
 
-### Sample Response
+### Response Example
 
 If successful (**200** status code), the album is saved.
 
@@ -957,7 +957,7 @@ curl --request DELETE \
 
 ```
 
-### Sample Response
+### Response Example
 
 If successful (**200** status code), albums have been removed from the library.
 
@@ -1007,7 +1007,7 @@ curl --request GET \
 
 ```
 
-## Sample Response
+## Response Example
 
 ```
 {
@@ -1103,7 +1103,7 @@ curl --request GET \
 
 ```
 
-## Sample Response
+## Response Example
 
 ```
 {
@@ -1265,7 +1265,7 @@ curl --request GET \
 
 ```
 
-## Sample Response
+## Response Example
 
 ```
 {
@@ -1336,7 +1336,7 @@ curl --request PUT \
 
 ```
 
-## Sample Response
+## Response Example
 
 If successful (**204** status code), playback on the device is paused.
 
@@ -1376,7 +1376,7 @@ curl --request POST \
 
 ```
 
-## Response
+## Response Example
 
 If successful (**204** status code), the device skips to the next track in the queue.
 
@@ -1431,7 +1431,7 @@ curl --request GET \
 
 ```
 
-## Sample Response
+## Response Example
 
 ```
 {
@@ -1667,7 +1667,7 @@ curl --request PUT \
 
 ```
 
-## Response
+## Response Example
 
 If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
 
@@ -1746,7 +1746,7 @@ curl --request POST \
 
 ```
 
-## Response
+## Response Example
 
 If successful (**201** status code), the API returns the snapshot ID for the updated playlist.
 
@@ -1830,7 +1830,7 @@ curl --request DELETE \
 
 ```
 
-## Response
+## Response Example
 
 If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
 
