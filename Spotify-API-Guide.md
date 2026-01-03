@@ -650,6 +650,26 @@ The following headers are mandatory for authentication and authorization in all 
 |`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 |`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid value: **application/json**. Use when a body is present. Otherwise, the `Content-Type` header can be omitted.
 
+## Error Responses
+
+All endpoints return errors in a consistent JSON format when something goes wrong. The response includes an error object with two fields:
+
+- `status`: HTTP status code (integer)
+- `message`: Human-readable description of the error (string)
+
+For example:
+
+```
+{
+  "error": {
+    "status": 401,
+    "message": "Invalid access token"
+  }
+}
+
+```
+For more information, see [HTTP Status and Error Codes](#http-status-and-error-codes).
+
 ## Albums
 
 Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.
