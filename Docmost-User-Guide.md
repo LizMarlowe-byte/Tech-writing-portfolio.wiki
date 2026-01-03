@@ -1,3 +1,9 @@
+## ℹ️ About This Guide
+
+As part of my portfolio, I created this user guide that describes Docmost, a real, open-source collaborative wiki platform, to demonstrate my ability to write clear, task-oriented instructions for end users. The guide describes how to accomplish essential tasks in the application, including creating and managing workspaces, spaces, groups, and pages.
+
+I chose Docmost because it represents a modern, real-world application with functionality that requires structured, user-friendly documentation.
+
 :warning: **DISCLAIMER**  
 This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application.
 
