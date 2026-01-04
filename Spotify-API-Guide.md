@@ -641,7 +641,7 @@ The Spotify Web API Reference is designed to help developers integrate Spotify f
 
 ## API Reference Overview
 
-The API Reference provides curated examples of Spotify Web API endpoints for portfolio purposes. The endpoints are grouped by the relevant resource groups. 
+The API Reference provides curated examples of Spotify Web API endpoints for portfolio purposes. Endpoints are grouped by resource type for easier navigation. 
 
 Each endpoint includes the following data:
 
@@ -661,7 +661,7 @@ The following headers are mandatory for authentication and authorization in all 
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|-----| 
 |`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-|`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid value: **application/json**. Use when a body is present. Otherwise, the `Content-Type` header can be omitted.
+|`Content-Type`   |Indicates the media type of the resource in the request body.| Required | Valid value: **application/json**. Use when a body is present. Otherwise, omit this header.
 
 ### Error Responses
 
@@ -689,10 +689,10 @@ The following table summarizes the resource groups and their associated endpoint
 
 |Resource Group |Description|Endpoints
 |:--------------|:----------|:--------| 
-|[Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| 1. **[Get Album](#get-album)**<br> 2. **[Save Albums for Current User](#save-albums-for-current-user)**<br> 3. **[Remove Users' Saved Albums](#remove-users-saved-albums)**|
-|[Artists](#artists)|Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.| 1. **[Get Several Artists](#get-several-artists)**<br> 2. **[Get Artist's Top Tracks](#get-artists-top-tracks)**|
-|[Player](#player)  |Endpoints related to performing playback actions on a specific device.| 1. **[Get Available Devices](#get-available-devices)**<br> 2. **[Pause Playback](#pause-playback)**<br> 3. **[Skip to Next](#skip-to-next)**|
-|[Playlists](#playlists)|Endpoints related to performing actions on a specific playlist owned by a Spotify user.| 1. **[Get Playlist](#get-playlist)**<br> 2.**[Update Playlist Items](#update-playlist-items)**<br> 3. **[Add Items to Playlist](#add-items-to-playlist)**<br> 4. **[Remove Playlist Items](#remove-playlist-items)**|
+|🎵 [Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| 1. **[Get Album](#get-album)**<br> 2. **[Save Albums for Current User](#save-albums-for-current-user)**<br> 3. **[Remove Users' Saved Albums](#remove-users-saved-albums)**|
+|👤 [Artists](#artists)|Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.| 1. **[Get Several Artists](#get-several-artists)**<br> 2. **[Get Artist's Top Tracks](#get-artists-top-tracks)**|
+|▶️ [Player](#player)  |Endpoints related to performing playback actions on a specific device.| 1. **[Get Available Devices](#get-available-devices)**<br> 2. **[Pause Playback](#pause-playback)**<br> 3. **[Skip to Next](#skip-to-next)**|
+|📂 [Playlists](#playlists)|Endpoints related to performing actions on a specific playlist owned by a Spotify user.| 1. **[Get Playlist](#get-playlist)**<br> 2.**[Update Playlist Items](#update-playlist-items)**<br> 3. **[Add Items to Playlist](#add-items-to-playlist)**<br> 4. **[Remove Playlist Items](#remove-playlist-items)**|
 
 ## Albums
 
