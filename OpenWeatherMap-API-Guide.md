@@ -14,7 +14,7 @@ To achieve this, I focused on the following:
 
 With extensive experience writing developer documentation, I recognize the importance of clarity and usability in API guides. OpenWeatherMap’s robust feature set—including current weather, forecasts, and historical data—makes it an excellent example for demonstrating how to document endpoints, authentication, and query parameters effectively. These capabilities enable developers to build weather-aware applications that enhance user engagement and functionality.
 
-> _**Note:** This guide is based on a real API and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current functionality. For accurate and up-to-date information, refer to the official OpenWeatherMap._
+> _**Note:** This guide is based on a real API and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current functionality. For accurate and up-to-date information, refer to the official OpenWeatherMap documentation._
 
 
 ***
