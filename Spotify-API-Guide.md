@@ -637,6 +637,8 @@ For example:
 
 # API Reference
 
+The Spotify Web API Reference is designed to help developers integrate Spotify features into applications by providing clear examples, endpoint details, and request/response formats.
+
 ## API Reference Overview
 
 The API Reference provides curated examples of Spotify Web API endpoints for portfolio purposes. The endpoints are grouped by the relevant resource groups. 
