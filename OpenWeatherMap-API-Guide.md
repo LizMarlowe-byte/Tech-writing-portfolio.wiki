@@ -1,5 +1,21 @@
-:warning: **DISCLAIMER**  
-This API guide is based on a real commercial API and was created exclusively for portfolio purposes. Certain details have been adapted to showcase technical writing best practices and might not represent the API's current or complete functionality. For comprehensive, accurate and up-to-date information, refer to the official project repository and documentation for the API.
+## ℹ️ About This Guide
+
+I created this user guide for _OpenWeatherMap_ API <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_icon.png" alt= "OpenWeatherMap icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a widely used weather data service, to demonstrate my ability to write clear, developer-focused documentation. It provides step-by-step instructions for essential tasks, including generating an API key, making requests, and retrieving weather data in various formats. This writing sample reflects my ability to transform technical concepts into actionable, accessible instructions that improve the developer experience.
+
+I chose OpenWeatherMap because it represents a real-world API that developers frequently integrate into applications, requiring precise, task-oriented documentation for successful implementation.
+
+To achieve this, I focused on the following:
+
+- Apply best practices for API documentation, including clear examples, logical structure, and consistent terminology.
+
+- Ensure accessibility through simplified language, code snippets, and error-handling guidance.
+
+- Highlight key endpoints and parameters to help developers quickly retrieve accurate weather data.
+
+With extensive experience writing developer documentation, I recognize the importance of clarity and usability in API guides. OpenWeatherMap’s robust feature set—including current weather, forecasts, and historical data—makes it an excellent example for demonstrating how to document endpoints, authentication, and query parameters effectively. These capabilities enable developers to build weather-aware applications that enhance user engagement and functionality.
+
+> _**Note:** This guide is based on a real API and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current functionality. For accurate and up-to-date information, refer to the official OpenWeatherMap._
+
 
 ***
 
