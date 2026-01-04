@@ -643,7 +643,7 @@ This section provides curated examples of Spotify Web API endpoints for portfoli
 
 |Resource Group |Description|Endpoints
 |:--------------|:----------|:--------| 
-|- [Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.|[Get Album](#get-album)<br>[Save Albums for Current User](#save-albums-for-current-user)<br>[Remove Users' Saved Albums](#remove-users-saved-albums)
+|- [Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.|1. [Get Album](#get-album)<br>2. [Save Albums for Current User](#save-albums-for-current-user)<br> 3. [Remove Users' Saved Albums](#remove-users-saved-albums)
 |- [Artists](#artists)|
 |- [Player](#player)  |
 |- [Playlists](#playlists)|
