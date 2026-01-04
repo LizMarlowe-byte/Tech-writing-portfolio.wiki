@@ -683,14 +683,14 @@ For more information, see [HTTP Status and Error Codes](#http-status-and-error-c
 
 ### Resource Groups and Endpoints
 
-For portfolio purposes, the following curated list of resource groups and endpoints are included in this API Reference:
+The following table summarizes the resource groups and their associated endpoints included in this guide:
 
 |Resource Group |Description|Endpoints
 |:--------------|:----------|:--------| 
-|[Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.|1. [Get Album](#get-album)<br>2. [Save Albums for Current User](#save-albums-for-current-user)<br> 3. [Remove Users' Saved Albums](#remove-users-saved-albums)|
-|[Artists](#artists)|Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|1.[Get Several Artists](#get-several-artists)<br>2.[Get Artist's Top Tracks](#get-artists-top-tracks)|
-|[Player](#player)  |Endpoints related to performing playback actions on a specific device.|1.[Get Available Devices](#get-available-devices)<br>2. [Pause Playback](#pause-playback)<br>3.[Skip to Next](#skip-to-next)|
-|[Playlists](#playlists)|Endpoints related to performing actions on a specific playlist owned by a Spotify user.|1.[Get Playlist](#get-playlist)<br>2.[Update Playlist Items](#update-playlist-items)<br>3.[Add Items to Playlist](#add-items-to-playlist)<br>4.[Remove Playlist Items](#remove-playlist-items)|
+|[Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| 1. **[Get Album](#get-album)**<br> 2. **[Save Albums for Current User](#save-albums-for-current-user)**<br> 3. **[Remove Users' Saved Albums](#remove-users-saved-albums)**|
+|[Artists](#artists)|Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.| 1. **[Get Several Artists](#get-several-artists)**<br> 2. **[Get Artist's Top Tracks](#get-artists-top-tracks)**|
+|[Player](#player)  |Endpoints related to performing playback actions on a specific device.| 1. **[Get Available Devices](#get-available-devices)**<br> 2. **[Pause Playback](#pause-playback)**<br> 3. **[Skip to Next](#skip-to-next)**|
+|[Playlists](#playlists)|Endpoints related to performing actions on a specific playlist owned by a Spotify user.| 1. **[Get Playlist](#get-playlist)**<br> 2.**[Update Playlist Items](#update-playlist-items)**<br> 3. **[Add Items to Playlist](#add-items-to-playlist)**<br> 4. **[Remove Playlist Items](#remove-playlist-items)**|
 
 ## Albums
 
