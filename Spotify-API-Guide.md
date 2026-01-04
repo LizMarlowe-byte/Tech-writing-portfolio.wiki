@@ -637,14 +637,18 @@ For example:
 
 # API Reference
 
+## API Reference Overview
+
 This section provides curated examples of Spotify Web API endpoints for portfolio purposes, grouped by the relevant resource groups:
 
-- [Albums](#albums)
-- [Artists](#artists)
-- [Player](#player)
-- [Playlists](#playlists)
+|Resource Group |Description|Endpoints
+|:--------------|:----------|:--------| 
+|- [Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.|[Get Album](#get-album), [Save Albums for Current User](#save-albums-for-current-user), [Remove Users' Saved Albums](#remove-users-saved-albums)
+|- [Artists](#artists)|
+|- [Player](#player)  |
+|- [Playlists](#playlists)|
 
-## API Endpoint Details
+### API Endpoint Details
 
 Each endpoint includes the following data:
 
@@ -657,7 +661,7 @@ Each endpoint includes the following data:
 - Response example
 - Response elements
 
-## Headers
+### Headers
 
 The following headers are mandatory for authentication and authorization in all API requests:
 
@@ -666,7 +670,7 @@ The following headers are mandatory for authentication and authorization in all 
 |`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 |`Content-Type`   |Indicates the media type of the resource being sent in the request or response body.| Required | Valid value: **application/json**. Use when a body is present. Otherwise, the `Content-Type` header can be omitted.
 
-## Error Responses
+### Error Responses
 
 All endpoints return errors in a consistent JSON format when something goes wrong. The response includes an error object with two fields:
 
