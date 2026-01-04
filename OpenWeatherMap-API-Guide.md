@@ -441,7 +441,12 @@ The OpenWeatherMap API does _not_ require headers in the API requests.
 
 ### Error Responses
 
-Errors and statuses are returned with appropriate HTTP status codes and a structured JSON body.
+All endpoints return errors in a consistent JSON format when something goes wrong. The response includes an error object with four fields:
+
+- `code`: HTTP status code (integer)
+- `message`: Human-readable description of the error (string)
+- `details`: Includes key/value pairs listing details about the affected field and issue.
+- `request_id`: ID of the error.
 
 For example:
 
