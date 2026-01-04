@@ -12,7 +12,7 @@ To achieve this, I focused on the following:
 
 - Highlight Agile-specific features to demonstrate efficient project management and team collaboration.
 
-As an active participant in an Agile work environment for more than 10 years, I was impressed by Taiga's full implementation of Scrum and Kanban, with features like sprint planning, backlog management, and burn-down charts to support iterative development. I also appreciated its built-in system for reporting, prioritizing, and resolving bugs and tasks directly within each project. Finally, I valued the ability to customize statuses, attributes, and automation rules to reflect unique team processes and flavors. 
+With over a decade of experience in Agile environments, I recognized Taiga's strength in supporting iterative workflows. Its robust implementation of Scrum and Kanban - including sprint planning, backlog management, and burn-down charts - makes it a powerful tool for Agile teams. I also appreciated its built-in system for reporting and resolving bugs, and its ability to customize statuses, attributes, and automation rules to reflect unique team processes. 
 
 > _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application._
 
