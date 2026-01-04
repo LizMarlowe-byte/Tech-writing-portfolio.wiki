@@ -12,7 +12,7 @@ To achieve this, I focused on the following:
 
 - Highlight collaboration features to demonstrate efficient teamwork within the platform.
 
-As a core member of a cross-functional team that implemented a company-wide wiki, Docmost enables real-time collaboration through a rich text editor, streamlining content creation and teamwork. I also truly valued the robust permissions management, where you can control different permission levels for individuals or groups of users across your workspace. Finally, I was impressed with the ability to easily import and export wiki pages in different formats. These capabilities help teams maintain knowledge transparency, streamline workflows, and ensure secure collaboration.
+As a core member of a cross-functional team that implemented a company-wide wiki, I was impressed with the ability of Docmost to enable real-time collaboration through a rich text editor, streamlining content creation and teamwork. I also truly valued the robust permissions management, where you can control different permission levels for individuals or groups of users across your workspace. These capabilities help teams maintain knowledge transparency, streamline workflows, and ensure secure collaboration.
 
 > _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application._
 
