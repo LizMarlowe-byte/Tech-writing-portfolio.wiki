@@ -4,13 +4,13 @@ I created this user guide for _Docmost_, an open-source collaborative wiki platf
 
 I chose Docmost because it represents a modern, real-world application with functionality that requires structured, user-friendly, and task-oriented documentation for end users.
 
-My approach focused on:
+To achieve this, I focused on the following:
 
-- Applying best practices for user guides, including task-oriented content, clear headings, and value-added visuals.
+- Apply best practices for user guides, including task-oriented content, clear headings, and value-added visuals.
 
-- Ensuring consistency and accessibility through simplified English, alt text for images, and logical navigation.
+- Ensure consistency and accessibility through simplified English, alt text for images, and logical navigation.
 
-- Highlighting collaboration features to demonstrate efficient teamwork within the platform.
+- Highlight collaboration features to demonstrate efficient teamwork within the platform.
 
 > _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application._
 
