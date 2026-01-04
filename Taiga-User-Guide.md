@@ -1,4 +1,4 @@
-## ℹ️ About This Guide
+## ℹ️ About This Guide  ![Taiga icon] (https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_icon.png "Taiga icon")
 
 I created this user guide for _Taiga_, an open-source project management platform designed for Agile teams, to demonstrate my ability to write clear, task-oriented documentation. It provides step-by-step instructions for essential tasks, including creating projects, managing backlogs and sprints, collaborating with teammates, and utilizing Agile workflows efficiently. This writing sample reflects my ability to transform technical concepts into actionable, accessible instructions that elevate the user experience.
 
