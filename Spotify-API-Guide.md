@@ -1,5 +1,21 @@
-:warning: **DISCLAIMER**  
-This API guide is based on a real commercial API and was created exclusively for portfolio purposes. Certain details have been adapted to showcase technical writing best practices and might not represent the API's current or complete functionality. For comprehensive, accurate and up-to-date information, refer to the official project repository and documentation for the API.
+## ℹ️ About This Guide
+
+I created this guide for the _Spotify Web API_ <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_icon.png" alt= "Spotify icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a powerful REST API that enables developers to access Spotify’s music catalog and user data, to demonstrate my ability to write clear, developer-focused documentation. It provides step-by-step instructions for essential tasks, including authenticating with OAuth, retrieving track and playlist data, and integrating Spotify features into applications. This writing sample reflects my ability to transform technical concepts into actionable, accessible instructions that improve the developer experience.
+
+I chose the Spotify Web API because it represents a widely used, real-world API that requires precise, task-oriented documentation for successful integration.
+
+To achieve this, I focused on the following:
+
+- Apply best practices for API documentation, including clear examples, logical structure, and consistent terminology.
+
+- Ensure accessibility through simplified language, code snippets, and error-handling guidance.
+
+- Highlight key endpoints and authentication flows to help developers quickly implement Spotify features.
+
+With extensive experience writing developer documentation, I recognize the importance of clarity and usability in API guides. Spotify’s robust feature set—including track metadata, playlist management, and user profile data—makes it an excellent example for demonstrating how to document endpoints, authentication, and query parameters effectively. These capabilities enable developers to build music-rich applications that enhance user engagement and personalization.
+
+> _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application._
+
 
 ***
 
