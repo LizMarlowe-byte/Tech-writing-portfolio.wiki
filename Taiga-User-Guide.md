@@ -1,5 +1,20 @@
-:warning: **DISCLAIMER**  
-This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application.
+## ℹ️ About This Guide
+
+I created this user guide for _Taiga_, an open-source project management platform designed for Agile teams, to demonstrate my ability to write clear, task-oriented documentation. It provides step-by-step instructions for essential tasks, including creating projects, managing backlogs and sprints, collaborating with teammates, and utilizing Agile workflows efficiently. This writing sample reflects my ability to transform technical concepts into actionable, accessible instructions that elevate the user experience.
+
+I chose Taiga because it represents a modern, real-world tool built for Agile teams and project managers, and requires structured, user-friendly documentation.
+
+To achieve this, I focused on the following:
+
+- Apply best practices for user guides, including task-oriented content, clear headings, and value-added visuals.
+
+- Ensure consistency and accessibility through simplified English, alt text for images, and logical navigation.
+
+- Highlight Agile-specific features to demonstrate efficient project management and team collaboration.
+
+As an active participant in an Agile work environment for more than 10 years, I was impressed by Taiga's full implementation of Scrum and Kanban, with features like sprint planning, backlog management, and burn-down charts to support iterative development. I also appreciated its built-in system for reporting, prioritizing, and resolving bugs and tasks directly within each project. Finally, I valued the ability to customize statuses, attributes, and automation rules to reflect unique team processes and flavors. 
+
+> _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application._
 
 ***
 
