@@ -418,15 +418,11 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 # API Reference
 
-The API Reference provides detailed information about each endpoint, grouped by resource group:
+The OpenWeatherMap API is designed to help developers integrate weather-based data into applications by providing clear examples, endpoint details, and request/response formats.
 
-- [Current and Forecast Weather Data](#current-and-forecast-weather-data)
-- [Historical Weather Data](#historical-weather-data)
-- [Bulk Download of Weather Data](#bulk-download-of-weather-data)
+## API Reference Overview
 
-> **Note:** This API Reference includes a curated selection of endpoints intended for portfolio purposes and does _not_ represent the full set of available endpoints in the API.
-
-## API Endpoint Details
+The API Reference provides curated examples of OpenWeatherMap API endpoints for portfolio purposes. Endpoints are grouped by resource type for easier navigation.
 
 Each endpoint includes the following data:
 
@@ -435,11 +431,36 @@ Each endpoint includes the following data:
 - Endpoint
 - Request syntax
 - Query parameters
-- Sample request
-- Sample response
+- Request example
+- Response example
 - Response elements
 
-## HTTP Methods in OpenWeatherMap 
+### Headers
+
+The OpenWeatherMap API does _not_ require headers in the API requests.
+
+### Error Responses
+
+Errors and statuses are returned with appropriate HTTP status codes and a structured JSON body.
+
+For example:
+
+```json
+{
+  "error": {
+    "code": "invalid_request",
+    "message": "Field 'name' is required.",
+    "details": [
+      { "field": "name", "issue": "missing" }
+    ],
+    "request_id": "req_8fA7ka"
+  }
+}
+```
+
+For more information, see [HTTP Status and Error Codes](#http-status-and-error-codes).
+
+### HTTP Methods in OpenWeatherMap 
 
 All OpenWeatherMap API endpoints are designed for data retrieval _only_, so they use **HTTP GET** requests by default. There are no POST, PUT, or DELETE methods because the API does _not_ allow creating, updating, or deleting resources—only retrieving weather data.
 
@@ -458,6 +479,17 @@ If you want to be explicit, you can include **-X GET** but it's _not_ mandatory:
 curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
 
 ```
+
+### Resource Groups and Endpoints
+
+The following table summarizes the resource groups and their associated endpoints included in this guide:
+
+|Resource Group |Description|Endpoints
+|:--------------|:----------|:--------| 
+|[Current and Forecast Weather Data](#current-and-forecast-weather-data)|Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.| 1. [Get Current Weather Data](#get-current-weather-data)<br> 2. [Get Hourly Forecast Data](#get-hourly-forecast-data)<br> 3. [Get Daily Forecast Data](#get-daily-forecast-data)|
+|[Historical Weather Data](#historical-weather-data)| Endpoints related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific time period in the past.| 1. - [Get Hourly Historical Weather Data](#get-hourly-historical-weather-data)<br> 2. [Get Aggregated Annual Statistical Weather Data](#get-aggregated-annual-statistical-weather-data)<br> 3. [Get Accumulated Temperature Data](#get-accumulated-temperature-data)<br> 4. [Get Accumulated Precipitation Data](#get-accumulated-precipitation-data)|
+|[Bulk Download of Weather Data](#bulk-download-of-weather-data)|Endpoints related to retrieving and downloading up-to-date current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.| 1. [Get Current Weather Data in Bulk](#get-current-weather-data-in-bulk)<br> 2. [Get Forecasted Weather Data in Bulk](#get-forecasted-weather-data-in-bulk)<br> 3. [Get 7-day Archived Weather Data in Bulk](#get-7-day-archived-weather-data-in-bulk)|
+
 ## Current and Forecast Weather Data
 
 Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
@@ -500,14 +532,14 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 |`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.
 
 
-### Sample Request
+### Request Example
 
 ```
 https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API key}
 
 ```
 
-### Sample Response (JSON)
+### Response Example
 
 ```
 
@@ -611,14 +643,14 @@ https://api.openweathermap.org/data/2.5/forecast/hourly?lat={lat}&lon={lon}&appi
 |`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.          |
 
 
-### Sample Request
+### Request Example
 
 ```
 https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appid={API key}
 
 ```
 
-### Sample Response (JSON)
+### Response Example
 
 ```
                     
@@ -852,14 +884,14 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat={lat}&lon={lon}&appid
 |`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.          |
 
 
-### Sample Request
+### Request Example
 
 ```
 https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid={API key}&units=metric&lang=en&cnt=10
 
 ```
 
-### Sample Response (JSON)
+### Response Example
 
 ```
                  
@@ -1059,14 +1091,14 @@ https://history.openweathermap.org/data/2.5/history/city?lat={lat}&lon={lon}&app
 |`cnt`         |Number of timestamps returned in the API response.                                    |string|optional|Displays one item of data per hour. Can be used instead of the parameter, `end`.
 
 
-### Sample Request
+### Request Example
 
 ```
 https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&appid={API key}
 
 ```
 
-### Sample Response (JSON)
+### Response Example
 
 ```                   
 {
@@ -1179,14 +1211,14 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat={lat}&lon={lon}&
 |`lon`          |Longitude coordinate of the location.|number|required|                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
 
-### Sample Request
+### Request Example
 
 ```
 https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid={API key}
 
 ```
 
-### Sample Response (JSON)
+### Response Example
 
 ```                   
                      
@@ -1351,7 +1383,7 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 |`end`          |End date until which you want to retrieve data.                                                    |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        |
 |`threshold`    |Minimum temperature by which to retrieve accumulated temperature data.            |number|optional| All values smaller than the set value for `threshold` are _not_ included in the accumulated temperature data.       |
 
-### Sample Request
+### Request Example
 
 ```
 
@@ -1359,7 +1391,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 
 ```
 
-### Sample Response (JSON)
+### Response Example
 
 ```                   
               
@@ -1410,14 +1442,14 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 |`start`        |Start date from which you want to retrieve data.                                         |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        
 |`end`          |End date until which you want to retrieve data.                                          |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        
 
-### Sample Request
+### Request Example
 
 ```
 http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat=51.51&lon=-0.12&start=1586853378&end=1589445367&appid={API key}
 
 ```
 
-### Sample Response (JSON)
+### Response Example
 
 ```                                       
 {
