@@ -491,7 +491,7 @@ The following table summarizes the resource groups and their associated endpoint
 
 |Resource Group |Description|Endpoint|Description|
 |:--------------|:----------|:--------|:---------|
-|[🌤 Current and Forecast Weather Data](#current-and-forecast-weather-data)|Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.| **[Get Current Weather Data](#get-current-weather-data)**|Retrieves current weather data for any location on the globe.|
+|🌤 [Current and Forecast Weather Data](#current-and-forecast-weather-data)|Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.| **[Get Current Weather Data](#get-current-weather-data)**|Retrieves current weather data for any location on the globe.|
 |                                                                          |               |**[Get Hourly Forecast Data](#get-hourly-forecast-data)**|Retrieves hourly forecast data for any location on the globe.|
 |                                                                          |               |**[Get Daily Forecast Data](#get-daily-forecast-data)**|Retrieves daily forecast data for any location on the globe.|
 |🕰 [Historical Weather Data](#historical-weather-data)| Endpoints related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific time period in the past.| **[Get Hourly Historical Weather Data](#get-hourly-historical-weather-data)**|Retrieves hourly historical data for any location on the globe.|
@@ -502,7 +502,7 @@ The following table summarizes the resource groups and their associated endpoint
 |                                 |             |**[Get Forecasted Weather Data in Bulk](#get-forecasted-weather-data-in-bulk)**|Retrieves and downloads up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States.|
 |                                 |             |**[Get 7-day Archived Weather Data in Bulk](#get-7-day-archived-weather-data-in-bulk)**|Retrieves and downloads updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States.
 
-## 🌤 Current and Forecast Weather Data
+## Current and Forecast Weather Data 🌤
 
 Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
 
