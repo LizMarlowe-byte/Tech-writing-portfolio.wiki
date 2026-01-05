@@ -12,7 +12,7 @@ To achieve this, I focused on the following:
 
 - Highlight key endpoints and authentication flows to help developers quickly implement Spotify features.
 
-With extensive experience writing developer documentation, I recognize the importance of clarity, usability, and real-world use cases in API guides. Spotify’s robust feature set—including retrieving metadata, managing playlists, and accessing user profile data—makes it an excellent example for demonstrating how to document endpoints, complex authentication, and query parameters effectively. These capabilities enable developers to build music-rich applications that enhance user engagement and personalization.
+Leveraging my experience in developer documentation and my perspective as an avid Spotify customer, I emphasize clarity, usability, and real-world use cases in the Spotify API Guide. Spotify’s robust feature set—including retrieving metadata, managing playlists, and accessing user profile data—makes it an excellent example for demonstrating how to document endpoints, complex authentication, and query parameters effectively. These capabilities enable developers to build music-rich applications that enhance user engagement and personalization.
 
 > _**Note:** This guide is based on a real API and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current functionality. For accurate and up-to-date information, refer to the official Spotify Web API documentation._
 
