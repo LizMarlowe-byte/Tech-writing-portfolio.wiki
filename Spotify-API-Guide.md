@@ -689,12 +689,18 @@ The following table summarizes the resource groups and their associated endpoint
 
 |Resource Group |Description|Endpoint |Description|
 |:--------------|:----------|:--------|:----------|
-|🎵 [Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| 1. **[Get Album](#get-album)**|Retrieves Spotify catalog information for a single album.|
+|🎵 [Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get Album](#get-album)**|Retrieves Spotify catalog information for a single album.|
 |         |            |**[Save Albums for Current User](#save-albums-for-current-user)**|Saves one or more albums to the current user's music library.|
 |         |            |**[Remove Users' Saved Albums](#remove-users-saved-albums)**|Removes one or more albums from the current user's music library.|
-|👤 [Artists](#artists)|Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.| 1. **[Get Several Artists](#get-several-artists)**<br> 2. **[Get Artist's Top Tracks](#get-artists-top-tracks)**|
-|▶️ [Player](#player)  |Endpoints related to performing playback actions on a specific device.| 1. **[Get Available Devices](#get-available-devices)**<br> 2. **[Pause Playback](#pause-playback)**<br> 3. **[Skip to Next](#skip-to-next)**|
-|📂 [Playlists](#playlists)|Endpoints related to performing actions on a specific playlist owned by a Spotify user.| 1. **[Get Playlist](#get-playlist)**<br> 2.**[Update Playlist Items](#update-playlist-items)**<br> 3. **[Add Items to Playlist](#add-items-to-playlist)**<br> 4. **[Remove Playlist Items](#remove-playlist-items)**|
+|👤 [Artists](#artists)|Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get Several Artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
+|         |            |**[Get Artist's Top Tracks](#get-artists-top-tracks)**| Retrieves Spotify catalog information about an artist's top tracks by country.|
+|▶️ [Player](#player)  |Endpoints related to performing playback actions on a specific device.|**[Get Available Devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
+|                       |                                                                      |**[Pause Playback](#pause-playback)**|Pauses playback on a user's account.|
+|                       |                                                                      |**[Skip to Next](#skip-to-next)**|Skips to the next track in the user's queue. |
+|📂 [Playlists](#playlists)|Endpoints related to performing actions on a specific playlist owned by a Spotify user.|**[Get Playlist](#get-playlist)**|Retrieves a playlist owned by a Spotify user.|
+|                           |                                                                                       |**[Update Playlist Items](#update-playlist-items)**|Reorders or replaces items in a playlist, depending on the request parameters.|
+|                           |                                                                                       |**[Add Items to Playlist](#add-items-to-playlist)**|Adds one or more items to a user's playlist.|
+|                           |                                                                                        |**[Remove Playlist Items](#remove-playlist-items)**|Removes one or more items from a user's playlist.
 
 ## Albums
 
@@ -1388,7 +1394,7 @@ If successful (**204** status code), playback on the device is paused.
 
 ### Skip to Next
 
-Skips to the next track in the user's queue. This This API only works for users who have Spotify Premium. The order of execution is not guaranteed when you use this API with other Player API endpoints.
+Skips to the next track in the user's queue. This API only works for users who have Spotify Premium. The order of execution is not guaranteed when you use this API with other Player API endpoints.
 
 ### Method
 
