@@ -502,7 +502,7 @@ The following table summarizes the resource groups and their associated endpoint
 |                                 |             |**[Get Forecasted Weather Data in Bulk](#get-forecasted-weather-data-in-bulk)**|Retrieves and downloads up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States.|
 |                                 |             |**[Get 7-day Archived Weather Data in Bulk](#get-7-day-archived-weather-data-in-bulk)**|Retrieves and downloads updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States.
 
-## Current and Forecast Weather Data
+## 🌤 Current and Forecast Weather Data
 
 Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
 
@@ -1059,7 +1059,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`list.snow`| Forecasted volume of snow on the specified day.                         |number| Unit of measurement is **mm/h**.|
 |`list.pop`| Probability of precipitation on the specified day.                       |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation for the specified day.
 
-## Historical Weather Data
+## 🕰 Historical Weather Data
 
 Endpoints related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific time period in the past.
 
@@ -1483,7 +1483,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 
 > The `threshold` parameter is _not_ used. The whole amount of precipitation data is provided for a specific period.
 
-## Bulk Download of Weather Data
+## 📦 Bulk Download of Weather Data
 
 Endpoints related to retrieving and downloading up-to-date current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.
 
