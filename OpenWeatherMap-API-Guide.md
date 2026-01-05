@@ -1,6 +1,8 @@
 ## ℹ️ About This Guide
 
-I created this guide for the [_OpenWeatherMap API_](https://openweathermap.org/api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_icon.png" alt= "OpenWeatherMap icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a widely used weather data service, to demonstrate my ability to write clear, developer-focused documentation. It provides step-by-step instructions for essential tasks, including generating an API key, making requests, and retrieving weather data in various formats. This writing sample reflects my ability to transform technical concepts into actionable, accessible instructions that improve the developer experience.
+I created this guide for the [_OpenWeatherMap API_](https://openweathermap.org/api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_icon.png" alt= "OpenWeatherMap icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a widely used weather data service, to demonstrate my ability to write clear, developer-focused documentation that improves the official version. 
+
+Unlike the original OpenWeatherMap documentation, this guide delivers essential conceptual information in an accessible format, including the base URL, authentication, rate limits, HTTP status codes, and pagination. It features a step-by-step tutorial designed to help developers get up and running quickly. Additionally, curated endpoint details are organized by resource groups, making it easy to locate and implement the functionality you need.
 
 I chose OpenWeatherMap because it represents a real-world API that developers frequently integrate into applications, requiring precise, task-oriented documentation for successful implementation.
 
