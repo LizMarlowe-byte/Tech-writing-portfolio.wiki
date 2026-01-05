@@ -12,9 +12,9 @@ To achieve this, I focused on the following:
 
 - Highlight key endpoints and parameters to help developers quickly retrieve accurate weather data.
 
-With extensive experience in developer documentation and a passion for weather forecasting, I focus on clarity, usability, and real-world use cases in the OpenWeatherMap API Guide. OpenWeatherMap’s robust feature set—including retrieving current weather, forecasts, and historical data—makes it an excellent example for demonstrating how to document endpoints, authentication, and query parameters effectively. These capabilities enable developers to build weather-aware applications that enhance user engagement and functionality.
+With extensive experience in developer documentation and a passion for weather forecasting, I emphasize clarity, usability, and real-world use cases in the OpenWeatherMap API Guide. Its robust feature set—such as retrieving current conditions, forecasts, and historical data—provides an ideal example for illustrating best practices in documenting endpoints, authentication, and query parameters. These capabilities empower developers to create weather-aware applications that improve functionality and user engagement.
 
-> _**Note:** This guide is based on a real API and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current functionality. For accurate and up-to-date information, refer to the official OpenWeatherMap documentation._
+> _**Note:** This guide is based on a real API and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current functionality. For accurate and up-to-date information, refer to the official OpenWeatherMap API documentation._
 
 
 ***
