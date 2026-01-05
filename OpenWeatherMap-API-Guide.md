@@ -514,7 +514,7 @@ Endpoints related to retrieving current and forecast weather data. You can retri
 
 ### Get Current Weather Data
 
-Use geographical coordinates (latitude and longitude) to retrieve current weather data for any location on the globe. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
+Retrieves current weather data for any location on the globe. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
 
 ### Method
 
@@ -625,7 +625,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
                                             
 ## Get Hourly Forecast Data
 
-Use geographical coordinates (latitude and longitude) to retrieve hourly forecast data for any location on the globe. You can retrieve weather forecast data for up to 4 days in advance for every hour during the specified time period. Response data is available in JSON or XML formats.
+Retrieves hourly forecast data for any location on the globe. You can retrieve weather forecast data for up to 4 days in advance for every hour during the specified time period. Response data is available in JSON or XML formats.
 
 ### Method
 
@@ -865,7 +865,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 
 ## Get Daily Forecast Data
 
-Use geographical coordinates (latitude and longitude) to retrieve daily forecast data for any location on the globe. You can retrieve weather forecast data for up to 16 days in advance. Response data is available in JSON or XML formats.
+Retrieves daily forecast data for any location on the globe. You can retrieve weather forecast data for up to 16 days in advance. Response data is available in JSON or XML formats.
 
 ### Method
 
@@ -1072,7 +1072,7 @@ Endpoints related to retrieving historical weather data. You can retrieve hourly
 
 ### Get Hourly Historical Weather Data
 
-Use geographical coordinates (latitude and longitude) to retrieve hourly historical weather data for any location on the globe. You can also download this data in JSON or CSV formats - see the [History Bulk](https://openweathermap.org/history-bulk) and the [History Forecast Bulk](https://openweathermap.org/api/history-forecast-bulk) APIs. 
+Retrieves hourly historical weather data for any location on the globe. You can also download this data in JSON or CSV formats - see the [History Bulk](https://openweathermap.org/history-bulk) and the [History Forecast Bulk](https://openweathermap.org/api/history-forecast-bulk) APIs. 
 
 ### Method
 
@@ -1184,7 +1184,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 
 ### Get Aggregated Annual Statistical Weather Data
 
-Use geographical coordinates (latitude and longitude) to retrieve aggregated statistical data for a specific location in the current year. This is useful when analyzing climate indicators and formulating a statistical approach to weather forecasting. 
+Retrieves aggregated statistical data for a specific location in the current year. This is useful when analyzing climate indicators and formulating a statistical approach to weather forecasting. 
 
 Using this endpoint, you can request basic statistical data for the following weather characteristics:
 
@@ -1366,7 +1366,7 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 
 ### Get Accumulated Temperature Data
 
-Use geographical coordinates (latitude and longitude) to retrieve accumulated temperature data for a specific location within a specified date range. Accumulated _temperature_ is the sum, measured in degrees, by which the actual air temperature rises above or falls below a threshold level during the specified date range. 
+Retrieves accumulated temperature data for a specific location within a specified date range. Accumulated _temperature_ is the sum, measured in degrees, by which the actual air temperature rises above or falls below a threshold level during the specified date range. 
 
 ### Method
 
@@ -1426,7 +1426,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 
 ### Get Accumulated Precipitation Data
 
-Use geographical coordinates (latitude and longitude) to retrieve accumulated precipitation for a specific location within a specified date range. Accumulated _precipitation_ is the sum, measured in millimeters, of daily precipitation during the specified date range.
+Retrieves accumulated precipitation for a specific location within a specified date range. Accumulated _precipitation_ is the sum, measured in millimeters, of daily precipitation during the specified date range.
 
 ### Method
 
@@ -1495,7 +1495,7 @@ Endpoints related to retrieving and downloading up-to-date current, forecasted, 
 
 ### Get Current Weather Data in Bulk
 
-You can retrieve and download updated current weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats. 
+Retrieves and download updated current weather data for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
 
 ### Method
 
@@ -1557,7 +1557,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains curr
 
 ### Get Forecasted Weather Data in Bulk
 
-You can retrieve and download up-to-date forecasted weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats. 
+Retrieves and download up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
 
 ### Method
 
@@ -1619,7 +1619,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains fore
 
 ### Get 7-day Archived Weather Data in Bulk
 
-You can retrieve and download updated 7-day archived weather data (current and forecasted) for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats. 
+Retrieves and download updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
 
 ### Method
 
