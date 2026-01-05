@@ -502,7 +502,7 @@ The following table summarizes the resource groups and their associated endpoint
 |                                 |             |**[Get Forecasted Weather Data in Bulk](#get-forecasted-weather-data-in-bulk)**|Retrieves and downloads up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States.|
 |                                 |             |**[Get 7-day Archived Weather Data in Bulk](#get-7-day-archived-weather-data-in-bulk)**|Retrieves and downloads updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States.
 
-## Current and Forecast Weather Data 🌤
+## Current and Forecast Weather Data 🌤 
 
 Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
 
