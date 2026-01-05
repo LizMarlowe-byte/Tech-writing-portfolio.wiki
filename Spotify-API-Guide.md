@@ -22,7 +22,7 @@ With extensive experience writing developer documentation, I recognize the impor
 # Table of Contents
 1. [Overview](#overview)
 2. [Base URL](#base-URL)
-3. [Authentication and Authorization](#authentication-and-authorization)
+3. [Authentication](#authentication)
 4. [Rate Limits](#rate-limits)
 5. [HTTP Status and Error Codes](#http-status-and-error-codes)
 6. [Pagination](#pagination)
@@ -76,7 +76,7 @@ https://api.spotify.com
 
 ---
 
-# Authentication and Authorization
+# Authentication
 
 In the Spotify Web API, the Spotify user grants access to protected resources (Spotify data and features) for specific clients. The clients send their valid client credentials (client IDs and client secrets) to the Spotify authentication server, requesting access to the protected resources. The server authenticates and authorizes the clients, and sends them access tokens, which are used by the clients to make API requests on behalf of the user or application.
 
