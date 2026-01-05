@@ -1513,7 +1513,7 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 |`{BULK_FILE-NAME}`|Filename of the file that contains current weather data for the bulk list of locations you want. |number|required|For the list of files, see [Current weather bulks](https://openweathermap.org/bulk#bulk_current).   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
-### Sample Request
+### Request Example
 
 ```
 
@@ -1575,7 +1575,7 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 |`{BULK_FILE-NAME}`|Filename of the file that contains forecasted weather data for the bulk list of locations you want. |number|required|For the list of files, see [Forecast bulks](https://openweathermap.org/bulk#forecasts).   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
-### Sample Request
+### Request Example
 
 ```
 
@@ -1637,7 +1637,7 @@ https://bulk.openweathermap.org/archive/{BULK_FILE_NAME}?appid={API key}
 |`{BULK_FILE-NAME}`|Filename of the file that contains archived weather data for the bulk list of locations you want. |number|required|For the list of files, see [7-day archive of current and forecast weather bulks files](https://openweathermap.org/bulk#bulk_archive).   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
-### Sample Request
+### Request Example
 
 ```
 
