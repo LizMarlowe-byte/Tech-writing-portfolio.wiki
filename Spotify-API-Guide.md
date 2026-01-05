@@ -689,20 +689,20 @@ The following table summarizes the resource groups and their associated endpoint
 
 |Resource Group |Description|Endpoint |Description|
 |:--------------|:----------|:--------|:----------|
-|🎵 [Albums](#albums)|Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get Album](#get-album)**|Retrieves Spotify catalog information for a single album.|
+|[Albums](#albums-) 🎵 |Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get Album](#get-album)**|Retrieves Spotify catalog information for a single album.|
 |         |            |**[Save Albums for Current User](#save-albums-for-current-user)**|Saves one or more albums to the current user's music library.|
 |         |            |**[Remove Users' Saved Albums](#remove-users-saved-albums)**|Removes one or more albums from the current user's music library.|
-|👤 [Artists](#artists)|Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get Several Artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
+|[Artists](#artists-) 👤 |Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get Several Artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
 |         |            |**[Get Artist's Top Tracks](#get-artists-top-tracks)**| Retrieves Spotify catalog information about an artist's top tracks by country.|
-|▶️ [Player](#player)  |Endpoints related to performing playback actions on a specific device.|**[Get Available Devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
+|[Player](#player-) ▶️  |Endpoints related to performing playback actions on a specific device.|**[Get Available Devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
 |                       |                                                                      |**[Pause Playback](#pause-playback)**|Pauses playback on a user's account.|
 |                       |                                                                      |**[Skip to Next](#skip-to-next)**|Skips to the next track in the user's queue. |
-|📂 [Playlists](#playlists)|Endpoints related to performing actions on a specific playlist owned by a Spotify user.|**[Get Playlist](#get-playlist)**|Retrieves a playlist owned by a Spotify user.|
+|[Playlists](#playlists-) 📂|Endpoints related to performing actions on a specific playlist owned by a Spotify user.|**[Get Playlist](#get-playlist)**|Retrieves a playlist owned by a Spotify user.|
 |                           |                                                                                       |**[Update Playlist Items](#update-playlist-items)**|Reorders or replaces items in a playlist, depending on the request parameters.|
 |                           |                                                                                       |**[Add Items to Playlist](#add-items-to-playlist)**|Adds one or more items to a user's playlist.|
 |                           |                                                                                        |**[Remove Playlist Items](#remove-playlist-items)**|Removes one or more items from a user's playlist.
 
-## Albums
+## Albums 🎵
 
 Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.
 
@@ -1014,7 +1014,7 @@ curl --request DELETE \
 If successful (**200** status code), albums have been removed from the library.
 
 
-## Artists
+## Artists 👤
 
 Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.
 
@@ -1270,7 +1270,7 @@ curl --request GET \
 |`tracks.artists`        | Artists who performed the track. |array of simplified artist objects |Each artist object includes a link in `href` to more detailed information about the artist.|
 
 
-## Player
+## Player ▶️
 
 Endpoints related to performing playback actions on a specific device.
 
@@ -1433,7 +1433,7 @@ curl --request POST \
 If successful (**204** status code), the device skips to the next track in the queue.
 
 
-## Playlists
+## Playlists 📂
 
 Endpoints related to performing actions on a specific playlist owned by a Spotify user.
 
