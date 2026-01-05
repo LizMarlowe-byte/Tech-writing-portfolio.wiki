@@ -930,7 +930,7 @@ Authorization: Bearer <Access Token>
 |:--------------|:----------|:-----|:-------|-----| 
 |`ids`            |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
 
-## PUT Body
+### PUT Body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
@@ -1018,7 +1018,7 @@ If successful (**200** status code), albums have been removed from the library.
 
 Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.
 
-### Endpoints:
+### Endpoints
 
 - [Get Several Artists](#get-several-artists)
 - [Get Artist's Top Tracks](#get-artists-top-tracks)
@@ -1059,7 +1059,7 @@ curl --request GET \
 
 ```
 
-## Response Example
+### Response Example
 
 ```
 {
@@ -1155,7 +1155,7 @@ curl --request GET \
 
 ```
 
-## Response Example
+### Response Example
 
 ```
 {
@@ -1274,7 +1274,7 @@ curl --request GET \
 
 Endpoints related to performing playback actions on a specific device.
 
-### Endpoints:
+### Endpoints
 
 - [Get Available Devices](#get-available-devices)
 - [Pause Playback](#pause-playback)
@@ -1317,7 +1317,7 @@ curl --request GET \
 
 ```
 
-## Response Example
+### Response Example
 
 ```
 {
@@ -1388,7 +1388,7 @@ curl --request PUT \
 
 ```
 
-## Response Example
+### Response Example
 
 If successful (**204** status code), playback on the device is paused.
 
@@ -1428,7 +1428,7 @@ curl --request POST \
 
 ```
 
-## Response Example
+### Response Example
 
 If successful (**204** status code), the device skips to the next track in the queue.
 
@@ -1437,7 +1437,7 @@ If successful (**204** status code), the device skips to the next track in the q
 
 Endpoints related to performing actions on a specific playlist owned by a Spotify user.
 
-### Endpoints:
+### Endpoints
 
 - [Get Playlist](#get-playlist)
 - [Update Playlist Items](#update-playlist-items)
@@ -1483,7 +1483,7 @@ curl --request GET \
 
 ```
 
-## Response Example
+### Response Example
 
 ```
 {
@@ -1694,7 +1694,7 @@ Content Type: application/json
 |`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
 |`uris`         | Comma-separated list of Spotify URIs to update, which can be track or episode URIs.|string| Optional | Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be updated in one request.|
 
-## PUT Body
+### PUT Body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
@@ -1719,7 +1719,7 @@ curl --request PUT \
 
 ```
 
-## Response Example
+### Response Example
 
 If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
 
@@ -1798,7 +1798,7 @@ curl --request POST \
 
 ```
 
-## Response Example
+### Response Example
 
 If successful (**201** status code), the API returns the snapshot ID for the updated playlist.
 
@@ -1856,7 +1856,7 @@ Content Type: application/json
 |:--------------|:----------|:-----|:-------|-----| 
 |`playlist_id`  |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
 
-## DELETE Body
+### DELETE Body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
@@ -1882,7 +1882,7 @@ curl --request DELETE \
 
 ```
 
-## Response Example
+### Response Example
 
 If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
 
