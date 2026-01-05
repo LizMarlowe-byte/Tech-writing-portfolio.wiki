@@ -694,7 +694,7 @@ The following table summarizes the resource groups and their associated endpoint
 |         |            |**[Remove Users' Saved Albums](#remove-users-saved-albums)**|Removes one or more albums from the current user's music library.|
 |[Artists](#artists-) 👤 |Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get Several Artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
 |         |            |**[Get Artist's Top Tracks](#get-artists-top-tracks)**| Retrieves Spotify catalog information about an artist's top tracks by country.|
-|[Player](#player) ▶️ |Endpoints related to performing playback actions on a specific device.|**[Get Available Devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
+|[Player](#player-) ▶️|Endpoints related to performing playback actions on a specific device.|**[Get Available Devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
 |                       |                                                                      |**[Pause Playback](#pause-playback)**|Pauses playback on a user's account.|
 |                       |                                                                      |**[Skip to Next](#skip-to-next)**|Skips to the next track in the user's queue. |
 |[Playlists](#playlists-) 📂|Endpoints related to performing actions on a specific playlist owned by a Spotify user.|**[Get Playlist](#get-playlist)**|Retrieves a playlist owned by a Spotify user.|
