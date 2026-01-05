@@ -706,7 +706,7 @@ The following table summarizes the resource groups and their associated endpoint
 
 Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.
 
-### Endpoints:
+### Endpoints
 
 - [Get Album](#get-album)
 - [Save Albums for Current User](#save-albums-for-current-user)
@@ -986,7 +986,7 @@ Authorization: Bearer <Access Token>
 |:--------------|:----------|:-----|:-------|-----| 
 |`ids`            |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
 
-## DELETE Body
+### DELETE Body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
