@@ -207,7 +207,7 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 Define specific settings for your project, including updating project details, adding team members to the project, defining role permissions, and customizing specific Taiga attributes.
 
-> **Note:** For portfolio purposes, this section includes a curated list of project settings users can update and define.
+> **Note:** For portfolio purposes, this section includes a curated list of tasks.
 
 **Topics**:
 
@@ -231,7 +231,9 @@ You can update details about a project, including the name, description, logo, p
 
 2. On the project page, from the left sidebar, select **Settings**.
 
-3. From **Project details**, update any fields.
+3. From the **Project** tab, select **Project Details**.
+
+3. On the **Project details** page, update any relevant fields.
 
 ---
 
@@ -253,13 +255,66 @@ You can update details about a project, including the name, description, logo, p
 
    The application saves your updates.
 
+> **Note:** If needed, you can also delete the project from this screen.
+
 
 ## Add new members
-{1-2 sentences that describe the task.}
+
+Add new team members to your project
 
 **Procedure**
 
-{Numbered steps}
+1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
+
+2. On the project page, from the left sidebar, select **Settings**.
+
+3. Select the **Members** tab.
+
+4. Select **+ New Member**.
+
+---
+
+![Select + New Member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga6.png "Select + New Member")
+
+---
+
+5. Enter the email address of the new member and select the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga8.png" style="width:25px; vertical-align:middle;" /> icon.
+
+6. On the **New Member** screen, select the role of the new member (such as **UX**, **Design**, **Front**, **Back**, **Product Owner**, and **Stakeholder**).
+
+---
+
+![Enter Role for New Member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga9.png "Enter Role for New Member")
+
+---
+
+7. _Optional_. Add a personalized text to the invite that will be sent to the new member. For example: _Welcome to the DataLogix 2.0 project! We are excited to invite you as a new member to contribute to this project. Looking forward to working with you!_
+
+---
+
+![Invite New Member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga10.png "Invite New Member")
+
+---
+
+8. Select **Invite**.
+
+   If users are already registered on Taiga, they will be added automatically to the project. Otherwise, they will receive an email invitation. On the **Manage members** screen, a row is added listing their name, email address, and assigned role with a **Pending** status. You can resend the invitation to any member with a **Pending** status.
+
+---
+
+![Pending Member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga11.png "Pending Member")
+
+---
+
+9. Repeat steps 4-8 for all new members you want to invite to the project.
+
+   When members have accepted the invite (or are added automatically), their status is changed to **Active**. If needed, you can change their role or enable them with admin permissions.
+
+---
+
+![Active Members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_manage_members.png "Active Members")
+
+---
 
 ## Define role permissions
 {1-2 sentences that describe the task.}
