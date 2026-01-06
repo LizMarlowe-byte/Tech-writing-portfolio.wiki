@@ -1,22 +1,22 @@
 ## ℹ️ About This Guide
 
-I created this user guide for _Taiga_ <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_icon.png" alt= "Taiga icon" width="25" style="vertical-align:middle; margin-left:10px;" />, an open-source project management platform designed for Agile teams, to demonstrate my ability to write clear, task-oriented documentation that improves the official version. 
+I created this user guide for _Taiga_ <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_icon.png" alt="Taiga icon" width="25" />, an open-source project management platform designed for Agile teams, to demonstrate a structured, task-oriented approach that improves clarity and usability beyond the official documentation.
 
-The official Taiga documentation is minimal and developer-oriented, focusing mostly on installation, upgrade, backup and restore, and API content. This guide is task-oriented, designed to get project managers up and running quickly to manage their Agile teams. It is organized in a logical workflow and provides step-by-step instructions for essential tasks, including creating projects, managing backlogs and sprints, collaborating with teammates, and utilizing Agile workflows efficiently. This writing sample reflects my ability to transform technical concepts into actionable, accessible instructions that elevate the user experience.
+The official Taiga documentation is minimal and developer-oriented, focusing mostly on installation, upgrade, backup and restore, and API content. This guide is designed for project managers and Agile practitioners, providing a logical workflow and step-by-step instructions for essential tasks—creating projects, managing backlogs and sprints, collaborating with teammates, and leveraging Agile workflows efficiently. This writing sample reflects my ability to transform technical concepts into actionable, accessible instructions that elevate the user experience.
 
 I chose Taiga because it represents a modern, real-world tool built for Agile teams and project managers, and requires structured, user-friendly documentation.
 
 To achieve this, I focused on the following:
 
-- Applied best practices for user guides, including task-oriented content, clear headings, and value-added visuals.
+- Applied best practices for user guides, including task-oriented content, clear headings, and purposeful visuals.
 
-- Ensured consistency and accessibility through simplified English, alt text for images, and logical navigation.
+- Ensured consistency and accessibility through simplified English, WCAG-compliant labels for images (alt text), and logical navigation.
 
 - Highlighted Agile-specific features to demonstrate efficient project management and team collaboration.
 
-With over a decade of experience in Agile environments, I recognized Taiga's strength in supporting iterative workflows. Its robust implementation of Scrum and Kanban—including sprint planning, backlog management, and burn-down charts—makes it a powerful tool for Agile teams. I also appreciated its built-in system for reporting and resolving bugs, and its ability to customize statuses, attributes, and automation rules to reflect unique team processes. 
+With over a decade of experience in Agile environments, I recognized Taiga's strength in supporting iterative workflows. Its robust implementation of Scrum and Kanban—including sprint planning, backlog management, and burn-down charts—makes it a powerful tool for Agile teams. I also appreciated its built-in system for reporting and resolving bugs, and its ability to customize statuses, attributes, and automation rules to reflect unique team processes.
 
-> _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application._
+> _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been adapted to showcase technical writing best practices and may not reflect the application’s latest functionality. For accurate and up-to-date information, refer to the official Taiga documentation._
 
 ***
 
