@@ -316,6 +316,8 @@ Add new team members to your project
 
 ---
 
+> **Note:** If needed, you can delete members from this screen by selecting the **Delete member** icon.
+
 ## Define role permissions
 {1-2 sentences that describe the task.}
 
