@@ -278,7 +278,7 @@ Add new team members to your project
 
 ---
 
-5. Enter the email address of the new member and select the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga8.png" style="width:15px; vertical-align:middle;" /> icon.
+5. Enter the email address of the new member and select the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga8.png" alt="Taiga icon" width="25" /> icon.
 
 6. On the **New Member** screen, select the role of the new member (such as **UX**, **Design**, **Front**, **Back**, **Product Owner**, and **Stakeholder**).
 
