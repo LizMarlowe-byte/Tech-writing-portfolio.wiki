@@ -235,7 +235,7 @@ You can update details about a project, including the name, description, logo, p
 
 ---
 
-![Update Project Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga5.png "Update Project Details")
+![Update Project Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_settings_1.png "Update Project Details")
 
 ---
 
@@ -245,9 +245,13 @@ You can update details about a project, including the name, description, logo, p
 |Project Description |Update the description for your project.|
 |Tags              |Add tags to your project to group, filter, and organize projects. Tags appear on the dashboard, providing a quick overview of relevant project attributes and their status. |
 |Project owner     |Change the owner of the project to another defined team member. For more information, see [Add new members](#add-new-members).|
-|Is this project looking for people?|Add new members to the project with a specific profile or skills. Select to enable this option and 
-|Receive feedback from Taiga users? |
-|Public Project / Private Project |Update the public / private status of the project. For more information, see [What's the difference between public and private projects?](https://community.taiga.io/t/whats-the-difference-between-public-and-private-projects/139)
+|Is this project looking for people?|Add new members to the project with a specific profile or skills. Select to enable this option and define the profiles of the users you need. For example: _Need UX designer for front-end development_.|
+|Receive feedback from Taiga users? |Select to enable this option to receive feedback about your project from other Taiga users.|
+|Public Project / Private Project |Update the public / private status of the project. For more information, see [What's the difference between public and private projects?](https://community.taiga.io/t/whats-the-difference-between-public-and-private-projects/139)|
+
+4. Select **Save**.
+
+   The application saves your updates.
 
 
 ## Add new members
