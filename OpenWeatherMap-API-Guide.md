@@ -8,11 +8,11 @@ I chose OpenWeatherMap because it represents a real-world API that developers fr
 
 To achieve this, I focused on the following:
 
-- Apply best practices for API documentation, including clear examples, logical structure, and consistent terminology.
+- Applied best practices for API documentation, including clear examples, logical structure, and consistent terminology.
 
-- Ensure accessibility through simplified language, code snippets, and error-handling guidance.
+- Ensured accessibility through simplified language, code snippets, and error-handling guidance.
 
-- Highlight key endpoints and parameters to help developers quickly retrieve accurate weather data.
+- Highlighted key endpoints and parameters to help developers quickly retrieve accurate weather data.
 
 With extensive experience in developer documentation and a passion for weather forecasting, I emphasize clarity, usability, and real-world use cases in the OpenWeatherMap API Guide. Its robust feature set—such as retrieving current conditions, forecasts, and historical data—provides an ideal example for illustrating best practices in documenting endpoints, authentication, and query parameters. These capabilities empower developers to create weather-aware applications that improve functionality and user engagement.
 
