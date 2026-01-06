@@ -175,7 +175,7 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 3. On the following screen, enter your project details.
 
-For example:
+   For example:
 
 ---
 
@@ -187,7 +187,7 @@ For example:
 |:-----------------|:-----------------------|
 |Project Name      |_Required_. Enter a unique name for your project.|
 |Project Description |_Required_. Enter a description for your project, which can include the type of entities the project will include (epics, stories, tasks, etc.) the target software release, and even details about the team members.
-|Public Project / Private Project |Indicates whether the project is open to all users (**Public**) or just the team members (**Private**). The number of public projects you can create is determined by your [Taiga subscription plan](#Taiga-deployment-options).
+|Public Project / Private Project |Indicates whether the project is open to all users (**Public**) or just the project's team members (**Private**). The number of public projects you can create is determined by your [Taiga subscription plan](#Taiga-deployment-options). For more information, see [What's the difference between public and private projects?](https://community.taiga.io/t/whats-the-difference-between-public-and-private-projects/139).
 
 
 4. Select **Create Project**.
@@ -205,7 +205,7 @@ For example:
 
 # Defining Project settings
 
-{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+Define specific settings for your project.
 
 **Topics**:
 
