@@ -160,8 +160,6 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
    To get more information about Scrum and Kanban, select the information icon 
    <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga3a.png" style="width:25px; vertical-align:middle;" /> next to each option.
 
-
- 
 ---
 
 ![Create Project](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga3.png "Create Project")
