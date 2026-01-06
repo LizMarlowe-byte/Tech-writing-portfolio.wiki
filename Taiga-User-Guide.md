@@ -141,7 +141,7 @@ After you create an account, you can create your first [project](#create-a-proje
 
 ## Create a Project
 
-Create a _project_, which is the top-level entity in Taiga for organizing your Agile workload. For example, in a Scrum environment, a project can contain all of your epics, stories, tasks and issues related to a specific software release.
+Create a _project_, which is the top-level entity in Taiga for organizing your team's work. For example, in a Scrum environment, a project can contain all of your epics, stories, tasks and issues related to a specific software release.
 
 You can create a Scrum or Kanban project. You can also copy an existing project and modify as required, or import a project from Taiga or other platforms (including Jira, Github, Trello, or Asana).
 
