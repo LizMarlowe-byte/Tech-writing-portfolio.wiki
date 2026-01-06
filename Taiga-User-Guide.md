@@ -260,7 +260,7 @@ You can update details about a project, including the name, description, logo, p
 
 ## Add new members
 
-Add new team members to your project
+Add new members whom you want to contribute to your project. Typically, this includes people who have the skills and experience to do the stories and tasks you created (or plan on creating) in the backlog. It can also include managers, like a scrum master, who manages the team.
 
 **Procedure**
 
@@ -358,11 +358,46 @@ You can update the default permissions for defined roles (including **Design**, 
 
 
 ## Create a custom field
-{1-2 sentences that describe the task.}
+
+When creating a new Agile entity in Taiga (such as an epic, user story, or task), there are default fields that you update to define the entity. For example, when creating a new user story, some of the fields include **Subject**, **Description**, and **Points**. To customize these entities for your project, you can add custom fields.
 
 **Procedure**
 
-{Numbered steps}
+1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
+
+2. On the project page, from the left sidebar, select **Settings**.
+
+3. From the **Attributes** tab, select **Custom Fields**.
+
+---
+
+![Select Custom Fields](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields1.png "Select Custom Fields")
+
+---
+
+4. For the entity for which you want to add a custom field, complete the following fields:
+
+   1. **Name**: Enter the name of the custom field. For example, if you are adding a field for acceptance criteria for user stories, enter: **Acceptance Criteria**.
+
+   2. **Description**: Enter a description for the custom field. For example, for **Acceptance Criteria**: _Set of clear, measurable conditions that a user story must satisfy to be considered complete and accepted by the product owner or stakeholders._ 
+
+   3. **Type**: Select the valid input type for the field. Valid values include: **Text**, **Multi-line**, **Rich text**, **Date**, **Url**, **Dropdown**, **Checkbox**, **Number**.
+
+5. To save your changes, hover over the row and select the checkmark.
+
+---
+
+![Save Custom Field](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields3.png "Save Custom Field")
+
+---
+
+6. To edit or delete the custom field, after you save it, hover over the row again and select the **Edit custom field** or **Delete custom field** icons.
+
+---
+
+![Edit or Delete Custom Field](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields4.png "Edit or Delete Custom Field")
+
+---
 
 ## Add a new issue type
 {1-2 sentences that describe the task.}
