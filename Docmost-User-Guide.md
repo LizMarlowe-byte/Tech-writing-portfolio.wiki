@@ -1,22 +1,28 @@
 ## ℹ️ About This Guide
 
-I created this user guide for [_Docmost_](https://docmost.com/) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Docmost_icon.png" alt= "Docmost icon" width="25" style="vertical-align:middle; margin-left:10px;" />, an open-source collaborative wiki platform, to demonstrate my ability to write clear, task-oriented documentation that improves the official version. 
+I created this user guide for [_Docmost_](https://docmost.com/) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Docmost_icon.png" alt= "Docmost icon" width="25" style="vertical-align:middle; margin-left:10px;" />, an open-source collaborative wiki platform, to demonstrate a structured, task-oriented approach designed to improve clarity and usability beyond the official documentation. It provides step-by-step instructions, logical workflows, and visuals that help users get up and running quickly.
 
-Unlike the official Docmost documentation, this guide is task-oriented, providing clear, step-by-step, actionable instructions with clear headings to help users get up and running quickly. Related tasks are organized in a logical structure that makes sense for how users use the application. For example, users first set up workspaces, then spaces, and then groups and pages. Conceptual content is separated from task content, making it easy for users to scan and find the information they need. Visuals are added to provide context and real-world examples to enhance user comprehension.
+Unlike the official Docmost documentation, this guide:
 
-I chose Docmost because it represents a modern, real-world application with functionality that requires structured, user-friendly, and task-oriented documentation for end users.
+- Organizes related tasks in the order users work (Workspaces > Spaces > Groups > Pages)
+
+- Separates conceptual content from tasks for easy scanning
+
+- Adds contextual visuals and real-world examples to enhance comprehension
+
+I chose Docmost because it represents a modern, open-source platform that benefits from clear, user-friendly documentation.
 
 To achieve this, I focused on the following:
 
-- Apply best practices for user guides, including task-oriented content, clear headings, and value-added visuals.
+- Applied best practices for user guides, including task-oriented content, clear headings, and purposeful visuals.
 
-- Ensure consistency and accessibility through simplified English, alt text for images, and logical navigation.
+- Ensured consistency and accessibility through simplified English, alt text, and logical navigation.
 
-- Highlight collaboration features to demonstrate efficient teamwork within the platform.
+- Highlighted collaboration features to demonstrate efficient teamwork within the platform.
 
 As a core member of a cross-functional team that implemented a company-wide wiki, I was impressed with the ability of Docmost to enable real-time collaboration through a rich text editor, streamlining content creation and teamwork. I also truly valued the robust permissions management, where you can control different permission levels for individuals or groups of users across your workspace. These capabilities help teams maintain knowledge transparency, streamline workflows, and ensure secure collaboration.
 
-> _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official project repository and documentation for the application._
+> _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official Docmost documentation._
 
 ***
 
