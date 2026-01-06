@@ -1,6 +1,8 @@
 ## ℹ️ About This Guide
 
-I created this user guide for _Docmost_ <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Docmost_icon.png" alt= "Docmost icon" width="25" style="vertical-align:middle; margin-left:10px;" />, an open-source collaborative wiki platform, to demonstrate my ability to write clear, task-oriented documentation. It provides step-by-step instructions for essential tasks, including creating content, collaborating, and sharing knowledge with other users. This writing sample reflects my ability to transform technical concepts into actionable, accessible instructions that elevate the user experience.
+I created this user guide for [_Docmost_](https://docmost.com/) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Docmost_icon.png" alt= "Docmost icon" width="25" style="vertical-align:middle; margin-left:10px;" />, an open-source collaborative wiki platform, to demonstrate my ability to write clear, task-oriented documentation that improves the official version. 
+
+Unlike the official Docmost documentation, this guide is task-oriented, providing clear, step-by-step, actionable instructions with clear headings to help users get up and running quickly. Related tasks are organized in a logical structure that makes sense for how users use the application. For example, users first set up workspaces, then spaces, and then groups and pages. Conceptual content is separated from task content, making it easy for users to scan and find the information they need. Visuals are added to provide context and real-world examples to enhance user comprehension.
 
 I chose Docmost because it represents a modern, real-world application with functionality that requires structured, user-friendly, and task-oriented documentation for end users.
 
