@@ -157,9 +157,10 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 2. On the **Create Project** screen, select the type of project you want to create.  
 
-   To get more information about Scrum and Kanban, select the information icon  
-   <img src="/Images/Taiga_3a.png" alt="Information icon" width="25" style="vertical-align:middle;" />  
+   To get more information about Scrum and Kanban, select the information icon
+   <img src="/Images/Taiga_3a.png" alt="Information icon" style="width:25px; vertical-align:middle;" />
    next to each option.
+
 
 ---
 
