@@ -359,7 +359,7 @@ You can update the default permissions for defined roles (including **Design**, 
 
 ## Create a custom field
 
-When creating a new Agile entity in Taiga (such as an epic, user story, or task), there are default fields that you update to define the entity. For example, when creating a new user story, some of the fields include **Subject**, **Description**, and **Points**. To customize these entities for your project, you can add custom fields.
+When creating a new Agile entity in Taiga (such as an epic, user story, or task), there are default fields that define the entity. For example, when creating a new user story, some of the default fields include **Subject**, **Description**, and **Points**. To customize these entities for your project, you can add custom fields.
 
 **Procedure**
 
@@ -400,11 +400,41 @@ When creating a new Agile entity in Taiga (such as an epic, user story, or task)
 ---
 
 ## Add a new issue type
-{1-2 sentences that describe the task.}
+
+By default, the types of issues included in a project include **Bug**, **Question**, and **Enhancement**. You can add new issue types to your project, as required. 
+
+For example, you might want to add an issue type that is related to work that is dependent on another member or team. For this purpose, you can add a new issue type called **Dependency**.
 
 **Procedure**
 
-{Numbered steps}
+1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
+
+2. On the project page, from the left sidebar, select **Settings**.
+
+3. From the **Attributes** tab, select **Types**.
+
+---
+
+![Select Types](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue_types1.png "Select Types")
+
+---
+
+4. On the **Types** page, select **Add New**.
+
+5. In the new row that appears:
+
+   1. In the **Name** field, enter a name for the new issue type.
+
+   2. In the **Color** field, select a color that identifies the issue type. (Alternatively, enter the hexadecimal color code.)
+
+6. To save your changes, hover over the row and select the checkmark.
+
+---
+
+![Save Issue Type](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue_types2.png "Save Issue Type")
+
+---
+
 
 # Setting up a Project
 
