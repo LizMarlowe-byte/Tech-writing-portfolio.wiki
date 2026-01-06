@@ -205,39 +205,59 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 # Defining Project settings
 
-Define specific settings for your project.
+Define specific settings for your project, including updating project details, adding team members to the project, defining role permissions, and customizing specific Taiga attributes.
+
+> **Note:** For portfolio purposes, this section includes a curated list of project settings users can update and define.
 
 **Topics**:
 
 * [Update Project details](#update-project-details)
-* [Add new members to a Project](#add-new-members-to-a-project)
-* [Define Project modules](#define-project-modules)
-* [Add new story points](#add-new-story-points)
-* [Create a custom field](#create-a-custom-field)
+* [Add new members](#add-new-members)
 * [Define role permissions](#define-role-permissions)
+* [Create a custom field](#create-a-custom-field)
+* [Add a new issue type](#add-a-new-issue-type)
 
 ## Update Project details
+
+You can update details about a project, including the name, description, logo, project owner, and public/private status. In addition, you can indicate whether you are looking for additional team members, and whether you want to receive feedback from Taiga users about your project. 
+
+**Before you begin**
+
+[Create a Project](#create-a-project)
+
+**Procedure**
+
+1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
+
+2. On the project page, from the left sidebar, select **Settings**.
+
+3. From **Project details**, update any fields.
+
+---
+
+![Update Project Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga5.png "Update Project Details")
+
+---
+
+|Field |Description|
+|:-----------------|:-----------------------|
+|Project Name      |Update a unique name for your project.|
+|Project Description |Update the description for your project.|
+|Tags              |Add tags to your project to group, filter, and organize projects. Tags appear on the dashboard, providing a quick overview of relevant project attributes and their status. |
+|Project owner     |Change the owner of the project to another defined team member. For more information, see [Add new members](#add-new-members).|
+|Is this project looking for people?|Add new members to the project with a specific profile or skills. Select to enable this option and 
+|Receive feedback from Taiga users? |
+|Public Project / Private Project |Update the public / private status of the project. For more information, see [What's the difference between public and private projects?](https://community.taiga.io/t/whats-the-difference-between-public-and-private-projects/139)
+
+
+## Add new members
 {1-2 sentences that describe the task.}
 
 **Procedure**
 
 {Numbered steps}
 
-## Add new members to a Project
-{1-2 sentences that describe the task.}
-
-**Procedure**
-
-{Numbered steps}
-
-## Define Project modules
-{1-2 sentences that describe the task.}
-
-**Procedure**
-
-{Numbered steps}
-
-## Add new story points
+## Define role permissions
 {1-2 sentences that describe the task.}
 
 **Procedure**
@@ -251,7 +271,7 @@ Define specific settings for your project.
 
 {Numbered steps}
 
-## Define role permissions
+## Add a new issue type
 {1-2 sentences that describe the task.}
 
 **Procedure**
