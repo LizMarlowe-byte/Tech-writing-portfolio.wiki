@@ -138,7 +138,8 @@ Create your account for the Taiga Cloud Basic deployment option.
 ---
 
 ## Create a Project
-{1-2 sentences that describe the task.}
+
+Create a _project_, which is the top-level entity in Taiga for organizing your Agile workload. For example, in a Scrum environment, a project can contain all of your epics, stories, tasks and issues related to a specific software release.
 
 **Procedure**
 
