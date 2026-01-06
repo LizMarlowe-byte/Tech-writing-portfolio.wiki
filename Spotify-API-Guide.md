@@ -8,11 +8,11 @@ I chose the Spotify Web API because it represents a widely used, real-world API 
 
 To achieve this, I focused on the following:
 
-- Apply best practices for API documentation, including clear examples, logical structure, and consistent terminology.
+- Applied best practices for API documentation, including clear examples, logical structure, and consistent terminology.
 
-- Ensure accessibility through simplified language, code snippets, and error-handling guidance.
+- Ensured accessibility through simplified language, code snippets, and error-handling guidance.
 
-- Highlight key endpoints and authentication flows to help developers quickly implement Spotify features.
+- Highlighted key endpoints and authentication flows to help developers quickly implement Spotify features.
 
 Leveraging my experience in developer documentation and my perspective as an avid Spotify customer, I emphasize clarity, usability, and real-world use cases in the Spotify API Guide. Spotify’s robust feature set—including retrieving metadata, managing playlists, and accessing user profile data—makes it an excellent example for demonstrating how to document endpoints, complex authentication, and query parameters effectively. These capabilities enable developers to build music-rich applications that enhance user engagement and personalization.
 
