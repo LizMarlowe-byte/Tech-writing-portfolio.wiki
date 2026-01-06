@@ -137,14 +137,69 @@ Create your account for the Taiga Cloud Basic deployment option.
 
 ---
 
+After you create an account, you can create your first [project](#create-a-project). 
+
 ## Create a Project
 
 Create a _project_, which is the top-level entity in Taiga for organizing your Agile workload. For example, in a Scrum environment, a project can contain all of your epics, stories, tasks and issues related to a specific software release.
 
+You can create a Scrum or Kanban project. You can also copy an existing project and modify as required, or import a project from Taiga or other platforms (including Jira, Github, Trello, or Asana).
+
 **Procedure**
 
-{Numbered steps}
+1. From the [Taiga](https://tree.taiga.io/) home page, select **New Project**.
 
+---
+
+![Select New Project](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga2.png "Select New Project")
+
+---
+
+2. On the **Create Project** screen, select the type of project you want to create. 
+   
+   To get more information about Scrum and Kanban, select the information icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_3a.png" alt="Information icon" width="25" /> next to each option.
+
+---
+
+![Create Project](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga3.png "Create Project")
+
+---
+
+|Project Type |Description|
+|:-----------------|:-----------------------|
+|Scrum             |Iterative and incremental Agile software development methodology for managing product development. Allows you to prioritize and solve your tasks in short time cycles. All work is managed in the product backlog, which contains tasks that are prioritized according to when the work needs to be delivered. Product backlogs are broken down into manageable, specific periods of time called sprints. Each sprint contains specific user stories from the backlog that need to be delivered by the end of that sprint. The project advances as the backlog becomes depleted.    |
+|Kanban            |Workflow-based Agile software development methodology for managing product development. Allows you to divide project development into stages. Work is managed on Kanban cards, like index cards or post-it notes, where each card details every task or user story that needs to be completed. The Kanban board is used to track progress by moving each card from one stage to the next.
+|Duplicate Project |Copy an existing project and modify as required.
+|Import Project    |Import a project from Taiga or other platforms (including Jira, Github, Trello, or Asana).
+
+3. On the following screen, enter your project details.
+
+For example:
+
+---
+
+![Enter Project Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga4.png "Enter Project Details")
+
+---
+
+|Field |Description|
+|:-----------------|:-----------------------|
+|Project Name      |_Required_. Enter a unique name for your project.|
+|Project Description |_Required_. Enter a description for your project, which can include the type of entities the project will include (epics, stories, tasks, etc.) the target software release, and even details about the team members.
+|Public Project / Private Project |Indicates whether the project is open to all users (**Public**) or just the team members (**Private**). The number of public projects you can create is determined by your [Taiga subscription plan](#Taiga-deployment-options).
+
+
+4. Select **Create Project**.
+
+   The system creates the new project. From here, you can start populating your project with stories, tasks and issues. For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Setting up a Project](#setting-up-a-project)).
+
+> 💡 **Tip:** Before creating your user stories, you might find it useful to define your project settings, including adding team members to your project, customizing specific Agile entities (such as custom fields and adding new story points), and defining project modules and roles. If that is your preferred workflow, see [Defining Project settings](#defining-project-settings).
+
+---
+
+![New Project Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga5.png "New Project Created")
+
+---
 
 
 # Defining Project settings
