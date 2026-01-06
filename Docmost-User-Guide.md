@@ -1,28 +1,20 @@
 ## ℹ️ About This Guide
 
-I created this user guide for [_Docmost_](https://docmost.com/) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Docmost_icon.png" alt= "Docmost icon" width="25" style="vertical-align:middle; margin-left:10px;" />, an open-source collaborative wiki platform, to demonstrate a structured, task-oriented approach designed to improve clarity and usability beyond the official documentation. It provides step-by-step instructions, logical workflows, and visuals that help users get up and running quickly.
+I created this user guide for [_Docmost_](https://docmost.com/) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Docmost_icon.png" alt="Docmost icon" width="25" />, an open-source collaborative wiki platform, to demonstrate a structured, task-oriented approach that improves clarity and usability beyond the official documentation. It provides step-by-step instructions, logical workflows, and visuals that help users get up and running quickly.
 
-Unlike the official Docmost documentation, this guide:
-
-- Organizes related tasks in the order users work (Workspaces > Spaces > Groups > Pages)
-
-- Separates conceptual content from tasks for easy scanning
-
-- Adds contextual visuals and real-world examples to enhance comprehension
+Unlike the official Docmost documentation, this guide groups related tasks in the order users work (Workspaces > Spaces > Groups > Pages). For easy scanning, conceptual content is separated from tasks. In addition, contextual visuals and real-world examples enhance user comprehension.
 
 I chose Docmost because it represents a modern, open-source platform that benefits from clear, user-friendly documentation.
 
 To achieve this, I focused on the following:
 
 - Applied best practices for user guides, including task-oriented content, clear headings, and purposeful visuals.
-
-- Ensured consistency and accessibility through simplified English, alt text, and logical navigation.
-
+- Ensured consistency and accessibility through simplified English, WCAG-compliant labels for images (alt text), and logical navigation.
 - Highlighted collaboration features to demonstrate efficient teamwork within the platform.
 
-As a core member of a cross-functional team that implemented a company-wide wiki, I was impressed with the ability of Docmost to enable real-time collaboration through a rich text editor, streamlining content creation and teamwork. I also truly valued the robust permissions management, where you can control different permission levels for individuals or groups of users across your workspace. These capabilities help teams maintain knowledge transparency, streamline workflows, and ensure secure collaboration.
+As a core member of a cross-functional team that implemented a company-wide wiki, I was impressed with Docmost’s ability to enable real-time collaboration through a rich text editor, streamlining content creation and teamwork. I also valued its robust permissions management, which lets you control different permission levels for individuals or groups across your workspace. These capabilities help teams maintain knowledge transparency, streamline workflows, and ensure secure collaboration.
 
-> _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the application’s current functionality. For accurate and up-to-date information, refer to the official Docmost documentation._
+> _**Note:** This user guide is based on a real open-source application and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and may not represent the application’s current functionality. For accurate and up-to-date information, refer to the official Docmost documentation._
 
 ***
 
