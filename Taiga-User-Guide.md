@@ -319,11 +319,43 @@ Add new team members to your project
 > **Note:** If needed, you can delete members from this screen by selecting the **Delete member** icon.
 
 ## Define role permissions
-{1-2 sentences that describe the task.}
+
+You can update the default permissions for defined roles (including **Design**, **Front**, **Back**, **Product Owner**, **Stakeholder**, and **External User** roles). In addition, you can create new roles and define specific permissions for these roles.
 
 **Procedure**
 
-{Numbered steps}
+1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
+
+2. On the project page, from the left sidebar, select **Settings**.
+
+3. Select the **Permissions** tab.
+
+4. To update the default permissions for a defined role, select the role (such as **Design**, **Front**, **Back**, etc.).
+
+---
+
+![Select Role to Update Permissions](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_permissions1.png "Select Role to Update Permissions")
+
+---
+
+5. On the **Permissions** page:
+
+   1. If you do _not_ want the role to be involved in estimating user story points, disable this option for the role.
+
+   2. To update the permissions for this role for specific Agile entities (such as **Epics**, **Sprints**, **User Stories**, **Tasks**, etc.), select the entity. For example, select **User Stories**.
+
+   3. Enable or disable the relevant permissions. For example, for the **Back** role, you can disable the permission, **Delete user stories**. As a result, the member assigned to the **Back** role will not be able to delete user stories in the project.
+
+---
+
+![Update Permissions for Role](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_permissions2.png "Update Permissions for Role")
+
+---
+
+6. To set specific permissions for any user, including search engines, select the **External User** role and update permissions accordingly.
+
+7. To create a new role, select **+ New Role** and set permissions for the new role.
+
 
 ## Create a custom field
 {1-2 sentences that describe the task.}
