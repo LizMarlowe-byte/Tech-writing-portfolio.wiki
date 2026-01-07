@@ -438,7 +438,7 @@ For example, you might want to add an issue type that is related to work that is
 
 # Setting up a Project
 
-{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+After defining your project settings, create the Agile entities that you need to manage your project on a daily basis.
 
 **Topics**:
 
@@ -449,7 +449,14 @@ For example, you might want to add an issue type that is related to work that is
 * [Create a task](#create-a-task)
 
 ## Project workflow
-{Describe the workflow, including the logical, sequential steps needed to set up Agile project entities: epic, story from the backlog, sprint and tasks.}
+
+
+---
+
+![Project workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Project_workflow.png "Project workflow")
+
+---
+
 
 ## Create an epic
 {1-2 sentences that describe the task.}
