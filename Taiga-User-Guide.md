@@ -452,7 +452,6 @@ For Scrum projects, start by creating the key entities you will use to manage wo
 
 In Scrum, work typically moves through two main phases: _Backlog Management_ and _Sprint Execution_. During Backlog Management, you prepare and prioritize work by creating and refining your epics, user stories and tasks. During Sprint Execution, you plan sprints, assign stories, and track their progress through to completion.
 
-
 ---
 
 ![Scrum Project Workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_scrum_project_workflow_updated.png "Scrum Project Workflow")
@@ -475,6 +474,10 @@ The following table summarizes each step in the workflow.
 Create an _epic_, which groups related user stories. Together, the user stories in an epic encapsulate work towards a specific product development. 
 
 For example, an epic called _User Management Accessibility Redesign_ includes user stories that define development related to accessibility features in the User Management application.
+
+**Before you begin**
+
+Review the [Scrum Project Workflow](#scrum-project-workflow)
 
 **Procedure**
 
@@ -533,15 +536,19 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 > **Note:** There are two ways to create stories—from the **Epics** dashboard or from the **Scrum** > **Backlog** screen. To emphasize the value of the project workflow, this procedure describes how to create user stories from the **Epics** dashboard. Alternatively, from **Scrum** > **Backlog**, select **+ User Story** and associate the user story with the relevant epic.
 
+**Before you begin**
+
+[Create an epic](#create-an-epic)
+
 **Procedure**
 
 1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
 
 2. On the project page, from the left sidebar, select **Epics**.
 
-3. On the **Epics** screen, select the epic for which you want to create a user story.
+3. On the **Epic** screen, select the epic for which you want to create a user story.
 
-4. On the Epics detail screen, for **Related user stories**, select the **+** icon.
+4. On the **Epic** screen, for **Related user stories**, select the **+** icon.
 
 ---
 
@@ -586,12 +593,51 @@ Within each user story, create a _task_, which breaks up story work into smaller
 
 For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose New UI Labels_, _Update Text Labels in DB_, and _Test New UI Labels_. Each task is assigned to a different member of the team.
 
+**Before you begin**
+
+[Create a user story](#create-a-user-story)
+
 **Procedure**
 
 1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
 
-2. On the project page, from the left sidebar, select **Settings**.
+2. On the project page, from the left sidebar, select **Epics**.
 
+3. On the **Epic** screen, select the epic that contains the user story for which you want to create a task.
+
+4. On the **Epic** screen, under **Related user stories**, select the user story you want.
+
+5. On the **User Story** screen, for **Tasks**, select the **+** icon.
+
+---
+
+![Select to Create a New Task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "Select to Create a New Task")
+
+---
+
+6. Under **Tasks**, in the new row, do the following:
+
+   1. Enter a name for the task. For example: _Propose new UI labels that meet WCAG guidelines_.
+
+   2. From the drop-down menu next to the name, select the status of the task. By default, the status is **New**. (You can also update the status during the sprint on the sprint task board.)
+
+   3. From the third drop-down menu, select the task, assign it to a member, and select **Add**.
+
+---
+
+![Select Assigned User](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "Select Assigned User")
+
+---
+
+   4. Hover over the row and select **Save**.
+
+---
+
+![New Task Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "New Task Created")
+
+---
+
+7. To create more tasks for the story, repeat step #6 for the additional tasks.
 
 ## Create a sprint
 {1-2 sentences that describe the task.}
