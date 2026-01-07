@@ -450,7 +450,7 @@ For Scrum projects, start by creating the key entities you will use to manage wo
 
 ## Project workflow
 
-In Scrum, work typically moves through two main phases: _Backlog Management_ and _Sprint Execution_. During Backlog Management, you prepare and prioritize work by creating and refining your epics, user stories and tasks. During Sprint Execution, you plan your sprints, assign stories to sprints, and then track the status of those stories through to completion.
+In Scrum, work typically moves through two main phases: _Backlog Management_ and _Sprint Execution_. During Backlog Management, you prepare and prioritize work by creating and refining your epics, user stories and tasks. During Sprint Execution, you plan sprints, assign stories, and track their progress through to completion.
 
 
 ---
@@ -459,14 +459,16 @@ In Scrum, work typically moves through two main phases: _Backlog Management_ and
 
 ---
 
+The following table summarizes each step in the workflow.
+
 |Seq.#             |Step                    |Phase             |Description              | Example                         |
 |:-----------------|:-----------------------|:-----------------|:------------------------|:--------------------------------|
-|1                 |**Create epics**        |Backlog Management |Create _epics_, which are at the top of the Scrum entity hierarchy. An epic contains (usually related) user stories. Together, the user stories in an epic encapsulate work towards a specific product development.| An epic called _User Management Accessibility Redesign_ includes user stories that define development related to accessibility features in the User Management application.             
+|1                 |**Create epics**        |Backlog Management |Create _epics_, which group related user stories. Together, the user stories in an epic encapsulate work towards a specific product development.| An epic called _User Management Accessibility Redesign_ includes user stories that define development related to accessibility features in the User Management application.             
 |2                 |**Create user stories**      |Backlog Management      |Within an epic and from the backlog, create _user stories_ that define specific development needed to accomplish the goal of the epic.| In the epic called _User Management Accessibility Redesign_, there's a user story called _Change UI Labels_, which defines changing the UI text headings so that they comply with WCAG requirements.
 |3                 |**Create tasks**             |Backlog Management      |Within each user story, create _tasks_, which break up the story work into smaller, manageable chunks that different members of the team can work on. | For the user story, _Change UI Labels_, there are 3 tasks: _Propose New UI Labels_, _Update Text Labels in DB_, and _Test New UI Labels_. Each task is assigned to a different member of the team.|
-|4                 |**Create a sprint**           |Sprint Execution        |Create a _sprint_, which is a specific time period within which the user stories must be completed. Typically, multiple sprints are created well in advance of their start dates.| A sprint called _DLogix-S1_ is a two-week sprint, starting on 1/12 and ending on 1/19.|
+|4                 |**Create a sprint**           |Sprint Execution        |Create a _sprint_, a timeboxed period for completing user stories. Typically, multiple sprints are created well in advance of their start dates.| A sprint called _DLogix-S1_ is a two-week sprint, starting on 1/12 and ending on 1/19.|
 |5                 |**Assign user stories to sprints**   |Sprint Execution        |From the backlog, according to deployment priorities, related work, and development dependencies, determine which user stories should be assigned to upcoming sprints, and assign them accordingly.| For the sprint, _DLogix-S1_, assign the following user stories: _Change UI Labels_, _Create New Filters_, and _Enhance Search_. 
-|6                 |**Track and complete user stories**        |Sprint Execution        |During a sprint, track the status of user stories on a sprint taskboard. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status. |One week into the _DLogix-S1_ sprint, the stories, _Change UI Labels_ and _Create New Filters_ are _In Progress_, and _Enhance Search_ has a dependency on another team that is currently being resolved.
+|6                 |**Track progress and complete user stories**        |Sprint Execution        |During a sprint, track the status of user stories on a sprint taskboard. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status. |One week into the _DLogix-S1_ sprint, the stories, _Change UI Labels_ and _Create New Filters_ are _In Progress_, and _Enhance Search_ has a dependency on another team that is currently being resolved.
 
 ## Create an epic
 {1-2 sentences that describe the task.}
