@@ -455,9 +455,14 @@ It is important to create the entities in your Scrum project in a specific logic
 
 ---
 
-![Project workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_project_workflow.png "Project workflow")
+![Scrum Project Workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_project_workflow_updated.png "Scrum Project Workflow")
 
 ---
+
+|Seq.#|Description|Timeline
+|:-----------------|:-----------------------|
+|Project Name      |Update a unique name for your project.|
+|Project Description |Update the description for your project.|
 
 
 ## Create an epic
