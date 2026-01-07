@@ -527,16 +527,58 @@ For example, an epic called _User Management Accessibility Redesign_ includes us
 
 ## Create a user story
 
-Within an epic and from the backlog, create a _user story_ that defines specific development needed to accomplish the goal of the epic.
+Create a _user story_ that defines specific development needed to accomplish the goal of the epic.
 
 For example, in the epic called _User Management Accessibility Redesign_, create a user story called _Change UI Labels_, which defines changing the UI text headings to comply with WCAG requirements.
+
+> **Note:** There are two ways to create stories—from the **Epics** dashboard or from the **Scrum** > **Backlog** screen. To emphasize the value of the project workflow, this procedure describes how to create user stories from the **Epics** dashboard. Alternatively, from **Scrum** > **Backlog**, select **+ User Story** and associate the user story with the relevant epic.
 
 **Procedure**
 
 1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
 
-2. On the project page, from the left sidebar, select **Settings**.
+2. On the project page, from the left sidebar, select **Epics**.
 
+3. On the **Epics** screen, select the epic for which you want to create a user story.
+
+4. On the Epics detail screen, for **Related user stories**, select the **+** icon.
+
+---
+
+![Select Related User Stories from Epic](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "Select Related User Stories from Epic")
+
+---
+
+5. On the next screen, select one of the following:
+
+      - **New user story**: Create a new story for the epic.
+
+      - **Existing user story**: Select an existing story for the epic.
+
+6. From **Which project?**, select the project with which you want to associate the user story.
+
+7. From **Subject**, enter the name of the story.
+
+---
+
+![Enter New Story Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory2.png "Enter New Story Details")
+
+---
+
+
+8. Select **Save**.
+
+The system saves the story under **Related user stories** for the epic.
+
+---
+
+![New Story Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory3.png "New Story Created")
+
+---
+
+**What to do next?**
+
+[Create a task](#create-a-task)
 
 ## Create a task
 
