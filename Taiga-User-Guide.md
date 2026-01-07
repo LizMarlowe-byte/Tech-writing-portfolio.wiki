@@ -455,7 +455,7 @@ In Scrum, work typically moves through two main phases: _Backlog Management_ and
 
 ---
 
-![Scrum Project Workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_scrum_project_workflow.png "Scrum Project Workflow")
+![Scrum Project Workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_scrum_project_workflow_updated.png "Scrum Project Workflow")
 
 ---
 
