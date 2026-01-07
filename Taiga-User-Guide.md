@@ -436,9 +436,9 @@ For example, you might want to add an issue type that is related to work that is
 ---
 
 
-# Setting up a Project
+# Setting up a Scrum Project
 
-After defining your project settings, create the Agile entities that you need to manage your project on a daily basis.
+For Scrum projects, create the entities that you need to manage your project on a daily basis. 
 
 **Topics**:
 
@@ -450,10 +450,12 @@ After defining your project settings, create the Agile entities that you need to
 
 ## Project workflow
 
+It is important to create the entities in your Scrum project in a specific logical order. First, create the epics, which are at the top of the hierarchy and group the user stories together.
+
 
 ---
 
-![Project workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Project_workflow.png "Project workflow")
+![Project workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_project_workflow.png "Project workflow")
 
 ---
 
