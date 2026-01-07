@@ -490,7 +490,7 @@ For example, an epic called _User Management Accessibility Redesign_ includes us
 
 ---
 
-![Enter Epic Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga.png "Enter Epic Details")
+![Enter Epic Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_epic1.png "Enter Epic Details")
 
 ---
 
