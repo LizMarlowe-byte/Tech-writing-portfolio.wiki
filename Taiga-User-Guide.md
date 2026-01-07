@@ -494,7 +494,7 @@ For example, an epic called _User Management Accessibility Redesign_ includes us
 
 ---
 
-|Field |Description|
+|Field             |Description|
 |:-----------------|:-----------------------|
 |Color ID          |Select a color that identifies the epic. (Alternatively, enter the hexadecimal color code.)
 |Epic Name      |Enter a unique name for your epic. For example: _User Management Accessibility Redesign_|
@@ -512,6 +512,18 @@ For example, an epic called _User Management Accessibility Redesign_ includes us
 
 ---
 
+|Field             |Description|
+|:-----------------|:-----------------------|
+|Name          |Name of the epic.
+|Project       |Project associated with the epic. A blank value indicates that the project is the one in which the epic was created (the current project). If the epic was assigned to a project other than the one in which it was created, the name of the project is displayed in this field. |
+|Sprint       |This field is often blank because epics span multiple sprints. They are not single-sprint items. Instead, epics are linked to their specific user stories or tasks, which get assigned to sprints.|
+|Assigned     |Member of the project to which the epic is assigned. By default, this field is blank. Typically, this is assigned to the specific team member who is responsible for the high-level goal or initiative of the epic.|
+|Status       |Status of the epic. By default, a new epic is set to **New**. Can be set to **New**, **Ready**, **In Progress**, **Ready for Test**, and **Done**.|
+|Progress |Calculated rollup that reflects the completion status of all associated user stories (or Kanban cards) linked to the epic. It is _not_ a manually editable field.
+
+**What to do next?**
+
+[**Create a user story**](#create-a-user-story)
 
 ## Create a user story
 
