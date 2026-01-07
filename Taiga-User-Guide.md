@@ -459,8 +459,8 @@ It is important to create the entities in your Scrum project in a specific logic
 
 ---
 
-|Seq.#             |Step                    |Lifecycle         |Description              |
-|:-----------------|:-----------------------|:-----------------|:------------------------|
+|Seq.#             |Step                    |Lifecycle         |Description              | Example                         |
+|:-----------------|:-----------------------|:-----------------|:------------------------|:--------------------------------|
 |1                 |**Create epics**        |Backlog Management |Create _epics_, which are at the top of the Scrum entity hierarchy. An epic contains (usually related) user stories. Together, the user stories in an epic encapsulate work towards a specific product development. For example, an epic called _User Management Accessibility Redesign_ includes user stories that define development related to accessibility features in the User Management application.|              
 |2                 |**Create user stories**      |Backlog Management      |Within an epic and from the backlog, create _user stories_ that define specific development needed to accomplish the goal of the epic. For example, in the epic called _User Management Accessibility Redesign_, there's a user story called _Change UI Labels_, which defines changing the UI text headings so that they comply with WCAG requirements. |
 |3                 |**Create tasks**             |Backlog Management      |Within each user story, create _tasks_, which break up the story work into smaller, manageable chunks that different members of the team can work on. For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose New UI Labels_, _Update Text Labels in DB_, and _Test New UI Labels_. Each task is assigned to a different member of the team.|
