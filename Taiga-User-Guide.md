@@ -504,7 +504,14 @@ For example, an epic called _User Management Accessibility Redesign_ includes us
 
 4. Select **Create Epic**.
 
-   The system creates the new project. From here, you can start populating your project with stories, tasks and issues. For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Setting up a Project](#setting-up-a-project)).
+   The system creates the new epic, and displays it in a new row on the **Epics** screen. 
+
+---
+
+![New Epic Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_epic2.png "New Epic Created")
+
+---
+
 
 ## Create a user story
 
