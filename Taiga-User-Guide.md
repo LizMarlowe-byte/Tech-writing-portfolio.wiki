@@ -496,13 +496,13 @@ For example, an epic called _User Management Accessibility Redesign_ includes us
 
 |Field |Description|
 |:-----------------|:-----------------------|
+|Color ID          |Select a color that identifies the epic. (Alternatively, enter the hexadecimal color code.)
 |Epic Name      |Enter a unique name for your epic. For example: _User Management Accessibility Redesign_|
 |Epic Description |Enter a description for your epic, which should describe the type of product development for the epic. For example: _Improve accessibility features in the User Management module to comply with WCAG 2.1 standards._
 |Attachments |If desired, upload or drop any relevant attachments, such as feature specs, customer requirements, etc.|
-|Team requirement / Client requirement / Blocked| Select one of the following:
+|Team requirement / Client requirement / Blocked| Select one of the following:<ul><li>**Team requirement**: Work defined by user stories in the epic is work the development team feels is necessary but it is not a direct client request.</li><li>**Client requirement**: Work defined by user stories in the epic is the result of a direct client request. .</li><li>**Blocked**: Work defined by the user stories in this epic currently _cannot_ be done, due to an external dependency or issue preventing its progress.</li></ul>
 
-
-4. Select **Create Project**.
+4. Select **Create Epic**.
 
    The system creates the new project. From here, you can start populating your project with stories, tasks and issues. For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Setting up a Project](#setting-up-a-project)).
 
