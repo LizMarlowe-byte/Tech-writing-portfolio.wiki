@@ -583,6 +583,24 @@ The system saves the story under **Related user stories** for the epic.
 
 ---
 
+9. Now that you created the story, select it again to add more details about the story.
+
+10. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}.
+
+   For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._
+
+11. Select **Save**.
+
+12. Under **Attachments**, upload any relevant files. For example, this can include product specs, feature descriptions, etc.
+
+13. Under **Comments**, enter any relevant comments about the story. For example, this can include URLs, information about dependencies, potential issues, etc.
+
+14. Under **Points**, enter the relevant story points for the relevant development areas. For example, for a UI update, enter points for **UX**, **Design**, and **Front**.
+
+15. Under **Assigned**, select **+ Add assigned** and select a member from the list. To assign the story to yourself, select **Assign to me**.
+
+16. Under **Watchers**, select **+ Add watchers** and select the members you want to _watch_ the story.
+
 **What to do next?**
 
 [Create a task](#create-a-task)
@@ -645,11 +663,11 @@ The system saves the new task.
 
 ---
 
-7. To create more tasks for the story, repeat step #6 for the additional tasks.
+7. To create more tasks for the story, repeat step #6 for the additional tasks. 
 
-8. Now that you created tasks for the story, add more story details:
+   
 
-   1. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}. For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._
+
 
 ## Create a sprint
 {1-2 sentences that describe the task.}
