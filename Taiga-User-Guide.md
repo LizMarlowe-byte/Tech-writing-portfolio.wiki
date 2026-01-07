@@ -24,7 +24,7 @@ With over a decade of experience in Agile environments, I recognized Taiga's str
 1. [Introduction to Taiga](#introduction-to-Taiga)
 2. [Getting started with Taiga](#getting-started-with-Taiga)
 3. [Defining Project settings](#defining-project-settings)
-4. [Setting up a Project](#setting-up-a-project)
+4. [Setting up a Scrum Project](#setting-up-a-scrum-project)
 5. [Managing a project](#managing-a-project)
 6. [Advanced project settings](#advanced-project-settings)
 
