@@ -546,9 +546,9 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 2. On the project page, from the left sidebar, select **Epics**.
 
-3. On the **Epic** screen, select the epic for which you want to create a user story.
+3. Select the epic for which you want to create a user story.
 
-4. On the **Epic** screen, for **Related user stories**, select the **+** icon.
+4. Under **Related user stories**, select the **+** icon.
 
 ---
 
@@ -603,9 +603,9 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 2. On the project page, from the left sidebar, select **Epics**.
 
-3. On the **Epic** screen, select the epic that contains the user story for which you want to create a task.
+3. Select the epic that contains the user story for which you want to create a task.
 
-4. On the **Epic** screen, under **Related user stories**, select the user story you want.
+4. Under **Related user stories**, select the user story you want.
 
 5. On the **User Story** screen, for **Tasks**, select the **+** icon.
 
@@ -633,11 +633,23 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 ---
 
+![Save New Task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "Save New Task")
+
+---
+
+The system saves the new task.
+
+---
+
 ![New Task Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "New Task Created")
 
 ---
 
 7. To create more tasks for the story, repeat step #6 for the additional tasks.
+
+8. Now that you created tasks for the story, add more story details:
+
+   1. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}. For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._
 
 ## Create a sprint
 {1-2 sentences that describe the task.}
