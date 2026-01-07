@@ -438,7 +438,7 @@ For example, you might want to add an issue type that is related to work that is
 
 # Setting up a Scrum Project
 
-For Scrum projects, create the entities that you need to manage your project on a daily basis. 
+For Scrum projects, start by creating the key entities you will use to manage work on a daily basis: _epics_, _user stories_, _sprints_, and _tasks_. Managing these entities and following the Scrum workflow helps you organize and prioritize work, with the goal of delivering value within the defined timebox.
 
 **Topics**:
 
@@ -450,7 +450,7 @@ For Scrum projects, create the entities that you need to manage your project on 
 
 ## Project workflow
 
-It is important to create the entities in your Scrum project in a specific logical order. First, create the epics, which are at the top of the hierarchy and group the user stories together.
+In Scrum, work typically moves through two main phases: _Backlog Management_ and _Sprint Execution_. During Backlog Management, you prepare and prioritize work by creating and refining your epics, user stories and tasks. During Sprint Execution, you plan your sprints, assign stories to sprints, and then track the status of those stories through to completion.
 
 
 ---
@@ -459,7 +459,7 @@ It is important to create the entities in your Scrum project in a specific logic
 
 ---
 
-|Seq.#             |Step                    |Lifecycle         |Description              | Example                         |
+|Seq.#             |Step                    |Phase             |Description              | Example                         |
 |:-----------------|:-----------------------|:-----------------|:------------------------|:--------------------------------|
 |1                 |**Create epics**        |Backlog Management |Create _epics_, which are at the top of the Scrum entity hierarchy. An epic contains (usually related) user stories. Together, the user stories in an epic encapsulate work towards a specific product development.| An epic called _User Management Accessibility Redesign_ includes user stories that define development related to accessibility features in the User Management application.             
 |2                 |**Create user stories**      |Backlog Management      |Within an epic and from the backlog, create _user stories_ that define specific development needed to accomplish the goal of the epic.| In the epic called _User Management Accessibility Redesign_, there's a user story called _Change UI Labels_, which defines changing the UI text headings so that they comply with WCAG requirements.
