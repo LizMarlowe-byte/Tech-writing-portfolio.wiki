@@ -442,20 +442,20 @@ For Scrum projects, start by creating the key entities you will use to manage wo
 
 **Topics**:
 
-* [Project workflow](#project-workflow)
+* [Scrum Project Workflow](#scrum-project-workflow)
 * [Create an epic](#create-an-epic)
 * [Create a user story](#create-a-user-story)
 * [Create a sprint](#create-a-sprint)
 * [Create a task](#create-a-task)
 
-## Project workflow
+## Scrum Project Workflow
 
 In Scrum, work typically moves through two main phases: _Backlog Management_ and _Sprint Execution_. During Backlog Management, you prepare and prioritize work by creating and refining your epics, user stories and tasks. During Sprint Execution, you plan sprints, assign stories, and track their progress through to completion.
 
 
 ---
 
-![Scrum Project Workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_project_workflow_updated.png "Scrum Project Workflow")
+![Scrum Project Workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_scrum_project_workflow.png "Scrum Project Workflow")
 
 ---
 
