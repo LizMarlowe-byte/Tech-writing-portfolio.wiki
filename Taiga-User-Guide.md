@@ -463,9 +463,9 @@ The following table summarizes each step in the workflow.
 
 |Seq.#             |Step                    |Phase             |Description              | Example                         |
 |:-----------------|:-----------------------|:-----------------|:------------------------|:--------------------------------|
-|1                 |**Create epics**        |Backlog Management |Create _epics_, which group related user stories. Together, the user stories in an epic encapsulate work towards a specific product development.| An epic called _User Management Accessibility Redesign_ includes user stories that define development related to accessibility features in the User Management application.             
-|2                 |**Create user stories**      |Backlog Management      |Within an epic and from the backlog, create _user stories_ that define specific development needed to accomplish the goal of the epic.| In the epic called _User Management Accessibility Redesign_, there's a user story called _Change UI Labels_, which defines changing the UI text headings to comply with WCAG requirements.
-|3                 |**Create tasks**             |Backlog Management      |Within each user story, create _tasks_, which break up the story work into smaller, manageable chunks that different members of the team can work on. | For the user story, _Change UI Labels_, there are 3 tasks: _Propose New UI Labels_, _Update Text Labels in DB_, and _Test New UI Labels_. Each task is assigned to a different member of the team.|
+|1                 |**[Create epics](#create-an-epic)**        |Backlog Management |Create _epics_, which group related user stories. Together, the user stories in an epic encapsulate work towards a specific product development.| An epic called _User Management Accessibility Redesign_ includes user stories that define development related to accessibility features in the User Management application.             
+|2                 |**[Create user stories](#create-a-user-story)**      |Backlog Management      |Within an epic and from the backlog, create _user stories_ that define specific development needed to accomplish the goal of the epic.| In the epic called _User Management Accessibility Redesign_, there's a user story called _Change UI Labels_, which defines changing the UI text headings to comply with WCAG requirements.
+|3                 |**[Create tasks](#create-a-task)**             |Backlog Management      |Within each user story, create _tasks_, which break up the story work into smaller, manageable chunks that different members of the team can work on. | For the user story, _Change UI Labels_, there are 3 tasks: _Propose New UI Labels_, _Update Text Labels in DB_, and _Test New UI Labels_. Each task is assigned to a different member of the team.|
 |4                 |**Create a sprint**           |Sprint Execution        |Create a _sprint_, a timeboxed period for completing user stories. Typically, multiple sprints are created well in advance of their start dates.| A sprint called _DLogix-S1_ is a two-week sprint, starting on 1/12 and ending on 1/19.|
 |5                 |**Assign user stories to sprints**   |Sprint Execution        |From the backlog, according to deployment priorities, related work, and development dependencies, determine which user stories should be assigned to upcoming sprints, and assign them accordingly.| For the sprint, _DLogix-S1_, assign the following user stories: _Change UI Labels_, _Create New Filters_, and _Enhance Search_. 
 |6                 |**Track progress and complete user stories**        |Sprint Execution        |During a sprint, track the status of user stories on a sprint taskboard. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status. |One week into the _DLogix-S1_ sprint, the stories, _Change UI Labels_ and _Create New Filters_ are _In Progress_, and _Enhance Search_ has a dependency on another team that is currently being resolved.
@@ -476,12 +476,35 @@ Create an _epic_, which groups related user stories. Together, the user stories 
 
 For example, an epic called _User Management Accessibility Redesign_ includes user stories that define development related to accessibility features in the User Management application.
 
-
 **Procedure**
 
 1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
 
-2. On the project page, from the left sidebar, select **Settings**.
+2. On the project page, from the left sidebar, select **Epics**.
+
+3. Select **+ Add Epic**.
+
+4. On the following screen, enter your epic details.
+
+   For example:
+
+---
+
+![Enter Epic Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga.png "Enter Epic Details")
+
+---
+
+|Field |Description|
+|:-----------------|:-----------------------|
+|Epic Name      |Enter a unique name for your epic. For example: _User Management Accessibility Redesign_|
+|Epic Description |Enter a description for your epic, which should describe the type of product development for the epic. For example: _Improve accessibility features in the User Management module to comply with WCAG 2.1 standards._
+|Attachments |If desired, upload or drop any relevant attachments, such as feature specs, customer requirements, etc.|
+|Team requirement / Client requirement / Blocked| Select one of the following:
+
+
+4. Select **Create Project**.
+
+   The system creates the new project. From here, you can start populating your project with stories, tasks and issues. For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Setting up a Project](#setting-up-a-project)).
 
 ## Create a user story
 
