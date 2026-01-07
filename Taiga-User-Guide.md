@@ -459,11 +459,14 @@ It is important to create the entities in your Scrum project in a specific logic
 
 ---
 
-|Seq.#|Description|Timeline
-|:-----------------|:-----------------------|
-|Project Name      |Update a unique name for your project.|
-|Project Description |Update the description for your project.|
-
+|Seq.#             |Lifecycle               |Description       |
+|:-----------------|:-----------------------|:-----------------|
+|1                 |Backlog Management      |                  |
+|2                 |Backlog Management      |                  |
+|3                 |Backlog Management      |                  |
+|4                 |Sprint Execution        |                  |
+|5                 |Sprint Execution        |                  |
+|6                 |Sprint Execution        |                  |
 
 ## Create an epic
 {1-2 sentences that describe the task.}
