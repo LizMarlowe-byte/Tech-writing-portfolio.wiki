@@ -769,6 +769,10 @@ The application calculates your velocity based on your story points allocated to
 
    The system updates the assigned stories to the sprint.
 
+**What to do next?**
+
+[Track progress and complete user stories](#track-progress-and-complete-user-stories)
+
 ## Track progress and complete user stories
 
 During a sprint, track the status of user stories on a sprint taskboard. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status.
