@@ -786,18 +786,56 @@ The system displays the Sprint Taskboard.
 |Seq. # |Description                                    |
 |:------|:----------------------------------------------|
 |1      |Sprint name and time frame.                    |
-|2      |Status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. Iocaine doses are a fictional reference to The Princess Bride, used in Taiga to indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time, with specific "doses" being symbolic actions within the software. Users can click a button to "take an imaginary dose," which highlights the task and signals the team, with no prescribed quantity, just the act of taking it.  |
+|2      |Status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. Iocaine doses indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time. For more information, see {cross-ref to more about this.}  |
 |3      |Displays the burn-down chart (when selected), which shows the sprint's approximate or projected progress based on estimated closed tasks. |
 |4      |Zoom functionality, providing expanded and compact views of the board.                                                                    |
 |5      |Filters data (user stories and tasks) by keywords.                                                                                        |
 |6      |Displays all assigned user stories in the sprint.|
-|7      |Status swim lanes, indicating the status of each task. Drag and drop tasks to the relevant status lane. When all tasks are in the Closed lane, the story is closed.
+|7      |Status swim lanes, indicating the status of each task. Drag and drop tasks to the relevant status lane. When all tasks are in the Closed lane, the story is closed.|
 
+2. To display the burn-down chart, select the **Show statistics** icon.
 
+   The chart shows your team's progress in a sprint by showing remaining work (story points/tasks) against time, helping identify if you're on track (below ideal line) or falling behind (above ideal line).
+
+---
+
+![Show Burn-Down Chart](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Show Burn-Down Chart")
+
+--- 
+
+3. To add additional tasks to a story, select the + icon next to the story. You can also add a bulk list of tasks by selecting the bulk task icon.
+
+---
+
+![Add More Story Tasks](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Add More Story Tasks")
+
+--- 
+
+4. To add an issue (which can include a bug, question, or enhancement), under **Sprint Issues**, select the **+** icon, enter a description, and select **Add Issue**.
+
+  Once the issue is created, you can track its progress, add attachments, assign to a specific member, edit, delete, or detach it from the sprint.
+
+---
+
+![Manage Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Manage Issues")
+
+--- 
+
+5. During the daily standups, change the status of tasks as required. To accurately reflect the blockers and dependencies that arise, create any relevant issues.
+
+   At the end of a sprint, all stories should have a completed status.
+
+---
+
+![Closed Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Closed Issues")
+
+--- 
 
 # Advanced Settings
 
 {1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+
+For Team Members board: Iocaine doses are a fictional reference to The Princess Bride, used in Taiga to indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time, with specific "doses" being symbolic actions within the software. Users can click a button to "take an imaginary dose," which highlights the task and signals the team, with no prescribed quantity, just the act of taking it.
 
 **Topics**:
 
