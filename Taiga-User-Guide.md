@@ -24,9 +24,10 @@ With over a decade of experience in Agile environments, I recognized Taiga's str
 1. [Introduction to Taiga](#introduction-to-Taiga)
 2. [Getting started with Taiga](#getting-started-with-Taiga)
 3. [Defining Project settings](#defining-project-settings)
-4. [Setting up a Scrum Project](#setting-up-a-scrum-project)
-5. [Managing a project](#managing-a-project)
-6. [Advanced project settings](#advanced-project-settings)
+4. [Scrum Project Workflow](#scrum-project-workflow)
+5. [Scrum Backlog Management](#scrum-backlog-management)
+6. [Scrum Sprint Execution](#scrum-sprint-execution)
+6. [Advanced Settings](#advanced-settings)
 
 # Introduction to Taiga
 
@@ -441,7 +442,7 @@ In Scrum, work typically moves through two main phases: _Backlog Management_ and
 
 ---
 
-![Scrum Project Workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_scrum_project_workflow_updated.png "Scrum Project Workflow")
+![Scrum Project Workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_scrum_project_workflow_new.png "Scrum Project Workflow")
 
 ---
 
@@ -705,7 +706,7 @@ During Sprint Execution, you plan sprints, assign stories, and track their progr
 {Numbered steps}
 
 
-# Advanced Project settings
+# Advanced Settings
 
 {1-2 sentences that summarize the tasks that you're doing within this heading 1.]
 
