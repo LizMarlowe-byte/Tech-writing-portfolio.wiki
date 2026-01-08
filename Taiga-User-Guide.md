@@ -435,20 +435,7 @@ For example, you might want to add an issue type that is related to work that is
 
 ---
 
-
-# Setting up a Scrum Project
-
-For Scrum projects, start by creating the key entities you will use to manage work on a daily basis: _epics_, _user stories_, _sprints_, and _tasks_. Managing these entities and following the Scrum workflow helps you organize and prioritize work, with the goal of delivering value within the defined timebox.
-
-**Topics**:
-
-* [Scrum Project Workflow](#scrum-project-workflow)
-* [Create an epic](#create-an-epic)
-* [Create a user story](#create-a-user-story)
-* [Create a task](#create-a-task)
-* [Create a sprint](#create-a-sprint)
-
-## Scrum Project Workflow
+# Scrum Project Workflow
 
 In Scrum, work typically moves through two main phases: _Backlog Management_ and _Sprint Execution_. During Backlog Management, you prepare and prioritize work by creating and refining your epics, user stories and tasks. During Sprint Execution, you plan sprints, assign stories, and track their progress through to completion.
 
@@ -468,6 +455,18 @@ The following table summarizes each step in the workflow.
 |4                 |**Create a sprint**           |Sprint Execution        |Create a _sprint_, a timeboxed period for completing user stories. Typically, multiple sprints are created well in advance of their start dates.| A sprint called _DLogix-S1_ is a two-week sprint, starting on 1/12 and ending on 1/19.|
 |5                 |**Assign user stories to sprints**   |Sprint Execution        |From the backlog, according to deployment priorities, related work, and development dependencies, determine which user stories should be assigned to upcoming sprints, and assign them accordingly.| For the sprint, _DLogix-S1_, assign the following user stories: _Change UI Labels_, _Create New Filters_, and _Enhance Search_. 
 |6                 |**Track progress and complete user stories**        |Sprint Execution        |During a sprint, track the status of user stories on a sprint taskboard. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status. |One week into the _DLogix-S1_ sprint, the stories, _Change UI Labels_ and _Create New Filters_ are _In Progress_, and _Enhance Search_ has a dependency on another team that is currently being resolved.
+
+
+# Scrum Backlog Management
+
+During Backlog Management, you prepare and prioritize work by creating the key entities you will use to manage work on a daily basis: _epics_, _user stories_, and _tasks_. Managing these entities and following the Scrum workflow helps you organize and prioritize work, with the goal of delivering value within the defined timebox.
+
+**Topics**:
+
+* [Create an epic](#create-an-epic)
+* [Create a user story](#create-a-user-story)
+* [Create a task](#create-a-task)
+
 
 ## Create an epic
 
@@ -671,6 +670,15 @@ The system saves the new task.
 
 ---   
 
+# Scrum Sprint Execution
+
+During Sprint Execution, you plan sprints, assign stories, and track their progress through to completion.
+
+**Topics**:
+
+* [Create a sprint](#create-a-sprint)
+* [Assign user stories to a sprint](#assign-stories-to-a-sprint)
+* [Track progress and complete user stories](#track-progress-and-complete-user-stories)
 
 
 ## Create a sprint
@@ -680,44 +688,22 @@ The system saves the new task.
 
 {Numbered steps}
 
-# Managing a Project
+## Assign user stories to a sprint
 
 {1-2 sentences that summarize the tasks that you're doing within this heading 1.]
 
-**Topics**:
+**Procedure**
 
-* [Manage Sprint Taskboard](#manage-sprint-dashboard)
-* [Create an issue](#create-an-issue)
-* [Create wiki content](#create-wiki-content)
-* [Manage the Team](#manage-the-team)
+{Numbered steps}
 
-## Manage Sprint Taskboard
-{1-2 sentences that describe the task.}
+## Track progress and complete user stories
+
+{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
 
 **Procedure**
 
 {Numbered steps}
 
-## Create an issue
-{1-2 sentences that describe the task.}
-
-**Procedure**
-
-{Numbered steps}
-
-## Create wiki content
-{1-2 sentences that describe the task.}
-
-**Procedure**
-
-{Numbered steps}
-
-## Manage the Team
-{1-2 sentences that describe the task.}
-
-**Procedure**
-
-{Numbered steps}
 
 # Advanced Project settings
 
@@ -728,6 +714,7 @@ The system saves the new task.
 * [Set up Project integrations](#set-up-project-integrations)
 * [Set up Project plugins](#set-up-project-plugins)
 * [Set up a Kanban Board](#set-up-a-kanban-board)
+
 
 ## Set up Project integrations
 {1-2 sentences that describe the task.}
