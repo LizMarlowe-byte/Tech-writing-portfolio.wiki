@@ -48,6 +48,12 @@ Using Taiga, you can easily manage daily stand-up meetings with your team. Creat
 
 As Taiga offers robust customization options, you can easily configure and customize epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. To encourage team collaboration and engagement, highlight team member skills and contributions on the unique Team page, such as nominating a _Bug Hunter_ for issue reporting. In addition, use Taiga's powerful search capabilities to find any type of data across your project.
 
+---
+
+![Taiga Overview](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_overview.png "Taiga Overview")
+
+--- 
+
 
 ## Taiga deployment options
 
@@ -769,7 +775,7 @@ During a sprint, track the status of user stories on the **Sprint Taskboard**. D
 
 ---
 
-![Select Sprint Taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Select Sprint Taskboard")
+![Select Sprint Taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress1.png "Select Sprint Taskboard")
 
 --- 
 
@@ -779,7 +785,7 @@ The system displays the Sprint Taskboard.
 
 ---
 
-![View Sprint Taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "View Sprint Taskboard")
+![View Sprint Taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress2.png "View Sprint Taskboard")
 
 --- 
 
@@ -799,15 +805,15 @@ The system displays the Sprint Taskboard.
 
 ---
 
-![Show Burn-Down Chart](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Show Burn-Down Chart")
+![Show Burn-Down Chart](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress3.png "Show Burn-Down Chart")
 
 --- 
 
-3. To add additional tasks to a story, select the + icon next to the story. You can also add a bulk list of tasks by selecting the bulk task icon.
+3. To add additional tasks to a story, select the + icon next to the story. You can also add a bulk list of tasks by selecting the bulk task icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
 
 ---
 
-![Add More Story Tasks](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Add More Story Tasks")
+![Add More Story Tasks](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress4.png "Add More Story Tasks")
 
 --- 
 
@@ -817,7 +823,7 @@ The system displays the Sprint Taskboard.
 
 ---
 
-![Manage Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Manage Issues")
+![Manage Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress6.png "Manage Issues")
 
 --- 
 
@@ -827,7 +833,7 @@ The system displays the Sprint Taskboard.
 
 ---
 
-![Closed Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Closed Issues")
+![Closed Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress7.png "Closed Issues")
 
 --- 
 
