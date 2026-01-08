@@ -976,15 +976,28 @@ Every project encounters issues, which may include bugs, questions, dependencies
 
 
 ## Manage the Team Board
-{1-2 sentences that describe the task.}
+
+In Taiga, the Team Board can be utilized for any project type to display team member roles, skills, and contributions. It provides a centralized view of the people working on a project, including their roles, assignments, progress, strengths and skills. It helps teams align around shared objectives and manage capacity more effectively.
 
 For Team Members board: Iocaine doses are a fictional reference to The Princess Bride, used in Taiga to indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time, with specific "doses" being symbolic actions within the software. Users can click a button to "take an imaginary dose," which highlights the task and signals the team, with no prescribed quantity, just the act of taking it.
 
 **Procedure**
 
-{Numbered steps}
+1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
 
+2. On the project page, from the left sidebar, select **Team**.
 
+   The system displays the Team Board.
+
+---
+
+![Team Board](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue3.png "Team Board")
+
+--- 
+
+|Seq. # |Description                                    |
+|:------|:----------------------------------------------|
+|1      |Sprint name and time frame.                    |
 
 
 
