@@ -837,7 +837,7 @@ The system displays the Sprint Taskboard.
 
 --- 
 
-# Advanced Settings
+# Additional Features
 
 {1-2 sentences that summarize the tasks that you're doing within this heading 1.]
 
@@ -845,10 +845,17 @@ For Team Members board: Iocaine doses are a fictional reference to The Princess 
 
 **Topics**:
 
-* [Set up Project integrations](#set-up-project-integrations)
-* [Set up Project plugins](#set-up-project-plugins)
-* [Set up a Kanban Board](#set-up-a-kanban-board)
+* [Manage a Kanban Board](#manage-a-kanban-board)
+* [Manage Issues](#manage-issues)
+* [Manage the Team Board](#set-up-a-kanban-board)
 
+
+## Manage a Kanban Board
+{1-2 sentences that describe the task.}
+
+**Procedure**
+
+{Numbered steps}
 
 ## Set up Project integrations
 {1-2 sentences that describe the task.}
@@ -864,12 +871,7 @@ For Team Members board: Iocaine doses are a fictional reference to The Princess 
 
 {Numbered steps}
 
-## Set up up a Kanban Board
-{1-2 sentences that describe the task.}
 
-**Procedure**
-
-{Numbered steps}
 
 
 
