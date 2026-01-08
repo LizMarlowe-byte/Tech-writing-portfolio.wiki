@@ -583,7 +583,7 @@ The system saves the story under **Related user stories** for the epic.
 
 ---
 
-9. Now that you created the story, select it again to add more details about the story.
+9. Now that you created the story, select it again to add more details about it.
 
 10. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}.
 
@@ -599,7 +599,9 @@ The system saves the story under **Related user stories** for the epic.
 
 15. Under **Assigned**, select **+ Add assigned** and select a member from the list. To assign the story to yourself, select **Assign to me**.
 
-16. Under **Watchers**, select **+ Add watchers** and select the members you want to _watch_ the story.
+16. Under **Watchers**, select **+ Add watchers** and select the members you want to _watch_ the story. These members will receive email notifications when there are story updates, and what the story has a status change.
+
+17. To create more stories for the epic, repeat steps #4-16 for the additional stories.
 
 **What to do next?**
 
@@ -629,7 +631,7 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 ---
 
-![Select to Create a New Task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "Select to Create a New Task")
+![Select to Create a New Task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task1.png "Select to Create a New Task")
 
 ---
 
@@ -643,7 +645,7 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 ---
 
-![Select Assigned User](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "Select Assigned User")
+![Select Assigned User](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task2.png "Select Assigned User")
 
 ---
 
@@ -651,7 +653,7 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 ---
 
-![Save New Task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "Save New Task")
+![Save New Task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task4.png "Save New Task")
 
 ---
 
@@ -659,13 +661,17 @@ The system saves the new task.
 
 ---
 
-![New Task Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "New Task Created")
+![New Task Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task3.png "New Task Created")
 
 ---
 
 7. To create more tasks for the story, repeat step #6 for the additional tasks. 
 
-   
+---
+
+![Additional Tasks Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory4.png "Additional Tasks Created")
+
+---   
 
 
 
