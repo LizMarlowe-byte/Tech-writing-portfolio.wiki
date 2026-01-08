@@ -901,13 +901,76 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
 --- 
  
-
 ## Manage Issues
-{1-2 sentences that describe the task.}
+
+Every project encounters issues, which may include bugs, questions, dependencies, or required enhancements necessary for completion. In Taiga, issues can be managed independently of Scrum or Kanban boards, allowing you to separate core work items from blockers and ancillary tasks. This approach helps maintain focus on primary deliverables while tracking and resolving obstacles efficiently.
 
 **Procedure**
 
-{Numbered steps}
+1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
+
+2. On the project page, from the left sidebar, select **Issues**.
+
+3. To create a new issue:
+
+   1. Select **+ New Issue**.
+
+   2. For **Subject**, enter a name for the issue.
+
+   3. For **Description**, enter the details about the issue.
+
+   4. From **Attachments**, drop any relevant attachments (such as a Figma screenshot).
+
+   5. To assign the issue to a member, select **Assign**, select the member you want.
+
+   6. From **Type**, select one of the following: **Bug**, **Question**, or **Enhancement**.
+
+   7. From **Severity**, select one of the following: **Wishlist**, **Minor**, **Normal**, **Important**, or **Critical**.
+
+   8. From **Priority**, select one of the following: **Low**, **Normal**, or **High**.
+
+---
+
+![Create New Issue](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue1.png "Create New Issue")
+
+--- 
+
+   9. Select **Create**.
+
+     The new issue appears on the **Issues** page.
+
+---
+
+![New Issue](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue2.png "New Issue")
+
+--- 
+
+4. To create multiple issues in bulk:
+
+   1. Select the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" /> icon.
+
+   2. On the New bulk insert screen, enter each issue name on each line in the text box.
+
+   3. Select **Save**.
+
+     The system creates the issues. 
+
+5. To filter existing issues:
+
+   1. Select **Filters**.
+
+   2. Select either **Include** or **Exclude**.
+
+   3. For each attribute (such as **Type**, **Severity**, **Priority**, **Status**, etc.), select the values you want.
+
+---
+
+![Filter Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue3.png "Filter Issues")
+
+--- 
+
+6. As needed, change the status of issues as required until completion.
+
 
 ## Manage the Team Board
 {1-2 sentences that describe the task.}
