@@ -682,7 +682,7 @@ Teams work collaboratively to complete stories within the sprint’s timebox, re
 **Topics**:
 
 * [Create a sprint](#create-a-sprint)
-* [Assign user stories to a sprint](#assign-stories-to-a-sprint)
+* [Assign user stories to a sprint](#assign-user-stories-to-a-sprint)
 * [Track progress and complete user stories](#track-progress-and-complete-user-stories)
 
 ## Create a sprint
