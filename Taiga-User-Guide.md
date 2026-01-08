@@ -585,9 +585,7 @@ The system saves the story under **Related user stories** for the epic.
 
 9. Now that you created the story, select it again to add more details about it.
 
-10. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}.
-
-   For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._
+10. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}. For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._
 
 11. Select **Save**.
 
