@@ -27,7 +27,7 @@ With over a decade of experience in Agile environments, I recognized Taiga's str
 4. [Scrum Project Workflow](#scrum-project-workflow)
 5. [Scrum Backlog Management](#scrum-backlog-management)
 6. [Scrum Sprint Execution](#scrum-sprint-execution)
-6. [Advanced Settings](#advanced-settings)
+6. [Project Management Beyond Scrum](#project-management-beyond-scrum)
 
 # Introduction to Taiga
 
@@ -837,11 +837,10 @@ The system displays the Sprint Taskboard.
 
 --- 
 
-# Additional Features
+# Project Management Beyond Scrum
 
-{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+Taiga supports multiple project management methodologies beyond Scrum. In addition to organizing work into timeboxed sprints and managing tasks and user stories, you can configure Taiga to use a Kanban board for a higher-level view of project progress. Issues may be tracked independently of sprints, and the Team Board can be utilized for any project type to display team member roles, skills, and contributions.
 
-For Team Members board: Iocaine doses are a fictional reference to The Princess Bride, used in Taiga to indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time, with specific "doses" being symbolic actions within the software. Users can click a button to "take an imaginary dose," which highlights the task and signals the team, with no prescribed quantity, just the act of taking it.
 
 **Topics**:
 
@@ -851,21 +850,69 @@ For Team Members board: Iocaine doses are a fictional reference to The Princess 
 
 
 ## Manage a Kanban Board
+
+Kanban is a high-level workflow-based Agile software development methodology for managing product development. Using Kanban, work is managed on Kanban cards, like virtual index cards or post-it notes, where each card details specific work to be completed. The Kanban board is used to track progress by moving each card from one stage to the next until completion.
+
+**Procedure**
+
+1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
+
+2. On the project page, from the left sidebar, select **Kanban**.
+
+3. To create a new user story for your Kanban project:
+
+   1. From any status swim lane, select the **+** icon. For example, to create a new user story called **Enhance Search**, select the **+** icon from the **New** swim lane.
+
+   2. For **Subject**, enter a name for the story.
+
+   3. For **Description**, enter the details about the story.
+
+   4. From **Attachments**, drop any relevant attachments (such as a feature description or development spec).
+
+   5. To assign the story to a member, select **Assign**, select the member you want.
+
+   6. From Points, select the area of development you want and enter the number of story points for that area. For example, for a UI story, enter points for **UX** and **Design**. 
+
+---
+
+![Create New User Story](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_kanban2.png "Create New User Story")
+
+--- 
+
+   7. Select **Create**.
+
+      The system creates the user story in the relevant status swim lane.
+
+4. To create multiple user stories in bulk:
+
+   1. From any status swim lane, select the **Add new bulk** icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
+
+   2. On the New bulk insert screen, enter each story name on each line in the text box.
+
+   3. Select **Save**.
+
+     The system creates the user stories in the relevant status swim lanes. 
+
+5. During project status meetings, change the status of stories as required until completion.
+
+---
+
+![Kanban Board](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_kanban2.png "Kanban Board")
+
+--- 
+ 
+
+## Manage Issues
 {1-2 sentences that describe the task.}
 
 **Procedure**
 
 {Numbered steps}
 
-## Set up Project integrations
+## Manage the Team Board
 {1-2 sentences that describe the task.}
 
-**Procedure**
-
-{Numbered steps}
-
-## Set up Project plugins
-{1-2 sentences that describe the task.}
+For Team Members board: Iocaine doses are a fictional reference to The Princess Bride, used in Taiga to indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time, with specific "doses" being symbolic actions within the software. Users can click a button to "take an imaginary dose," which highlights the task and signals the team, with no prescribed quantity, just the act of taking it.
 
 **Procedure**
 
