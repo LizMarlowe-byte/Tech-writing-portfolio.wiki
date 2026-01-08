@@ -751,7 +751,7 @@ From the backlog, according to deployment priorities, related work, and developm
 
 ---
 
-![Move Stories to Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints3.png "Move Stories to Sprint")
+![Move Stories to Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints1.png "Move Stories to Sprint")
 
 --- 
 
@@ -759,7 +759,7 @@ The stories you selected are now assigned to the sprint.
 
 ---
 
-![Stories Assigned to Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints3.png "Stories Assigned to Sprint")
+![Stories Assigned to Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Move Stories to Sprint")
 
 --- 
 
