@@ -763,7 +763,11 @@ The stories you selected are now assigned to the sprint.
 
 --- 
 
+The application calculates your velocity based on your story points allocated to the sprint. If you can add additional stories to the sprint without exceeding your velocity, the system prompts you to move the candidate user stories to the current sprint.
 
+3. To move candidate user stories to the current sprint, select **Move to Current Sprint**.
+
+   The system updates the assigned stories to the sprint.
 
 ## Track progress and complete user stories
 
