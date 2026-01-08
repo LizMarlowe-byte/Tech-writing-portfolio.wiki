@@ -695,7 +695,18 @@ Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
 
 **Procedure**
 
-1.
+1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
+
+2. On the project page, from the left sidebar, select **Scrum** and **Backlog**.
+
+   The Backlog displays all existing user stories.
+
+---
+
+![User Stories in the Backlog](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory4.png "User Stories in the Backlog")
+
+---  
+
 
 ## Assign user stories to a sprint
 
