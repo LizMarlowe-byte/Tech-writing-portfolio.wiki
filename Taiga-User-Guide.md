@@ -169,14 +169,14 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 |Project Type |Description|
 |:-----------------|:-----------------------|
-|Scrum             |Iterative and incremental Agile software development methodology for managing product development. Allows you to prioritize and solve your tasks in short time cycles. All work is managed in the product backlog, which contains tasks that are prioritized according to when the work needs to be delivered. Product backlogs are broken down into manageable, specific periods of time called sprints. Each sprint contains specific user stories from the backlog that need to be delivered by the end of that sprint. The project advances as the backlog becomes depleted.    |
-|Kanban            |Workflow-based Agile software development methodology for managing product development. Allows you to divide project development into stages. Work is managed on Kanban cards, like index cards or post-it notes, where each card details every task or user story that needs to be completed. The Kanban board is used to track progress by moving each card from one stage to the next.
+|Scrum             |Create a Scrum project, which is an iterative and incremental Agile software development methodology for managing product development. Allows you to prioritize and solve your tasks in short time cycles. All work is managed in the product backlog, which contains tasks that are prioritized according to when the work needs to be delivered. Product backlogs are broken down into manageable, specific periods of time called sprints. Each sprint contains specific user stories from the backlog that need to be delivered by the end of that sprint. The project advances as the backlog becomes depleted.    |
+|Kanban            |Create a Kanban project, which is a workflow-based Agile software development methodology for managing product development. Allows you to divide project development into stages. Work is managed on Kanban cards, like index cards or post-it notes, where each card details every task or user story that needs to be completed. The Kanban board is used to track progress by moving each card from one stage to the next.
 |Duplicate Project |Copy an existing project and modify as required.
 |Import Project    |Import a project from Taiga or other platforms (including Jira, Github, Trello, or Asana).
 
-3. On the following screen, enter your project details.
+3. If you selected **Scrum**, **Kanban**, or **Duplicate Project**, enter your project details.
 
-   For example:
+> **Note:** If you selected **Duplicate Project**, select the project you want to duplicate, and then enter your project details. If you selected **Import Project**, select the platform of the project you want to import and browse and select the project to import.
 
 ---
 
@@ -540,13 +540,9 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 **Procedure**
 
-1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
+1. Select the epic for which you want to create a user story.
 
-2. On the project page, from the left sidebar, select **Epics**.
-
-3. Select the epic for which you want to create a user story.
-
-4. Under **Related user stories**, select the **+** icon.
+2. Under **Related user stories**, select the **+** icon.
 
 ---
 
@@ -554,15 +550,15 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 ---
 
-5. On the next screen, select one of the following:
+3. On the next screen, select one of the following:
 
       - **New user story**: Create a new story for the epic.
 
       - **Existing user story**: Select an existing story for the epic.
 
-6. From **Which project?**, select the project with which you want to associate the user story.
+4. From **Which project?**, select the project with which you want to associate the user story.
 
-7. From **Subject**, enter the name of the story.
+5. From **Subject**, enter the name of the story.
 
 ---
 
@@ -571,7 +567,7 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 ---
 
 
-8. Select **Save**.
+6. Select **Save**.
 
 The system saves the story under **Related user stories** for the epic.
 
@@ -581,23 +577,23 @@ The system saves the story under **Related user stories** for the epic.
 
 ---
 
-9. Now that you created the story, select it again to add more details about it.
+7. Now that you created the story, select it again to add more details about it.
 
-10. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}. For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._
+8. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}. For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._
 
-11. Select **Save**.
+9. Select **Save**.
 
-12. Under **Attachments**, upload any relevant files. For example, this can include product specs, feature descriptions, etc.
+10. Under **Attachments**, upload any relevant files. For example, this can include product specs, feature descriptions, etc.
 
-13. Under **Comments**, enter any relevant comments about the story. For example, this can include URLs, information about dependencies, potential issues, etc.
+11. Under **Comments**, enter any relevant comments about the story. For example, this can include URLs, information about dependencies, potential issues, etc.
 
-14. Under **Points**, enter the relevant story points for the relevant development areas. For example, for a UI update, enter points for **UX**, **Design**, and **Front**.
+12. Under **Points**, enter the relevant story points for the relevant development areas. For example, for a UI update, enter points for **UX**, **Design**, and **Front**.
 
-15. Under **Assigned**, select **+ Add assigned** and select a member from the list. To assign the story to yourself, select **Assign to me**.
+13. Under **Assigned**, select **+ Add assigned** and select a member from the list. To assign the story to yourself, select **Assign to me**.
 
-16. Under **Watchers**, select **+ Add watchers** and select the members you want to _watch_ the story. These members will receive email notifications when there are story updates, and what the story has a status change.
+14. Under **Watchers**, select **+ Add watchers** and select the members you want to _watch_ the story. These members will receive email notifications when there are story updates, and what the story has a status change.
 
-17. To create more stories for the epic, repeat steps #4-16 for the additional stories.
+15. To create more stories for the epic, repeat steps #2-14 for the additional stories.
 
 **What to do next?**
 
@@ -615,15 +611,7 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 **Procedure**
 
-1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
-
-2. On the project page, from the left sidebar, select **Epics**.
-
-3. Select the epic that contains the user story for which you want to create a task.
-
-4. Under **Related user stories**, select the user story you want.
-
-5. On the **User Story** screen, for **Tasks**, select the **+** icon.
+1. On the **User Story** screen, for **Tasks**, select the **+** icon.
 
 ---
 
@@ -631,7 +619,7 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 ---
 
-6. Under **Tasks**, in the new row, do the following:
+2. Under **Tasks**, in the new row, do the following:
 
    1. Enter a name for the task. For example: _Propose new UI labels that meet WCAG guidelines_.
 
@@ -661,7 +649,7 @@ The system saves the new task.
 
 ---
 
-7. To create more tasks for the story, repeat step #6 for the additional tasks. 
+3. To create more tasks for the story, repeat these steps for the additional tasks. 
 
 ---
 
@@ -695,9 +683,7 @@ Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
 
 **Procedure**
 
-1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
-
-2. On the project page, from the left sidebar, select **Scrum** and **Backlog**.
+1. On the project page, from the left sidebar, select **Scrum** and **Backlog**.
 
    The Backlog displays all existing user stories.
 
@@ -707,9 +693,9 @@ Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
 
 ---  
 
-3. From **Sprints**, select **Add +**.
+2. From **Sprints**, select **Add +**.
 
-4. On the **New sprint** screen, enter the name of the sprint and the start and end dates, and select **Save**.
+3. On the **New sprint** screen, enter the name of the sprint and the start and end dates, and select **Save**.
 
 ---
 
@@ -717,7 +703,7 @@ Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
 
 ---  
 
-5. Select **Save**.
+4. Select **Save**.
 
    Under **Sprints**, the new sprint is now displayed.
 
@@ -775,11 +761,29 @@ The application calculates your velocity based on your story points allocated to
 
 ## Track progress and complete user stories
 
-During a sprint, track the status of user stories on a sprint taskboard. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status.
+During a sprint, track the status of user stories on the **Sprint Taskboard**. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status.
 
 **Procedure**
 
-{Numbered steps}
+1. From the **Backlog**, select **Sprint Taskboard**.
+
+---
+
+![Select Sprint Taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Select Sprint Taskboard")
+
+--- 
+
+> 💡 **Tip:** Alternatively, from the left sidebar, select **Scrum > {Sprint Name}**. For example, select **Scrum > DataLogix-S1**.
+
+The system displays the Sprint Taskboard.
+
+---
+
+![View Sprint Taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "View Sprint Taskboard")
+
+--- 
+
+
 
 
 # Advanced Settings
