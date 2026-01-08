@@ -936,9 +936,9 @@ Every project encounters issues, which may include bugs, questions, dependencies
 --- 
 
 
-   9. Select **Create**.
+   7. Select **Create**.
 
-     The new issue appears on the **Issues** page.
+      The new issue appears on the **Issues** page.
 
 
 
