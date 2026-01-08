@@ -735,9 +735,35 @@ Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
 
 From the backlog, according to deployment priorities, related work, and development dependencies, determine which user stories should be assigned to upcoming sprints, and assign them accordingly.
 
+**Before you begin**
+
+[Create a sprint](#create-a-sprint)
+
 **Procedure**
 
-1. 
+1. From the **Backlog**, select the user stories you want to move to the sprint you created.
+
+2. Do one of the following:
+
+   - If the sprint to which you want to assign the stories is the latest sprint, select **Move to latest Sprint**.
+
+   - Alternatively, drag and drop the selected stories to the sprint you created.
+
+---
+
+![Move Stories to Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints3.png "Move Stories to Sprint")
+
+--- 
+
+The stories you selected are now assigned to the sprint.
+
+---
+
+![Stories Assigned to Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints3.png "Stories Assigned to Sprint")
+
+--- 
+
+
 
 ## Track progress and complete user stories
 
