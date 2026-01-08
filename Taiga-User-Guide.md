@@ -703,10 +703,33 @@ Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
 
 ---
 
-![User Stories in the Backlog](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory4.png "User Stories in the Backlog")
+![User Stories in the Backlog](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints1.png "User Stories in the Backlog")
 
 ---  
 
+3. From **Sprints**, select **Add +**.
+
+4. On the **New sprint** screen, enter the name of the sprint and the start and end dates, and select **Save**.
+
+---
+
+![Create New Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints2.png "Create New Sprint")
+
+---  
+
+5. Select **Save**.
+
+   Under **Sprints**, the new sprint is now displayed.
+
+---
+
+![New Sprint Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints3.png "New Sprint Created")
+
+--- 
+
+**What to do next?**
+
+[Assign user stories to a sprint](#assign-stories-to-a-sprint)
 
 ## Assign user stories to a sprint
 
@@ -714,7 +737,7 @@ From the backlog, according to deployment priorities, related work, and developm
 
 **Procedure**
 
-{Numbered steps}
+1. 
 
 ## Track progress and complete user stories
 
