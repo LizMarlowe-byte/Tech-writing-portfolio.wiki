@@ -941,6 +941,7 @@ Every project encounters issues, which may include bugs, questions, dependencies
      The new issue appears on the **Issues** page.
 
 
+
 ---
 
 ![New Issue](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue2.png "New Issue")
