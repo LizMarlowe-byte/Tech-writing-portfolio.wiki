@@ -783,6 +783,15 @@ The system displays the Sprint Taskboard.
 
 --- 
 
+|Seq. # |Description                                    |
+|:------|:----------------------------------------------|
+|1      |Sprint name and time frame.                    |
+|2      |Status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. Iocaine doses are a fictional reference to The Princess Bride, used in Taiga to indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time, with specific "doses" being symbolic actions within the software. Users can click a button to "take an imaginary dose," which highlights the task and signals the team, with no prescribed quantity, just the act of taking it.  |
+|3      |Displays the burn-down chart (when selected), which shows the sprint's approximate or projected progress based on estimated closed tasks. |
+|4      |Zoom functionality, providing expanded and compact views of the board.                                                                    |
+|5      |Filters data (user stories and tasks) by keywords.                                                                                        |
+|6      |Displays all assigned user stories in the sprint.|
+|7      |Status swim lanes, indicating the status of each task. Drag and drop tasks to the relevant status lane. When all tasks are in the Closed lane, the story is closed.
 
 
 
