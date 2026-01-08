@@ -467,7 +467,6 @@ During Backlog Management, you prepare and prioritize work by creating the key e
 * [Create a user story](#create-a-user-story)
 * [Create a task](#create-a-task)
 
-
 ## Create an epic
 
 Create an _epic_, which groups related user stories. Together, the user stories in an epic encapsulate work towards a specific product development. 
@@ -670,9 +669,15 @@ The system saves the new task.
 
 ---   
 
+**What to do next?**
+
+[Scrum Sprint Execution](#scrum-sprint-execution)
+
 # Scrum Sprint Execution
 
-During Sprint Execution, you plan sprints, assign stories, and track their progress through to completion.
+During Sprint Execution, you deliver the work that was prepared during Backlog Management. This phase includes planning sprints, assigning prioritized user stories to the sprint backlog, and coordinating daily progress through standups. 
+
+Teams work collaboratively to complete stories within the sprint’s timebox, resolve blockers, and track progress using task boards or burndown charts. At the end of the sprint, completed work is reviewed and demonstrated, and the team reflects on improvements during the retrospective.
 
 **Topics**:
 
@@ -680,17 +685,21 @@ During Sprint Execution, you plan sprints, assign stories, and track their progr
 * [Assign user stories to a sprint](#assign-stories-to-a-sprint)
 * [Track progress and complete user stories](#track-progress-and-complete-user-stories)
 
-
 ## Create a sprint
-{1-2 sentences that describe the task.}
+
+Create a _sprint_, a timeboxed period for completing user stories. Typically, multiple sprints are created well in advance of their start dates.
+
+**Before you begin**
+
+Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
 
 **Procedure**
 
-{Numbered steps}
+1.
 
 ## Assign user stories to a sprint
 
-{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+From the backlog, according to deployment priorities, related work, and development dependencies, determine which user stories should be assigned to upcoming sprints, and assign them accordingly.
 
 **Procedure**
 
@@ -698,7 +707,7 @@ During Sprint Execution, you plan sprints, assign stories, and track their progr
 
 ## Track progress and complete user stories
 
-{1-2 sentences that summarize the tasks that you're doing within this heading 1.]
+During a sprint, track the status of user stories on a sprint taskboard. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status.
 
 **Procedure**
 
