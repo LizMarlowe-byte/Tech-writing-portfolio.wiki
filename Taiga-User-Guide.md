@@ -875,7 +875,7 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
 ---
 
-![Create New User Story](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_kanban2.png "Create New User Story")
+![Create New User Story](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_kanban1.png "Create New User Story")
 
 --- 
 
