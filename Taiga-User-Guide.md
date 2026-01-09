@@ -383,21 +383,21 @@ When creating a new Agile entity in Taiga (such as an epic, user story, or task)
 
 ---
 
-4. For the entity for which you want to add a custom field, complete the following fields:
+4. For the entity for which you want to add a custom field, complete the fields.
 
-   1. **Name**: Enter the name of the custom field. For example, if you are adding a field for acceptance criteria for user stories, enter: **Acceptance Criteria**.
+---
 
-   2. **Description**: Enter a description for the custom field. For example, for **Acceptance Criteria**: _Set of clear, measurable conditions that a user story must satisfy to be considered complete and accepted by the product owner or stakeholders._ 
+![Add custom field](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields3.png "Add custom field")
 
-   3. **Type**: Select the valid input type for the field. Valid values include: **Text**, **Multi-line**, **Rich text**, **Date**, **Url**, **Dropdown**, **Checkbox**, **Number**.
+---
+
+|Field |Description|
+|:-----------------|:-----------------------|
+|Name              |Enter the name of the custom field. <br>For example, if you are adding a field for acceptance criteria for user stories, enter: **Acceptance Criteria**|
+|Description       |Enter a description for the custom field. <br>For example, for **Acceptance Criteria**: _Set of clear, measurable conditions that a user story must satisfy to be considered complete and accepted by the product owner or stakeholders._ |
+|Type              |Select the valid input type for the field. Valid values include: **Text**, **Multi-line**, **Rich text**, **Date**, **Url**, **Dropdown**, **Checkbox**, **Number**.|
 
 5. To save your changes, hover over the row and select the checkmark.
-
----
-
-![Save custom field](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields3.png "Save custom field")
-
----
 
 6. To edit or delete the custom field, after you save it, hover over the row again and select the **Edit custom field** or **Delete custom field** icons.
 
