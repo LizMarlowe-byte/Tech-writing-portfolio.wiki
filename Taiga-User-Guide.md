@@ -872,7 +872,7 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
 3. To create a new user story for your Kanban project, from any status swim lane, select the **+** icon. <br>For example, to create a new user story called **Enhance Search**, select the **+** icon from the **New** swim lane.
 
-4. On the New user story screen, complete the fields.
+4. On the **New user story** screen, complete the fields.
 
 ---
 
@@ -902,7 +902,7 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
    1. From any status swim lane, select the **Add new bulk** icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
 
-   2. On the New bulk insert screen, enter each story name on each line in the text box.
+   2. On the **New bulk insert** screen, enter each story name on each line in the text box.
 
    3. Select **Save**.
 
@@ -926,23 +926,9 @@ Every project encounters issues, which may include bugs, questions, dependencies
 
 2. On the project page, from the left sidebar, select **Issues**.
 
-3. To create a new issue:
+3. To create a new issue, select **+ New Issue**.
 
-   1. Select **+ New Issue**.
-
-   2. For **Subject**, enter a name for the issue.
-
-   3. For **Description**, enter the details about the issue.
-
-   4. From **Attachments**, drop any relevant attachments (such as a Figma screenshot).
-
-   5. To assign the issue to a member, select **Assign**, select the member you want.
-
-   6. From **Type**, select one of the following: **Bug**, **Question**, or **Enhancement**.
-
-   7. From **Severity**, select one of the following: **Wishlist**, **Minor**, **Normal**, **Important**, or **Critical**.
-
-   8. From **Priority**, select one of the following: **Low**, **Normal**, or **High**.
+4. On the **New issue** screen, complete the fields.
 
 ---
 
@@ -950,12 +936,19 @@ Every project encounters issues, which may include bugs, questions, dependencies
 
 --- 
 
+|Field  |Description                                    |
+|:------|:----------------------------------------------|
+|Subject |Enter a name for the issue.                   |
+|Description |Enter the details about the issue.        |
+|Attachments |Drop any relevant attachments (such as a Figma screenshot).|
+|Assign or Assign to me |To assign the issue to a member, select **Assign** and select the member you want. To assign the issue to yourself, select **Assign to me**.|
+|Type            |Select one of the following: <ul><li>**Bug**</li><li>**Question**</li><li>**Enhancement**</li>|
+|Severity        |Select one of the following: <ul><li>**Wishlist**</li><li>**Minor**</li><li>**Normal**</li><li>**Important**</li><li>**Critical**</li></ul>|
+|Priority        |Select one of the following: <ul><li>**Low**</li><li>**Normal**</li><li>**High**</li></ul>|
 
-   9. Select **Create**.
+5. Select **Create**.
 
-      The new issue appears on the **Issues** page.
-
-
+   The new issue appears on the **Issues** page.
 
 ---
 
