@@ -1,4 +1,4 @@
-## ℹ️ About This Guide
+## ℹ️ About this guide
 
 I created this guide for the [_OpenWeatherMap API_](https://openweathermap.org/api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_icon.png" alt= "OpenWeatherMap icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a widely used weather data service, to demonstrate my ability to write clear, developer-focused documentation that improves the official version. 
 
