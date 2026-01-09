@@ -193,22 +193,22 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 |Field |Description|
 |:-----------------|:-----------------------|
-|Project Name      |_Required_. Enter a unique name for your project.|
-|Project Description |_Required_. Enter a description for your project, which can include the type of entities the project will include (epics, stories, tasks, etc.) the target software release, and even details about the team members.
-|Public Project / Private Project |_Required_. Indicates whether the project is open to all users (**Public**) or just the project's team members (**Private**). The number of public projects you can create is determined by your [Taiga subscription plan](#Taiga-deployment-options). For more information, see [What's the difference between public and private projects?](https://community.taiga.io/t/whats-the-difference-between-public-and-private-projects/139)
+|Project Name      |Enter a unique name for your project.|
+|Project Description |Enter a description for your project, which can include the type of entities the project will include (epics, stories, tasks, etc.) the target software release, and even details about the team members.
+|Public Project / Private Project |Indicates whether the project is open to all users (**Public**) or just the project's team members (**Private**). <br>The number of public projects you can create is determined by your [Taiga subscription plan](#Taiga-deployment-options). For more information, see [What's the difference between public and private projects?](https://community.taiga.io/t/whats-the-difference-between-public-and-private-projects/139)
 
 
 4. Select **Create Project**.
 
-   The system creates the new project. From here, you can start populating your project with stories, tasks and issues. For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Setting up a Project](#setting-up-a-project)).
-
-> 💡 **Tip:** Before creating your user stories, you might find it useful to define your project settings, including adding team members to your project, customizing specific Agile entities (such as custom fields and adding new story points), and defining project modules and roles. If that is your preferred workflow, see [Defining Project settings](#defining-project-settings).
+   The system creates the new project. From here, you can start populating your project with stories, tasks and issues. For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Create a user story](#create-a-user-story)).
 
 ---
 
 ![New project created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga5.png "New project created")
 
 ---
+
+> 💡 **Tip:** Before creating your user stories, you might find it useful to define your project settings, including adding team members to your project, customizing specific Agile entities (such as custom fields and adding new story points), and defining project modules and roles. If that is your preferred workflow, see [Defining project settings](#defining-project-settings).
 
 
 # Defining project settings
@@ -346,19 +346,19 @@ You can update the default permissions for defined roles (including **Design**, 
 
 ---
 
-5. On the **Permissions** page:
-
-   1. If you do _not_ want the role to be involved in estimating user story points, disable this option for the role.
-
-   2. To update the permissions for this role for specific Agile entities (such as **Epics**, **Sprints**, **User Stories**, **Tasks**, etc.), select the entity. For example, select **User Stories**.
-
-   3. Enable or disable the relevant permissions. For example, for the **Back** role, you can disable the permission, **Delete user stories**. As a result, the member assigned to the **Back** role will not be able to delete user stories in the project.
+5. On the **Permissions** page, complete the fields.
 
 ---
 
 ![Update permissions for role](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_permissions2.png "Update permissions for role")
 
 ---
+
+|Field |Description|
+|:-----------------|:-----------------------|
+|This role is part of the roles involved in estimating user story points.|Do one of the following:<ul><li> To allow the role to be involved in estimating user story points, toggle this setting to the **On** position.</li><li>If you do _not_ want the role to be involved in estimating user story points, toggle this setting to the **Off** position. |
+|Agile entities (**Epics**, **Sprints**, **User Stories**, **Tasks**, etc.)|To update the permissions for this role for a specific entity, select the entity.For example, select **User Stories**.|
+|Permissions                  |Enable or disable the relevant permissions by toggling the settings to the **On** or **Off** positions. For example, for the **Back** role, toggle the setting, **Delete user stories**, to the **Off** position. As a result, the member assigned to the **Back** role will not be able to delete user stories in the project.|
 
 6. To set specific permissions for any user, including search engines, select the **External User** role and update permissions accordingly.
 
