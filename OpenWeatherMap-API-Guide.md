@@ -424,7 +424,7 @@ The OpenWeatherMap API is designed to help developers integrate weather-based da
 
 ## API reference overview
 
-The API Reference provides curated examples of OpenWeatherMap API endpoints for portfolio purposes. Endpoints are grouped by resource type for easier navigation.
+The API reference provides curated examples of OpenWeatherMap API endpoints for portfolio purposes. Endpoints are grouped by resource type for easier navigation.
 
 Each endpoint includes the following data:
 
