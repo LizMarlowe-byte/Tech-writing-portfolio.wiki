@@ -150,7 +150,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-2. From the **My Profile** page, complete the fields.
+2. From the **My Profile** page, update or set any relevant fields.
 
 ---
 
@@ -160,9 +160,9 @@ After setting up your Docmost account, define your profile settings and preferen
 
 |Field          |Description|
 |:--------------|:----------| 
-|Name           |Profile name.|
-|Email          |Email address.|
-|Password       |Updated password. |
+|Name           |Update your profile name.|
+|Email          |Update your email address.|
+|Password       |Update your password. |
 |2-step verification |_Optional_. Select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.|
 
 3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2 px solid #000; border-radius: 8 px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
@@ -215,19 +215,19 @@ Customize the default workspace according to your needs. You can change the icon
 
 ---
 
-2. From the **General** screen:
-
-   - To change the default icon, click the icon and select **Upload image**. Then, browse and select the icon you want.
-
-   - To change the name of your workspace, edit the text in this field. For example, if you want your workspace to include content for your organization, change this value to the name of your organization.
-
-   - To change your hostname, select **Change hostname**. Change the name of your hostname, and select **Change hostname** again. (You _cannot_ change the domain name, **.docmost.com**.)
+2. From the **General** screen, complete the fields.
 
 ---
 
    ![Update Workspace settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost13.png "Update Workspace settings")
 
 ---
+
+|Field          |Description|
+|:--------------|:----------| 
+|Icon           |To change the default icon, click the icon and select **Upload image**. Then, browse and select the icon you want.|
+|Name           |To change the name of your workspace, edit the text in this field. For example, if you want your workspace to include content for your organization, change this value to the name of your organization.|
+|Hostname       |To change your hostname, select **Change hostname**. Change the name of your hostname, and select **Change hostname** again. (You _cannot_ change the domain name, **.docmost.com**.)|
 
 3. Select **Save**.
 
@@ -257,25 +257,21 @@ Invite people to collaborate in your workspace. Assign the invited members to ei
 
 2. From the **Members** page, select **Invite members**.
 
-3. From the **Invite new members** screen:
-
-   1. In the **Invite by email** field, enter the email addresses of the people with whom you want to collaborate. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.
-
-   2. In the **Select role** field, select one of the following roles for all selected users:
-
-      - **Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.
-
-      - **Member**: Has access to assigned spaces and can contribute content based on specific permissions. 
-
-    3. In the **Add to groups** field, enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
-
-> 💡 **Tip:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role.
+3. From the **Invite new members** screen, complete the fields.
 
 ---
 
 ![Invite new members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost16.png "Invite new members")
 
 ---
+
+|Field          |Description|
+|:--------------|:----------|
+|Invite by email|Enter the email addresses of the people with whom you want to collaborate. After each email address, type a comma or enter a space. You can enter up to 50 email addresses.|
+|Select role    |Select one of the following roles for all selected users:<ul><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul>|
+|Add to groups |Enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
+
+> 💡 **Tip:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role.
 
 4. Select **Send invitation**.
 
