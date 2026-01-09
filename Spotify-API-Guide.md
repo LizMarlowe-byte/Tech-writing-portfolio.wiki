@@ -439,7 +439,7 @@ However, if you want to define an _unlimited_ number of users, your organization
 
 You can now request an _access token_, which is a string that contains the credentials and permissions used to access a given resource (such as artists, albums, or tracks) or user data (for example, your profile or playlists).
 
-> **Note:** Spotify uses the OAuth2 standard for authorization, which defines four grant types (or flows) to request and get an access token. Spotify implements three of them: Authorization Code, Authorization Code with PKCE Extension, and Client Credentials. This getting started task utilizes the Client Credentials flow. For information on all Spotify's authorization grant types, see <x-ref>.
+> **Note:** Spotify uses the OAuth2 standard for authorization, which defines four grant types (or flows) to request and get an access token. Spotify implements three of them: Authorization Code, Authorization Code with PKCE Extension, and Client Credentials. This getting started task utilizes the Client Credentials flow. For more information, see [Spotify implements three OAuth grant types](#spotify-implements-three-OAuth-grant-types).
 
 **Before you begin**
 
@@ -458,7 +458,7 @@ You can now request an _access token_, which is a string that contains the crede
 ---
 
 
-![Select New App from Dashboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_5.png "Select New App from Dashboard")
+![Select new app from dashboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_5.png "Select new app from dashboard")
 
 
 ---
@@ -472,12 +472,12 @@ You can now request an _access token_, which is a string that contains the crede
 ---
 
 
-![View Client ID and Client Secret](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_6.png "View Client ID and Client Secret")
+![View client ID and client secret](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_6.png "View client ID and client secret")
 
 
 ---
 
-3. Using the Client Credentials authorization flow, send an API request with the following information:
+3. Using the **Client Credentials** authorization flow, send an API request with the following information:
 
    - Send a POST request to the token endpoint URI
    
@@ -514,7 +514,7 @@ For example:
 ```
 ---
 
-# Tutorial: Request Artist Data
+# Tutorial: Request artist data
 
 This tutorial describes how to retrieve information about an artist. It involves appending the Spotify ID of the artist to the **Get Artist** endpoint, and including the access token using the `Authorization` header in the API request. 
 
@@ -522,9 +522,9 @@ This tutorial describes how to retrieve information about an artist. It involves
 
 ## Before you begin
 
-Complete all of the [Getting Started](#getting-started) tasks, including setting up an account, creating an app, and requesting an access token.
+Complete all of the [Getting started](#getting-started) tasks, including setting up an account, creating an app, and requesting an access token.
 
-## Step 1: Get the Spotify ID of an Artist
+## Step 1: Get the Spotify ID of an artist
 
 For the **Get Artist** endpoint, you need the **Spotify ID** of the artist. 
 
@@ -538,7 +538,7 @@ Use the Spotify Desktop App to get the **Spotify ID**:
 
    The Spotify ID is the value that comes right after the URI, `open.spotify.com/artist`.
 
-## Step 2: Start the API request with the **Get Artist** Endpoint
+## Step 2: Start the API request with the **Get Artist** endpoint
 
 Append the Spotify ID to the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/<Spotify ID>**).
 
@@ -550,7 +550,7 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
 
 ```
 
-## Step 3: Include the Access Token in the API Request
+## Step 3: Include the access token in the API request
 
 Include an access token (recently generated) using the `Authorization` header.
 
@@ -561,7 +561,7 @@ curl "https://api.spotify.com/v1/artists/4Z8W4fKeB5YxbusRsdQVPb" \
      -H "Authorization: Bearer  BQDBKJ5eo5jxbtpWjVOj7ryS84khybFpP_lTqzV7uV-T_m0cTfwvdn5BnBSKPxKgEb11"
 ```
 
-## Step 4: Verify a Successful Response
+## Step 4: Verify a successful response
 
 Verify that the API returns a successful JSON response, which includes information about the artist.
 
@@ -612,7 +612,7 @@ For example:
 ```
 ---
 
-# API Reference
+# API reference
 
 The Spotify Web API Reference is designed to help developers integrate Spotify features into applications by providing clear examples, endpoint details, and request/response formats.
 
