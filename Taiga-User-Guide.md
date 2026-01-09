@@ -583,23 +583,24 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 ---
 
-5. Now that you created the story, select it again to add more details about it.
+5. Now that you created the story, select it again and complete the additional fields.
 
-8. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}. For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._
+---
 
-9. Select **Save**.
+![Add story details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_storydetails.png "Add story details")
 
-10. Under **Attachments**, upload any relevant files. For example, this can include product specs, feature descriptions, etc.
+---
 
-11. Under **Comments**, enter any relevant comments about the story. For example, this can include URLs, information about dependencies, potential issues, etc.
+|Field             |Description|
+|:-----------------|:-----------------------|
+|Description       |Enter a description for the story, and select **Save**. <br>To write the description, use the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}. For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._|
+|Attachments       |Upload any relevant files. <br>For example, this can include product specs, feature descriptions, etc.|
+|Comments          |Enter any relevant comments about the story. <br>For example, this can include URLs, information about dependencies, potential issues, etc.|
+|Points            |Enter the relevant story points for the relevant development areas. <br>For example, for a UI update, enter points for **UX**, **Design**, and **Front**.|
+|Assigned          |Select **+ Add assigned** and select a member from the list. To assign the story to yourself, select **Assign to me**.|
+|Watchers          |Select **+ Add watchers** and select the members you want to _watch_ the story. These members will receive email notifications when there are story updates, and what the story has a status change.|
 
-12. Under **Points**, enter the relevant story points for the relevant development areas. For example, for a UI update, enter points for **UX**, **Design**, and **Front**.
-
-13. Under **Assigned**, select **+ Add assigned** and select a member from the list. To assign the story to yourself, select **Assign to me**.
-
-14. Under **Watchers**, select **+ Add watchers** and select the members you want to _watch_ the story. These members will receive email notifications when there are story updates, and what the story has a status change.
-
-15. To create more stories for the epic, repeat steps #2-14 for the additional stories.
+15. To create more stories for the epic, repeat these steps for the additional stories.
 
 **What to do next?**
 
