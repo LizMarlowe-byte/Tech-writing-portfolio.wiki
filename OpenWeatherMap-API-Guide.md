@@ -1532,7 +1532,7 @@ https://bulk.openweathermap.org/snapshot/weather_14.json.gz?appid={API key}
 
 ### Download the bulk file
 
-1. As described in [Request Syntax](#request-syntax), construct the API request:
+1. As described in [Request syntax](#request-syntax), construct the API request:
 
 ```
 
@@ -1594,7 +1594,7 @@ https://bulk.openweathermap.org/snapshot/hourly1h_zip.eu.json.gz?appid={API key}
 
 ### Download the bulk file
 
-1. As described in [Request Syntax](#request-syntax), construct the API request:
+1. As described in [Request syntax](#request-syntax), construct the API request:
 
 ```
 
@@ -1656,7 +1656,7 @@ https://bulk.openweathermap.org/archive/weather_zip_uk_011020_2000.csv.gz?appid=
 
 ### Download the bulk file
 
-1. As described in [Request Syntax](#request-syntax), construct the API request:
+1. As described in [Request syntax](#request-syntax), construct the API request:
 
 ```
 
