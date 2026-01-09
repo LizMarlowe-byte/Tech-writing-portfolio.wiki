@@ -1,4 +1,4 @@
-## ℹ️ About This Guide
+## ℹ️ About this guide
 
 I created this guide for the [_Spotify Web API_](https://developer.spotify.com/documentation/web-api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_icon.png" alt= "Spotify icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a powerful REST API that enables developers to access Spotify’s music catalog and user data, to demonstrate my ability to write clear, developer-focused documentation that improves the official version. 
 
