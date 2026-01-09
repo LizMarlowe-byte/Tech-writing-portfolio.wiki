@@ -747,7 +747,7 @@ From the backlog, according to deployment priorities, related work, and developm
 
 ---
 
-![Move Stories to Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints1.png "Move Stories to Sprint")
+![Move stories to sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints1.png "Move stories to sprint")
 
 --- 
 
@@ -755,7 +755,7 @@ The stories you selected are now assigned to the sprint.
 
 ---
 
-![Stories Assigned to Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Move Stories to Sprint")
+![Stories assigned to sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_assign_user_stories_to_sprints2.png "Stories assigned to sprint")
 
 --- 
 
@@ -779,7 +779,7 @@ During a sprint, track the status of user stories on the **Sprint Taskboard**. D
 
 ---
 
-![Select Sprint Taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress1.png "Select Sprint Taskboard")
+![Select sprint taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress1.png "Select sprint taskboard")
 
 --- 
 
@@ -789,18 +789,18 @@ The system displays the Sprint Taskboard.
 
 ---
 
-![View Sprint Taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress2.png "View Sprint Taskboard")
+![View sprint taskboard](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress2.png "View sprint taskboard")
 
 --- 
 
 |Seq. # |Description                                    |
 |:------|:----------------------------------------------|
 |1      |Sprint name and time frame.                    |
-|2      |Status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. Iocaine doses indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time. For more information, see {cross-ref to more about this.}  |
-|3      |Displays the burn-down chart (when selected), which shows the sprint's approximate or projected progress based on estimated closed tasks. |
+|2      |Sprint status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. Iocaine doses indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time. For more information, see {cross-ref to more about this.}  |
+|3      |Burn-down chart (when selected), which shows the sprint's approximate or projected progress based on estimated closed tasks. |
 |4      |Zoom functionality, providing expanded and compact views of the board.                                                                    |
-|5      |Filters data (user stories and tasks) by keywords.                                                                                        |
-|6      |Displays all assigned user stories in the sprint.|
+|5      |Filter data (user stories and tasks) by keywords.                                                                                        |
+|6      |Assigned user stories in the sprint.|
 |7      |Status swim lanes, indicating the status of each task. Drag and drop tasks to the relevant status lane. When all tasks are in the Closed lane, the story is closed.|
 
 2. To display the burn-down chart, select the **Show statistics** icon.
@@ -809,7 +809,7 @@ The system displays the Sprint Taskboard.
 
 ---
 
-![Show Burn-Down Chart](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress3.png "Show Burn-Down Chart")
+![Show burn-down chart](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress3.png "Show burn-down chart")
 
 --- 
 
@@ -817,7 +817,7 @@ The system displays the Sprint Taskboard.
 
 ---
 
-![Add More Story Tasks](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress4.png "Add More Story Tasks")
+![Add more story tasks](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress4.png "Add more story tasks")
 
 --- 
 
@@ -827,7 +827,7 @@ The system displays the Sprint Taskboard.
 
 ---
 
-![Manage Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress6.png "Manage Issues")
+![Manage issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress6.png "Manage issues")
 
 --- 
 
@@ -837,25 +837,25 @@ The system displays the Sprint Taskboard.
 
 ---
 
-![Closed Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress7.png "Closed Issues")
+![Closed issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress7.png "Closed issues")
 
 --- 
 
-# Project Management Beyond Scrum
+# Project management beyond Scrum
 
 Taiga supports multiple project management methodologies beyond Scrum. In addition to organizing work into timeboxed sprints and managing tasks and user stories, you can configure Taiga to use a Kanban board for a higher-level view of project progress. Issues may be tracked independently of sprints, and the Team Board can be utilized for any project type to display team member roles, skills, and contributions.
 
 
 **Topics**:
 
-* [Manage a Kanban Board](#manage-a-kanban-board)
-* [Manage Issues](#manage-issues)
-* [Manage the Team Board](#manage-the-team-board)
+* [Manage a Kanban board](#manage-a-kanban-board)
+* [Manage issues](#manage-issues)
+* [Manage the team board](#manage-the-team-board)
 
 
-## Manage a Kanban Board
+## Manage a Kanban board
 
-Kanban is a high-level workflow-based Agile software development methodology for managing product development. Using Kanban, work is managed on Kanban cards, like virtual index cards or post-it notes, where each card details specific work to be completed. The Kanban board is used to track progress by moving each card from one stage to the next until completion.
+Kanban is a high-level workflow-based Agile software development methodology for managing product development. Using Kanban, work is managed on cards, like virtual index cards or post-it notes, where each card details specific work to be completed. The Kanban board is used to track progress by moving each card from one stage to the next until completion.
 
 **Procedure**
 
@@ -879,7 +879,7 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
 ---
 
-![Create New User Story](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_kanban1.png "Create New User Story")
+![Create new user story](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_kanban1.png "Create new user story")
 
 --- 
 
@@ -901,11 +901,11 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
 ---
 
-![Kanban Board](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_kanban2.png "Kanban Board")
+![Kanban board](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_kanban2.png "Kanban board")
 
 --- 
  
-## Manage Issues
+## Manage issues
 
 Every project encounters issues, which may include bugs, questions, dependencies, or required enhancements necessary for completion. In Taiga, issues can be managed independently of Scrum or Kanban boards, allowing you to separate core work items from blockers and ancillary tasks. This approach helps maintain focus on primary deliverables while tracking and resolving obstacles efficiently.
 
@@ -935,7 +935,7 @@ Every project encounters issues, which may include bugs, questions, dependencies
 
 ---
 
-![Create New Issue](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue1.png "Create New Issue")
+![Create new issue](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue1.png "Create new issue")
 
 --- 
 
@@ -948,7 +948,7 @@ Every project encounters issues, which may include bugs, questions, dependencies
 
 ---
 
-![New Issue](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue2.png "New Issue")
+![New issue](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue2.png "New issue")
 
 --- 
 
@@ -972,16 +972,16 @@ Every project encounters issues, which may include bugs, questions, dependencies
 
 ---
 
-![Filter Issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue3.png "Filter Issues")
+![Filter issues](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue3.png "Filter issues")
 
 --- 
 
 6. As needed, change the status of issues as required until completion.
 
 
-## Manage the Team Board
+## Manage the team board
 
-In Taiga, the Team Board can be utilized for any project type to display team member roles, skills, and contributions. It provides a centralized view of the people working on a project, including their roles, assignments, progress, strengths and skills. It helps teams align around shared objectives and manage capacity more effectively.
+In Taiga, the team board can be utilized for any project type to display team member roles, skills, and contributions. It provides a centralized view of the people working on a project, including their roles, assignments, progress, strengths and skills. It helps teams align around shared objectives and manage capacity more effectively.
 
 **Procedure**
 
@@ -993,11 +993,11 @@ In Taiga, the Team Board can be utilized for any project type to display team me
 
 ---
 
-![Team Board](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_team1.png "Team Board")
+![Team board](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_team1.png "Team board")
 
 --- 
 
-The following table describes the titles on the Team Board, which highlight team member skills and contributions.
+The following table describes the titles on the team board, which highlight team member skills and contributions.
 
 |Title |Description                                    |
 |:------------|:----------------------------------------------|
@@ -1012,7 +1012,7 @@ The following table describes the titles on the Team Board, which highlight team
 
 ---
 
-![Filter Team Members by Role](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_team2.png "Filter Team Members by Role")
+![Filter team members by role](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_team2.png "Filter team members by role")
 
 --- 
 
@@ -1022,7 +1022,7 @@ The following table describes the titles on the Team Board, which highlight team
 
 ---
 
-![View Team Member Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_team3.png "View Team Member Details")
+![View team member details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_team3.png "View team member details")
 
 --- 
 
