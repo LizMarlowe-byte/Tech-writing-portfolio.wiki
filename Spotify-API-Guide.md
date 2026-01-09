@@ -25,12 +25,12 @@ Leveraging my experience in developer documentation and my perspective as an avi
 1. [Overview](#overview)
 2. [Base URL](#base-URL)
 3. [Authentication](#authentication)
-4. [Rate Limits](#rate-limits)
-5. [HTTP Status and Error Codes](#http-status-and-error-codes)
+4. [Rate limits](#rate-limits)
+5. [HTTP status and error codes](#http-status-and-error-codes)
 6. [Pagination](#pagination)
-7. [Getting Started](#getting-started)
-8. [Tutorial: Request Artist Data](#tutorial-request-artist-data)
-9. [API Reference](#api-reference)
+7. [Getting started](#getting-started)
+8. [Tutorial: Request artist data](#tutorial-request-artist-data)
+9. [API reference](#api-reference)
 
 ---
 
@@ -40,7 +40,7 @@ _Spotify_ is a leading digital audio streaming service that gives you access to 
 
 The _Spotify Web API_ is a RESTful API with different endpoints that return JSON metadata about music artists, albums, and tracks, directly from the Spotify Data Catalog. It allows developers to build applications that interact with Spotify's music data and features, allowing them to retrieve music information, manage playlists, control playback, and access user data through standard web requests (RESTful). It provides access to Spotify's catalog (including artists, albums, and tracks), and user features, using authorization flows like Client Credentials for app data and Authorization Code for user-specific actions.
 
-## Common Use Cases
+## Common use cases
 
 - **Access catalog information**: Developers can retrieve metadata about artists, albums, tracks, and podcasts, including cover art, release dates, popularity ratings, and links to 30-second audio previews.
 
@@ -54,7 +54,7 @@ The _Spotify Web API_ is a RESTful API with different endpoints that return JSON
 
 - **Display profile data**: Users can authorize third-party web applications to display their personal profile information and playlists.
 
-## Technical Details
+## Technical details
 
 - Resource-oriented endpoints under **https://api.spotify.com**, such as /albums, /artists, /tracks, and /playlists.
 - Supports standard HTTP methods: GET, POST, PUT, DELETE (204 responses when applicable).
@@ -84,13 +84,13 @@ In the Spotify Web API, the Spotify user grants access to protected resources (S
 
 Access to protected resources is determined by one or several _scopes_. Scopes allow the application to access specific functionality (such as reading a playlist, modifying your library, or streaming) on behalf of a user. The set of scopes set during authorization determines the access permissions that the user is asked to grant.
 
-## OAuth Authorization Framework in Spotify
+## OAuth authorization framework in Spotify
 
 Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) standard accordingly:
 
 ---
 
-![Spotify OAuth Flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_OAuth_flow_new.png "Spotify OAuth Flow")
+![Spotify OAuth flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_OAuth_flow_new.png "Spotify OAuth flow")
 
 ---
 
@@ -102,7 +102,7 @@ Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) s
 |4       |Client |Spotify Server| The client uses the access token to send a request to access specific resources on behalf of the user or application.|
 
 
-## Spotify Implements Three OAuth Grant Types 
+## Spotify implements three OAuth grant types 
 
 The [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) standard defines four grant types (or flows) for authentication. Spotify implements three of these grant types.
 
@@ -122,13 +122,13 @@ Select the right grant type for the application you are building:
 
 ---
 
-# Rate Limits
+# Rate limits
 
 A rate limit is the number of requests the API can receive in a specific time period. Rate limiting ensures efficient API performance and prevents abuse. Once the limit is reached, API requests from the client will fail.
 
 Spotify's rate limit is calculated based on the number of calls that your app makes to Spotify in a _rolling 30-second window_. If your app exceeds the defined rate limit, the Spotify Web API will send a 429 error response. 
 
-## 429 Error Response
+## 429 error response
 
 Use the information in the 429 response to slow down the number of API requests that it makes to the Web API. The header of the 429 response includes a `Retry-After` parameter with a value in seconds. Consider waiting for the number of seconds before your app calls the Web API again.
 
@@ -150,7 +150,7 @@ For example, the following 429 response contains a `Retry-After` header set to 3
 
 ```
 
-## Rate Limit Quota Modes
+## Rate limit quota modes
 
 The rate limit varies, depending on the quota mode of the app:
 
@@ -158,7 +158,7 @@ The rate limit varies, depending on the quota mode of the app:
 
 - **[Extended quota mode](#apply-for-extended-quota-mode)**: Allows an unlimited amount of Spotify users. Your organization or business can apply for this mode, which has a much higher rate limit than the default development mode. Individuals _cannot_ apply for extended quota mode.
 
-### Define Authenticated Users in Development Mode
+### Define authenticated users in Development Mode
 
 When you first create an app from the Spotify Developer Dashboard, the default quota mode is development mode. You can define authenticated users for the app, including testers, friends, or fellow developers.
 
@@ -176,7 +176,7 @@ Complete the [getting started](#getting-started) tasks: [set up your account](#s
 
 ---
 
-![Add User to Authenticate with Your App](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_7.png "Add User to Authenticate with Your App")
+![Add user to authenticate with your app](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_7.png "Add user to authenticate with your app")
 
 ---
 
@@ -184,11 +184,11 @@ The user you added can now authenticate with your app. You can define a total of
 
 ---
 
-![Authenticated User Added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_8.png "Authenticated User Added")
+![Authenticated user added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_8.png "Authenticated user added")
 
 ---
 
-### Apply for Extended Quota Mode
+### Apply for extended quota mode
 
 If you want your app to be used by many Spotify users at the same time, your organization can apply for the _extended_ quota mode, which has a much higher rate limit than development mode. 
 
@@ -228,7 +228,7 @@ To apply for this mode, your business or organization first needs to be an appro
 
   If you have successfully submitted your app for review, **Sent** is displayed in blue on your app detail page. The app review team will review your form, evaluate it for compliance with Spotify's [Developer Policy](https://developer.spotify.com/policy), and send you feedback to the email address associated with your Spotify account. This review process can take up to 6 weeks.
 
-## Rate Limit Techniques
+## Rate limit techniques
 
 - **Use extended quota mode**: If you want your app to be used by many Spotify users at the same time, apply for extended quota mode.
 
@@ -241,11 +241,11 @@ To apply for this mode, your business or organization first needs to be an appro
 
 ---
 
-# HTTP Status and Error Codes
+# HTTP status and error codes
 
 Spotify's Web API follows standard HTTP status codes, paired with JSON responses. 
 
-## Common HTTP Status Codes
+## Common HTTP status codes
 
 |Code           |Description |When It Occurs|
 |:--------------|:----------|:-------------|
@@ -263,7 +263,7 @@ Spotify's Web API follows standard HTTP status codes, paired with JSON responses
 |502            |Bad Gateway           | Error from upstream server                 |
 |503            |Service Unavailable   | Temporary server unavailability            |
 
-## Error Response Format
+## Error response format
 
 Most error codes (4xx or 5xx) adhere to this JSON format:
 
@@ -309,7 +309,7 @@ Note the following:
 
 - To control page size and the starting point, use the `limit` and `offset` parameters.
 
-## Example: API Request and Response Using Pagination
+## Example: API request and response using pagination
 
 Here’s how to request the second page of playlists and what the response looks like:
 
@@ -337,7 +337,7 @@ curl "https://api.spotify.com/v1/me/playlists?offset=20&limit=20" \
 
 ---
 
-# Getting Started
+# Getting started
 
 From the Spotify Developer Dashboard, set up your account. Then, create your first app, which provides you with a _Client ID_ and _Client Secret_. Finally, request an _access token_, which is a string that contains the credentials and permissions you need to access a given resource. 
 
@@ -377,7 +377,7 @@ Set up your Spotify Web API account on the Spotify Developer Dashboard.
 
 ---
 
-![New Account on the Spotify Dashboard Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_1.png "New Account on the Spotify Dashboard Page")
+![New account on the Spotify Dashboard page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_1.png "New account on the Spotify Dashboard page")
 
 ---
 
@@ -395,53 +395,28 @@ An app provides the _Client ID_ and _Client Secret_ you need to request an acces
 
 1. From the [Spotify for Developers](https://developer.spotify.com/) page, select **Create app**.
 
-2. On the **Create app** page, complete the following information:
-
-   - **App name**: Name of the application.
-
-   - **App description**: Description of the application.
-
-   - **Website**: _Optional_. Web domain or URL that allows users to get more information about your application.
-
-   - **Redirect URIs**: One or more URIs where users can be redirected after authentication success or failure. These URIs enable the Spotify authentication service to automatically invoke your app every time the user logs in. For example: http://127.0.0.1:8080/. 
-
-      Note that on iOS apps, the redirect URI must adhere to the following:
-      
-      - All of the characters are lowercase.
-
-      - Prefix _must_ be unique to your application. (It cannot be a general prefix like http.)
-
-      - Prefix must only be used by your application for authenticating Spotify. If you already have a URL scheme handled by your application for other uses, do _not_ reuse it.
-
-       - Include a path after the first pair of forward slashes. For example, if your app name is _Get My Fav Music Stats_, a good candidate for the redirect URI could be: `get-my-fav-music-stats-login://callback`.
-
-3. From the **Redirect URIs** field, select **Add**.
-
-   The application adds the Redirect URLs. You can also remove them, if needed.
-
-
+2. On the **Create app** page, complete the fields.
 
 ---
-
 
 ![Create New App - Add Redirect URIs](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_2.png "Create New App - Add Redirect URIs")
 
-
 ---
 
+|Field          |Description |
+|:--------------|:----------|
+|App name       |Enter the name of the application.|
+|App description |Enter a description of the application.|
+|Website         |Optional_. Enter the Web domain or URL that allows users to get more information about your application.|
+|Redirect URIs   |Enter one or more URIs where users can be redirected after authentication success or failure, and select **Add**. <br>These URIs enable the Spotify authentication service to automatically invoke your app every time the user logs in. For example: http://127.0.0.1:8080/. <br>Note that on iOS apps, the redirect URI must adhere to the following:<ul><li>All of the characters are lowercase.</li><li>Prefix _must_ be unique to your application. (It cannot be a general prefix like http.) NOTE: The prefix must only be used by your application for authenticating Spotify. If you already have a URL scheme handled by your application for other uses, do _not_ reuse it.</li><li>Include a path after the first pair of forward slashes. <br>For example, if your app name is _Get My Fav Music Stats_, a good candidate for the redirect URI could be: `get-my-fav-music-stats-login://callback`.</li></ul>|
+|Which API/SDKs are you planning to use?|Select the type of APIs/SDKs you are planning to use for the app.|
+|I understand and agree with Spotify's Developer Terms of Service and Design Guidelines. | Select the terms of service.
 
-
-4. Select the time of APIs/SDKs you are planning to use for the app.
-
-5. Select the terms of service.
-
-6. Select **Save**.
+3. Select **Save**.
 
 ---
-
 
 ![Save New App Settings](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_3.png "Save New App Settings")
-
 
 ---
 
@@ -458,7 +433,7 @@ The application adds the app you created.
 
 By default, every app you create has the default rate limit quota mode called _development_ mode (in the **App Status** field on the **Basic Information** tab). If you want to share your app with up to 25 users, [define authenticated users in development mode](#define-authenticated-users-in-development-mode). 
 
-However, if you want to define an _unlimited_ number of users, your organization can apply for [Extended quota mode](#apply-for-extended-quota-mode). For details on both modes, see [Rate Limit Quota Modes](#rate-limit-quota-modes).
+However, if you want to define an _unlimited_ number of users, your organization can apply for [extended quota mode](#apply-for-extended-quota-mode). For details on both modes, see [Rate limit quota modes](#rate-limit-quota-modes).
 
 ## Request an access token
 
