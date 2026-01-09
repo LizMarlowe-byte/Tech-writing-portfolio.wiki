@@ -46,7 +46,7 @@ Taiga helps project managers organize, track, and prioritize work using Agile me
 
 Using Taiga, you can easily manage daily stand-up meetings with your team. Create user stories that capture all required tasks, and include attachments, story points, internal requirements, client requests, and dependencies. Generate individual or bulk tasks and drag them into clear status swim lanes on the Sprint Taskboard. Story points, due dates, and blocked tasks are prominently displayed, making it simple to track high-priority items and assist team members facing blockers.
 
-As Taiga offers robust customization options, you can easily configure and customize epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. To encourage team collaboration and engagement, highlight team member skills and contributions on the unique Team page, such as nominating a _Bug Hunter_ for issue reporting. In addition, use Taiga's powerful search capabilities to find any type of data across your project.
+As Taiga offers robust customization options, you can easily configure and customize epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. To encourage team collaboration and engagement, highlight team member skills and contributions on the unique Team page, such as highlighting a _Bug Hunter_ for issue reporting. In addition, use Taiga's powerful search capabilities to find any type of data across your project.
 
 ---
 
@@ -979,25 +979,58 @@ Every project encounters issues, which may include bugs, questions, dependencies
 
 In Taiga, the Team Board can be utilized for any project type to display team member roles, skills, and contributions. It provides a centralized view of the people working on a project, including their roles, assignments, progress, strengths and skills. It helps teams align around shared objectives and manage capacity more effectively.
 
-For Team Members board: Iocaine doses are a fictional reference to The Princess Bride, used in Taiga to indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time, with specific "doses" being symbolic actions within the software. Users can click a button to "take an imaginary dose," which highlights the task and signals the team, with no prescribed quantity, just the act of taking it.
-
 **Procedure**
 
 1. From the [Taiga](https://tree.taiga.io/) home page, under **My projects**, select the project you want.
 
 2. On the project page, from the left sidebar, select **Team**.
 
-   The system displays the Team Board.
+   The system displays the Team Board, which lists all members in the project, their role, and their titles, which highlight their accomplishments.
 
 ---
 
-![Team Board](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue3.png "Team Board")
+![Team Board](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_team1.png "Team Board")
 
 --- 
 
-|Seq. # |Description                                    |
-|:------|:----------------------------------------------|
-|1      |Sprint name and time frame.                    |
+The following table describes the titles on the Team Board, which highlight team member skills and contributions.
 
+|Title |Description                                    |
+|:------------|:----------------------------------------------|
+|Mr. Wolf     |Member who has closed many issues.                   |
+|Iocaine Drinker|Member who has ingested many iocaine doses. A fictional reference to _The Princess Bride_, a member who has ingested many iocaine doses in Taiga indicates that they have tackled difficult or outside-their-comfort-zone tasks. Users can click a button to "take an imaginary dose," which indicates that they might need extra support or time with a challenging task.|
+|Cervantes    |Member who has edited many wiki pages.|
+|Bug Hunter   |Member who has reported many issues.    |
+|Night Shift |Member who has closed many tasks.      |
+|Total Power |Total number of points, or accomplishments, that the member has achieved.|
+
+3. To filter the team members by role, from **Filters**, select the role you want. For example, to view all UX team members, select **UX**.
+
+---
+
+![Filter Team Members by Role](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_team2.png "Filter Team Members by Role")
+
+--- 
+
+4. To view specific details about a team member, select the team member's name.
+
+   The system displays detailed about the selected team member.
+
+---
+
+![View Team Member Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_team3.png "View Team Member Details")
+
+--- 
+
+|Detail       |Description                                    |
+|:------------|:----------------------------------------------|
+|Projects     |Number of projects with which the team member is associated. |
+|Closed US    |Number of user stories the team member has closed.       |
+|Contacts     |Number of contacts for the team member.     |
+|Timeline     |Date when the team member joined Taiga.     |
+|Projects     |Names of the projects with which the team member is associated. |
+|Likes        |Number of likes the team member has on their page. |
+|Watched      |Entities that the team member "watches," including projects, epics, stories, tasks, and issues.|
+|Contacts     |Names of the team member's contacts.
 
 
