@@ -144,21 +144,21 @@ After setting up your Docmost account, define your profile settings and preferen
 
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My profile**.
 
+2. From the **My Profile** page, complete the fields.
+
 ---
 
 ![Select My profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost4.png "Select My profile")
 
 ---
 
-2. From the **My Profile** page:
+|Field          |Description|
+|:--------------|:----------| 
+|Name           |Profile name.|
+|Email          |Email address.|
+|Password       |Updated password. |
+|2-step verification |_Optional_. Select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.|
 
-   1. In the **Name** field, type your profile name.
-
-   2. In the **Email** field, type your email address.
-
-   3. In the **Password** field, update your password.
-
-   4. _Optional_. In the **2-step verification** field, select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.
 
 ---
 
@@ -296,10 +296,10 @@ Invite people to collaborate in your workspace. Assign the invited members to ei
 
 |Field          |Description|
 |:--------------|:----------| 
-|Email          |Email of the member.
-|Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). For details about **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).
-|Date           |Date when the invitation was sent. (If sent less than 24 hours ago, the system displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.)
-|...            |Resend or revoke the invitation for the invited member.
+|Email          |Email of the member.|
+|Role           |Role or set of permissions assigned to the member (either **Admin** or **Member**). For details about **Admin** and **Member** roles, see [Invite members for workspace collaboration](#invite-members-for-workspace-collaboration).|
+|Date           |Date when the invitation was sent. (If sent less than 24 hours ago, the system displays the amount of time passed since the invitation was sent. For example, 45 minutes ago.)|
+|...            |Resend or revoke the invitation for the invited member.|
 
 
 
