@@ -176,8 +176,8 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 |Project Type |Description|
 |:-----------------|:-----------------------|
-|Scrum             |Create a Scrum project, which is an iterative and incremental Agile software development methodology for managing product development. <br>Allows you to prioritize and solve your tasks in short time cycles. All work is managed in the product backlog, which contains tasks that are prioritized according to when the work needs to be delivered. Product backlogs are broken down into manageable, specific periods of time called sprints. Each sprint contains specific user stories from the backlog that need to be delivered by the end of that sprint. The project advances as the backlog becomes depleted.    |
-|Kanban            |Create a Kanban project, which is a workflow-based Agile software development methodology for managing product development. <br>Allows you to divide project development into stages. Work is managed on Kanban cards, like index cards or post-it notes, where each card details every task or user story that needs to be completed. The Kanban board is used to track progress by moving each card from one stage to the next.
+|Scrum             |Create a Scrum project, which is an iterative and incremental Agile software development methodology for managing product development. <br>Scrum allows you to prioritize and solve your tasks in short time cycles. All work is managed in the product backlog, which contains tasks that are prioritized according to when the work needs to be delivered. <br>Product backlogs are broken down into manageable, specific periods of time called sprints. Each sprint contains specific user stories from the backlog that need to be delivered by the end of that sprint. The project advances as the backlog becomes depleted.    |
+|Kanban            |Create a Kanban project, which is a workflow-based Agile software development methodology for managing product development. <br>Kanban allows you to divide project development into stages. Work is managed on Kanban cards, like index cards or post-it notes, where each card details every task or user story that needs to be completed. The Kanban board is used to track progress by moving each card from one stage to the next.
 |Duplicate Project |Copy an existing project and modify as required.
 |Import Project    |Import a project from Taiga or other platforms (including Jira, Github, Trello, or Asana).
 
@@ -195,7 +195,7 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 |:-----------------|:-----------------------|
 |Project Name      |Enter a unique name for your project.|
 |Project Description |Enter a description for your project, which can include the type of entities the project will include (epics, stories, tasks, etc.) the target software release, and even details about the team members.
-|Public Project / Private Project |Indicates whether the project is open to all users (**Public**) or just the project's team members (**Private**). <br>The number of public projects you can create is determined by your [Taiga subscription plan](#Taiga-deployment-options). For more information, see [What's the difference between public and private projects?](https://community.taiga.io/t/whats-the-difference-between-public-and-private-projects/139)
+|Public Project / Private Project |Select whether the project is open to all users (**Public**) or just the project's team members (**Private**). <br>The number of public projects you can create is determined by your [Taiga subscription plan](#Taiga-deployment-options). For more information, see [What's the difference between public and private projects?](https://community.taiga.io/t/whats-the-difference-between-public-and-private-projects/139)
 
 
 4. Select **Create Project**.
@@ -254,10 +254,10 @@ You can update details about a project, including the name, description, logo, p
 |Project Name      |Update a unique name for your project.|
 |Project Description |Update the description for your project.|
 |Tags              |Add tags to your project to group, filter, and organize projects. Tags appear on the dashboard, providing a quick overview of relevant project attributes and their status. |
-|Project owner     |Change the owner of the project to another defined team member. For more information, see [Add new members](#add-new-members).|
-|Is this project looking for people?|Add new members to the project with a specific profile or skills. Select to enable this option and define the profiles of the users you need. For example: _Need UX designer for front-end development_.|
-|Receive feedback from Taiga users? |Select to enable this option to receive feedback about your project from other Taiga users.|
-|Public Project / Private Project |Update the public / private status of the project. For more information, see [What's the difference between public and private projects?](https://community.taiga.io/t/whats-the-difference-between-public-and-private-projects/139)|
+|Project owner     |Change the owner of the project to another defined team member. <br>For more information, see [Add new members](#add-new-members).|
+|Is this project looking for people?|To add new members to the project with a specific profile or skills, toggle this setting to the **On** position. When the toggle is set to **On**, you can define the profiles of the users you need. <br>For example: _Need UX designer for front-end development_.|
+|Receive feedback from Taiga users? |To receive feedback about your project from other Taiga users, toggle this setting to the **On** position.|
+|Public Project / Private Project |Update the public / private status of the project. <br>For more information, see [Create a project](#create-a-project).|
 
 4. Select **Save**.
 
