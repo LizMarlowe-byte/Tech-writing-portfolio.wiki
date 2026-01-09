@@ -959,7 +959,7 @@ You can duplicate a page to the same space. This is helpful if you want to creat
 
 ---
 
-   The system duplicates the page in the same space, naming it: **Copy of <page name>**. For example, if you duplicated a page called **Annual Goals**, the duplicated page is named: **Copy of Annual Goals**.
+   The system duplicates the page in the same space, naming it: **Copy of {page name}**. For example, if you duplicated a page called **Annual Goals**, the duplicated page is named: **Copy of Annual Goals**.
 
 ---
 
@@ -1021,15 +1021,7 @@ You can export a page in either Markdown or HTML format for external use. You ca
 
 ---
 
-4. From **Export page**, select the following:
-
-   1. From **Format**, select whether to export the file in **Markdown** or **HTML** format.
-
-   2. From **Include subpages**, to include all subpages in the exported file, toggle to the **On** position. 
-   
-   3. From **Include attachments**, to include all attachments in the exported file, toggle to the **On** position.
-
-   4. Select **Export**.
+4. On **Export page**, complete the fields.
 
 ---
 
@@ -1037,7 +1029,15 @@ You can export a page in either Markdown or HTML format for external use. You ca
 
 ---
 
-5. Save the exported file as a .zip file in the selected location.
+|Field       |Description|
+|:-----------|:----------| 
+|Format      |Select whether to export the file in **Markdown** or **HTML** format.|
+|Include subpages |To include all subpages in the exported file, toggle this setting to the **On** position.|
+|Include attachments |To include all attachments in the exported file, toggle this setting to the **On** position.|
+
+5. Select **Export**.
+
+6. Save the exported file as a .zip file in the selected location.
 
 
 
