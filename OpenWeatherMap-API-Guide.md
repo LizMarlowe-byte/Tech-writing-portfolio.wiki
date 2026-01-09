@@ -1026,7 +1026,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
-|`city`         |Top-level 'city` key whose value is an object containing data about the city.             |object|        |
+|`city`         |Top-level `city` key whose value is an object containing data about the city.             |object|        |
 |`city.coord`   |Top-level `coord` key whose value is an object containing geographic coordinates.         |object|        |
 |`city.coord.lat`|Latitude coordinate of the location.                                                |number|        |
 |`city.coord.lon`|Longitude coordinate of the location.                                               |number|        |
