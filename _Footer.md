@@ -1,1 +1,1 @@
-**OpenWeatherMap API Guide**
+**Taiga User Guide**
