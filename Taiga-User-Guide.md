@@ -498,8 +498,6 @@ Review the [Scrum project workflow](#scrum-project-workflow)
 
 4. On the following screen, enter your epic details.
 
-   For example:
-
 ---
 
 ![Enter epic details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_epic1.png "Enter epic details")
@@ -508,9 +506,9 @@ Review the [Scrum project workflow](#scrum-project-workflow)
 
 |Field             |Description|
 |:-----------------|:-----------------------|
-|Color ID          |Select a color that identifies the epic. (Alternatively, enter the hexadecimal color code.)
-|Epic Name      |Enter a unique name for your epic. For example: _User Management Accessibility Redesign_|
-|Epic Description |Enter a description for your epic, which should describe the type of product development for the epic. For example: _Improve accessibility features in the User Management module to comply with WCAG 2.1 standards._
+|Color ID          |Select a color that identifies the epic. <br>Alternatively, enter the hexadecimal color code.
+|Epic Name      |Enter a unique name for your epic. <br>For example: _User Management Accessibility Redesign_|
+|Epic Description |Enter a description for your epic, which should describe the type of product development for the epic. <br>For example: _Improve accessibility features in the User Management module to comply with WCAG 2.1 standards._
 |Attachments |If desired, upload or drop any relevant attachments, such as feature specs, customer requirements, etc.|
 |Team requirement / Client requirement / Blocked| Select one of the following:<ul><li>**Team requirement**: Work defined by user stories in the epic is work the development team feels is necessary but it is not a direct client request.</li><li>**Client requirement**: Work defined by user stories in the epic is the result of a direct client request. .</li><li>**Blocked**: Work defined by the user stories in this epic currently _cannot_ be done, due to an external dependency or issue preventing its progress.</li></ul>
 
@@ -528,10 +526,10 @@ Review the [Scrum project workflow](#scrum-project-workflow)
 |:-----------------|:-----------------------|
 |Name          |Name of the epic.
 |Project       |Project associated with the epic. A blank value indicates that the project is the one in which the epic was created (the current project). If the epic was assigned to a project other than the one in which it was created, the name of the project is displayed in this field. |
-|Sprint       |This field is often blank because epics span multiple sprints. They are not single-sprint items. Instead, epics are linked to their specific user stories or tasks, which get assigned to sprints.|
+|Sprint       |Sprint to which the epic is assigned. <br>NOTE: This field is often blank because epics span multiple sprints. They are not single-sprint items. Instead, epics are linked to their specific user stories or tasks, which get assigned to sprints.|
 |Assigned     |Member of the project to which the epic is assigned. By default, this field is blank. Typically, this is assigned to the specific team member who is responsible for the high-level goal or initiative of the epic.|
 |Status       |Status of the epic. By default, a new epic is set to **New**. Can be set to **New**, **Ready**, **In Progress**, **Ready for Test**, and **Done**.|
-|Progress |Calculated rollup that reflects the completion status of all associated user stories (or Kanban cards) linked to the epic. It is _not_ a manually editable field.
+|Progress |Calculated rollup that reflects the completion status of all associated user stories (or Kanban cards) linked to the epic. <br>This is _not_ a manually editable field.
 
 **What to do next?**
 
@@ -543,7 +541,7 @@ Create a _user story_ that defines specific development needed to accomplish the
 
 For example, in the epic called _User Management Accessibility Redesign_, create a user story called _Change UI Labels_, which defines changing the UI text headings to comply with WCAG requirements.
 
-> **Note:** There are two ways to create stories—from the **Epics** dashboard or from the **Scrum** > **Backlog** screen. To emphasize the value of the project workflow, this procedure describes how to create user stories from the **Epics** dashboard. Alternatively, from **Scrum** > **Backlog**, select **+ User Story** and associate the user story with the relevant epic.
+> **Note:** There are two ways to create user stories—from the **Epics** dashboard or from the backlog. To emphasize the value of the project workflow, this procedure describes how to create user stories from the **Epics** dashboard. To create a user story from the backlog, select **Scrum** > **Backlog**, select **+ User Story**, and associate the user story with the relevant epic.
 
 **Before you begin**
 
@@ -561,15 +559,7 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 ---
 
-3. On the next screen, select one of the following:
-
-      - **New user story**: Create a new story for the epic.
-
-      - **Existing user story**: Select an existing story for the epic.
-
-4. From **Which project?**, select the project with which you want to associate the user story.
-
-5. From **Subject**, enter the name of the story.
+3. On the **Create a relationship** with screen, complete the fields.
 
 ---
 
@@ -577,10 +567,15 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 ---
 
+|Field             |Description|
+|:-----------------|:-----------------------|
+|New user story / existing user story| To create a new story for the epic, select **New user story**. To select an existing story for the epic, select **Existing user story**.|
+|Which project?     |Select the project with which you want to associate the user story.|
+|Subject          |Enter the name of the story.|
 
-6. Select **Save**.
+4. Select **Save**.
 
-The system saves the story under **Related user stories** for the epic.
+   The system saves the story under **Related user stories** for the epic.
 
 ---
 
@@ -588,7 +583,7 @@ The system saves the story under **Related user stories** for the epic.
 
 ---
 
-7. Now that you created the story, select it again to add more details about it.
+5. Now that you created the story, select it again to add more details about it.
 
 8. In the **Description** field, add a description of the story, using the Connextra template: "As a {user role}, I want to {achieve a goal/action} so that {I get a value or benefit}. For example: _As a user with visual impairments, I want clear and descriptive UI labels so that screen readers can interpret them correctly._
 
