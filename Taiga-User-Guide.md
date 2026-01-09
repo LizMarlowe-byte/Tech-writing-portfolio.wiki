@@ -447,9 +447,9 @@ For example, you might want to add an issue type that is related to work that is
 
 In Scrum, work typically moves through two main phases: 
 
-- _Backlog Management_ : Prepare and prioritize work by creating and refining your epics, user stories and tasks. 
+- _Backlog Management_ : Prepare and prioritize work by creating and refining epics, user stories and tasks. 
 
-- _Sprint Execution_ : Create and plan sprints, assign stories, and track their progress through to completion.
+- _Sprint Execution_ : Create and plan sprints, assign stories and tasks to members, and track story and task progress through to completion.
 
 ---
 
