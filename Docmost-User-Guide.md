@@ -62,7 +62,13 @@ Within a workspace, you can create multiple **_spaces_**. Spaces are dedicated, 
 
 Within a space, you can create and manage individual documents, or **_pages_**, which contain the content itself.
 
+---
+
 ![Workspaces, spaces, and pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost8.png "Workspaces, spaces, and pages")
+
+---
+
+### Example: Workspaces, spaces, and pages
 
 For example, you want to create a wiki that holds content related to your organization, divided by departments. 
 
@@ -72,7 +78,11 @@ Here's what you can do:
 * Within your workspace, create a **_space_** for each department, such as **HR**, **R&D**, and **Finance**. 
 * Within each space, create **_pages_** related to the activities in the department, such as **Annual Goals**, **Dev Roadmap**, and **Planning & Analysis**.
 
+---
+
 ![Example: Workspaces, spaces, and pages](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost10.png "Example: Workspaces, spaces, and pages")
+
+---
 
 ## Key features
 
