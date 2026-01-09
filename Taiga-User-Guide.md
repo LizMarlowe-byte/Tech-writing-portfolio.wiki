@@ -397,7 +397,7 @@ When creating a new Agile entity in Taiga (such as an epic, user story, or task)
 |Description       |Enter a description for the custom field. <br>For example, for **Acceptance Criteria**: _Set of clear, measurable conditions that a user story must satisfy to be considered complete and accepted by the product owner or stakeholders._ |
 |Type              |Select the valid input type for the field. Valid values include: **Text**, **Multi-line**, **Rich text**, **Date**, **Url**, **Dropdown**, **Checkbox**, **Number**.|
 
-5. To save your changes, hover over the row and select the checkmark.
+5. To save your changes, hover over the row and select **Update custom field**.
 
 6. To edit or delete the custom field, after you save it, hover over the row again and select the **Edit custom field** or **Delete custom field** icons.
 
@@ -431,9 +431,9 @@ For example, you might want to add an issue type that is related to work that is
 
 5. In the new row that appears:
 
-   1. In the **Name** field, enter a name for the new issue type.
+   1. In the **Color** field, select a color that identifies the issue type. (Alternatively, enter the hexadecimal color code.)
 
-   2. In the **Color** field, select a color that identifies the issue type. (Alternatively, enter the hexadecimal color code.)
+   2. In the **Name** field, enter a name for the new issue type.
 
 6. To save your changes, hover over the row and select the checkmark.
 
