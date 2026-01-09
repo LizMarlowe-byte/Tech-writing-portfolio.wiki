@@ -520,7 +520,7 @@ Retrieves current weather data for any location on the globe. The data is collec
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
@@ -631,7 +631,7 @@ Retrieves hourly forecast data for any location on the globe. You can retrieve w
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
@@ -871,7 +871,7 @@ Retrieves daily forecast data for any location on the globe. You can retrieve we
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
@@ -1078,7 +1078,7 @@ Retrieves hourly historical weather data for any location on the globe. You can 
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
@@ -1203,7 +1203,7 @@ All statistical weather data can only be obtained in JSON format. The frequency 
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
@@ -1372,7 +1372,7 @@ Retrieves accumulated temperature data for a specific location within a specifie
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
@@ -1432,7 +1432,7 @@ Retrieves accumulated precipitation for a specific location within a specified d
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
@@ -1491,9 +1491,9 @@ Endpoints related to retrieving and downloading up-to-date current, forecasted, 
 
 ### Endpoints 
 
-- [Get Current Weather Data in Bulk](#get-current-weather-data-in-bulk)
-- [Get Forecasted Weather Data in Bulk](#get-forecasted-weather-data-in-bulk)
-- [Get 7-day Archived Weather Data in Bulk](#get-7-day-archived-weather-data-in-bulk)
+- [Get current weather data in bulk](#get-current-weather-data-in-bulk)
+- [Get forecasted weather data in bulk](#get-forecasted-weather-data-in-bulk)
+- [Get 7-day archived weather data in bulk](#get-7-day-archived-weather-data-in-bulk)
 
 ### Get current weather data in bulk
 
@@ -1501,7 +1501,7 @@ Retrieves and download updated current weather data for numerous cities and zip 
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
@@ -1563,7 +1563,7 @@ Retrieves and download up-to-date forecasted weather data for numerous cities an
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
@@ -1625,7 +1625,7 @@ Retrieves and download updated 7-day archived weather data (current and forecast
 
 ### Method
 
-GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
+GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
