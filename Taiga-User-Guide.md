@@ -357,8 +357,8 @@ You can update the default permissions for defined roles (including **Design**, 
 |Field |Description|
 |:-----------------|:-----------------------|
 |This role is part of the roles involved in estimating user story points.|Do one of the following:<ul><li> To allow the role to be involved in estimating user story points, toggle this setting to the **On** position.</li><li>If you do _not_ want the role to be involved in estimating user story points, toggle this setting to the **Off** position. |
-|Agile entities (**Epics**, **Sprints**, **User Stories**, **Tasks**, etc.)|To update the permissions for this role for a specific entity, select the entity.For example, select **User Stories**.|
-|Permissions                  |Enable or disable the relevant permissions by toggling the settings to the **On** or **Off** positions. For example, for the **Back** role, toggle the setting, **Delete user stories**, to the **Off** position. As a result, the member assigned to the **Back** role will not be able to delete user stories in the project.|
+|Agile entities (**Epics**, **Sprints**, **User Stories**, **Tasks**, etc.)|To update the permissions for this role for a specific entity, select the entity. <br>For example, select **User Stories**.|
+|Permissions                  |Enable or disable the relevant permissions by toggling the settings to the **On** or **Off** positions. <br>For example, for the **Back** role, toggle the setting, **Delete user stories**, to the **Off** position. As a result, the member assigned to the **Back** role will not be able to delete user stories in the project.|
 
 6. To set specific permissions for any user, including search engines, select the **External User** role and update permissions accordingly.
 
