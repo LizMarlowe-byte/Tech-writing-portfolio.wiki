@@ -846,7 +846,7 @@ Taiga supports multiple project management methodologies beyond Scrum. In additi
 
 * [Manage a Kanban Board](#manage-a-kanban-board)
 * [Manage Issues](#manage-issues)
-* [Manage the Team Board](#set-up-a-kanban-board)
+* [Manage the Team Board](#manage-the-team-board)
 
 
 ## Manage a Kanban Board
