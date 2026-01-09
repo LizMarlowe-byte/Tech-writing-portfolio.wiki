@@ -22,12 +22,12 @@ With over a decade of experience in Agile environments, I recognized Taiga's str
 
 # Table of Contents
 1. [Introduction to Taiga](#introduction-to-Taiga)
-2. [Getting started with Taiga](#getting-started-with-Taiga)
-3. [Defining Project settings](#defining-project-settings)
-4. [Scrum Project Workflow](#scrum-project-workflow)
-5. [Scrum Backlog Management](#scrum-backlog-management)
-6. [Scrum Sprint Execution](#scrum-sprint-execution)
-6. [Project Management Beyond Scrum](#project-management-beyond-scrum)
+2. [Getting started](#getting-started)
+3. [Defining project settings](#defining-project-settings)
+4. [Scrum project workflow](#scrum-project-workflow)
+5. [Scrum backlog management](#scrum-backlog-management)
+6. [Scrum sprint execution](#scrum-sprint-execution)
+6. [Project management beyond scrum](#project-management-beyond-scrum)
 
 # Introduction to Taiga
 
@@ -36,9 +36,9 @@ _Taiga_ is an open-source project management tool with an intuitive interface an
 **Topics**:
 
 * [Overview](#overview)
-* [Taiga deployment options](#Taiga-deployment-options)
-* [Key features](#Key-features)
-* [Target audience](#Target-audience)
+* [Taiga Deployment Options](#Taiga-deployment-options)
+* [Key Features](#Key-features)
+* [Target Audience](#Target-audience)
 
 ## Overview
 
@@ -55,7 +55,7 @@ As Taiga offers robust customization options, you can easily configure and custo
 --- 
 
 
-## Taiga deployment options
+## Taiga Deployment Options
 
 When choosing the best deployment option, consider your team’s size, familiarity with Linux and Docker, and the required level of technical support.
 
@@ -88,7 +88,7 @@ There are two main types of deployment options:
 > **Note:** For updated pricing information for all deployment options, see [Taiga's website](https://taiga.io/ "Taiga's website").
 
 
-## Key features
+## Key Features
 
 - **Intuitive project management tool for Agile methodologies**: Organize, track, and prioritize work based on Agile entities using a user-friendly, intuitive user interface.
 - **Daily team stand-up management**: Drag and drop stories and tasks into clear status swim lanes on a Sprint Taskboard or Kanban board.
@@ -98,20 +98,20 @@ There are two main types of deployment options:
 - **Wiki content management**: Add content to a wiki, including documentation, specs, and out-of-the-box project information.
 - **Team collaboration and engagement**: Highlight team member skills and contributions on the unique Team page, such as nominating a _Bug Hunter_ for issue reporting.
 
-## Target audience
+## Target Audience
 
 This guide is designed for project managers who manage work using Agile methodologies, including Scrum and Kanban frameworks.
 
-# Getting started with Taiga
+# Getting Started
 
 Create your account for the Taiga Cloud Basic deployment option. Then, set up your first project in Taiga.
 
 **Topics**:
 
-* [Create your account](#create-your-account)
+* [Create your Account](#create-your-account)
 * [Create a Project](#create-a-project)
 
-## Create your account
+## Create your Account
 
 Create your account for the Taiga Cloud Basic deployment option.
 
