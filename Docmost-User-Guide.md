@@ -271,7 +271,7 @@ Invite people to collaborate in your workspace. Assign the invited members to ei
 |Select role    |Select one of the following roles for all selected users:<ul><li>**Admin**: Can invite and delete members, edit workspace settings, manage spaces and users within the workspace, and assign roles to all members. The Admin role _cannot_ delete the workspace.</li><li>**Member**: Has access to assigned spaces and can contribute content based on specific permissions.</li></ul>|
 |Add to groups |Enter the groups for which you want the invited members to have access. (If you have _not_ created any groups yet, leave this field blank. You can add members to groups at a later time.)
 
-> 💡 **Tip:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role.
+> 💡 **Tip:** If you want to assign different roles to different members, send one invitation for members for whom you want to assign the _same_ role. Then, send a _different_ invitation for members for whom you want to assign a _different_ role.
 
 4. Select **Send invitation**.
 
@@ -401,21 +401,21 @@ Within your workspace, create a new space to group together documents, permissio
 
 3. From the **Spaces** screen, select **Create space**.
 
-4. From the **Create space** screen:
-
-   1. In the **Space name** field, type the name of the space. For example: **Human Resources**.
-
-   2. In the **Space slug** field, type the slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.
-
-   3. In the **Space description** field, type the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**
-
-   4. Select **Create**.
+4. From the **Create space** screen, complete the fields.
 
 ---
 
 ![Create a space](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost20.png "Create a space")
 
 ---
+
+|Field          |Description|
+|:--------------|:----------| 
+|Space name     |Type the name of the space. For example: **Human Resources**.|
+|Space slug     |Type the slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.|
+|Space description |Type the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**|
+
+5. Select **Create**.
 
    The system creates the new space. You are now the space admin with Full Access permissions, including adding and removing members, and editing content in the space. 
 
@@ -464,7 +464,7 @@ After creating a space, you can easily edit the settings of a space.
 
 Add individual members to a space for collaboration. Set specific permission levels for each member.
 
-> 💡 **Tip:** If you want to add multiple users to a space simultaneously, [create a Group](#create-a-group) and then [add the entire group as a space member](#grant-group-access-to-a-space).
+> 💡 **Tip:** If you want to add multiple users to a space simultaneously, [create a group](#create-a-group) and then [add the entire group as a space member](#grant-group-access-to-a-space).
 
 
 **Procedure**
@@ -485,15 +485,7 @@ Add individual members to a space for collaboration. Set specific permission lev
 
 5. From **Members**, select **Add space members**.
 
-6. On the **Add space members** screen, in the **Add Members** field, search for and select the users you want to add as members to the Space.
-
-7. In the **Select role** field, select the role or set of permissions you want for the selected members:
-
-   - **Full access**: Has full access permissions to all Space settings and pages.
-
-   - **Can edit**: Can create and edit pages in the Space.
-
-   - **Can view**: Can view pages in the Space but _cannot_ edit them.
+6. On the **Add space members** screen, complete the fields.
 
 ---
 
@@ -501,11 +493,16 @@ Add individual members to a space for collaboration. Set specific permission lev
 
 ---
 
+|Field          |Description|
+|:--------------|:----------| 
+|Add Members    |Search for and select the users you want to add as members to the space.|
+|Select role    |Select the role or set of permissions you want for the selected members:<ul><li>**Full access**: Has full access permissions to all space settings and pages.</li><li>**Can edit**: Can create and edit pages in the space.</li><li>**Can view**: Can view pages in the Space but _cannot_ edit them.</li></ul> |
+
 8. Select **Add**.
 
    The system adds the selected users as members to the space with the defined role. 
 
-> 💡 **Tip:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the same role. Then, repeat these steps for members for whom you want to assign a different role. 
+> 💡 **Tip:** If you want to assign different roles to different members, complete these steps for members for whom you want to assign the _same_ role. Then, repeat these steps for members for whom you want to assign a _different_ role. 
 
 
 ## Remove a member from a space
