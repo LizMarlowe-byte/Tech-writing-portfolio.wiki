@@ -784,7 +784,7 @@ During the daily standups, discuss any blockers, issues, and dependencies, and t
 
 > 💡 **Tip:** Alternatively, from the left sidebar, select **Scrum > {Sprint Name}**. For example, select **Scrum > DataLogix-S1**.
 
-The system displays the Sprint Taskboard.
+2. View the Sprint Taskboard.
 
 ---
 
@@ -802,7 +802,7 @@ The system displays the Sprint Taskboard.
 |6      |Assigned user stories in the sprint.|
 |7      |Status swim lanes, indicating the status of each task. <br>Drag and drop tasks to the relevant status lane. When all tasks are in the **Closed** lane, the story is closed.|
 
-2. To display the burn-down chart, select the **Show statistics** icon.
+3. To display the burn-down chart, select the **Show statistics** icon.
 
    This chart shows your team's progress in a sprint by displaying the remaining work against the time frame in which to complete it. The burn-down chart helps identify if you're on track (below ideal line) or falling behind (above ideal line).
 
@@ -812,7 +812,7 @@ The system displays the Sprint Taskboard.
 
 --- 
 
-3. To add additional tasks to a story, select the **+** icon next to the story. You can also add a bulk list of tasks by selecting the bulk task icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
+4. To add additional tasks to a story, select the **+** icon next to the story. You can also add a bulk list of tasks by selecting the bulk task icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
 
 ---
 
@@ -820,7 +820,7 @@ The system displays the Sprint Taskboard.
 
 --- 
 
-4. To accurately reflect any blockers and dependencies that arise, create any relevant issues:
+5. To accurately reflect any blockers and dependencies that arise, create any relevant issues:
 
    1. From **Sprint Issues**, select the **+** icon.
 
@@ -836,7 +836,7 @@ The system displays the Sprint Taskboard.
 
 --- 
 
-5. During the daily standups, change the status of tasks as required. At the end of a sprint, all stories should have a completed status.
+6. During the daily standups, change the status of tasks as required. At the end of a sprint, all stories should have a completed status.
 
 ---
 
