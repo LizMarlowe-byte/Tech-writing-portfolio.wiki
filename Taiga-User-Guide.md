@@ -46,7 +46,7 @@ Taiga helps project managers organize, track, and prioritize work using Agile me
 
 Using Taiga, you can easily manage daily stand-up meetings with your team. Create user stories that capture all required tasks, and include attachments, story points, internal requirements, client requests, and dependencies. Generate individual or bulk tasks and drag them into clear status swim lanes on the Sprint Taskboard. Story points, due dates, and blocked tasks are prominently displayed, making it simple to track high-priority items and assist team members facing blockers.
 
-As Taiga offers robust customization options, you can easily configure and customize epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. To encourage team collaboration and engagement, highlight team member skills and contributions on the unique Team page, such as highlighting a _Bug Hunter_ for issue reporting. In addition, use Taiga's powerful search capabilities to find any type of data across your project.
+As Taiga offers robust customization options, you can easily configure and customize epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. To encourage team collaboration and engagement, highlight team member skills and contributions on the unique team board, such as highlighting a _Bug Hunter_ for issue reporting. In addition, use Taiga's powerful search capabilities to find any type of data across your project.
 
 ---
 
@@ -121,22 +121,9 @@ Create your account for the Taiga Cloud Basic deployment option.
 
 1. To create your Taiga account, go to the [Taiga register account page](https://tree.taiga.io/register).
 
-2. From the [Taiga register account page](https://tree.taiga.io/register):
-
-   1. In the first field, type a **username**.
-   
-   2. In the second field, type your **full name**.
-
-   3. In the third field, type your **email address**.
-
-   4. In the last field, enter a **password**. (It is case sensitive.)
-
-   5. Select the checkbox: **When creating a new account, you agree to your terms of service and privacy policy.**
-
-   6. Select **Sign Up**.
+2. On the [Taiga register account page](https://tree.taiga.io/register), complete the fields.
 
 > 💡 **Tip:** Alternatively, you can log in with GitHub or GitLab.
-
 
 ---
 
@@ -144,7 +131,17 @@ Create your account for the Taiga Cloud Basic deployment option.
 
 ---
 
-After you create an account, you can create your first [project](#create-a-project). 
+|Field             |Description|
+|:-----------------|:-----------------------|
+|Name              |Enter your username.    |
+|Full Name         |Enter your first and last name.|
+|Email             |Enter your email address. |
+|Password          |Enter a unique password. |
+|When creating a new account, you agree to your terms of service and privacy policy.| Select this setting.|
+
+3. Select **Sign Up**.
+
+   After you create an account, you can create your first [project](#create-a-project). 
 
 ## Create a project
 
@@ -179,8 +176,8 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 |Project Type |Description|
 |:-----------------|:-----------------------|
-|Scrum             |Create a Scrum project, which is an iterative and incremental Agile software development methodology for managing product development. Allows you to prioritize and solve your tasks in short time cycles. All work is managed in the product backlog, which contains tasks that are prioritized according to when the work needs to be delivered. Product backlogs are broken down into manageable, specific periods of time called sprints. Each sprint contains specific user stories from the backlog that need to be delivered by the end of that sprint. The project advances as the backlog becomes depleted.    |
-|Kanban            |Create a Kanban project, which is a workflow-based Agile software development methodology for managing product development. Allows you to divide project development into stages. Work is managed on Kanban cards, like index cards or post-it notes, where each card details every task or user story that needs to be completed. The Kanban board is used to track progress by moving each card from one stage to the next.
+|Scrum             |Create a Scrum project, which is an iterative and incremental Agile software development methodology for managing product development. <br>Allows you to prioritize and solve your tasks in short time cycles. All work is managed in the product backlog, which contains tasks that are prioritized according to when the work needs to be delivered. Product backlogs are broken down into manageable, specific periods of time called sprints. Each sprint contains specific user stories from the backlog that need to be delivered by the end of that sprint. The project advances as the backlog becomes depleted.    |
+|Kanban            |Create a Kanban project, which is a workflow-based Agile software development methodology for managing product development. <br>Allows you to divide project development into stages. Work is managed on Kanban cards, like index cards or post-it notes, where each card details every task or user story that needs to be completed. The Kanban board is used to track progress by moving each card from one stage to the next.
 |Duplicate Project |Copy an existing project and modify as required.
 |Import Project    |Import a project from Taiga or other platforms (including Jira, Github, Trello, or Asana).
 
