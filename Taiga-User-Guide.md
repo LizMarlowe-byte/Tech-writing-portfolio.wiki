@@ -1,4 +1,4 @@
-## ℹ️ About This Guide
+## ℹ️ About this guide
 
 I created this user guide for _Taiga_ <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_icon.png" alt="Taiga icon" width="25" />, an open-source project management platform designed for Agile teams, to demonstrate a structured, task-oriented approach that improves clarity and usability beyond the official documentation.
 
@@ -50,12 +50,12 @@ As Taiga offers robust customization options, you can easily configure and custo
 
 ---
 
-![Taiga Overview](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_overview.png "Taiga Overview")
+![Taiga overview](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_overview.png "Taiga overview")
 
 --- 
 
 
-## Taiga Deployment Options
+## Taiga deployment options
 
 When choosing the best deployment option, consider your team’s size, familiarity with Linux and Docker, and the required level of technical support.
 
@@ -88,7 +88,7 @@ There are two main types of deployment options:
 > **Note:** For updated pricing information for all deployment options, see [Taiga's website](https://taiga.io/ "Taiga's website").
 
 
-## Key Features
+## Key features
 
 - **Intuitive project management tool for Agile methodologies**: Organize, track, and prioritize work based on Agile entities using a user-friendly, intuitive user interface.
 - **Daily team stand-up management**: Drag and drop stories and tasks into clear status swim lanes on a Sprint Taskboard or Kanban board.
@@ -98,20 +98,20 @@ There are two main types of deployment options:
 - **Wiki content management**: Add content to a wiki, including documentation, specs, and out-of-the-box project information.
 - **Team collaboration and engagement**: Highlight team member skills and contributions on the unique Team page, such as nominating a _Bug Hunter_ for issue reporting.
 
-## Target Audience
+## Target audience
 
 This guide is designed for project managers who manage work using Agile methodologies, including Scrum and Kanban frameworks.
 
-# Getting Started
+# Getting started
 
 Create your account for the Taiga Cloud Basic deployment option. Then, set up your first project in Taiga.
 
 **Topics**:
 
-* [Create your Account](#create-your-account)
-* [Create a Project](#create-a-project)
+* [Create your account](#create-your-account)
+* [Create a project](#create-a-project)
 
-## Create your Account
+## Create your account
 
 Create your account for the Taiga Cloud Basic deployment option.
 
@@ -146,11 +146,15 @@ Create your account for the Taiga Cloud Basic deployment option.
 
 After you create an account, you can create your first [project](#create-a-project). 
 
-## Create a Project
+## Create a project
 
 Create a _project_, which is the top-level entity in Taiga for organizing your team's work. For example, in a Scrum environment, a project can contain all of your epics, stories, tasks and issues related to a specific software release.
 
 You can create a Scrum or Kanban project. You can also copy an existing project and modify as required, or import a project from Taiga or other platforms (including Jira, Github, Trello, or Asana).
+
+**Before you begin**
+
+[Create your account](#create-your-account)
 
 **Procedure**
 
@@ -158,7 +162,7 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 ---
 
-![Select New Project](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga2.png "Select New Project")
+![Select new project](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga2.png "Select new project")
 
 ---
 
@@ -169,7 +173,7 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 ---
 
-![Create Project](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga3.png "Create Project")
+![Create project](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga3.png "Create project")
 
 ---
 
@@ -186,7 +190,7 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 ---
 
-![Enter Project Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga4.png "Enter Project Details")
+![Enter project details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga4.png "Enter project details")
 
 ---
 
@@ -205,12 +209,12 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 ---
 
-![New Project Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga5.png "New Project Created")
+![New project created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga5.png "New project created")
 
 ---
 
 
-# Defining Project settings
+# Defining project settings
 
 Define specific settings for your project, including updating project details, adding team members to the project, defining role permissions, and customizing specific Taiga attributes.
 
@@ -218,19 +222,19 @@ Define specific settings for your project, including updating project details, a
 
 **Topics**:
 
-* [Update Project details](#update-project-details)
+* [Update project details](#update-project-details)
 * [Add new members](#add-new-members)
 * [Define role permissions](#define-role-permissions)
 * [Create a custom field](#create-a-custom-field)
 * [Add a new issue type](#add-a-new-issue-type)
 
-## Update Project details
+## Update project details
 
 You can update details about a project, including the name, description, logo, project owner, and public/private status. In addition, you can indicate whether you are looking for additional team members, and whether you want to receive feedback from Taiga users about your project. 
 
 **Before you begin**
 
-[Create a Project](#create-a-project)
+[Create a project](#create-a-project)
 
 **Procedure**
 
@@ -244,7 +248,7 @@ You can update details about a project, including the name, description, logo, p
 
 ---
 
-![Update Project Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_settings_1.png "Update Project Details")
+![Update project details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_settings_1.png "Update project details")
 
 ---
 
@@ -291,7 +295,7 @@ Add new members whom you want to contribute to your project. Typically, this inc
 
 ---
 
-![Enter Role for New Member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga9.png "Enter Role for New Member")
+![Enter role for new member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga9.png "Enter role for new member")
 
 ---
 
@@ -299,7 +303,7 @@ Add new members whom you want to contribute to your project. Typically, this inc
 
 ---
 
-![Invite New Member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga10.png "Invite New Member")
+![Invite new member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga10.png "Invite new member")
 
 ---
 
@@ -309,7 +313,7 @@ Add new members whom you want to contribute to your project. Typically, this inc
 
 ---
 
-![Pending Member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga11.png "Pending Member")
+![Pending member](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga11.png "Pending member")
 
 ---
 
@@ -319,7 +323,7 @@ Add new members whom you want to contribute to your project. Typically, this inc
 
 ---
 
-![Active Members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_manage_members.png "Active Members")
+![Active members](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_manage_members.png "Active members")
 
 ---
 
@@ -341,7 +345,7 @@ You can update the default permissions for defined roles (including **Design**, 
 
 ---
 
-![Select Role to Update Permissions](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_permissions1.png "Select Role to Update Permissions")
+![Select role to update permissions](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_permissions1.png "Select role to update permissions")
 
 ---
 
@@ -355,7 +359,7 @@ You can update the default permissions for defined roles (including **Design**, 
 
 ---
 
-![Update Permissions for Role](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_permissions2.png "Update Permissions for Role")
+![Update permissions for role](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_permissions2.png "Update permissions for role")
 
 ---
 
@@ -378,7 +382,7 @@ When creating a new Agile entity in Taiga (such as an epic, user story, or task)
 
 ---
 
-![Select Custom Fields](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields1.png "Select Custom Fields")
+![Select custom fields](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields1.png "Select custom fields")
 
 ---
 
@@ -394,7 +398,7 @@ When creating a new Agile entity in Taiga (such as an epic, user story, or task)
 
 ---
 
-![Save Custom Field](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields3.png "Save Custom Field")
+![Save custom field](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields3.png "Save custom field")
 
 ---
 
@@ -402,7 +406,7 @@ When creating a new Agile entity in Taiga (such as an epic, user story, or task)
 
 ---
 
-![Edit or Delete Custom Field](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields4.png "Edit or Delete Custom Field")
+![Edit or delete custom field](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_custom_fields4.png "Edit or delete custom field")
 
 ---
 
@@ -422,7 +426,7 @@ For example, you might want to add an issue type that is related to work that is
 
 ---
 
-![Select Types](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue_types1.png "Select Types")
+![Select types](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue_types1.png "Select types")
 
 ---
 
@@ -438,17 +442,17 @@ For example, you might want to add an issue type that is related to work that is
 
 ---
 
-![Save Issue Type](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue_types2.png "Save Issue Type")
+![Save issue type](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_issue_types2.png "Save issue type")
 
 ---
 
-# Scrum Project Workflow
+# Scrum project workflow
 
 In Scrum, work typically moves through two main phases: _Backlog Management_ and _Sprint Execution_. During Backlog Management, you prepare and prioritize work by creating and refining your epics, user stories and tasks. During Sprint Execution, you plan sprints, assign stories, and track their progress through to completion.
 
 ---
 
-![Scrum Project Workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_scrum_project_workflow_new.png "Scrum Project Workflow")
+![Scrum project workflow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_scrum_project_workflow_new.png "Scrum project workflow")
 
 ---
 
@@ -463,9 +467,9 @@ The following table summarizes each step in the workflow.
 |5                 |**[Assign user stories to sprints](#assign-stories-to-a-sprint)**   |Sprint Execution        |From the backlog, according to deployment priorities, related work, and development dependencies, determine which user stories should be assigned to upcoming sprints, and assign them accordingly.| For the sprint, _DLogix-S1_, assign the following user stories: _Change UI Labels_, _Create New Filters_, and _Enhance Search_. 
 |6                 |**[Track progress and complete user stories](#track-progress-and-complete-user-stories)**        |Sprint Execution        |During a sprint, track the status of user stories on a sprint taskboard. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status. |One week into the _DLogix-S1_ sprint, the stories, _Change UI Labels_ and _Create New Filters_ are _In Progress_, and _Enhance Search_ has a dependency on another team that is currently being resolved.
 
-# Scrum Backlog Management
+# Scrum backlog management
 
-During Backlog Management, you prepare and prioritize work by creating the key entities you will use to manage work on a daily basis: _epics_, _user stories_, and _tasks_. Managing these entities and following the Scrum workflow helps you organize and prioritize work, with the goal of delivering value within the defined timebox.
+During backlog management, you prepare and prioritize work by creating the key entities you will use to manage work on a daily basis: _epics_, _user stories_, and _tasks_. Managing these entities and following the Scrum workflow helps you organize and prioritize work, with the goal of delivering value within the defined timebox.
 
 **Topics**:
 
@@ -481,7 +485,7 @@ For example, an epic called _User Management Accessibility Redesign_ includes us
 
 **Before you begin**
 
-Review the [Scrum Project Workflow](#scrum-project-workflow)
+Review the [Scrum project workflow](#scrum-project-workflow)
 
 **Procedure**
 
@@ -497,7 +501,7 @@ Review the [Scrum Project Workflow](#scrum-project-workflow)
 
 ---
 
-![Enter Epic Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_epic1.png "Enter Epic Details")
+![Enter epic details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_epic1.png "Enter epic details")
 
 ---
 
@@ -515,7 +519,7 @@ Review the [Scrum Project Workflow](#scrum-project-workflow)
 
 ---
 
-![New Epic Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_epic2.png "New Epic Created")
+![New epic created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_epic2.png "New epic created")
 
 ---
 
@@ -552,7 +556,7 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 ---
 
-![Select Related User Stories from Epic](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "Select Related User Stories from Epic")
+![Select related user stories from epic](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory1.png "Select related user stories from epic")
 
 ---
 
@@ -568,7 +572,7 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 ---
 
-![Enter New Story Details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory2.png "Enter New Story Details")
+![Enter new story details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory2.png "Enter new story details")
 
 ---
 
@@ -579,7 +583,7 @@ The system saves the story under **Related user stories** for the epic.
 
 ---
 
-![New Story Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory3.png "New Story Created")
+![New story created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory3.png "New story created")
 
 ---
 
@@ -621,7 +625,7 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 ---
 
-![Select to Create a New Task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task1.png "Select to Create a New Task")
+![Select to create a new task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task1.png "Select to create a new task")
 
 ---
 
@@ -635,7 +639,7 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 ---
 
-![Select Assigned User](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task2.png "Select Assigned User")
+![Select assigned user](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task2.png "Select assigned user")
 
 ---
 
@@ -643,7 +647,7 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 ---
 
-![Save New Task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task4.png "Save New Task")
+![Save new task](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task4.png "Save new task")
 
 ---
 
@@ -651,7 +655,7 @@ The system saves the new task.
 
 ---
 
-![New Task Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task3.png "New Task Created")
+![New task created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_task3.png "New task created")
 
 ---
 
@@ -659,17 +663,17 @@ The system saves the new task.
 
 ---
 
-![Additional Tasks Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory4.png "Additional Tasks Created")
+![Additional tasks created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_userstory4.png "Additional tasks created")
 
 ---   
 
 **What to do next?**
 
-[Scrum Sprint Execution](#scrum-sprint-execution)
+[Scrum sprint execution](#scrum-sprint-execution)
 
-# Scrum Sprint Execution
+# Scrum sprint execution
 
-During Sprint Execution, you deliver the work that was prepared during Backlog Management. This phase includes planning sprints, assigning prioritized user stories to the sprint backlog, and coordinating daily progress through standups. 
+During sprint execution, you deliver the work that was prepared during backlog management. This phase includes planning sprints, assigning prioritized user stories to the sprint backlog, and coordinating daily progress through standups. 
 
 Teams work collaboratively to complete stories within the sprint’s timebox, resolve blockers, and track progress using task boards or burndown charts. At the end of the sprint, completed work is reviewed and demonstrated, and the team reflects on improvements during the retrospective.
 
@@ -685,17 +689,17 @@ Create a _sprint_, a timeboxed period for completing user stories. Typically, mu
 
 **Before you begin**
 
-Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
+Complete all steps in [Scrum backlog management](#scrum-backlog-management)
 
 **Procedure**
 
 1. On the project page, from the left sidebar, select **Scrum** and **Backlog**.
 
-   The Backlog displays all existing user stories.
+   The backlog displays all existing user stories.
 
 ---
 
-![User Stories in the Backlog](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints1.png "User Stories in the Backlog")
+![User stories in the backlog](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints1.png "User stories in the backlog")
 
 ---  
 
@@ -705,7 +709,7 @@ Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
 
 ---
 
-![Create New Sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints2.png "Create New Sprint")
+![Create new sprint](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints2.png "Create new sprint")
 
 ---  
 
@@ -715,7 +719,7 @@ Complete all steps in [Scrum Backlog Management](#scrum-backlog-management)
 
 ---
 
-![New Sprint Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints3.png "New Sprint Created")
+![New sprint created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_sprints3.png "New sprint created")
 
 --- 
 
