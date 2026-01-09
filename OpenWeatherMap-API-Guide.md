@@ -1032,7 +1032,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`city.coord.lon`|Longitude coordinate of the location.                                               |number|        |
 |`timezone`| Time zone of the location.                                                    |string| Time zone is displayed in relation to UTC time zone (shift in seconds).
 |`cnt`          |Number of days returned in the API response.                                              |integer |      |
-|`list`         |Top-level `list` key whose value is an object containing data about the date and time of the data.                                 |object| |
+|`list`         |Top-level `list` key whose value is an object containing a list of weather data.                                 |object| |
 |`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |string| |Values are in UTC time zone.|
 |`list.temp`| Top-level `temp` key whose value is an object containing data about the temperature.                                     |object|         |
 |`list.temp.day`| Forecasted temperature at 12:00 local time on the specified day.                                  |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). |
@@ -1156,9 +1156,9 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
 |`cnt`        |Number of timestamps returned in the API response.                                          |integer| For example, if `cnt`= 24, 24 timestamps, or historical hourly data for 24 hours (1 day), are returned in the response.     |
-|`list`    |Top-level `list` key.                                                                           |string|      |
+|`list`    |Top-level `list` key whose value is an object containing a list of weather data.                                                                           |object|      |
 |`dt`    |Timestamp (date and time) of the historical data.                                                 |string| |Values are in UTC time zone.|
-|`main`| Top-level `temperature` key.                                                                       |string|         |
+|`main`| Top-level `temperature` key whose value is an object containing temperature data.                                                                       |object|         |
 |`main.temp`| Temperature of the location for the specified timestamp.                                      |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
 |`main.feels_like`| Temperature of the location for the specified timestamp. This temperature parameter accounts for the human perception of weather.                       |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
 |`main.pressure`| Atmospheric pressure at sea level for the specified timestamp.                           |number|          |
@@ -1167,18 +1167,18 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |`main.temp.max`| Maximum temperature of the location for the specified timestamp.                         |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).          |    
 |`main.sea_level`| Atmospheric pressure at sea level for the specified timestamp.                          |number|          |
 |`main.grnd_level`| Atmospheric pressure at ground level for the specified timestamp.                      |number|          |
-|`wind`| Top-level `wind` key.                                                                             |string|                  |
+|`wind`| Top-level `wind` key whose value is an object containing data about the wind conditions.                                                                             |object|                  |
 |`wind.speed`| Wind speed for the specified timestamp.                                                     |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`wind.deg`| Wind direction for the specified timestamp.                                                   |number| Value is in meteorological degrees.|
-|`clouds`| Top-level `clouds` key.                                                                         |string|
+|`clouds`| Top-level `clouds` key whose value is an object containing data about the cloud conditions.                                                                         |object|
 |`clouds.all`| Percentage of cloudiness for the specified timestamp.                                       |number|
-|`rain`| Top-level `rain` key.                                                                                |string|
+|`rain`| Top-level `rain` key whose value is an object containing data about the rain.                                                                                |object|
 |`rain.1h`| Volume of precipitation for the last hour for the specified timestamp.                         |number| Unit of measurement is **mm/h**.|
 |`rain.3h`| Volume of precipitation for the last 3 hours for the specified timestamp.                      |number| Unit of measurement is **mm/h**.|
 |`snow`| Top-level `snow` key.                                                                             |string|
 |`snow.1h`| Volume of snow for the last hour for the specified timestamp.                         |number| Unit of measurement is **mm/h**.|
 |`snow.3h`| Volume of snow for the last 3 hours for the specified timestamp.                      |number| Unit of measurement is **mm/h**.|
-|`weather`      |Top-level `weather` key.                                                                 |string  |      |
+|`weather`      |Top-level `weather` key whose value is an object containing weather data.                                                                 |object|      |
 |`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
@@ -1314,10 +1314,10 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
-|`result`       |Top-level `result` key.                                                                   |string|        |
+|`result`       |Top-level `result` key whose value is an object containing weather data results.                                                                   |object|        |
 |`result.month` |Number of the month for which you want to retrieve the statistical data.                  |integer|For example, to retrieve data for January, the value is **1**.      |
 |`result.day`   |Number of the day in the month for which you want to retrieve the statistical data.       |integer|For example, to retrieve data for the 14th day of the month, the value is **14**.         |
-|`result.temp`  |Top-level `temp` key.                                                                     |string|        |
+|`result.temp`  |Top-level `temp` key whose value is an object containing temperature data.                                                                     |object|        |
 |`result.temp.record_min`|Absolute minimum temperature on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
 |`result.temp.record_max`|Absolute maximum temperature on this date based on all historical measurements.  |number| Value is in the **Kelvin** unit of measurement.|
 |`result.temp.average_min`|Average of all minimum temperature values for this date.                        |number| Value is in the **Kelvin** unit of measurement.|
@@ -1328,7 +1328,7 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 |`result.temp.p75`| Third quartile value of the temperature.                                                            |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
 |`result.temp.st_dev`| Standard deviation of the temperature.                                                           |number| For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
 |`result.temp.num`| Number of measurements.                                                                             |number|                 |
-|`result.pressure`  |Top-level `pressure` key.                                                                          |string|        |
+|`result.pressure`  |Top-level `pressure` key whose value is an object containing data about pressure.                                                                          |object|        |
 |`result.pressure.min`|Absolute minimum pressure on this date based on all historical measurements.  |number| Value is in the **hPa (hectopascal)** unit of measurement.|
 |`result.pressure.max`|Absolute maximum pressure on this date based on all historical measurements.  |number| Value is in the **hPa (hectopascal)** unit of measurement.|
 |`result.pressure.median` | Median value of the pressure for this date.                              |number| Value is in the **hPa (hectopascal)** unit of measurement. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
@@ -1337,7 +1337,7 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 |`result.pressure.p75`|Third quartile value of the pressure.                                                            |number| Value is in the **hPa (hectopascal)** unit of measurement. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
 |`result.pressure.st_dev`| Standard deviation of the pressure.                                                           |number| Value is in the **hPa (hectopascal)** unit of measurement.For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
 |`result.pressure.num`| Number of measurements.                                                                          |number|                    |
-|`result.humidity`  |Top-level `humidity` key.                                                                          |string|        |
+|`result.humidity`  |Top-level `humidity` key whose value is an object containing data about the humidity.                                                                          |object|        |
 |`result.humidity.min`|Absolute minimum percentage of humidity on this date based on all historical measurements.  |number|                |
 |`result.humidity.max`|Absolute maximum percentage of humidity on this date based on all historical measurements.  |number|                |
 |`result.humidity.median` | Median value percentage of humidity for this date.                                     |number| For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
@@ -1346,7 +1346,7 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 |`result.humidity.p75`| Third quartile value of the humidity percentage.                                             |number| For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
 |`result.humidity.st_dev`| Standard deviation of the humidity percentage.                                            |number| For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
 |`result.humidity.num`| Number of measurements.                                                                          |number|                    |
-|`result.wind`  |Top-level `wind` key.                                                                          |string|        |
+|`result.wind`  |Top-level `wind` key whose value is an object containing data about the wind conditions.                                                                          |object|        |
 |`result.wind.min`|Absolute minimum wind speed on this date based on all historical measurements.  |number| The unit of measurement is **meters per seconds**.|
 |`result.wind.max`|Absolute maximum wind speed on this date based on all historical measurements.  |number| The unit of measurement is **meters per seconds**.|
 |`result.wind.median` | Median value of the wind speed for this date.                                                 |number| The unit of measurement is **meters per seconds**. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
@@ -1355,7 +1355,7 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 |`result.wind.p75`| Third quartile value of the wind speed.                                                            |number| The unit of measurement is **meters per seconds**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
 |`result.wind.st_dev`| Standard deviation of the wind speed.                                                           |number| The unit of measurement is **meters per seconds**. For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
 |`result.wind.num`| Number of measurements. 
-|`result.precipitation`  |Top-level `precipitation` key.                                                                          |string|        |
+|`result.precipitation`  |Top-level `precipitation` key whose value is an object containing data about precipitation.                                                                          |object|        |
 |`result.precipitation.min`|Absolute minimum precipitation on this date based on all historical measurements.  |number| The unit of measurement is **mm**.|
 |`result.precipitation.max`|Absolute maximum precipitation on this date based on all historical measurements.  |number| The unit of measurement is **mm**.|
 |`result.precipitation.median` | Median value of the wind speed for this date.                                 |number| The unit of measurement is **mm**. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
