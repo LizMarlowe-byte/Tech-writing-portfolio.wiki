@@ -26,12 +26,12 @@ With extensive experience in developer documentation and a passion for weather f
 1. [Overview](#overview)
 2. [Base URL](#base-url)
 3. [Authentication](#authentication)
-4. [Rate Limits](#rate-limits)
-5. [HTTP Status and Error Codes](#http-status-and-error-codes)
+4. [Rate limits](#rate-limits)
+5. [HTTP status and error codes](#http-status-and-error-codes)
 6. [Pagination](#pagination)
-7. [Getting Started](#getting-started)
-8. [Tutorial: Get Current Weather for a City](#tutorial-get-current-weather-for-a-city)
-9. [API Reference](#api-reference)
+7. [Getting started](#getting-started)
+8. [Tutorial: Get current weather for a city](#tutorial-get-current-weather-for-a-city)
+9. [API reference](#api-reference)
 
 ---
 
@@ -39,7 +39,7 @@ With extensive experience in developer documentation and a passion for weather f
 
 The _OpenWeatherMap_ API is a weather data service that provides access to comprehensive data sourced from global and local models, satellites, radars, and weather stations. Developers can use the API to retrieve current weather conditions, hourly and daily forecasts, historical data, and bulk weather information for multiple locations worldwide.
 
-## Common Use Cases
+## Common use cases
 
 - Build real-time weather dashboards for websites or applications.
 - Check weather forecasts for outdoor events and trigger contingency plans for extreme conditions.
@@ -48,7 +48,7 @@ The _OpenWeatherMap_ API is a weather data service that provides access to compr
 - Adjust energy consumption based on temperature trends.
 - Send emergency alerts for severe weather conditions, such as storms, hurricanes, and floods.
 
-## Technical Details
+## Technical details
 
 - Organized around REST principles with resource-oriented URLs.
 - Supports JSON by default, with optional XML and HTML formats.
@@ -98,7 +98,7 @@ Where **appid=<YOUR_API_KEY>** is your dedicated API key.
 
 ---
 
-# Rate Limits
+# Rate limits
 
 A rate limit is the number of requests the API can receive in a specific time period. Rate limiting ensures efficient API performance and prevents abuse. Once the limit is reached, API requests from the client will fail.
 
@@ -117,11 +117,11 @@ Each tier offers specific rate limits and monthly quotas for API calls:
 |Enterprise     |200,000 calls/minute    |5 billion calls  |
 
 
-## Handling 429 Errors (Too Many Requests)
+## Handling 429 errors (Too Many Requests)
 
 If your application exceeds per‑minute or daily quotas, the API responds with an HTTP 429 error response. Implement exponential backoff and honor the `Retry-After` header (when available). Consider caching frequently requested data and batching requests. In addition, select a subscription tier aligned with your expected load. If repeated 429s occur, reduce call frequency or upgrade your plan.
 
-### Example: 429 Error Response
+### Example: 429 error response
 
 ```
 import time
@@ -171,11 +171,11 @@ except Exception as e:
 ```
 ---
 
-# HTTP Status and Error Codes
+# HTTP status and error codes
 
 Errors and statuses are returned with appropriate HTTP status codes and a structured JSON body.
 
-## Example: JSON Error Response
+## Example: JSON error response
 
 ```json
 {
@@ -190,7 +190,7 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 }
 ```
 
-## Common HTTP Status Codes
+## Common HTTP status codes
 
 |Code           |Description|When It Occurs|
 |:--------------|:----------|:-------------|
@@ -213,7 +213,7 @@ Pagination allows you to retrieve large sets of data in smaller, manageable chun
 
 Unlike many APIs, OpenWeatherMap does _not_ support traditional pagination mechanisms, such as `limit`, `offset`, or `page` parameters. Instead, it provides a simple way to control the number of results returned using the `cnt` parameter on certain endpoints.
 
-## How `cnt` Works
+## How `cnt` works
 
 The `cnt` parameter specifies the maximum number of data points to return in the response. 
 
@@ -231,16 +231,16 @@ GET https://api.openweathermap.org/data/2.5/forecast/hourly?q=London&cnt=24&appi
 > **Note:** `cnt` only limits the number of results. It does _not_ provide true pagination (such as page numbers or offsets). To retrieve additional data, you must send separate requests with different parameters.
 ---
 
-# Getting Started
+# Getting started
 
 Create an account, which generates your API key. You can create additional API keys on your account page, and edit, delete, or deactivate your keys.
 
 **Topics**:
 
-- [Create an Account](#create-an-account)
-- [Create More API Keys](#create-more-api-keys)
+- [Create an account](#create-an-account)
+- [Create more API keys](#create-more-api-keys)
 
-## Create an Account
+## Create an account
 
 To get started using the OpenWeatherMap API, create an account. Once your account is created, the system generates your default API key.
 
@@ -262,14 +262,14 @@ To get started using the OpenWeatherMap API, create an account. Once your accoun
 
 ---
 
-![OpenWeatherMap Account Page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_1.png "OpenWeatherMap Account Page")
+![OpenWeatherMap account page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_1.png "OpenWeatherMap account page")
 
 ---
 
 > **Note:** Always make sure to use your API key in every API call.
 
 
-## Create More API Keys
+## Create more API keys
 
 When you created your account, the OpenWeatherMap API generated a default API key for you. If needed, you can create additional API keys.
 
@@ -285,11 +285,11 @@ When you created your account, the OpenWeatherMap API generated a default API ke
 
 ---
 
-![Add API Key](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_2a.png "Add API Key")
+![Add API key](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_2a.png "Add API key")
 
 ---
 
-# Tutorial: Get Current Weather for a City
+# Tutorial: Get current weather for a city
 
 This tutorial describes how to retrieve the current weather for a specific city. It involves using your API key and testing it with curl (Client URL) to verify that the OpenWeatherMap API returns a valid response.
 
@@ -304,11 +304,11 @@ This tutorial describes how to retrieve the current weather for a specific city.
    - For _macOS/Linux_, it is usually pre-installed. 
    - For _Windows_, [download and install curl](https://curl.se/windows/) or use Git Bash.
 
-## Step 1: Copy Your API Key
+## Step 1: Copy your API key
 
 From your [account page](https://home.openweathermap.org/api_keys), copy your API key. You will need this key for all API requests.
 
-## Step 2: Get Geographic Coordinates of a Location
+## Step 2: Get geographic coordinates of a location
 
 To retrieve any type of weather data, the OpenWeatherMap API requires that you specify the location by geographic coordinates (latitude and longitude) and not by location name. 
 
@@ -322,7 +322,7 @@ http://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{country
 
 ```
 
-**Query Parameters**
+**Query parameters**
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
@@ -331,7 +331,7 @@ http://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{country
 |`appid`      |Your unique API key, which you can access on your account page.                          |string|optional|
 
 
-**Sample Request**
+**Sample request**
 
 For example, to retrieve the geographic coordinates for the city of London in England, run the following request:
 
@@ -372,7 +372,7 @@ Based on this response, the geographic coordinates for London, England are: `lat
 
 > **Note:** This sample shows a subset of the full response. The actual response includes additional objects for the specified range.
 
-## Step 2: Retrieve Current Weather Data for London, England
+## Step 3: Retrieve current weather data for London, England
 
 Now that you know the geographic coordinates you need, run another API request that specifies retrieving the current weather for London, England.
 
@@ -390,7 +390,7 @@ Where the query parameters are:
 - `lon`: Longitude coordinate of the location.
 - `appid=<YOUR_API_KEY>`: Your unique API key.
 
-## Step 3: Verify a Successful Response
+## Step 4: Verify a successful response
 
 A successful response returns a 200 HTTP status code and JSON objects containing the current weather for London (using the geographic coordinates).
 
@@ -418,11 +418,11 @@ If you get a similar response, you're all set up with the OpenWeatherMap API.
 
 > **Note:** For more information about the JSON objects in the API response, see [API Reference](#api-reference).
 
-# API Reference
+# API reference
 
 The OpenWeatherMap API is designed to help developers integrate weather-based data into applications by providing clear examples, endpoint details, and request/response formats.
 
-## API Reference Overview
+## API reference overview
 
 The API Reference provides curated examples of OpenWeatherMap API endpoints for portfolio purposes. Endpoints are grouped by resource type for easier navigation.
 
@@ -441,7 +441,7 @@ Each endpoint includes the following data:
 
 The OpenWeatherMap API does _not_ require headers in the API requests.
 
-### Error Responses
+### Error responses
 
 All endpoints return errors in a consistent JSON format when something goes wrong. The response includes an error object with four fields:
 
@@ -467,7 +467,7 @@ For example:
 
 For more information, see [HTTP Status and Error Codes](#http-status-and-error-codes).
 
-### HTTP Methods in OpenWeatherMap 
+### HTTP methods in OpenWeatherMap 
 
 All OpenWeatherMap API endpoints are designed for data retrieval _only_, so they use **HTTP GET** requests by default. There are no POST, PUT, or DELETE methods because the API does _not_ allow creating, updating, or deleting resources—only retrieving weather data.
 
@@ -487,7 +487,7 @@ curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOU
 
 ```
 
-### Resource Groups and Endpoints
+### Resource groups and endpoints
 
 The following table summarizes the resource groups and their associated endpoints included in this guide:
 
@@ -504,17 +504,17 @@ The following table summarizes the resource groups and their associated endpoint
 |                                 |             |**[Get Forecasted Weather Data in Bulk](#get-forecasted-weather-data-in-bulk)**|Retrieves and downloads up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States.|
 |                                 |             |**[Get 7-day Archived Weather Data in Bulk](#get-7-day-archived-weather-data-in-bulk)**|Retrieves and downloads updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States.
 
-## Current and Forecast Weather Data 🌤 
+## Current and forecast weather data 🌤 
 
 Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.
 
 ### Endpoints
 
-- [Get Current Weather Data](#get-current-weather-data)
-- [Get Hourly Forecast Data](#get-hourly-forecast-data)
-- [Get Daily Forecast Data](#get-daily-forecast-data)
+- [Get current weather data](#get-current-weather-data)
+- [Get hourly forecast data](#get-hourly-forecast-data)
+- [Get daily forecast data](#get-daily-forecast-data)
 
-### Get Current Weather Data
+### Get current weather data
 
 Retrieves current weather data for any location on the globe. The data is collected and processed from different sources, such as global and local weather models, satellites, radars, and a vast network of weather stations. Data is available in JSON, XML, or HTML formats.
 
@@ -526,7 +526,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://api.openweathermap.org/data/2.5/weather
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -534,7 +534,7 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
@@ -546,14 +546,14 @@ https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API k
 |`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.
 
 
-### Request Example
+### Request example
 
 ```
 https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API key}
 
 ```
 
-### Response Example
+### Response example
 
 ```
 
@@ -595,7 +595,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 
 ```              
 
-### Response Elements
+### Response elements
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
@@ -625,7 +625,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`clouds`| Top-level `clouds` key.                                                                            |string|
 |`clouds.all`| Current percentage of cloudiness.                                                            |number|
                                             
-## Get Hourly Forecast Data
+## Get hourly forecast data
 
 Retrieves hourly forecast data for any location on the globe. You can retrieve weather forecast data for up to 4 days in advance for every hour during the specified time period. Response data is available in JSON or XML formats.
 
@@ -637,7 +637,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://api.openweathermap.org/data/2.5/forecast/hourly
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -645,7 +645,7 @@ https://api.openweathermap.org/data/2.5/forecast/hourly?lat={lat}&lon={lon}&appi
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
@@ -657,14 +657,14 @@ https://api.openweathermap.org/data/2.5/forecast/hourly?lat={lat}&lon={lon}&appi
 |`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.          |
 
 
-### Request Example
+### Request example
 
 ```
 https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appid={API key}
 
 ```
 
-### Response Example
+### Response example
 
 ```
                     
@@ -827,7 +827,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
                                       
 ```              
 
-### Response Elements
+### Response elements
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
@@ -865,7 +865,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone.|
 
 
-## Get Daily Forecast Data
+## Get daily forecast data
 
 Retrieves daily forecast data for any location on the globe. You can retrieve weather forecast data for up to 16 days in advance. Response data is available in JSON or XML formats.
 
@@ -877,7 +877,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://api.openweathermap.org/data/2.5/forecast/daily
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -885,7 +885,7 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat={lat}&lon={lon}&appid
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
@@ -898,14 +898,14 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat={lat}&lon={lon}&appid
 |`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.          |
 
 
-### Request Example
+### Request example
 
 ```
 https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid={API key}&units=metric&lang=en&cnt=10
 
 ```
 
-### Response Example
+### Response example
 
 ```
                  
@@ -1022,7 +1022,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
                                                                         
 ```              
 
-### Response Elements
+### Response elements
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
@@ -1061,18 +1061,18 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`list.snow`| Forecasted volume of snow on the specified day.                         |number| Unit of measurement is **mm/h**.|
 |`list.pop`| Probability of precipitation on the specified day.                       |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation for the specified day.
 
-## Historical Weather Data 🕰 
+## Historical weather data 🕰 
 
 Endpoints related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific time period in the past.
 
 ### Endpoints
 
-- [Get Hourly Historical Weather Data](#get-hourly-historical-weather-data)
-- [Get Aggregated Annual Statistical Weather Data](#get-aggregated-annual-statistical-weather-data)
-- [Get Accumulated Temperature Data](#get-accumulated-temperature-data)
-- [Get Accumulated Precipitation Data](#get-accumulated-precipitation-data)
+- [Get hourly historical weather data](#get-hourly-historical-weather-data)
+- [Get aggregated annual statistical weather data](#get-aggregated-annual-statistical-weather-data)
+- [Get accumulated temperature data](#get-accumulated-temperature-data)
+- [Get accumulated precipitation data](#get-accumulated-precipitation-data)
 
-### Get Hourly Historical Weather Data
+### Get hourly historical weather data
 
 Retrieves hourly historical weather data for any location on the globe. You can also download this data in JSON or CSV formats - see the [History Bulk](https://openweathermap.org/history-bulk) and the [History Forecast Bulk](https://openweathermap.org/api/history-forecast-bulk) APIs. 
 
@@ -1084,7 +1084,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://history.openweathermap.org/data/2.5/history/city
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -1092,7 +1092,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat={lat}&lon={lon}&app
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
@@ -1105,14 +1105,14 @@ https://history.openweathermap.org/data/2.5/history/city?lat={lat}&lon={lon}&app
 |`cnt`         |Number of timestamps returned in the API response.                                    |string|optional|Displays one item of data per hour. Can be used instead of the parameter, `end`.
 
 
-### Request Example
+### Request example
 
 ```
 https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&appid={API key}
 
 ```
 
-### Response Example
+### Response example
 
 ```                   
 {
@@ -1151,7 +1151,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 
 ```              
 
-### Response Elements
+### Response elements
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
@@ -1184,7 +1184,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
 |`weather icon`|ID of the weather icon.|number|          |
 
-### Get Aggregated Annual Statistical Weather Data
+### Get aggregated annual statistical weather data
 
 Retrieves aggregated statistical data for a specific location in the current year. This is useful when analyzing climate indicators and formulating a statistical approach to weather forecasting. 
 
@@ -1209,7 +1209,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://history.openweathermap.org/data/2.5/aggregated/year
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -1217,7 +1217,7 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat={lat}&lon={lon}&
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------| 
@@ -1225,14 +1225,14 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat={lat}&lon={lon}&
 |`lon`          |Longitude coordinate of the location.|number|required|                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
 
-### Request Example
+### Request example
 
 ```
 https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid={API key}
 
 ```
 
-### Response Example
+### Response example
 
 ```                   
                      
@@ -1310,7 +1310,7 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
                                       
 ```              
 
-### Response Elements
+### Response elements
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
@@ -1366,7 +1366,7 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 |`result.precipitation.num`| Number of measurements.                                                                             |number|            |
 
 
-### Get Accumulated Temperature Data
+### Get accumulated temperature data
 
 Retrieves accumulated temperature data for a specific location within a specified date range. Accumulated _temperature_ is the sum, measured in degrees, by which the actual air temperature rises above or falls below a threshold level during the specified date range. 
 
@@ -1378,7 +1378,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://history.openweathermap.org/data/2.5/history/accumulated_temperature
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -1386,7 +1386,7 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
@@ -1397,7 +1397,7 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 |`end`          |End date until which you want to retrieve data.                                                    |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        |
 |`threshold`    |Minimum temperature by which to retrieve accumulated temperature data.            |number|optional| All values smaller than the set value for `threshold` are _not_ included in the accumulated temperature data.       |
 
-### Request Example
+### Request example
 
 ```
 
@@ -1405,7 +1405,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 
 ```
 
-### Response Example
+### Response example
 
 ```                   
               
@@ -1418,7 +1418,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 ```     
 > **Note:** This sample shows a subset of the full response. The actual response includes additional objects for the specified range.        
 
-### Response Elements
+### Response elements
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
@@ -1426,7 +1426,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=5
 |`temp`         |Temperature based on accumulated indicators on the specified date.                        |number  |The unit of measurement is **Kelvin**.|
 |`count`        |Number of data measurements used in the accumulation of this data.                        |integer|               |
 
-### Get Accumulated Precipitation Data
+### Get accumulated precipitation data
 
 Retrieves accumulated precipitation for a specific location within a specified date range. Accumulated _precipitation_ is the sum, measured in millimeters, of daily precipitation during the specified date range.
 
@@ -1438,7 +1438,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://history.openweathermap.org/data/2.5/history/accumulated_precipitation
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -1446,7 +1446,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
@@ -1456,14 +1456,14 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 |`start`        |Start date from which you want to retrieve data.                                         |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        
 |`end`          |End date until which you want to retrieve data.                                          |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        
 
-### Request Example
+### Request example
 
 ```
 http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat=51.51&lon=-0.12&start=1586853378&end=1589445367&appid={API key}
 
 ```
 
-### Response Example
+### Response example
 
 ```                                       
 {
@@ -1475,7 +1475,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 ```    
 > **Note:** This sample shows a subset of the full response. The actual response includes additional objects for the specified range.        
 
-### Response Elements
+### Response elements
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
@@ -1485,7 +1485,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 
 > The `threshold` parameter is _not_ used. The whole amount of precipitation data is provided for a specific period.
 
-## Bulk Download of Weather Data 📦 
+## Bulk download of weather data 📦 
 
 Endpoints related to retrieving and downloading up-to-date current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.
 
@@ -1495,7 +1495,7 @@ Endpoints related to retrieving and downloading up-to-date current, forecasted, 
 - [Get Forecasted Weather Data in Bulk](#get-forecasted-weather-data-in-bulk)
 - [Get 7-day Archived Weather Data in Bulk](#get-7-day-archived-weather-data-in-bulk)
 
-### Get Current Weather Data in Bulk
+### Get current weather data in bulk
 
 Retrieves and download updated current weather data for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
 
@@ -1507,7 +1507,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -1515,14 +1515,14 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
 |`{BULK_FILE-NAME}`|Filename of the file that contains current weather data for the bulk list of locations you want. |number|required|For the list of files, see [Current weather bulks](https://openweathermap.org/bulk#bulk_current).   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
-### Request Example
+### Request example
 
 ```
 
@@ -1530,7 +1530,7 @@ https://bulk.openweathermap.org/snapshot/weather_14.json.gz?appid={API key}
 
 ```
 
-### Download the Bulk File
+### Download the bulk file
 
 1. As described in [Request Syntax](#request-syntax), construct the API request:
 
@@ -1557,7 +1557,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains curr
 3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
    Weather data is updated in these files on a regular basis.
 
-### Get Forecasted Weather Data in Bulk
+### Get forecasted weather data in bulk
 
 Retrieves and download up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
 
@@ -1569,7 +1569,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -1577,14 +1577,14 @@ https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
 |`{BULK_FILE-NAME}`|Filename of the file that contains forecasted weather data for the bulk list of locations you want. |number|required|For the list of files, see [Forecast bulks](https://openweathermap.org/bulk#forecasts).   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
-### Request Example
+### Request example
 
 ```
 
@@ -1592,7 +1592,7 @@ https://bulk.openweathermap.org/snapshot/hourly1h_zip.eu.json.gz?appid={API key}
 
 ```
 
-### Download the Bulk File
+### Download the bulk file
 
 1. As described in [Request Syntax](#request-syntax), construct the API request:
 
@@ -1619,7 +1619,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains fore
 3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
    Weather data is updated in these files on a regular basis.
 
-### Get 7-day Archived Weather Data in Bulk
+### Get 7-day archived weather data in bulk
 
 Retrieves and download updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
 
@@ -1631,7 +1631,7 @@ GET (see [HTTP Methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 https://bulk.openweathermap.org/archive/{BULK_FILE_NAME}
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -1639,14 +1639,14 @@ https://bulk.openweathermap.org/archive/{BULK_FILE_NAME}?appid={API key}
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description                                                                              |Type  |Required|Notes
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------| 
 |`{BULK_FILE-NAME}`|Filename of the file that contains archived weather data for the bulk list of locations you want. |number|required|For the list of files, see [7-day archive of current and forecast weather bulks files](https://openweathermap.org/bulk#bulk_archive).   |                                                                         
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
 
-### Request Example
+### Request example
 
 ```
 
@@ -1654,7 +1654,7 @@ https://bulk.openweathermap.org/archive/weather_zip_uk_011020_2000.csv.gz?appid=
 
 ```
 
-### Download the Bulk File
+### Download the bulk file
 
 1. As described in [Request Syntax](#request-syntax), construct the API request:
 
