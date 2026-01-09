@@ -587,7 +587,7 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 ---
 
-![Add story details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_storydetails.png "Add story details")
+![Add story details](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_storydetails_updated.png "Add story details")
 
 ---
 
