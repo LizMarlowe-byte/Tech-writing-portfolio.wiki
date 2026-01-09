@@ -649,15 +649,7 @@ Create a group to manage user permissions for multiple users simultaneously.
 
 3. From **Groups**, select **Create group**.
 
-4. From the **Create group** screen:
-
-   1. In the **Group name** field, type the name of the group. For example: **Core Engineering Team**.
-
-   2. In the **Group description** field, type a description for the group. For example: **Developers working on the core features for the NovaBuild release.**
-
-   3. In the **Add group members** field, search for and enter the members you want to add to the group. (You can also add members at a later time.)
-
-   4. Select **Create**.
+4. On the **Create group** screen, complete the fields.
 
 ---
 
@@ -665,7 +657,15 @@ Create a group to manage user permissions for multiple users simultaneously.
 
 ---
 
-On the **Manage Group** screen, the system displays the group.
+|Field          |Description|
+|:--------------|:----------| 
+|Group name     |Enter the name of the group. For example: **Core Engineering Team**.|
+|Group description| Enter a description for the group. For example: **Developers working on the core features for the NovaBuild release.**|
+|Add group members|Search for and enter the members you want to add to the group. (You can also add members at a later time.)|
+
+5. Select **Create**.
+
+   On the **Manage Group** screen, the system displays the group.
 
 ---
 
@@ -713,23 +713,11 @@ Instead of adding _individual_ members to a space, you can add _groups_. Assign 
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space for which you want to grant group access.
+3. On the **Spaces** screen, select the space for which you want to grant group access.
 
 4. From the **Members** tab, select **Add space members**.
 
-5. From the **Add space members** screen:
-
-   1. From the **Add members** field, search for and select the group to which you want to grant access to the space.
- 
-   2. From the **Select role** field, select one of the following permission levels:
-
-      - **Full access**: Has administrative access to all space settings and pages, and full editing privileges.
-
-      - **Can edit**: Can create and edit pages in the space, but _cannot_ access space settings.
-
-      - **Can view**: Can view all page content but _cannot_ edit any content.
-
-   3. Select **Add**.
+5. On the **Add space members** screen, complete the fields.
 
 ---
 
@@ -737,7 +725,14 @@ Instead of adding _individual_ members to a space, you can add _groups_. Assign 
 
 ---
 
-  The system adds the group as a member to the space.
+|Field          |Description|
+|:--------------|:----------| 
+|Add members    |Search for and select the group to which you want to grant access to the space.|
+|Select role    |Select one of the following permission levels:<ul><li>**Full access**: Has administrative access to all space settings and pages, and full editing privileges.</li><li>**Can edit**: Can create and edit pages in the space, but _cannot_ access space settings.</li><li>**Can view**: Can view all page content but _cannot_ edit any content.</li></ul>
+
+6. Select **Add**.
+   
+   The system adds the group as a member to the space.
 
 ---
 
