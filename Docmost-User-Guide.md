@@ -116,7 +116,7 @@ Set up your account for Docmost, which provides you with web-based, thin client 
 
 1. To create your workspace, go to the [Create workspace](https://app.docmost.com/create?utm_medium=installation) screen.
 
-2. From the **Create workspace** screen, do one of the following:
+2. On the **Create workspace** screen, do one of the following:
 
     * Select **Signup with Google** and select an existing Google account.
 
@@ -150,7 +150,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-2. From the **My Profile** page, update or set any relevant fields.
+2. On the **My Profile** page, update or set any relevant fields.
 
 ---
 
@@ -173,7 +173,7 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-4. From the **My Preferences** page, complete the fields.
+4. On the **My Preferences** page, complete the fields.
 
 ---
 
@@ -215,7 +215,7 @@ Customize the default workspace according to your needs. You can change the icon
 
 ---
 
-2. From the **General** screen, complete the fields.
+2. On the **General** screen, complete the fields.
 
 ---
 
@@ -255,9 +255,9 @@ Invite people to collaborate in your workspace. Assign the invited members to ei
 
 > 💡 **Tip:** Alternatively, from the left pane, under **Settings** and **Workspace**, select **Members**.
 
-2. From the **Members** page, select **Invite members**.
+2. On the **Members** page, select **Invite members**.
 
-3. From the **Invite new members** screen, complete the fields.
+3. On the **Invite new members** screen, complete the fields.
 
 ---
 
@@ -277,7 +277,7 @@ Invite people to collaborate in your workspace. Assign the invited members to ei
 
    The system sends an email invite to all valid email addresses.
 
-5. From the **Members** page, on the **Pending** tab, view all invited members who still need to accept their invitation.
+5. On the **Members** page, on the **Pending** tab, view all invited members who still need to accept their invitation.
 
 ---
 
@@ -294,7 +294,7 @@ Invite people to collaborate in your workspace. Assign the invited members to ei
 
 
 
- 6. From the **Members** page, on the **Members** tab, view all invited members who have accepted their invitation.
+ 6. On the **Members** page, on the **Members** tab, view all invited members who have accepted their invitation.
 
 ---
 
@@ -401,7 +401,7 @@ Within your workspace, create a new space to group together documents, permissio
 
 3. From the **Spaces** screen, select **Create space**.
 
-4. From the **Create space** screen, complete the fields.
+4. On the **Create space** screen, complete the fields.
 
 ---
 
@@ -411,9 +411,9 @@ Within your workspace, create a new space to group together documents, permissio
 
 |Field          |Description|
 |:--------------|:----------| 
-|Space name     |Type the name of the space. For example: **Human Resources**.|
-|Space slug     |Type the slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.|
-|Space description |Type the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**|
+|Space name     |Enter the name of the space. For example: **Human Resources**.|
+|Space slug     |Enter the slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.|
+|Space description |Enter the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**|
 
 5. Select **Create**.
 
@@ -435,7 +435,7 @@ After creating a space, you can easily edit the settings of a space.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space for which you want to edit settings.
+3. On the **Spaces** screen, select the space for which you want to edit settings.
 
 ---
 
@@ -443,7 +443,7 @@ After creating a space, you can easily edit the settings of a space.
 
 ---
 
-4. From the following screen, select the **Settings** tab.
+4. On the following screen, select the **Settings** tab.
 
 5. From **Settings**, update the **Icon**, **Name**, **Slug**, or **Description** fields. 
 
@@ -473,7 +473,7 @@ Add individual members to a space for collaboration. Set specific permission lev
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space for which you want to add members.
+3. On the **Spaces** screen, select the space for which you want to add members.
 
 ---
 
@@ -515,7 +515,7 @@ You can remove a member from a space.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space from which you want to remove a member.
+3. On the **Spaces** screen, select the space from which you want to remove a member.
 
 ---
 
@@ -548,7 +548,7 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
-3. From the **Spaces** screen, select the space you want to export.
+3. On the **Spaces** screen, select the space you want to export.
 
 ---
 
@@ -566,23 +566,22 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 
 ---
 
-6. From the **Export space** screen:
-
-   1. From the **Format** drop-down list, select the format in which you want to export the space: either **Markdown** or **HTML**.
-
-   2. To include all attachments in the space in the exported file, move the toggle for **Include attachments** to the **On** position.
-
-   3. Select **Export**.
+6. On the **Export space** screen, complete the fields.
 
 ---
-
 
 ![Select Export Space options](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost30a.png "Select Export Space options")
 
-
 ---
 
-7. Save the .zip file locally.
+|Field          |Description|
+|:--------------|:----------| 
+|Format         |Select the format in which you want to export the space: either **Markdown** or **HTML**.|
+|Include attachments |To include all attachments in the space in the exported file, move the toggle to the **On** position.|
+
+7. Select **Export**.
+
+8. Save the .zip file locally.
 
    Your exported file has been saved successfully.
 
