@@ -616,9 +616,9 @@ For example:
 
 The Spotify Web API Reference is designed to help developers integrate Spotify features into applications by providing clear examples, endpoint details, and request/response formats.
 
-## API Reference Overview
+## API reference overview
 
-The API Reference provides curated examples of Spotify Web API endpoints for portfolio purposes. Endpoints are grouped by resource type for easier navigation. 
+The API reference provides curated examples of Spotify Web API endpoints for portfolio purposes. Endpoints are grouped by resource type for easier navigation. 
 
 Each endpoint includes the following data:
 
@@ -640,7 +640,7 @@ The following headers are mandatory for authentication and authorization in all 
 |`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
 |`Content-Type`   |Indicates the media type of the resource in the request body.| Required | Valid value: **application/json**. Use when a body is present. Otherwise, omit this header.
 
-### Error Responses
+### Error responses
 
 All endpoints return errors in a consistent JSON format when something goes wrong. The response includes an error object with two fields:
 
@@ -660,24 +660,24 @@ For example:
 ```
 For more information, see [HTTP Status and Error Codes](#http-status-and-error-codes).
 
-### Resource Groups and Endpoints
+### Resource groups and endpoints
 
 The following table summarizes the resource groups and their associated endpoints included in this guide:
 
 |Resource Group |Description|Endpoint |Description|
 |:--------------|:----------|:--------|:----------|
-|[Albums](#albums-) 🎵 |Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get Album](#get-album)**|Retrieves Spotify catalog information for a single album.|
-|         |            |**[Save Albums for Current User](#save-albums-for-current-user)**|Saves one or more albums to the current user's music library.|
-|         |            |**[Remove Users' Saved Albums](#remove-users-saved-albums)**|Removes one or more albums from the current user's music library.|
-|[Artists](#artists-) 👤 |Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get Several Artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
-|         |            |**[Get Artist's Top Tracks](#get-artists-top-tracks)**| Retrieves Spotify catalog information about an artist's top tracks by country.|
-|[Player](#player) ▶️|Endpoints related to performing playback actions on a specific device.|**[Get Available Devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
-|                       |                                                                      |**[Pause Playback](#pause-playback)**|Pauses playback on a user's account.|
-|                       |                                                                      |**[Skip to Next](#skip-to-next)**|Skips to the next track in the user's queue. |
-|[Playlists](#playlists-) 📂|Endpoints related to performing actions on a specific playlist owned by a Spotify user.|**[Get Playlist](#get-playlist)**|Retrieves a playlist owned by a Spotify user.|
-|                           |                                                                                       |**[Update Playlist Items](#update-playlist-items)**|Reorders or replaces items in a playlist, depending on the request parameters.|
-|                           |                                                                                       |**[Add Items to Playlist](#add-items-to-playlist)**|Adds one or more items to a user's playlist.|
-|                           |                                                                                        |**[Remove Playlist Items](#remove-playlist-items)**|Removes one or more items from a user's playlist.
+|[Albums](#albums-) 🎵 |Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get album](#get-album)**|Retrieves Spotify catalog information for a single album.|
+|         |            |**[Save albums for current user](#save-albums-for-current-user)**|Saves one or more albums to the current user's music library.|
+|         |            |**[Remove users' saved albums](#remove-users-saved-albums)**|Removes one or more albums from the current user's music library.|
+|[Artists](#artists-) 👤 |Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get several artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
+|         |            |**[Get artist's top tracks](#get-artists-top-tracks)**| Retrieves Spotify catalog information about an artist's top tracks by country.|
+|[Player](#player) ▶️|Endpoints related to performing playback actions on a specific device.|**[Get available devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
+|                       |                                                                      |**[Pause playback](#pause-playback)**|Pauses playback on a user's account.|
+|                       |                                                                      |**[Skip to next](#skip-to-next)**|Skips to the next track in the user's queue. |
+|[Playlists](#playlists-) 📂|Endpoints related to performing actions on a specific playlist owned by a Spotify user.|**[Get playlist](#get-playlist)**|Retrieves a playlist owned by a Spotify user.|
+|                           |                                                                                       |**[Update playlist items](#update-playlist-items)**|Reorders or replaces items in a playlist, depending on the request parameters.|
+|                           |                                                                                       |**[Add items to playlist](#add-items-to-playlist)**|Adds one or more items to a user's playlist.|
+|                           |                                                                                        |**[Remove playlist items](#remove-playlist-items)**|Removes one or more items from a user's playlist.
 
 ## Albums 🎵
 
@@ -685,11 +685,11 @@ Endpoints related to retrieving metadata for a single or multiple music albums, 
 
 ### Endpoints
 
-- [Get Album](#get-album)
-- [Save Albums for Current User](#save-albums-for-current-user)
-- [Remove Users' Saved Albums](#remove-users-saved-albums)
+- [Get album](#get-album)
+- [Save albums for current user](#save-albums-for-current-user)
+- [Remove users' saved albums](#remove-users-saved-albums)
 
-### Get Album
+### Get album
 
 Retrieves Spotify catalog information for a single album.
 
@@ -701,7 +701,7 @@ GET
 
 https://api.spotify.com/v1/albums/{id}
 
-### Request Syntax
+### Request syntax
 
 ```
 GET https://api.spotify.com/v1/albums/{id}
@@ -710,14 +710,14 @@ Authorization: Bearer <Access Token>
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`id`            |Spotify ID of the album.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an album. To get the Spotify ID of an album, from the Spotify Desktop Client, right-click on the album name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
 |`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
 
-### Request Example
+### Request example
 
 ```
 curl --request GET \
@@ -726,7 +726,7 @@ curl --request GET \
 
 ```
 
-### Response Example
+### Response example
 
 ```
 
@@ -836,7 +836,7 @@ curl --request GET \
 
 ```
 
-### Response Elements
+### Response elements
 
 |Element        |Description                |Type    |Notes|
 |:--------------|:--------------------------|:-------|-----| 
@@ -879,7 +879,7 @@ curl --request GET \
 |`popularity`| Popularity of the album. | integer | Valid values: 0-100, where 100 is the most popular.|
 
 
-### Save Albums for Current User
+### Save albums for current user
 
 Saves one or more albums to the current user's music library.
 
@@ -891,7 +891,7 @@ PUT
 
 https://api.spotify.com/v1/me/albums 
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -901,20 +901,20 @@ Authorization: Bearer <Access Token>
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`ids`            |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
 
-### PUT Body
+### PUT body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`ids`            |JSON array of Spotify IDs. |array of strings| Optional  |A maximum of 50 items can be specified in one request. Example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". If the `ids` parameter is present in the query string, any IDs listed here in the body are ignored. |
 
 
-### Request Example
+### Request example
 
 ```
 
@@ -930,12 +930,12 @@ curl --request PUT \
 
 ```
 
-### Response Example
+### Response example
 
 If successful (**200** status code), the album is saved.
 
 
-### Remove Users' Saved Albums
+### Remove users' saved albums
 
 Removes one or more albums from the current user's music library.
 
@@ -947,7 +947,7 @@ DELETE
 
 https://api.spotify.com/v1/me/albums
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -957,20 +957,20 @@ Authorization: Bearer <Access Token>
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`ids`            |Comma-separated list of the Spotify IDs for albums.|string|Required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
 
-### DELETE Body
+### DELETE body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`ids`            |JSON array of Spotify IDs. |array of strings| Optional  |A maximum of 50 items can be specified in one request. Example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". If the `ids` parameter is present in the query string, any IDs listed here in the body are ignored. |
 
 
-### Request Example
+### Request example
 
 ```
 
@@ -986,7 +986,7 @@ curl --request DELETE \
 
 ```
 
-### Response Example
+### Response example
 
 If successful (**200** status code), albums have been removed from the library.
 
@@ -997,10 +997,10 @@ Endpoints related to retrieving Spotify catalog information for a single or mult
 
 ### Endpoints
 
-- [Get Several Artists](#get-several-artists)
-- [Get Artist's Top Tracks](#get-artists-top-tracks)
+- [Get several artists](#get-several-artists)
+- [Get artist's top tracks](#get-artists-top-tracks)
 
-### Get Several Artists
+### Get several artists
 
 Retrieves Spotify catalog information for several artists based on their Spotify IDs.
 
@@ -1012,7 +1012,7 @@ GET
 
 https://api.spotify.com/v1/artists
 
-### Request Syntax
+### Request syntax
 
 ```
 GET https://api.spotify.com/v1/artists
@@ -1026,7 +1026,7 @@ Authorization: Bearer <Access Token>
 |`ids`          |Comma-separated list of Spotify artist IDs.|string|Required |Maximum number of IDs: 50. Example: `ids`= **2CIMQHirSU0MQqyYHq0eOx,57dN52uHvrHOxijzpIgu3E,1vCWHaC5f2uS3yhpwWbIA6**|
 
 
-### Request Example
+### Request example
 
 ```
 
@@ -1036,7 +1036,7 @@ curl --request GET \
 
 ```
 
-### Response Example
+### Response example
 
 ```
 {
@@ -1072,7 +1072,7 @@ curl --request GET \
 
 ```
 
-### Response Elements
+### Response elements
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
@@ -1094,7 +1094,7 @@ curl --request GET \
 |`artists.type`                  |Object type. | string | Valid values: **"artist"**
 |`artists.uri`                   |Spotify URI for the artist. | string |       |
 
-### Get Artist's Top Tracks
+### Get artist's top tracks
 
 Retrieves Spotify catalog information about an artist's top tracks by country.
 
@@ -1106,7 +1106,7 @@ GET
 
 https://api.spotify.com/v1/artists/{id}/top-tracks
 
-### Request Syntax
+### Request syntax
 
 ```
 GET https://api.spotify.com/v1/artists/{id}/top-tracks
@@ -1115,14 +1115,14 @@ Authorization: Bearer <Access Token>
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`id`            |Spotify ID of the artist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an artist. To get the Spotify ID of an artist, from the Spotify Desktop Client, right-click on the artist name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
 |`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client. Example: `market`= **ES**|
 
-### Request Example
+### Request example
 
 ```
 
@@ -1132,7 +1132,7 @@ curl --request GET \
 
 ```
 
-### Response Example
+### Response example
 
 ```
 {
@@ -1224,7 +1224,7 @@ curl --request GET \
 }
 ```
 
-### Response Elements
+### Response elements
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
@@ -1253,11 +1253,11 @@ Endpoints related to performing playback actions on a specific device.
 
 ### Endpoints
 
-- [Get Available Devices](#get-available-devices)
-- [Pause Playback](#pause-playback)
-- [Skip to Next](#skip-to-next)
+- [Get available devices](#get-available-devices)
+- [Pause playback](#pause-playback)
+- [Skip to next](#skip-to-next)
 
-### Get Available Devices
+### Get available devices
 
 Retrieves information about a user's available Spotify Connect devices. Some device models are _not_ supported and will not be listed in the API response.
 
@@ -1269,7 +1269,7 @@ GET
 
 https://api.spotify.com/v1/me/player/devices
 
-### Request Syntax
+### Request syntax
 
 ```
 
@@ -1279,12 +1279,12 @@ Authorization: Bearer <Access Token>
 
 ```
 
-### Query Parameters
+### Query parameters
 
 No query parameters are supported for this endpoint.
 
 
-### Request Example
+### Request example
 
 ```
 
@@ -1294,7 +1294,7 @@ curl --request GET \
 
 ```
 
-### Response Example
+### Response example
 
 ```
 {
@@ -1314,7 +1314,7 @@ curl --request GET \
 
 ```
 
-### Response Elements
+### Response elements
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
@@ -1328,7 +1328,7 @@ curl --request GET \
 |`devices.volume_percent`    |Current volume of the device. | integer | Valid values: **0-100**, where **100** is the loudest volume. Example: **59**
 |`devices.supports_volume`   | Indicates whether the device can be used to set the volume.    |boolean |Valid values: **true**, **false**|
 
-### Pause Playback
+### Pause playback
 
 Pauses playback on a user's account. This API only works for users who have Spotify Premium. The order of execution is not guaranteed when you use this API with other Player API endpoints.
 
@@ -1340,7 +1340,7 @@ PUT
 
 https://api.spotify.com/v1/me/player/pause
 
-### Request Syntax
+### Request syntax
 
 ```
 PUT https://api.spotify.com/v1/me/player/pause
@@ -1348,14 +1348,14 @@ PUT https://api.spotify.com/v1/me/player/pause
 Authorization: Bearer <Access Token>
 
 ```
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`device_id`    |ID of the device this command is targeting. |string |Optional  |If not supplied, this user's currently active device is the target. Example: `device_id`= **0d1841b0976bae2a3a310dd74c0f3df354899bc8** |
 
 
-### Request Example
+### Request example
 
 ```
 
@@ -1365,11 +1365,11 @@ curl --request PUT \
 
 ```
 
-### Response Example
+### Response example
 
 If successful (**204** status code), playback on the device is paused.
 
-### Skip to Next
+### Skip to next
 
 Skips to the next track in the user's queue. This API only works for users who have Spotify Premium. The order of execution is not guaranteed when you use this API with other Player API endpoints.
 
@@ -1381,7 +1381,7 @@ POST
 
 https://api.spotify.com/v1/me/player/next
 
-### Request Syntax
+### Request syntax
 
 ```
 POST https://api.spotify.com/v1/me/player/next
@@ -1389,13 +1389,13 @@ POST https://api.spotify.com/v1/me/player/next
 Authorization: Bearer <Access Token>
 
 ```
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`device_id`    |ID of the device this command is targeting. |string |Optional  |If not supplied, this user's currently active device is the target. Example: `device_id`= **0d1841b0976bae2a3a310dd74c0f3df354899bc8** |
 
-### Request Example
+### Request example
 
 ```
 
@@ -1405,7 +1405,7 @@ curl --request POST \
 
 ```
 
-### Response Example
+### Response example
 
 If successful (**204** status code), the device skips to the next track in the queue.
 
@@ -1416,12 +1416,12 @@ Endpoints related to performing actions on a specific playlist owned by a Spotif
 
 ### Endpoints
 
-- [Get Playlist](#get-playlist)
-- [Update Playlist Items](#update-playlist-items)
-- [Add Items to Playlist](#add-items-to-playlist)
-- [Remove Playlist Items](#remove-playlist-items)
+- [Get playlist](#get-playlist)
+- [Update playlist items](#update-playlist-items)
+- [Add items to playlist](#add-items-to-playlist)
+- [Remove playlist items](#remove-playlist-items)
 
-### Get Playlist
+### Get playlist
 
 Retrieves a playlist owned by a Spotify user.
 
@@ -1433,7 +1433,7 @@ GET
 
  https://api.spotify.com/v1/playlists/{playlist_id}
 
-### Request Syntax
+### Request syntax
 
 ```
 GET https://api.spotify.com/v1/playlists/{playlist_id}
@@ -1442,7 +1442,7 @@ Authorization: Bearer <Access Token>
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
@@ -1450,7 +1450,7 @@ Authorization: Bearer <Access Token>
 |`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|Optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
 
 
-### Request Example
+### Request example
 
 ```
 
@@ -1460,7 +1460,7 @@ curl --request GET \
 
 ```
 
-### Response Example
+### Response example
 
 ```
 {
@@ -1603,7 +1603,7 @@ curl --request GET \
 
 ```
 
-### Response Elements
+### Response elements
 
 |Element        |Description|Type    |Notes|
 |:--------------|:----------|:-------|-----| 
@@ -1631,7 +1631,7 @@ curl --request GET \
 |`tracks`                | Tracks of the playlist.| object | |
 
 
-### Update Playlist Items
+### Update playlist items
 
 Reorders or replaces items in a playlist, depending on the request's parameters. Replacing items in a playlist overwrites its existing items. This operation can be used for replacing or clearing items in a playlist.
 
@@ -1643,7 +1643,7 @@ PUT
 
 https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-### Request Syntax
+### Request syntax
 
 ```
 PUT https://api.spotify.com/v1/playlists/{playlist_id}/tracks
@@ -1664,14 +1664,14 @@ Content Type: application/json
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`playlist_id`            |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
 |`uris`         | Comma-separated list of Spotify URIs to update, which can be track or episode URIs.|string| Optional | Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be updated in one request.|
 
-### PUT Body
+### PUT body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
@@ -1681,7 +1681,7 @@ Content Type: application/json
 |range_length        |Number of items to be reordered.    |integer|Optional  | Range of items to be reordered begins from the `range_start` position, and includes the `range_length` subsequent items. Example: To move the items at index 9-10 to the start of the playlist, set `range_start` to **9**, and `range_length` to **2**.|
 |snapshot_id         |Snapshot ID of the playlist against which you want to make the changes.|string |Optional|   |
 
-### Request Example
+### Request example
 
 ```
 curl --request PUT \
@@ -1696,7 +1696,7 @@ curl --request PUT \
 
 ```
 
-### Response Example
+### Response example
 
 If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
 
@@ -1709,7 +1709,7 @@ For example:
 
 ```
 
-### Add Items to Playlist
+### Add items to playlist
 
 Adds one or more items to a user's playlist.
 
@@ -1721,7 +1721,7 @@ POST
 
 https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-### Request Syntax
+### Request syntax
 
 ```
 POST https://api.spotify.com/v1/playlists/{playlist_id}/tracks
@@ -1744,7 +1744,7 @@ Content Type: application/json
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
@@ -1752,14 +1752,14 @@ Content Type: application/json
 |`position`               | Position to insert the items, a zero-based index.| integer |Optional. |Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they are listed in the query string or request body. 
 |`uris`         | Comma-separated list of Spotify URIs to add, which can be track or episode URIs.|string| Optional | Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be added in one request. When adding a large number of items, it is recommended to pass them in the request body. For example: `uris`=**spotify%3Atrack%3A4iV5W9uYEdYUVa79Axb7Rh**,**spotify%3Atrack%3A1301WleyT98MSxVHPZCA6M** |
 
-### POST Body
+### POST body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`uris`        |Array of strings.   |array | Optional |Use to replace items, as either a query parameter or in the body of the request.   |
 |`position`    | Position to insert the items, a zero-based index.| integer |Optional | Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they appear in the uris array. For example: {"uris": ["spotify:track:4iV5W9uYEdYUVa79Axb7Rh","spotify:track:1301WleyT98MSxVHPZCA6M"], "position": 3}
 
-### Request Example
+### Request example
 
 ```
 curl --request POST \
@@ -1775,7 +1775,7 @@ curl --request POST \
 
 ```
 
-### Response Example
+### Response example
 
 If successful (**201** status code), the API returns the snapshot ID for the updated playlist.
 
@@ -1788,7 +1788,7 @@ For example:
 
 ```
 
-### Remove Playlist Items
+### Remove playlist items
 
 Removes one or more items from a user's playlist.
 
@@ -1800,7 +1800,7 @@ DELETE
 
 https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-### Request Syntax
+### Request syntax
 
 ```
 DELETE https://api.spotify.com/v1/playlists/{playlist_id}/tracks
@@ -1827,13 +1827,13 @@ Content Type: application/json
 
 ```
 
-### Query Parameters
+### Query parameters
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
 |`playlist_id`  |Spotify ID of the playlist.    |string|Required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
 
-### DELETE Body
+### DELETE body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
@@ -1841,7 +1841,7 @@ Content Type: application/json
 |`tracks.uri`    | Spotify URI.| string |Optional |    |
 |`snapshot_id`   | Snapshot ID of the playlist against which you want to make the changes. The API validates that the specified items exist in the specified positions, and then makes the updates, even if more recent updates have been made to the playlist.
 
-### Request Example
+### Request example
 
 ```
 curl --request DELETE \
@@ -1859,7 +1859,7 @@ curl --request DELETE \
 
 ```
 
-### Response Example
+### Response example
 
 If successful (**200** status code), the API returns the snapshot ID for the updated playlist.
 
