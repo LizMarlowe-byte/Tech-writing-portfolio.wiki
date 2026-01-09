@@ -960,7 +960,7 @@ Every project encounters issues, which may include bugs, questions, dependencies
 
    1. Select the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" /> icon.
 
-   2. On the New bulk insert screen, enter each issue name on each line in the text box.
+   2. On the **New bulk insert** screen, enter each issue name on each line in the text box.
 
    3. Select **Save**.
 
@@ -993,7 +993,7 @@ In Taiga, the team board can be utilized for any project type to display team me
 
 2. On the project page, from the left sidebar, select **Team**.
 
-   The system displays the Team Board, which lists all members in the project, their role, and their titles, which highlight their accomplishments.
+   The system displays the team board, which lists all members in the project, their role, and their titles, which highlight their accomplishments.
 
 ---
 
@@ -1006,13 +1006,13 @@ The following table describes the titles on the team board, which highlight team
 |Title |Description                                    |
 |:------------|:----------------------------------------------|
 |Mr. Wolf     |Member who has closed many issues.                   |
-|Iocaine Drinker|Member who has ingested many iocaine doses. A fictional reference to _The Princess Bride_, a member who has ingested many iocaine doses in Taiga indicates that they have tackled difficult or outside-their-comfort-zone tasks. Users can click a button to "take an imaginary dose," which indicates that they might need extra support or time with a challenging task.|
+|Iocaine Drinker|Member who has ingested many iocaine doses. <br>A fictional reference to _The Princess Bride_, a member who has ingested many iocaine doses in Taiga indicates that they have tackled difficult or outside-their-comfort-zone tasks. Users can click a button to _take an imaginary dose_, which indicates that they might need extra support or time with a challenging task.|
 |Cervantes    |Member who has edited many wiki pages.|
 |Bug Hunter   |Member who has reported many issues.    |
 |Night Shift |Member who has closed many tasks.      |
 |Total Power |Total number of points, or accomplishments, that the member has achieved.|
 
-3. To filter the team members by role, from **Filters**, select the role you want. For example, to view all UX team members, select **UX**.
+3. To filter the team members by role, from **Filters**, select the role you want. <br>For example, to view all UX team members, select **UX**.
 
 ---
 
