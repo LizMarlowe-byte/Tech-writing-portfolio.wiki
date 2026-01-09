@@ -295,7 +295,7 @@ This tutorial describes how to retrieve the current weather for a specific city.
 
 > **Note:** Curl is a command-line tool used to transfer data to or from a server using various protocols - most commonly **HTTP** and **HTTPS**.
 
-## Prerequisites
+## Before you begin
 
 - Complete all of the [Getting Started](#getting-started) tasks, including creating an account and getting an API key.
 
