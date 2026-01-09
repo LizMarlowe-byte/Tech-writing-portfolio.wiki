@@ -144,11 +144,17 @@ After setting up your Docmost account, define your profile settings and preferen
 
 1. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My profile**.
 
+---
+
+![Select My profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost4.png "Select My profile")
+
+---
+
 2. From the **My Profile** page, complete the fields.
 
 ---
 
-![Select My profile](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost4.png "Select My profile")
+![Update My Profile page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile page")
 
 ---
 
@@ -159,13 +165,6 @@ After setting up your Docmost account, define your profile settings and preferen
 |Password       |Updated password. |
 |2-step verification |_Optional_. Select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.|
 
-
----
-
-![Update My Profile page](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost5.png "Update My Profile page")
-
----
-
 3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2 px solid #000; border-radius: 8 px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
 
 ---
@@ -174,25 +173,21 @@ After setting up your Docmost account, define your profile settings and preferen
 
 ---
 
-4. From the **My Preferences** page:
-
-   1. In the **Theme** field, select the color scheme used in the application: **Light**, **Dark**, or **System settings** (default color scheme).
-
-   2. In the **Language** field, set the language used on the user interface. Docmost supports 12 languages.
-
-   3. In the **Full Page Width** field, set the page width of the application.
-
-   4. In the **Default page edit mode** field, select one of the following:
-
-      - **Edit**: Opens every page in **Edit** mode by default.
-
-      - **Read**: Opens every page in **Read** mode by default. To make any edits on a page, change the mode to **Edit**.
+4. From the **My Preferences** page, complete the fields.
 
 ---
 
 ![Update My Preferences](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost7.png "Update My Preferences")
 
 ---
+
+|Field          |Description|
+|:--------------|:----------| 
+|Theme          |Select the color scheme used in the application: **Light**, **Dark**, or **System settings** (default color scheme).|
+|Language       |Set the language used on the user interface. Docmost supports 12 languages.|
+|Full Page Width|Set the page width of the application.|
+|Default page edit mode|Select one of the following: <ul><li>**Edit**: Opens every page in **Edit** mode by default.</li><li>**Read**: Opens every page in **Read** mode by default. To make any edits on a page, change the mode to **Edit**.</li></ul>
+
 
 # Managing Workspaces
 
