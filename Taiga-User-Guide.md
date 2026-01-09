@@ -772,6 +772,10 @@ During a sprint, track the status of user stories on the **Sprint Taskboard**.
 
 During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status.
 
+**Before you begin**
+
+[Assign user stories to a sprint](#assign-stories-to-a-sprint)
+
 **Procedure**
 
 1. From the **Backlog**, select **Sprint Taskboard**.
@@ -846,7 +850,7 @@ During the daily standups, discuss any blockers, issues, and dependencies, and t
 
 # Project management beyond Scrum
 
-Taiga supports multiple project management methodologies beyond Scrum. In addition to organizing work into timeboxed sprints and managing tasks and user stories, you can configure Taiga to use a Kanban board for a higher-level view of project progress. Issues may be tracked independently of sprints, and the Team Board can be utilized for any project type to display team member roles, skills, and contributions.
+Beyond Scrum, Taiga supports other project management methodologies. In addition to organizing work into timeboxed sprints and managing tasks and user stories, you can configure Taiga to use a Kanban board for a higher-level view of project progress. Issues may be tracked independently of sprints, and the Team Board can be utilized for any type of project to display team member roles, skills, and contributions.
 
 
 **Topics**:
@@ -866,19 +870,9 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
 2. On the project page, from the left sidebar, select **Kanban**.
 
-3. To create a new user story for your Kanban project:
+3. To create a new user story for your Kanban project, from any status swim lane, select the **+** icon. <br>For example, to create a new user story called **Enhance Search**, select the **+** icon from the **New** swim lane.
 
-   1. From any status swim lane, select the **+** icon. For example, to create a new user story called **Enhance Search**, select the **+** icon from the **New** swim lane.
-
-   2. For **Subject**, enter a name for the story.
-
-   3. For **Description**, enter the details about the story.
-
-   4. From **Attachments**, drop any relevant attachments (such as a feature description or development spec).
-
-   5. To assign the story to a member, select **Assign**, select the member you want.
-
-   6. From Points, select the area of development you want and enter the number of story points for that area. For example, for a UI story, enter points for **UX** and **Design**. 
+4. On the New user story screen, complete the fields.
 
 ---
 
@@ -886,9 +880,23 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
 --- 
 
-   7. Select **Create**.
+|Field  |Description                                    |
+|:------|:----------------------------------------------|
+|Subject |Enter a name for the story.                   |
+|Description|Enter the details about the story.        |
+|Attachments|Drop any relevant attachments (such as a feature description or development spec).|
+|Assign     |To assign the story to a member, select **Assign**, select the member you want. To assign the story to yourself, select **Assign to me**.|
+|Points     |Select the area of development you want and enter the number of story points for that area. <br>For example, for a UI story, enter points for **UX** and **Design**. 
+
+5. Select **Create**.
 
       The system creates the user story in the relevant status swim lane.
+
+---
+
+![New user story created in status swim lane](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_kanban3.png "New user story created in status swim lane")
+
+--- 
 
 4. To create multiple user stories in bulk:
 
