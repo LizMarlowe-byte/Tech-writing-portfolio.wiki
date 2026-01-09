@@ -640,7 +640,7 @@ For example, for the user story, _Change UI Labels_, there are 3 tasks: _Propose
 
 ---
 
-   4. Hover over the row and select **Save**.
+3. Hover over the row and select **Save**.
 
 ---
 
@@ -656,7 +656,7 @@ The system saves the new task.
 
 ---
 
-3. To create more tasks for the story, repeat these steps for the additional tasks. 
+4. To create more tasks for the story, repeat these steps for the additional tasks. 
 
 ---
 
@@ -768,7 +768,9 @@ The application calculates your velocity based on your story points allocated to
 
 ## Track progress and complete user stories
 
-During a sprint, track the status of user stories on the **Sprint Taskboard**. During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status.
+During a sprint, track the status of user stories on the **Sprint Taskboard**. 
+
+During the daily standups, discuss any blockers, issues, and dependencies, and try to resolve them so that members can complete the work defined in the relevant stories. At the end of a sprint, all stories should have a completed status.
 
 **Procedure**
 
@@ -793,16 +795,16 @@ The system displays the Sprint Taskboard.
 |Seq. # |Description                                    |
 |:------|:----------------------------------------------|
 |1      |Sprint name and time frame.                    |
-|2      |Sprint status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. Iocaine doses indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time. For more information, see {cross-ref to more about this.}  |
+|2      |Sprint status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. <br>Iocaine doses indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time. For more information, see {cross-ref to more about this.}  |
 |3      |Burn-down chart (when selected), which shows the sprint's approximate or projected progress based on estimated closed tasks. |
 |4      |Zoom functionality, providing expanded and compact views of the board.                                                                    |
 |5      |Filter data (user stories and tasks) by keywords.                                                                                        |
 |6      |Assigned user stories in the sprint.|
-|7      |Status swim lanes, indicating the status of each task. Drag and drop tasks to the relevant status lane. When all tasks are in the Closed lane, the story is closed.|
+|7      |Status swim lanes, indicating the status of each task. <br>Drag and drop tasks to the relevant status lane. When all tasks are in the **Closed** lane, the story is closed.|
 
 2. To display the burn-down chart, select the **Show statistics** icon.
 
-   The chart shows your team's progress in a sprint by showing remaining work (story points/tasks) against time, helping identify if you're on track (below ideal line) or falling behind (above ideal line).
+   This chart shows your team's progress in a sprint by displaying the remaining work against the time frame in which to complete it. The burn-down chart helps identify if you're on track (below ideal line) or falling behind (above ideal line).
 
 ---
 
@@ -810,7 +812,7 @@ The system displays the Sprint Taskboard.
 
 --- 
 
-3. To add additional tasks to a story, select the + icon next to the story. You can also add a bulk list of tasks by selecting the bulk task icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
+3. To add additional tasks to a story, select the **+** icon next to the story. You can also add a bulk list of tasks by selecting the bulk task icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
 
 ---
 
@@ -818,9 +820,15 @@ The system displays the Sprint Taskboard.
 
 --- 
 
-4. To add an issue (which can include a bug, question, or enhancement), under **Sprint Issues**, select the **+** icon, enter a description, and select **Add Issue**.
+4. To accurately reflect any blockers and dependencies that arise, create any relevant issues:
 
-  Once the issue is created, you can track its progress, add attachments, assign to a specific member, edit, delete, or detach it from the sprint.
+   1. From **Sprint Issues**, select the **+** icon.
+
+   2. Enter a description of the issue.
+
+   3. Select **Add Issue**.
+
+      Once an issue is created, you can track its progress, add attachments, assign to a specific member, edit, delete, or detach it from the sprint. For more information on issues, see [Manage issues](#manage-issues).
 
 ---
 
@@ -828,9 +836,7 @@ The system displays the Sprint Taskboard.
 
 --- 
 
-5. During the daily standups, change the status of tasks as required. To accurately reflect the blockers and dependencies that arise, create any relevant issues.
-
-   At the end of a sprint, all stories should have a completed status.
+5. During the daily standups, change the status of tasks as required. At the end of a sprint, all stories should have a completed status.
 
 ---
 
