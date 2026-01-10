@@ -5,6 +5,12 @@ In MadCap Flare, relationship tables allow you to create groups of related topic
 Usually, you create a relationship table for each chapter in your guide. However, for smaller guides, up to 50 pages, use a single relationship table.
 The relationships you define in the tables get added as links to your topics through a relationship table proxy.
 
+Topics:
+
+* [Key concepts](#key-concepts)
+* [UI Description](#ui-description)
+* [Guidelines](#guidelines)
+
 ## Key concepts
 
 In a relationship table:
