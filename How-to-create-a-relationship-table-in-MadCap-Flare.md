@@ -1,4 +1,4 @@
-## ℹ️ About this guide
+## ℹ️ About this article
 
 I created this how to article for...
 
