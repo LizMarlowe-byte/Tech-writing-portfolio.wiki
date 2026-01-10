@@ -1,11 +1,17 @@
+## ℹ️ About this guide
+
+I created this how to article for...
+
+Unlike the official MadCap Flare documentation, this guide....
+
 # 📝 Overview
 
-In MadCap Flare, relationship tables allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
+In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
 
 Usually, you create a relationship table for each chapter in your guide. However, for smaller guides, up to 50 pages, use a single relationship table.
 The relationships you define in the tables get added as links to your topics through a relationship table proxy.
 
-Topics:
+**Topics:**
 
 * [Key concepts](#key-concepts)
 * [UI Description](#ui-description)
