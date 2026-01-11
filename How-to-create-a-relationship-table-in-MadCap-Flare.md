@@ -1,8 +1,11 @@
 ## ℹ️ About this article
 
-As Senior Content Developer at Verint Systems, Inc., I wrote instructions for new processes in our style guide, and presented the new content at our regularly monthly doc meetings. As part of our ongoing initiative to incorporate enhanced features using our current authoring tool, MadCap Flare, I created this How To article that provides step-by-step instructions about why and how to use relationship tables, which is an enhanced, DITA-based feature for including related links in technical content.
+This article provides step-by-step instructions for creating and using **relationship tables** in MadCap Flare—a DITA-based feature that helps you include related links in technical content. Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this guide offers:
 
-Unlike the official MadCap Flare documentation for [relationship tables](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this article provides a more real-world use case and describes a clearer and easier way to include the linked topics in the table.
+- A **real-world use case**
+- A **simplified approach** for adding linked topics to your tables
+
+As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these processes in our style guide and presented them during monthly documentation meetings as part of an initiative to incorporate enhanced features in our authoring tool.
 
 # 📝 Overview
 
