@@ -5,7 +5,7 @@ This article provides step-by-step instructions for creating and using **relatio
 - A **real-world use case**
 - A **simplified approach** for adding linked topics to your tables
 
-As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these processes in our style guide and presented them during monthly documentation meetings as part of an initiative to incorporate enhanced features in our authoring tool.
+As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these processes in our style guide and shared them during monthly documentation meetings as part of an initiative to enhance our authoring tool features.
 
 # 📝 Overview
 
