@@ -7,7 +7,7 @@ Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com
 - A **real-world use case**
 - A **simplified approach** for adding linked topics to your tables
 
-As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these processes in our style guide and shared them during monthly documentation meetings as part of an initiative to enhance our authoring tool features.
+As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these features in our style guide and shared them during monthly documentation meetings as part of an initiative to streamline our authoring tool processes.
 
 # 📝 Overview
 
