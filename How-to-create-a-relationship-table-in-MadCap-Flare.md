@@ -11,24 +11,29 @@ As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these fe
 
 # 📝 Overview
 
-In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. 
-
-Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
-
-Usually, you create a relationship table for each chapter in your guide. However, for smaller guides, up to 50 pages, use a single relationship table.
-The relationships you define in the tables get added as links to your topics through a relationship table proxy.
-
-**Topics:**
-
-* [Key concepts](#key-concepts)
-* [UI Description](#ui-description)
-* [Guidelines](#guidelines)
+In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
 
 ## Key concepts
 
+---
+
+![Relationship table concepts](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/fla_FGSG_rel_tables_concept.png "Relationship table concepts")
+
+---
+
+|Seq.#          |Description                                                   |Examples
+|:--------------|:-------------------------------------------------------------| 
+|1              |Name of the relationship table. For large guides, there should be one relationship table for each chapter. For smaller guides, up to 50 pages, you can use one relationship table for the entire guide.|Use the naming convention: **{product/application}_{area within application}_{name of table}.flrtb**. For example: **wfm_RM_setting_up_time_off_requests.flrtb**.
+|2              |Row in the relationship table. Each row encapsulates a specific subject, and that subject is described in multiple topics in a guide. |In the _Setting up time-off requests_ chapter, the subjects include _waitlists_, _settings_, _policies_, and _validation rules_. Therefore, there is a row called **Waitlists**, another row called **Settings**, another row called **Policies**, and another row called **Validation Rules**.|                             |3              |                                                              |
+|4              |                                                              |
+|5              |                                                              |
+|6              |                                                              |
+|7              |                                                              |
+
+
 In a relationship table:
 
-- Every row encapsulates a specific subject, and that subject is described in multiple topics in a guide. <br>For example, in the Setting up time-off requests chapter, the subjects include waitlists, settings, policies, and validation rules. Therefore, there is a row called Waitlists, another row called Settings, another row called Policies, and another row called Validation Rules.
+- Every row 
 
 - In every row, you drag and drop topics from your TOC to one of three columns, according to the topic type: concept, task, and reference. No more than six topics in a row (maximum 5 related topic links in a topic in the output).<br>For example, for the Waitlists row, there are two task topics: Enable waitlist feature, and Set up waitlist feature. In the Settings row, there is one task topic, Define time off settings, and one reference topic, Time off settings.
 
