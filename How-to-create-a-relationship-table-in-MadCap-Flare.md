@@ -17,7 +17,7 @@ In MadCap Flare, _relationship tables_ allow you to create groups of related top
 
 ---
 
-![Relationship table concepts](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/fla_FGSG_rel_tables_concept.png "Relationship table concepts")
+![Relationship table concepts](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/fla_FGSG_rel_tables_concept_updated.png "Relationship table concepts")
 
 ---
 
