@@ -25,7 +25,7 @@ In MadCap Flare, _relationship tables_ allow you to create groups of related top
 
 |Seq.#          |Description                                                   |Example|
 |:--------------|:-------------------------------------------------------------|---------| 
-|1              |Name of the relationship table. <br>For large guides, there should be one relationship table for each chapter. For smaller guides, up to 50 pages, you can use one relationship table for the entire guide.<br>Use the naming convention: **{product/application}_{area within application}_{name of table}.flrtb**.|**wfm_RM_setting_up_time_off_requests.flrtb**.
+|1              |Name of the relationship table. <br>Use the naming convention: **{product/application}_{area within application}_{name of table}.flrtb**.|**wfm_RM_setting_up_time_off_requests.flrtb**.
 |2              |Row in the relationship table. <br>Each row encapsulates a specific subject, and that subject is described in multiple topics in a guide. |In the _Setting up time-off requests_ chapter, the subjects include _waitlists_, _settings_, _policies_, and _validation rules_. <br>Therefore, create the following rows: **Waitlists**, **Settings**, **Policies**, and **Validation Rules**.|                             
 |3              |                                                              |
 |4              |                                                              |
