@@ -25,10 +25,11 @@ In MadCap Flare, _relationship tables_ allow you to create groups of related top
 
 |Seq.# |Description                                                   |Notes |
 |:-----|:-------------------------------------------------------------|---------|
-|1|Name of the relationship table. |Use the naming convention: **{product/application} _ {area within application} _ {name of table}.flrtb**. For example: **wfm_RM_setting_up_time_off_requests.flrtb**.|
-|2|Row in the relationship table. Each row encapsulates a specific subject, and that subject is described in multiple topics in a guide. |In the _Setting up time-off requests_ chapter, the subjects include _waitlists_, _settings_, _policies_, and _validation rules_. <br>Therefore, create the following rows: **Waitlists**, **Settings**, **Policies**, and **Validation Rules**.|                             
-|3|_Concept_ topics related to the subject of the row.|In every row, drag and drop topics from your TOC to one of three columns, according to the topic type: concept, task, and reference.<br>For example, for the _Waitlists_ row, there are two task topics: _Enable waitlist feature_, and _Set up waitlist feature_. In the _Settings_ row, there is one task topic, _Define time off settings_, and one reference topic, _Time off settings_.|                                                           |4 |_Tasks_ topics related to the subject of the row.| |                                                             
-|5 |_Reference_ topics related to the subject of the row.|                                                             
+|1     |Name of the relationship table.                               |Use the naming convention: **{product/application} _ {area within application} _ {name of table}.flrtb**. For example: **wfm_RM_setting_up_time_off_requests.flrtb**.|
+|2     |Row in the relationship table. Each row encapsulates a specific subject, and that subject is described in multiple topics in a guide. |In the _Setting up time-off requests_ chapter, the subjects include _waitlists_, _settings_, _policies_, and _validation rules_. <br>Therefore, create the following rows: **Waitlists**, **Settings**, **Policies**, and **Validation Rules**.|                             
+|3 |_Concept_ topics related to the subject of the row.|               |                                                           
+|4 |_Tasks_ topics related to the subject of the row.|                 |                                                             
+|5 |_Reference_ topics related to the subject of the row.|             |                                               
 |6 |Same topic topics in the same row manually linked together as a _Family_.|By default, the same topic types in the same row will not link to each other in your output. To link the same topic types in the same row to each other, you need to define those topics as a _Family_. Once you do that, the cell has a green shading, indicating the **Family** attribute. Topics in the same Family link to each other in your output. <br>For example, in the Validation Rules row, there are four reference topics, and they are defined as a Family. Therefore, in your output, each one of those reference topics links to the other reference topics defined in the Family (in addition to any other different topic types defined in the same row). |                                                             
 |7 |By default, different topic types in the same row are linked to each other.|                                                    |
 
@@ -37,6 +38,8 @@ By default, different topic types in the same row link to one another in your ou
 - 
 
 -  <br>For example, by default, in the Import Special Days row, the reference topics Special Days import file and Special Days import window will not link to each other.
+
+In every row, drag and drop topics from your TOC to one of three columns, according to the topic type: concept, task, and reference.<br>For example, for the _Waitlists_ row, there are two task topics: _Enable waitlist feature_, and _Set up waitlist feature_. In the _Settings_ row, there is one task topic, _Define time off settings_, and one reference topic, _Time off settings_.
 
 - 
 
