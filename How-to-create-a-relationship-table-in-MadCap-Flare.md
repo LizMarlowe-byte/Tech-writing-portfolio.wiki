@@ -1,6 +1,6 @@
 ## ℹ️ About this article
 
-This article provides step-by-step instructions for creating and using **relationship tables** in MadCap Flare—a DITA-based feature that helps you include related links in technical content. Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this guide offers:
+This article provides step-by-step instructions for creating and using **relationship tables** in MadCap Flare—a DITA-based feature that helps you include dynamic related links in technical content. Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this guide offers:
 
 - A **real-world use case**
 - A **simplified approach** for adding linked topics to your tables
