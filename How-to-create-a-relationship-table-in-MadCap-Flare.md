@@ -195,6 +195,8 @@ The system displays the name of the row in the **Row Name** column.
 
 Review your TOC, determine which topics should be linked in the row, and add the relevant topics.
 
+1. From your TOC, drag each topic to the relevant topic type column. <br>For example, drag
+
 ---
 
 ## 5. Link Same Topic Types to Each Other
