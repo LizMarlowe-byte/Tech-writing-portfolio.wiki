@@ -134,12 +134,7 @@ From Project Organizer, add a new relationship table.
 ![Relationship Table Added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table4.png "Relationship Table Added")
 
 ---
-
-What to do next?
-
-[2. Set up your TOC](#2-set-up-your-toc)  
-   
-
+  
 ## 2. Set up your TOC
 
 To easily move the topics from your TOC to your relationship table, move your TOC to appear alongside your relationship table.
@@ -168,19 +163,9 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ---
 
-What to do next?
-
-[3. Create Row in the Table](#3-create-row-in-the-table) 
-
-
 ## 3. Create Row in the Table
 
 Based on your content, determine the subject of your first row, and create the row.
-
-
-What to do next?
-
-[4. Add Topics to the Row](#4-add-topics-to-the-row)  
 
 ---
 
@@ -188,20 +173,12 @@ What to do next?
 
 Review your TOC, determine which topics should be linked in the row, and add the relevant topics.
 
-What to do next?
-
-[5. Link Same Topic Types to Each Other](#5-link-same-topic-types-to-each-other)  
-
 ---
 
 ## 5. Link Same Topic Types to Each Other
 
 To link _same_ topic types to each other, define those topics as a _Family_.
 
-
-What to do next?
- 
-[6. Final Steps](#6-final-steps)
 ---
 
 ## 6. Final Steps
@@ -210,13 +187,10 @@ Add your relationship table snippet to the end of all relevant topics, and updat
 
 **Before you begin**
 
-Do steps #1-5 for all rows in your relationship table
+Do steps #1-5 for all rows in your relationship table.
 
 1. 
 
-What to do next?
- 
-See [Tips](#tips)
 
 ---
 
@@ -233,10 +207,6 @@ See [Tips](#tips)
 - Do _not_ include topics in a relationship table that are part of a workflow. The workflow topic itself has links for each step in the workflow. Including more links on top of that is confusing to the user, and takes away from the specified and directed nature of the workflow.
 
 - When linking task topics, your output might result in the same topic link appearing under the **Before you begin** heading at the beginning of a task, and under the **Related topics** heading at the end of the same task. Although not ideal, it is okay if this happens. The benefits of using relationship tables outweigh the minor DITA infraction of having the same link twice within the same topic.
-
-What to do next?
-
-See [Result](#result)
 
 ---
 
