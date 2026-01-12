@@ -24,7 +24,7 @@ As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these fe
 
 In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
 
-# 💡 Key Concepts
+h1 id="key-concepts">💡 Key Concepts</h1>
 
 In a relationship table:
 
@@ -61,7 +61,7 @@ The following graphic illustrates a relationship table in MadCap Flare, and the 
 
 ---
 
-# ✅ Before you begin
+<h1 id="before-you-begin">✅ Before you begin</h1>
 
 - Ensure you have a DITA-structured guide where each topic is one of three types: _concept_, _task_, or _reference_.
 
@@ -69,7 +69,7 @@ The following graphic illustrates a relationship table in MadCap Flare, and the 
 
 ---
 
-# 📌 Steps
+<h1 id="steps">📌 Steps</h1>
 Use numbered steps with clear actions and screenshots if possible.
 
 ## 1. Open Your Project
@@ -95,13 +95,13 @@ From the **Project Organizer**, select the project where you want to add the rel
 
 ---
 
-## 💡 Tips
+<h1 id="tips">💡 Tips</h1>
 - Use descriptive column names for clarity.
 - Keep related topics grouped logically for better usability.
 
 ---
 
-## ✅ Result
+<h1 id="result">✅ Result</h1>
 Your relationship table is now linked to your topic, providing readers with quick access to related content.
 
 ---
