@@ -11,10 +11,13 @@ As a **Senior Content Developer at Verint Systems, Inc.**, I incorporated these 
 - **Real-World Application:** Reflects updates to our style guide and team training.
 - **Usability Focus:** Provides visual aids, clear headings, links, and a Table of Contents for easy navigation.
 
-Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this article offers:
+Unlike the official [MadCap Flare Relationship Table Help](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this article offers:
 
-- A **real-world use case**
-- A **clear, simplified approach** for adding linked topics to your tables
+- Real technical documentation examples
+- Clear, simplified approach for adding linked topics to your tables
+- Clear, simplified approach for linking topics of the same topic type to each other
+- Detailed guidelines, best practices and tips about using relationship tables
+- Concise step-by-step instructions for creating a successful relationship table
 
 ***
 
