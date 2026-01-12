@@ -29,7 +29,7 @@ In a relationship table:
 
 ---
 
-![Relationship table concept](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1a.png "Relationship table concept")
+![Relationship table concept](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Relationship table concept")
 
 ---
 
