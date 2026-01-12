@@ -7,11 +7,8 @@ As a **Senior Content Developer at Verint Systems, Inc.**, I added these types o
 ## Key highlights
 
 - **Tool Expertise:** Showcases advanced functionality in MadCap Flare and structured authoring principles.
-
 - **Content Strategy:** Introduces best practices for linking topics, reducing broken links, and improving navigation.
-
 - **Real-World Application:** Based on processes I implemented at Verint Systems, Inc., including updates to our style guide and team training.
-
 - **Usability Focus:** Includes visual aids, clear headings, and a Table of Contents for easy navigation.
 
 This piece reflects my ability to simplify technical concepts, improve content workflows, and deliver documentation that enhances user experience.
