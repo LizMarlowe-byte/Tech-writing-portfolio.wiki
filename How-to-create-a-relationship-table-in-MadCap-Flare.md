@@ -50,11 +50,11 @@ The following graphic illustrates a relationship table in MadCap Flare, and the 
 
 ---
 
-# ✅ Prerequisites
-List what the user needs before starting.  
-Example:  
-- MadCap Flare installed  
-- An existing project with topics  
+# ✅ Before you begin
+
+- Ensure you have a DITA-structured guide where each topic is one of three types: _concept_, _task_, or _reference_.
+
+> **Note:** It’s OK if your guide currently includes a **Related topics** element. After creating a relationship table, you can replace the existing element entirely or use both—keeping **Related topics** in some chapters and the relationship table in others.
 
 ---
 
