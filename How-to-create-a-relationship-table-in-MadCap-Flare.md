@@ -20,6 +20,7 @@ Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com
 
 # Table of Contents
 1. [Overview](#overview)
+2. [Target audience](#target-audience)
 2. [Key concepts](#key-concepts)
 3. [Before you begin](#before-you-begin)
 4. [Steps](#steps)
@@ -30,6 +31,10 @@ Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com
 <h1 id="overview">📝 Overview</h1> 
 
 In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
+
+<h1 id="target-audience">🎯 Target audience</h1>
+
+This guide is intended for **technical writers**, **content developers**, and **documentation specialists** who already use MadCap Flare and need to create relationship tables in MadCap Flare.
 
 <h1 id="key-concepts">💡 Key Concepts</h1>
 
@@ -70,6 +75,8 @@ This example shows a relationship table for a “Getting Started” chapter, wit
 
 <h1 id="before-you-begin">✅ Before you begin</h1>
 
+- Ensure you have a working installation of MadCap Flare.
+
 - Ensure you have a DITA-structured guide where each topic is one of three types: _concept_, _task_, or _reference_.
 
 > **Note:** It’s OK if your guide currently includes a **Related topics** element. After creating a relationship table, you can replace the existing element entirely or use both—keeping **Related topics** in some chapters and the relationship table in others.
@@ -92,7 +99,7 @@ To automatically and dynamically link related topics in a guide, create a relati
 
 ## 1. Add Relationship Table
 
-From **Project Organizer**, add a new relationship table.
+From Project Organizer, add a new relationship table.
 
 1. From **View**, select **Project Organizer**.
 
@@ -131,8 +138,30 @@ From **Project Organizer**, add a new relationship table.
 
 To easily move the topics from your TOC to your relationship table, move your TOC to appear alongside your relationship table.
 
-1.
+1. By selecting the five lines that appear in the corner of your TOC file, click and drag your TOC.
+
 ---
+
+![Click and Drag your TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Click and Drag your TOC")
+
+---
+
+2. When you do that, Flare displays multiple shaded squares, prompting you to place the TOC in a specific location on the screen. For example, to place the TOC on the right side, select the square this is shaded on the right.
+
+---
+
+![Place TOC in Shaded Square](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Place TOC in Shaded Square")
+
+---
+
+3. From your TOC, navigate to the chapter that includes the topics you want to add to the relationship table.
+
+---
+
+![Navigate to Chapter in TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Navigate to Chapter in TOC")
+
+---
+
 
 ## 3. Create Row in the Table
 
