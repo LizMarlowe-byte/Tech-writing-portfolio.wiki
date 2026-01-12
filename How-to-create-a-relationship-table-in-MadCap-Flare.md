@@ -24,7 +24,7 @@ As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these fe
 
 In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
 
-h1 id="key-concepts">💡 Key Concepts</h1>
+<h1 id="key-concepts">💡 Key Concepts</h1>
 
 In a relationship table:
 
@@ -106,7 +106,7 @@ Your relationship table is now linked to your topic, providing readers with quic
 
 ---
 
-# 🔗 Additional Resources
+<h1 id="additional-resources">🔗 Additional Resources</h1>
 - [MadCap Flare Help](https://help.madcapsoftware.com/flare/)
 - [MadCap Blog](https://www.madcapsoftware.com/blog/)
 
