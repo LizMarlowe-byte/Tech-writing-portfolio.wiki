@@ -17,7 +17,7 @@ In MadCap Flare, _relationship tables_ allow you to create groups of related top
 
 In a relationship table:
 
-- Each _row_ in the table encapsulates a specific _subject_. For example, your relationship table includes the content in a specific user guide. One row in the table includes content in the chapter, _Getting Started_.
+- Each _row_ in the table encapsulates a specific _subject_. <br>For example, your relationship table includes the content in a specific user guide. One row in the table includes content in the chapter, _Getting Started_.
 
 - Topics in your content related to the subject of the row are included in that row in one of three columns, according to the topic type: _concept_, _task_, and _reference_. For example, in the _Getting Started_ row, you have two concept topics called _Workforce Optimization overview_ and _Navigating WFO workspaces_, two task topics called _Sign in to the portal_ and _Sign out of the portal_, and one reference topic called _Quick access icons_.
 
