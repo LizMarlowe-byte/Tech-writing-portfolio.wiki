@@ -134,6 +134,10 @@ From Project Organizer, add a new relationship table.
 ![Relationship Table Added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table4.png "Relationship Table Added")
 
 ---
+
+What to do next?
+
+[2. Set up your TOC](#2-set-up-your-toc)  
    
 
 ## 2. Set up your TOC
@@ -164,12 +168,19 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ---
 
+What to do next?
+
+[3. Create Row in the Table](#3-create-row-in-the-table) 
+
 
 ## 3. Create Row in the Table
 
 Based on your content, determine the subject of your first row, and create the row.
 
 
+What to do next?
+
+[4. Add Topics to the Row](#4-add-topics-to-the-row)  
 
 ---
 
@@ -177,12 +188,20 @@ Based on your content, determine the subject of your first row, and create the r
 
 Review your TOC, determine which topics should be linked in the row, and add the relevant topics.
 
+What to do next?
+
+[5. Link Same Topic Types to Each Other](#5-link-same-topic-types-to-each-other)  
+
 ---
 
 ## 5. Link Same Topic Types to Each Other
 
 To link _same_ topic types to each other, define those topics as a _Family_.
 
+
+What to do next?
+ 
+[6. Final Steps](#6-final-steps)
 ---
 
 ## 6. Final Steps
@@ -194,6 +213,10 @@ Add your relationship table snippet to the end of all relevant topics, and updat
 Do steps #1-5 for all rows in your relationship table
 
 1. 
+
+What to do next?
+ 
+See [Tips](#tips)
 
 ---
 
@@ -211,10 +234,16 @@ Do steps #1-5 for all rows in your relationship table
 
 - When linking task topics, your output might result in the same topic link appearing under the **Before you begin** heading at the beginning of a task, and under the **Related topics** heading at the end of the same task. Although not ideal, it is okay if this happens. The benefits of using relationship tables outweigh the minor DITA infraction of having the same link twice within the same topic.
 
+What to do next?
+
+See [Result](#result)
+
 ---
 
 <h1 id="result">✅ Result</h1>
 Your relationship table is now linked to your topic, providing readers with quick access to related content.
+
+For more information and technical support for MadCap Flare, see [Additional resources](#additional-resources).
 
 ---
 
