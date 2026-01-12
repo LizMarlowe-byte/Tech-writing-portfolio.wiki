@@ -1,13 +1,25 @@
-## ℹ️ About this article
+# ℹ️ About this article
 
-This article provides step-by-step instructions for creating and using **relationship tables** in MadCap Flare—a DITA-based feature that helps you include dynamic related links in technical content. 
+This article demonstrates my ability to create clear, structured, and user-focused technical documentation for complex authoring tools. It provides step-by-step instructions for using **relationship tables** in **MadCap Flare**, a DITA-based feature that dynamically links related topics.
 
-Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this guide offers:
+As a **Senior Content Developer at Verint Systems, Inc.**, I added these types of features to our style guide and shared them during monthly documentation meetings as part of an initiative to streamline our authoring tool processes.
+
+## Key highlights
+
+- **Tool Expertise:** Showcases advanced functionality in MadCap Flare and structured authoring principles.
+
+- **Content Strategy:** Introduces best practices for linking topics, reducing broken links, and improving navigation.
+
+- **Real-World Application:** Based on processes I implemented at Verint Systems, Inc., including updates to our style guide and team training.
+
+- **Usability Focus:** Includes visual aids, clear headings, and a Table of Contents for easy navigation.
+
+This piece reflects my ability to simplify technical concepts, improve content workflows, and deliver documentation that enhances user experience.
+
+Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this article offers:
 
 - A **real-world use case**
 - A **simplified approach** for adding linked topics to your tables
-
-As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these features in our style guide and shared them during monthly documentation meetings as part of an initiative to streamline our authoring tool processes.
 
 ***
 
