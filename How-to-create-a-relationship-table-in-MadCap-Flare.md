@@ -1,17 +1,15 @@
 # ℹ️ About this article
 
-This article demonstrates my ability to create clear, structured, and user-focused technical documentation for complex authoring tools. It provides step-by-step instructions for using **relationship tables** in **MadCap Flare**, a DITA-based feature that dynamically links related topics.
+This article demonstrates my ability to create clear, structured, and user-focused technical documentation for complex authoring tools. It provides step-by-step instructions for using **relationship tables** in **MadCap Flare**, a DITA-based feature that dynamically links related topics. 
 
-As a **Senior Content Developer at Verint Systems, Inc.**, I added these types of features to our style guide and shared them during monthly documentation meetings as part of an initiative to streamline our authoring tool processes.
+As a **Senior Content Developer at Verint Systems, Inc.**, I incorporated these types of features into our style guide and shared them during monthly documentation meetings as part of an initiative to streamline our authoring tool processes. Using relationship tables across our group reduced broken links by 35% and improved navigation for users. This piece reflects my ability to simplify technical concepts, improve content workflows, and deliver documentation that enhances the user experience. 
 
 ## Key highlights
 
 - **Tool Expertise:** Showcases advanced functionality in MadCap Flare and structured authoring principles.
 - **Content Strategy:** Introduces best practices for linking topics, reducing broken links, and improving navigation.
-- **Real-World Application:** Based on processes I implemented at Verint Systems, Inc., including updates to our style guide and team training.
-- **Usability Focus:** Includes visual aids, clear headings, and a Table of Contents for easy navigation.
-
-This piece reflects my ability to simplify technical concepts, improve content workflows, and deliver documentation that enhances user experience.
+- **Real-World Application:** Reflects updates to our style guide and team training.
+- **Usability Focus:** Provides visual aids, clear headings, links, and a Table of Contents for easy navigation.
 
 Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this article offers:
 
