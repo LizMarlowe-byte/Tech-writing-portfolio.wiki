@@ -211,9 +211,9 @@ From your TOC, drag and drop the relevant topics to the row in your relationship
 
 ## 5. Link Same Topic Types to Each Other
 
-By default, _different_ topic types in the same row in your relationship table will link to one another. To link topics of the _same_ topic type to each other, define them as a **Family**.<br>For example, the concept topic, _Workforce Optimization overview_, will automatically link to the task topics, _Sign in to the portal_ and _Sign out of the portal_, and to the reference topic, _Quick access icons_. However, to link the two task topics to each other and the two concept topics to each other, you need to define those topics as a _Family_.
+By default, _different_ topic types in the same row in your relationship table will link to one another. To link topics of the _same_ topic type to each other, define them as a **Family**.
 
-1.From the first topic to be included in the **Family**, right-click and select **Cell Properties**.
+1. From the first topic to be included in the **Family**, right-click and select **Cell Properties**.
 
 ---
 
