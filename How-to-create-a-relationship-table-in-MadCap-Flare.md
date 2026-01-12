@@ -29,7 +29,7 @@ In a relationship table, the key concepts include the following:
 
 ---
 
-![Relationship table concepts](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/fla_FGSG_rel_tables_concept_updated.png "Relationship table concepts")
+![Relationship table concept](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1.png "Relationship table concept")
 
 ---
 
