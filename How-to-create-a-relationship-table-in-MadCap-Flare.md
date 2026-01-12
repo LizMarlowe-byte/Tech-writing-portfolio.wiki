@@ -15,6 +15,18 @@ In MadCap Flare, _relationship tables_ allow you to create groups of related top
 
 ## Key concepts
 
+In a relationship table, the key concepts include the following:
+
+- Each _row_ in the table encapsulates a specific _subject_. For example, your relationship table includes the content in a specific user guide. One row in the table includes content in the chapter, _Advanced features_.
+
+- Topics in your content related to the subject of the row are included in that row in one of three columns, according to the topic type: _concept_, _task_, and _reference_. For example, in the _Advanced features_ row, you have a concept topic called _Advanced features overview_, two task topics called _Create reports_ and _Export settings_, and one reference topic called _Third-party tools_.
+
+- By default, _different_ topic types in the same row automatically link to one another in your output. For example, by default, in the _Advanced features_ row, the _Advanced features overview_ topic, the _Create reports_ topic, and the Third-party tools_ topics all link to each other.
+
+- By default, _same_ topic types in the same row do _not_ link to each other in your output. For example, by default, in the _Advanced features_ row, the two task topics, _Create reports_ and _Export settings_, do _not_ link to each other.
+
+- To link the _same_ topic types in the same row to each other, you need to define those topics as a _Family_. Once you do that, topics in the same Family link to each other in your output. For example, in the _Advanced features_ row, once you define the task topics, _Create reports_ and _Export settings_, as a _Family_, they will link to each other in the output.
+
 ---
 
 ![Relationship table concepts](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/fla_FGSG_rel_tables_concept_updated.png "Relationship table concepts")
@@ -23,7 +35,7 @@ In MadCap Flare, _relationship tables_ allow you to create groups of related top
 
 
 
-|Seq.# |Description                                                   |Notes |
+|Seq.# |Description                                                   |Notes and Examples |
 |:-----|:-------------------------------------------------------------|---------|
 |1     |Name of the relationship table.                               |Use the naming convention: **{product/application} _ {area within application} _ {name of table}.flrtb**. For example: **wfm_RM_setting_up_time_off_requests.flrtb**.|
 |2     |Row in the relationship table. Each row encapsulates a specific subject. Each subject is typically described in multiple topics in a guide. |In the _Setting up time-off requests_ chapter, the subjects include _waitlists_, _settings_, _policies_, and _validation rules_. <br>Therefore, create the following rows: **Waitlists**, **Settings**, **Policies**, and **Validation Rules**.|                             
@@ -34,7 +46,7 @@ In MadCap Flare, _relationship tables_ allow you to create groups of related top
 
 For example, by default, in the Import Special Days row, the reference topics Special Days import file and Special Days import window will not link to each other.
 
-In every row, drag and drop topics from your TOC to one of three columns, according to the topic type: concept, task, and reference.<br>For example, for the _Waitlists_ row, there are two task topics: _Enable waitlist feature_, and _Set up waitlist feature_. In the _Settings_ row, there is one task topic, _Define time off settings_, and one reference topic, _Time off settings_.
+
 
 - 
 
