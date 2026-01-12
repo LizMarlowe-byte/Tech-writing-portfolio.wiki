@@ -36,12 +36,12 @@ In a relationship table:
 |Seq.# |Description                                                   |
 |:-----|:-------------------------------------------------------------|
 |1     |Name of the relationship table.                               |
-|2     |Row in the relationship table. Each row encapsulates a specific subject. Each subject is typically described in multiple topics in a guide.|
+|2     |Row in the relationship table.|
 |3     |_Concept_ topics related to the subject of the row.|                                                       
 |4     |_Tasks_ topics related to the subject of the row.|
 |5     |_Reference_ topics related to the subject of the row.|
 |6     |By default, _different_ topic types in the same row link to one another in your output.|                                                             
-|7     |By default, the _same_ topic types in the same row do _not_ link to each other in your output. To link _same_ topic types to each other, define those topics as a _Family_.|                                  
+|7     |To link _same_ topic types to each other, define those topics as a _Family_.|                                  
 
 ---
 
