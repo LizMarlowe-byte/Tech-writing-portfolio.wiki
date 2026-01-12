@@ -81,10 +81,12 @@ This example shows a relationship table for a “Getting Started” chapter, wit
 To automatically and dynamically link related topics in a guide, create a relationship table. You can edit a relationship table at any time. When working in a project with multiple TOCs, create a new relationship table for each TOC.
 
 
-- [1. Add Relationship Table](#add-relationship-table)
-- [2. Create a New Relationship Table](#create-a-new-relationship-table)
-- [3. Add Topics to the Table](#add-topics-to-the-table)
-- [4. Save and Link the Table](#save-and-link-the-table)
+[1. Add Relationship Table](#add-relationship-table)
+[2. Set up your TOC](#set-up-your-TOC)
+[3. Create Row in the Table](#create-row-in-the-table)
+[4. Add Topics to the Row](#add-topics-to-the-row)
+[5. Link Same Topic Types to Each Other](#link-same-topic-types-to-each-other)
+[6. Final Steps](#final-steps)
 
 
 ## 1. Add Relationship Table
@@ -124,7 +126,7 @@ From **Project Organizer**, add a new relationship table.
 ---
    
 
-## 2. Set up your TOC for the Table
+## 2. Set up your TOC
 
 To easily move the topics from your TOC to your relationship table, move your TOC to appear alongside your relationship table.
 
@@ -139,7 +141,7 @@ Based on your content, determine the subject of your first row, and create the r
 
 ---
 
-## 4. Add Topics To Row
+## 4. Add Topics to the Row
 
 Review your TOC, determine which topics should be linked in the row, and add the relevant topics.
 
