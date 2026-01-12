@@ -1,10 +1,4 @@
 
-# Example WFM–Salesforce Integration Guide (Sanitized)
-
-**Revision date:** January 12, 2026
-
-> **Purpose**: This sample guide is a sanitized version of an integration document. It removes proprietary names, internal notices, and product-specific adapter details while preserving the structure and steps using generic placeholders. Use it in a tech writing portfolio to demonstrate process clarity and integration know‑how.
-
 ---
 
 ## Contents
