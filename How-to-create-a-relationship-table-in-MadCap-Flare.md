@@ -19,13 +19,13 @@ In a relationship table:
 
 - Each _row_ in the table encapsulates a specific _subject_. <br>For example, your relationship table includes the content in a specific user guide. One row in the table includes content in the chapter, _Getting Started_.
 
-- Topics in your content related to the subject of the row are included in that row in one of three columns, according to the topic type: _concept_, _task_, and _reference_. For example, in the _Getting Started_ row, you have two concept topics called _Workforce Optimization overview_ and _Navigating WFO workspaces_, two task topics called _Sign in to the portal_ and _Sign out of the portal_, and one reference topic called _Quick access icons_.
+- Topics in your content related to the subject of the row are included in that row in one of three columns, according to the topic type: _concept_, _task_, and _reference_. <br>For example, in the _Getting Started_ row, you have two concept topics called _Workforce Optimization overview_ and _Navigating WFO workspaces_, two task topics called _Sign in to the portal_ and _Sign out of the portal_, and one reference topic called _Quick access icons_.
 
-- By default, _different_ topic types in the same row automatically link to one another in your output. For example, by default, in the _Getting Started_ row, the _Workforce Optimization overview_ topic, the _Sign in to the portal_ topic, and the _Quick access icons_ topics all link to each other.
+- By default, _different_ topic types in the same row automatically link to one another in your output. <br>For example, by default, in the _Getting Started_ row, the _Workforce Optimization overview_ topic, the _Sign in to the portal_ topic, and the _Quick access icons_ topics all link to each other.
 
-- By default, the _same_ topic types in the same row do _not_ link to each other in your output. For example, by default, in the _Getting Started_ row, the two task topics, _Sign in to the portal_ and _Sign out of the portal_, do _not_ link to each other.
+- By default, the _same_ topic types in the same row do _not_ link to each other in your output. <br>For example, by default, in the _Getting Started_ row, the two task topics, _Sign in to the portal_ and _Sign out of the portal_, do _not_ link to each other.
 
-- To link the _same_ topic types in the same row to each other, you need to define those topics as a _Family_. Once you do that, topics in the same Family link to each other in your output. For example, in the _Getting Started_ row, once you define the task topics, _Sign in to the portal_ and _Sign out of the portal_, they will link to each other in the output.
+- To link the _same_ topic types in the same row to each other, you need to define those topics as a _Family_. Once you do that, topics in the same Family link to each other in your output. <br>For example, in the _Getting Started_ row, once you define the task topics, _Sign in to the portal_ and _Sign out of the portal_, they will link to each other in the output.
 
 ---
 
