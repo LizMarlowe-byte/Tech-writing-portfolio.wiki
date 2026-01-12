@@ -70,10 +70,19 @@ The following graphic illustrates a relationship table in MadCap Flare, and the 
 ---
 
 <h1 id="steps">📌 Steps</h1>
-Use numbered steps with clear actions and screenshots if possible.
 
-## 1. Open Your Project
-From the **Project Organizer**, select the project where you want to add the relationship table.
+To automatically and dynamically link related topics in a guide, create a relationship table. You can edit a relationship table at any time. When working in a project with multiple TOCs, create a new relationship table for each TOC.
+
+## 1. Add Relationship Table
+
+From **Project Organizer**, add a new relationship table.
+
+1. From **View**, select **Project Organizer**.
+
+2. From **Project**, right-click the **Advanced** folder and select **Add Relationship Table**.
+
+2. Select **New > Relationship Table**.
+3. Enter a name for the table and click **OK**.
 
 ## 2. Create a New Relationship Table
 1. In the **Content Explorer**, right-click the folder where you want the table.
