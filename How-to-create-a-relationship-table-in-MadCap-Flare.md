@@ -199,10 +199,9 @@ From your TOC, drag and drop the relevant topics to the row in your relationship
 2. Keeping in mind the topics you want to link to each other, drag and drop the topics to the relevant topic type column. 
 
    For example:
-
-- Drag and drop the concept topics, _Workforce Optimization overview_ and _Navigating WFO workspaces_, to the **concept** column. 
-- Drag and drop the task topics, _Sign in to the portal_ and _Sign out of the portal_, to the **task** column. 
-- Drag and drop the reference topic, _Quick access icons_, to the **reference** column.
+   - Drag and drop the concept topics, _Workforce Optimization overview_ and _Navigating WFO workspaces_, to the **concept** column. 
+   - Drag and drop the task topics, _Sign in to the portal_ and _Sign out of the portal_, to the **task** column. 
+   - Drag and drop the reference topic, _Quick access icons_, to the **reference** column.
 
 ---
 
