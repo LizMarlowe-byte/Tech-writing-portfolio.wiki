@@ -13,9 +13,9 @@ As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these fe
 
 In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
 
-## Key concepts
+# Key concepts
 
-In a relationship table, the key concepts include the following:
+In a relationship table:
 
 - Each _row_ in the table encapsulates a specific _subject_. For example, your relationship table includes the content in a specific user guide. One row in the table includes content in the chapter, _Getting Started_.
 
@@ -33,26 +33,15 @@ In a relationship table, the key concepts include the following:
 
 ---
 
-
-
-|Seq.# |Description                                                   |Notes and Examples |
-|:-----|:-------------------------------------------------------------|---------|
-|1     |Name of the relationship table.                               |Use the naming convention: **{product/application} _ {area within application} _ {name of table}.flrtb**. For example: **wfm_RM_setting_up_time_off_requests.flrtb**.|
-|2     |Row in the relationship table. Each row encapsulates a specific subject. Each subject is typically described in multiple topics in a guide. |In the _Setting up time-off requests_ chapter, the subjects include _waitlists_, _settings_, _policies_, and _validation rules_. <br>Therefore, create the following rows: **Waitlists**, **Settings**, **Policies**, and **Validation Rules**.|                             
-|3 |_Concept_ topics related to the subject of the row.| These can include overviews and other types of concept topics. If there are no concept topics for the subject defined by the row, leave this field blank. |                                                          
-|4 |_Tasks_ topics related to the subject of the row.|For example, in the _Policies_ row, there is a task topic, _Create policies for time-off requests_. |              
-|5 |_Reference_ topics related to the subject of the row.|For example, in the _Settings_ row, there is one reference topic, _Time off settings_.|           |6 |Same topic topics in the same row manually linked together as a _Family_.|By default, the _same_ topic types in the same row will _not_ link to each other in your output. To link the _same_ topic types in the _same_ row to each other, you need to define those topics as a _Family_. Once you do that, the cell has a green shading, indicating the **Family** attribute. Topics in the same **Family** link to each other in your output. |                                                             
-|7 |By default, different topic types in the same row link to one another in your output.|For example, in the _Policies_ row, there is a task topic, _Create policies for time-off requests_, and a reference topic, _Time-off policy settings_. Therefore,  in the output,  _Create policies for time-off requests_ links to  _Time-off policy settings_. In turn,  _Time-off policy settings_ links to _Create policies for time-off requests_. |                                  
-
-For example, by default, in the Import Special Days row, the reference topics Special Days import file and Special Days import window will not link to each other.
-
-
-
-- 
-
-## 
-
-## Guidelines
+|Seq.# |Description                                                   |
+|:-----|:-------------------------------------------------------------|
+|1     |Name of the relationship table.                               |
+|2     |Row in the relationship table. Each row encapsulates a specific subject. Each subject is typically described in multiple topics in a guide.|
+|3     |_Concept_ topics related to the subject of the row.|                                                       
+|4     |_Tasks_ topics related to the subject of the row.|
+|5     |_Reference_ topics related to the subject of the row.|
+|6     |By default, _different_ topic types in the same row link to one another in your output.|                                                             
+|7     |By default, the _same_ topic types in the same row do _not_ link to each other in your output. To link _same_ topic types to each other, define those topics as a _Family_.|                                  
 
 ---
 
