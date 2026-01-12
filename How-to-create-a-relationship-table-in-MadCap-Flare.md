@@ -13,7 +13,7 @@ As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these fe
 
 In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
 
-# Key concepts
+# 💡 Key Concepts
 
 In a relationship table:
 
@@ -45,7 +45,7 @@ In a relationship table:
 
 ---
 
-## ✅ Prerequisites
+# ✅ Prerequisites
 List what the user needs before starting.  
 Example:  
 - MadCap Flare installed  
@@ -53,27 +53,27 @@ Example:
 
 ---
 
-## 📌 Steps
+# 📌 Steps
 Use numbered steps with clear actions and screenshots if possible.
 
-### 1. Open Your Project
+## 1. Open Your Project
 From the **Project Organizer**, select the project where you want to add the relationship table.
 
-### 2. Create a New Relationship Table
+## 2. Create a New Relationship Table
 1. In the **Content Explorer**, right-click the folder where you want the table.
 2. Select **New > Relationship Table**.
 3. Enter a name for the table and click **OK**.
 
 ---
 
-### 3. Add Topics to the Table
+## 3. Add Topics to the Table
 1. Open the relationship table.
 2. In the **Columns** pane, add the topics you want to relate.
 3. Drag and drop topics into the appropriate cells.
 
 ---
 
-### 4. Save and Link the Table
+## 4. Save and Link the Table
 - Save the table.
 - Insert the relationship table into your topic by selecting **Insert > Relationship Table**.
 
@@ -90,7 +90,7 @@ Your relationship table is now linked to your topic, providing readers with quic
 
 ---
 
-### 🔗 Additional Resources
+# 🔗 Additional Resources
 - [MadCap Flare Help](https://help.madcapsoftware.com/flare/)
 - [MadCap Blog](https://www.madcapsoftware.com/blog/)
 
