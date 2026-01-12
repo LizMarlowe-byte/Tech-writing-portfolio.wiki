@@ -39,7 +39,7 @@ In a relationship table:
 - To link the _same_ topic types in the same row to each other, you need to define those topics as a _Family_. Once you do that, topics in the same Family link to each other in your output. <br>For example, define the task topics, _Sign in to the portal_ and _Sign out of the portal_, as a _Family_. As a result, they link to each other in the output.
 
 
-The following graphic illustrates a relationship table in MadCap Flare, and the accompanying table explains the function of each numbered element.
+This example shows a relationship table for a “Getting Started” chapter, with concept, task, and reference topics grouped in one row. The accompanying table explains the function of each numbered element.
 
 
 
@@ -72,6 +72,13 @@ The following graphic illustrates a relationship table in MadCap Flare, and the 
 <h1 id="steps">📌 Steps</h1>
 
 To automatically and dynamically link related topics in a guide, create a relationship table. You can edit a relationship table at any time. When working in a project with multiple TOCs, create a new relationship table for each TOC.
+
+
+- [1. Add Relationship Table](#add-relationship-table)
+- [2. Create a New Relationship Table](#create-a-new-relationship-table)
+- [3. Add Topics to the Table](#add-topics-to-the-table)
+- [4. Save and Link the Table](#save-and-link-the-table)
+
 
 ## 1. Add Relationship Table
 
