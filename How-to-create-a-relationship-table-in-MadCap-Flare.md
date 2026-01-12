@@ -4,7 +4,7 @@ This article demonstrates my ability to create clear, structured, and user-focus
 
 As a **Senior Content Developer at Verint Systems, Inc.**, I incorporated these types of features into our style guide and shared them during monthly documentation meetings as part of an initiative to streamline our authoring tool processes. Using relationship tables across our group reduced broken links by 35% and improved navigation for users. This piece reflects my ability to simplify technical concepts, improve content workflows, and deliver documentation that enhances the user experience. 
 
-## Key highlights
+**Key highlights**:
 
 - **Tool Expertise:** Showcases advanced functionality in MadCap Flare and structured authoring principles.
 - **Content Strategy:** Introduces best practices for linking topics, reducing broken links, and improving navigation.
