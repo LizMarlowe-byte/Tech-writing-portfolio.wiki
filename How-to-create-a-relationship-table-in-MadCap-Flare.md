@@ -34,7 +34,7 @@ In MadCap Flare, _relationship tables_ allow you to create groups of related top
 
 <h1 id="target-audience">🎯 Target audience</h1>
 
-This guide is intended for **technical writers**, **content developers**, and **documentation specialists** who already use MadCap Flare and need to create relationship tables in MadCap Flare.
+This guide is intended for **technical writers**, **content developers**, and **documentation specialists** who already use MadCap Flare and want to streamline topic linking with relationship tables.
 
 <h1 id="key-concepts">💡 Key Concepts</h1>
 
@@ -78,6 +78,8 @@ This example shows a relationship table for a “Getting Started” chapter, wit
 - Ensure you have a working installation of MadCap Flare.
 
 - Ensure you have a DITA-structured guide where each topic is one of three types: _concept_, _task_, or _reference_.
+
+- Basic familiarity with MadCap Flare is assumed; this guide does _not_ cover introductory concepts.
 
 > **Note:** It’s OK if your guide currently includes a **Related topics** element. After creating a relationship table, you can replace the existing element entirely or use both—keeping **Related topics** in some chapters and the relationship table in others.
 
