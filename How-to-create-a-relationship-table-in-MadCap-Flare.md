@@ -20,7 +20,7 @@ As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these fe
 6. [Result](#result)
 7. [Additional resources](#additional-resources)
 
-# Overview 📝
+<h1 id="overview">📝 Overview</h1> 
 
 In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
 
