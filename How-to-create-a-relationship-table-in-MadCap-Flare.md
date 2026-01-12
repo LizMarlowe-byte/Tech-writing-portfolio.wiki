@@ -95,32 +95,87 @@ From **Project Organizer**, add a new relationship table.
 
 2. From **Project**, right-click the **Advanced** folder and select **Add Relationship Table**.
 
-2. Select **New > Relationship Table**.
-3. Enter a name for the table and click **OK**.
+---
 
-## 2. Create a New Relationship Table
-1. In the **Content Explorer**, right-click the folder where you want the table.
-2. Select **New > Relationship Table**.
-3. Enter a name for the table and click **OK**.
+![Add Relationship Table](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Add Relationship Table")
 
 ---
 
-## 3. Add Topics to the Table
-1. Open the relationship table.
-2. In the **Columns** pane, add the topics you want to relate.
-3. Drag and drop topics into the appropriate cells.
+3. On the **Add File** screen:
+
+   1. Under **Source**, leave the default **New from template**. 
+
+   2. For **File Name**, enter a filename for the relationship table. 
+
+   3. Select **Add**.
 
 ---
 
-## 4. Save and Link the Table
-- Save the table.
-- Insert the relationship table into your topic by selecting **Insert > Relationship Table**.
+![Add File](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Add File")
+
+---
+
+  The system saves the relationship table in the **Advanced** folder. On the right pane, you now have an empty relationship table that you can start filling in with your related topics.
+
+---
+
+![Relationship Table Added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Relationship Table Added")
+
+---
+   
+
+## 2. Set up your TOC for the Table
+
+To easily move the topics from your TOC to your relationship table, move your TOC to appear alongside your relationship table.
+
+1.
+---
+
+## 3. Create Row in the Table
+
+Based on your content, determine the subject of your first row, and create the row.
+
+
+
+---
+
+## 4. Add Topics To Row
+
+Review your TOC, determine which topics should be linked in the row, and add the relevant topics.
+
+---
+
+## 5. Link Same Topic Types to Each Other
+
+To link _same_ topic types to each other, define those topics as a _Family_.
+
+---
+
+## 6. Final Steps
+
+Add your relationship table snippet to the end of all relevant topics, and update and build your target files. Then, review your output.
+
+**Before you begin**
+
+Do steps #1-5 for all rows in your relationship table
+
+1. 
 
 ---
 
 <h1 id="tips">💡 Tips</h1>
-- Use descriptive column names for clarity.
-- Keep related topics grouped logically for better usability.
+
+- Typically, create a relationship table for each chapter in your guide. However, for smaller guides, up to 50 pages, use a single relationship table.
+
+- Every row in a relationship table must have _at least two_ topics. If there are _only_ two topics, they either need to be of _different_ topic types or the _same_ topic type linked together as a _Family_.
+
+- By default, all topics of different topic types in the same row link to each other. Therefore, make sure that _all_ of those topics are actually related to one another. If it does _not_ make sense to link all of them, go granular! Create another row with a more granular subject and link less topics to one another. It is better to have _less_ and _more_ directly related topic links at the end of a topic, than a ton of somewhat or not at all related topic links at the end of a topic.
+
+- Do _not_ include chapter page .htm files in a relationship table. Chapter pages typically have their own format with a set **Related topics** snippet and your output will look messy if you add the relationship table snippet to it as well.
+
+- Do _not_ include topics in a relationship table that are part of a workflow. The workflow topic itself has links for each step in the workflow. Including more links on top of that is confusing to the user, and takes away from the specified and directed nature of the workflow.
+
+- When linking task topics, your output might result in the same topic link appearing under the **Before you begin** heading at the beginning of a task, and under the **Related topics** heading at the end of the same task. Although not ideal, it is okay if this happens. The benefits of using relationship tables outweigh the minor DITA infraction of having the same link twice within the same topic.
 
 ---
 
