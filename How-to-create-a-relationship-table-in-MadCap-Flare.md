@@ -14,7 +14,7 @@ As a **Senior Content Developer at Verint Systems, Inc.**, I incorporated these 
 Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com/flare2025r2/Content/Flare/Step2-Authoring/Links/Relationship-Tables/Relationship-Tables.htm), this article offers:
 
 - A **real-world use case**
-- A **simplified approach** for adding linked topics to your tables
+- A **clear, simplified approach** for adding linked topics to your tables
 
 ***
 
@@ -48,12 +48,9 @@ In a relationship table:
 
 - By default, the _same_ topic types in the same row do _not_ link to each other in your output. <br>For example, by default, the two task topics, _Sign in to the portal_ and _Sign out of the portal_, do _not_ link to each other.
 
-- To link the _same_ topic types in the same row to each other, you need to define those topics as a _Family_. Once you do that, topics in the same Family link to each other in your output. <br>For example, define the task topics, _Sign in to the portal_ and _Sign out of the portal_, as a _Family_. As a result, they link to each other in the output.
-
+- To link the _same_ topic types in the same row to each other, you need to define those topics as a **Family**. Once you do that, topics in the same **Family** link to each other in your output. <br>For example, define the task topics, _Sign in to the portal_ and _Sign out of the portal_, as a **Family**. As a result, they link to each other in the output.
 
 This example shows a relationship table for a “Getting Started” chapter, with concept, task, and reference topics grouped in one row. The accompanying table explains the function of each numbered element.
-
-
 
 ---
 
@@ -69,7 +66,7 @@ This example shows a relationship table for a “Getting Started” chapter, wit
 |4     |_Tasks_ topics related to the subject of the row.|
 |5     |_Reference_ topics related to the subject of the row.|
 |6     |By default, _different_ topic types in the same row link to one another in your output.|                                                             
-|7     |To link _same_ topic types to each other, define those topics as a _Family_.|                                  
+|7     |To link _same_ topic types to each other, define those topics as a **Family**.|                                  
 
 ---
 
@@ -109,7 +106,7 @@ From Project Organizer, add a new relationship table.
 
 ---
 
-![Add Relationship Table](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table2.png "Add Relationship Table")
+![Add relationship table](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table2.png "Add relationship table")
 
 ---
 
@@ -123,7 +120,7 @@ From Project Organizer, add a new relationship table.
 
 ---
 
-![Add File](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table3.png "Add File")
+![Add file](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table3.png "Add file")
 
 ---
 
@@ -131,7 +128,7 @@ From Project Organizer, add a new relationship table.
 
 ---
 
-![Relationship Table Added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table4.png "Relationship Table Added")
+![Relationship table added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table4.png "Relationship table added")
 
 ---
   
@@ -143,7 +140,7 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ---
 
-![Click and Drag your TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table5.png "Click and Drag your TOC")
+![Click and drag your TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table5.png "Click and drag your TOC")
 
 ---
 
@@ -151,7 +148,7 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ---
 
-![Place TOC in Shaded Square](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table6.png "Place TOC in Shaded Square")
+![Place TOC in shaded square](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table6.png "Place TOC in shaded square")
 
 ---
 
@@ -159,7 +156,7 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ---
 
-![Navigate to Chapter in TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table7.png "Navigate to Chapter in TOC")
+![Navigate to chapter in TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table7.png "Navigate to chapter in TOC")
 
 ---
 
@@ -171,7 +168,7 @@ Create the first row in your relationship table.
 
 ---
 
-![Select Row Properties](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table7.png "Select Row Properties")
+![Select Row Properties](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table8.png "Select Row Properties")
 
 ---
 
@@ -179,7 +176,7 @@ Create the first row in your relationship table.
 
 ---
 
-![Enter Row Name](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table7.png "Enter Row Name")
+![Enter row name](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table9.png "Enter row name")
 
 ---
 
@@ -187,40 +184,97 @@ The system displays the name of the row in the **Row Name** column.
 
 ---
 
-![Row Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table7.png "Row Created")
+![Row created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table10.png "Row created")
 
 ---
 
 ## 4. Add Topics to the Row
 
-Review your TOC, determine which topics should be linked in the row, and add the relevant topics.
+From your TOC, drag and drop the relevant topics to the row in your relationship table.
 
-1. From your TOC, drag each topic to the relevant topic type column. <br>For example, drag
+1. Review your TOC to determine which topics should be linked in the row.<br> For example, for my Getting Started row, I want to link the concept topic, _Workforce Optimization overview_, with the other topics in that chapter. I also want to link the two task topics, _Sign in to the portal_ and _Sign out of the portal_, to each other.
+
+2. Keeping in mind the topics you want to link to each other, drag and drop the topics to the relevant topic type column. <br>For example, drag and drop the concept topics, _Workforce Optimization overview_ and _Navigating WFO workspaces_, to the **concept** column. Drag and drop the task topics, _Sign in to the portal_ and _Sign out of the portal_, to the **task** column. Drag and drop the reference topic, _Quick access icons_, to the **reference** column.
+
+---
+
+![Drag and drop topics](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table11.png "Drag and drop topics")
 
 ---
 
 ## 5. Link Same Topic Types to Each Other
 
-To link _same_ topic types to each other, define those topics as a _Family_.
+By default, _different_ topic types in the same row in your relationship table will link to one another. To link topics of the _same_ topic type to each other, define them as a **Family**.<br>For example, the concept topic, _Workforce Optimization overview_, will automatically link to the task topics, _Sign in to the portal_ and _Sign out of the portal_, and to the reference topic, _Quick access icons_. However, to link the two task topics to each other and the two concept topics to each other, you need to define those topics as a _Family_.
+
+1.From the first topic to be included in the **Family**, right-click and select **Cell Properties**.
+
+---
+
+![Select Cell Properties](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table12.png "Select Cell Properties")
+
+---
+
+2. On the **Cell Properties** screen, from the **Collection Type **drop-down list, select **Family**.
+
+---
+
+![Select Family for collection type](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table13.png "Select Family for collection type")
+
+---
+
+3. Select **OK**.
+
+   The cell you selected is now shaded green, indicating that there is a **Family** connection between these same topic types. Now, the concept topics, _Workforce Optimization overview_ and _Navigating WFO workspaces_, will link to one another. 
+
+---
+
+![Family connection between topics](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table14.png "Family connection between topics")
+
+---
+
+4. Repeat these steps for all topics of the same topic type that you want to link to one another.
 
 ---
 
 ## 6. Final Steps
 
-Add your relationship table snippet to the end of all relevant topics, and update and build your target files. Then, review your output.
+Add all relevant topics to your relationship table. In addition, add your relationship table snippet to the end of all relevant topics, and update and build your target files. Then, review your output.
 
-**Before you begin**
+1. Do steps #1-5 for all rows in your relationship table.
 
-Do steps #1-5 for all rows in your relationship table.
+2. Insert the relationship table snippet in every topic included in your relationship table:
 
-1. 
+   1. From a topic for which you want to add the relationship table snippet, scroll to the bottom of the topic (where your **Related topics** heading is usually inserted).
 
+   2. Go to **Content Explorer**.
+
+   3. From the **Content** folder, go to **Resources** and **Snippets**.
+
+   4. From the **Snippets** folder, drag the snippet, **mast_RelTable.flsnp**, to the bottom of the topic.
+
+---
+
+![Insert relationship table snippet in topics](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table15.png "Insert relationship table snippet in topics")
+
+---
+
+> **Note:** If you have existing **Related topic** elements and links where you are inserting the snippets, remove those elements so they do _not_ appear in the output.
+
+3. For every target file, from the **Relationship Table** tab, select the relationship table you created. <br>This ensures the relationship table links get included in the output.
+
+---
+
+![Select relationship table for targets](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table16.png "Select relationship table for targets")
+
+---
+
+4. Build all relevant targets.
 
 ---
 
 <h1 id="tips">💡 Tips</h1>
 
-- Typically, create a relationship table for each chapter in your guide. However, for smaller guides, up to 50 pages, use a single relationship table.
+- For most guides, it makes sense to create a relationship table for each chapter in your guide. However, for smaller guides, up to 50 pages, use a single relationship table.
 
 - Every row in a relationship table must have _at least two_ topics. If there are _only_ two topics, they either need to be of _different_ topic types or the _same_ topic type linked together as a _Family_.
 
@@ -235,7 +289,16 @@ Do steps #1-5 for all rows in your relationship table.
 ---
 
 <h1 id="result">✅ Result</h1>
-Your relationship table is now linked to your topic, providing readers with quick access to related content.
+
+View your output. Make sure that you related topics generated by your relationship table are what you expected.
+
+---
+
+![View your output](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table17.png "View your output")
+
+---
+
+> **Note:** If the links are _not_ what you expected, open your relationship table, edit it, rebuild your targets, and check again. It's ok to not get it right the first time! It takes time to understand how to build the relationship tables in a way that results in the right output.
 
 For more information and technical support for MadCap Flare, see [Additional resources](#additional-resources).
 
