@@ -82,17 +82,12 @@ To automatically and dynamically link related topics in a guide, create a relati
 
 **Steps:**
 
-[1. Add Relationship Table](#add-relationship-table)<br>
-
-[2. Set up your TOC](#set-up-your-TOC)<br>
-
-[3. Create Row in the Table](#create-row-in-the-table)<br>
-
-[4. Add Topics to the Row](#add-topics-to-the-row)<br>
-
-[5. Link Same Topic Types to Each Other](#link-same-topic-types-to-each-other)<br>
-
-[6. Final Steps](#final-steps)<br>
+[1. Add Relationship Table](#1-add-relationship-table)  
+[2. Set up your TOC](#2-set-up-your-toc)  
+[3. Create Row in the Table](#3-create-row-in-the-table)  
+[4. Add Topics to the Row](#4-add-topics-to-the-row)  
+[5. Link Same Topic Types to Each Other](#5-link-same-topic-types-to-each-other)  
+[6. Final Steps](#6-final-steps)
 
 
 ## 1. Add Relationship Table
