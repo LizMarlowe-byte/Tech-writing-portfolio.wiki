@@ -27,7 +27,10 @@ In a relationship table:
 
 - To link the _same_ topic types in the same row to each other, you need to define those topics as a _Family_. Once you do that, topics in the same Family link to each other in your output. <br>For example, define the task topics, _Sign in to the portal_ and _Sign out of the portal_, as a _Family_. As a result, they link to each other in the output.
 
+
 The following graphic illustrates a relationship table in MadCap Flare, and the accompanying table explains the function of each numbered element.
+
+
 
 ---
 
