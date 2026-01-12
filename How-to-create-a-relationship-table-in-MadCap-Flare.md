@@ -24,12 +24,12 @@ Unlike the official [MadCap Flare Relationship Table Help](https://help.madcapso
 # Table of Contents
 1. [Overview](#overview)
 2. [Target audience](#target-audience)
-2. [Key concepts](#key-concepts)
-3. [Before you begin](#before-you-begin)
-4. [Steps](#steps)
-5. [Tips](#tips)
-6. [Result](#result)
-7. [Additional resources](#additional-resources)
+3. [Key concepts](#key-concepts)
+4. [Before you begin](#before-you-begin)
+5. [Steps](#steps)
+6. [Tips](#tips)
+7. [Result](#result)
+8. [Additional resources](#additional-resources)
 
 <h1 id="overview">📝 Overview</h1> 
 
