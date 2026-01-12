@@ -9,6 +9,17 @@ Unlike the official [MadCap Flare documentation](https://help.madcapsoftware.com
 
 As a **Senior Content Developer at Verint Systems, Inc.**, I introduced these features in our style guide and shared them during monthly documentation meetings as part of an initiative to streamline our authoring tool processes.
 
+***
+
+# Table of Contents
+1. [Overview](#overview)
+2. [Key concepts](#key-concepts)
+3. [Before you begin](#before-you-begin)
+4. [Steps](#steps)
+5. [Tips](#tips)
+6. [Result](#result)
+7. [Additional resources](#additional-resources)
+
 # 📝 Overview
 
 In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
