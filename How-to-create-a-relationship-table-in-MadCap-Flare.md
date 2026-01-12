@@ -221,7 +221,7 @@ By default, _different_ topic types in the same row in your relationship table w
 
 ---
 
-2. On the **Cell Properties** screen, from the **Collection Type **drop-down list, select **Family**.
+2. On the **Cell Properties** screen, from the **Collection Type** drop-down list, select **Family**.
 
 ---
 
