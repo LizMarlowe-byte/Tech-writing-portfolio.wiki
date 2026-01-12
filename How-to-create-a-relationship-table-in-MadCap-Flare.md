@@ -247,7 +247,7 @@ By default, _different_ topic types in the same row in your relationship table w
 
 Add all relevant topics to your relationship table. In addition, add your relationship table snippet to the end of all relevant topics, and update and build your target files. Then, review your output.
 
-1. Do steps #1-5 for all rows in your relationship table.
+1. Do steps #[1](#1-add-relationship-table)-[5](#5-link-same-topic-types-to-each-other) for all rows in your relationship table.
 
 2. Insert the relationship table snippet in every topic included in your relationship table:
 
