@@ -109,7 +109,7 @@ From Project Organizer, add a new relationship table.
 
 ---
 
-![Add Relationship Table](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Add Relationship Table")
+![Add Relationship Table](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table2.png "Add Relationship Table")
 
 ---
 
@@ -123,7 +123,7 @@ From Project Organizer, add a new relationship table.
 
 ---
 
-![Add File](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Add File")
+![Add File](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table3.png "Add File")
 
 ---
 
@@ -131,7 +131,7 @@ From Project Organizer, add a new relationship table.
 
 ---
 
-![Relationship Table Added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Relationship Table Added")
+![Relationship Table Added](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table4.png "Relationship Table Added")
 
 ---
    
@@ -144,7 +144,7 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ---
 
-![Click and Drag your TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Click and Drag your TOC")
+![Click and Drag your TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table5.png "Click and Drag your TOC")
 
 ---
 
@@ -152,7 +152,7 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ---
 
-![Place TOC in Shaded Square](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Place TOC in Shaded Square")
+![Place TOC in Shaded Square](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table6.png "Place TOC in Shaded Square")
 
 ---
 
@@ -160,7 +160,7 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ---
 
-![Navigate to Chapter in TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table1ab.png "Navigate to Chapter in TOC")
+![Navigate to Chapter in TOC](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table7.png "Navigate to Chapter in TOC")
 
 ---
 
