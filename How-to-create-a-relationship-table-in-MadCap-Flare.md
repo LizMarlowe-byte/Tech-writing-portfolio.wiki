@@ -165,7 +165,29 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ## 3. Create Row in the Table
 
-Based on your content, determine the subject of your first row, and create the row.
+Create the first row in your relationship table. 
+
+1. From the **Row Name** column in your relationship table, right-click and select **Row Properties**.
+
+---
+
+![Select Row Properties](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table7.png "Select Row Properties")
+
+---
+
+2. In the **Row Type** field, enter the name of the row (or subject), and click **Ok**. <br>For example, I want to put links to topics related to getting up and running in an application called Workforce Optimization. Therefore, the name of my row is **Getting Started**.
+
+---
+
+![Enter Row Name](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table7.png "Enter Row Name")
+
+---
+
+The system displays the name of the row in the **Row Name** column.
+
+---
+
+![Row Created](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Create_rel_table7.png "Row Created")
 
 ---
 
