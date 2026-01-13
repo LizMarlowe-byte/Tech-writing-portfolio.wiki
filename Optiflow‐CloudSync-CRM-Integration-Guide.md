@@ -55,6 +55,8 @@ The three types of feeds available in the Optiflow–CloudSync CRM integration i
 - **Support Ticket Trends (STT):** Supplies historical data about ticket volumes and resolution times (used for forecasting and resource planning).
 - **Live Session Monitoring (LSM):** Provides real-time visibility into active chat or video sessions (used for operational dashboards).
 
+**Configure adapters for feeds**
+
 Configure the relevant adapters in Optiflow to receive the feeds you want:
 
 |CloudSync → Optiflow Feed            |Optiflow Adapter (generic) |Purpose                                |
@@ -63,11 +65,17 @@ Configure the relevant adapters in Optiflow to receive the feeds you want:
 |Support Ticket Trends (STT)           |STT Adapter                 |Ticket volume and resolution insights  |
 |Live Session Monitoring (LSM)         |LSM Adapter                 |Real-time session visibility           |
 
-
-
 ## Data retrieval flow
 
-In the Optiflow–CloudSync CRM integration, CloudSync CRM pushes new events (Push Topics, Change Data Capture ((CDC)), or User Data) to the CloudSync CRM Adapter in the Optiflow system. <br>The CloudSync CRM Adapter both posts real-time data directly to the Live Session Monitoring (LSM) API, and aggregates both statistical and historical data through a Data Processor, which posts this data to the Support Ticket Trends (STT) API and the Customer Interaction Metrics (CIM) API.
+In the Optiflow–CloudSync CRM integration, CloudSync CRM pushes new events (Push Topics, Change Data Capture ((CDC)), or User Data) to the CloudSync CRM Adapter in the Optiflow system. 
+
+The CloudSync CRM Adapter:
+
+- Posts real-time data directly to the **Live Session Monitoring (LSM) API**
+
+- Aggregates both statistical and historical data through a Data Processor, which posts this data to the **Support Ticket Trends (STT) API** and the **Customer Interaction Metrics (CIM) API**.
+
+The following diagram illustrates this data flow, and the accompanying table describes each numbered step.
 
 ---
 
@@ -83,19 +91,21 @@ In the Optiflow–CloudSync CRM integration, CloudSync CRM pushes new events (Pu
 |4    |Data Processor|Support Ticket Trends (STT) API|The Data Processor aggregates ticket trends (e.g., 15-minute intervals) and posts to the Support Ticket Trends (STT) API.|
 |5    |Data Processor|Customer Interaction Metrics (CIM)|The Data Processor aggregates interaction metrics (e.g., daily intervals) and posts to the Customer Interaction Metrics (CIM) API.|
 
-
 ---
 
+## Customer onboarding
 
-## Customer Onboarding
+The customer onboarding tasks for the Optiflow–CloudSync CRM integration are done by Optiflow and the customer.
 
-Most setup is performed by Optiflow, but customers must complete **CloudSync admin configuration** to enable authentication and event delivery:
+Most of the setup for this integration is done by Optiflow. However, there are required setup tasks that the customer needs to do in CloudSync, including providing authentication for the API calls, and setting up the data that is pushed to the CloudSync CRM adapter in Optiflow. This includes, but is not limited to, the connected app, push topics, and change data capture setup.
+
+The workflow includes the following steps:
 
 | Step | Responsible | Name                    | Description                                                                  |
 |------|-------------|-------------------------|------------------------------------------------------------------------------|
-| 1    | Optiflow    | Internal Authentication | Optiflow configures secure adapter access to the customer Optiflow tenant.   |
-| 2    | Customer    | CloudSync Setup         | Customer enables CDC/Push Topics and configures authentication.              |
-| 3    | Optiflow    | Deploy Optiflow Adapter | Optiflow enables the adapter and sets parameters for required data feeds.    |
+| 1    | Optiflow    | Internal Authentication | Optiflow set up the internal cloud authentication tokens to ensure that the adapter can communicate with the Optiflow tenant.   |
+| 2    | Customer    | [Customer CloudSync CRM Setup(#customer-cloudsync-crm-setup)| The customer needs to set up the access flow from their CloudSync tenant to the Optiflow adapter. In addition, they need to enable the push topics and change data captures required for the desired channels. |
+| 3    | Optiflow    | Deploy CloudSync CRM Adapter | Optiflow enables the adapter and populates it with the required parameters to supply the data points required for the Optiflow tenant.    |
 
 
 # Customer CloudSync CRM Setup
