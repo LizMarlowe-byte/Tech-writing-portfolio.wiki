@@ -1,3 +1,14 @@
+## ℹ️ About this guide
+
+I created this guide for a **fictional integration scenario** between two sample platforms—**OptiFlow** and **CloudSync CRM**—to demonstrate my ability to write clear, structured, and user-focused technical documentation for complex system integrations. This guide is _not_ based on a real product. It uses generic names and data types while showcasing best practices.
+
+The guide provides step-by-step instructions for configuring authentication, enabling event feeds, and validating API connectivity. It organizes tasks into logical workflows and includes conceptual context, so readers understand *why* each step matters.
+
+To achieve this, I focused on:
+
+- Applying industry best practices for integration guides, including prerequisites, workflows, and validation steps.
+- Ensuring accessibility through descriptive alt text and logical navigation.
+- Demonstrating technical depth with OAuth configuration, permission sets, and API testing.
 
 ---
 
@@ -6,15 +17,15 @@
 - [Integration Overview](#integration-overview)
 - [Data Retrieval](#data-retrieval)
 - [Customer Onboarding](#customer-onboarding)
-- [Customer Salesforce Setup](#customer-salesforce-setup)
+- [CloudSync CRM Setup](#cloudsync-crm-setup)
   - [Workflow: Set up access flow](#workflow-set-up-access-flow)
   - [Enable Change Data Capture (CDC)](#enable-change-data-capture-cdc)
   - [Create a user and service account](#create-a-user-and-service-account)
   - [Workflow: Create a permission set](#workflow-create-a-permission-set)
     - [Create a new permission set](#create-a-new-permission-set)
     - [Set permissions for push topics](#set-permissions-for-push-topics)
-    - [Set permissions for chat transcripts](#set-permissions-for-chat-transcripts)
-    - [Set permissions for cases](#set-permissions-for-cases)
+    - [Set permissions for chat sessions](#set-permissions-for-chat-sessions)
+    - [Set permissions for support tickets](#set-permissions-for-support-tickets)
     - [Set system permissions](#set-system-permissions)
   - [Assign permission set to user](#assign-permission-set-to-user)
   - [Create a connected app](#create-a-connected-app)
@@ -26,74 +37,71 @@
 
 ## Introduction
 
-The **Example Workforce Management (WFM) Platform** integrates with **Salesforce Service Cloud** to supply queue performance, agent performance, and real‑time agent presence to the WFM tenant. This guide describes a **push‑based** integration pattern using standard Salesforce APIs and admin configuration—**no managed packages are required**.
+The **Optiflow–CloudSync CRM integration** enables operational teams to access **Customer Interaction Metrics (CIM)**, **Support Ticket Trends (STT)**, and **Live Session Monitoring (LSM)** data from CloudSync CRM directly in Optiflow dashboards. This push-based integration uses CloudSync APIs and requires minimal setup—no managed packages needed.
 
 ---
 
 ## Integration Overview
 
-- Supported Salesforce channels: **Voice**, **Chat**, and **Case** (via Service Cloud and Omnichannel presence).
-- Integration method: **Salesforce pushes events** to an **Example WFM Adapter** hosted by the WFM provider. The WFM system does **not** push data back to Salesforce.
-- Salesforce objects in scope (examples):
-  - Agent Work
-  - Case
-  - Voice Call
-  - Chat Transcript
-  - User Presence
+- Supported CloudSync channels: **Chat Sessions**, **Support Tickets**, and **Video Support**.
+- Integration method: **CloudSync pushes events** to an **Optiflow Adapter** hosted by Optiflow. Optiflow does **not** push data back to CloudSync.
+- CloudSync objects in scope (examples):
+  - ChatSession
+  - SupportTicket
+  - VideoSession
+  - UserPresence
 
-**Feeds provided to WFM (examples):**
+**Feeds provided to Optiflow:**
 
-| Salesforce → WFM Feed | WFM Adapter (generic)              | Purpose                            |
-|-----------------------|------------------------------------|------------------------------------|
-| Real‑time Presence    | WFM Presence API                   | Real‑time agent status             |
-| Queue Performance     | WFM Queue Metrics API              | Historical queue/task KPIs         |
-| Agent Performance     | WFM Agent Metrics API              | Historical agent KPIs              |
-
-> Configure the relevant adapters/endpoints in your WFM tenant to receive the feeds you need.
+| CloudSync → Optiflow Feed       | Optiflow Adapter (generic)       | Purpose                                  |
+|---------------------------------|-----------------------------------|------------------------------------------|
+| Customer Interaction Metrics    | CIM Adapter                      | Historical interaction analytics         |
+| Support Ticket Trends           | STT Adapter                      | Ticket volume and resolution insights    |
+| Live Session Monitoring         | LSM Adapter                      | Real-time session visibility             |
 
 ---
 
 ## Data Retrieval
 
-Salesforce pushes events (CDC and Push Topics) to the WFM Adapter. The adapter may make **read‑only REST API calls** back to Salesforce to synchronize user, presence status, and group names so the WFM UI shows friendly labels rather than numeric IDs.
+CloudSync pushes events (CDC and Push Topics) to the Optiflow Adapter. The adapter may make **read-only REST API calls** back to CloudSync to synchronize user, presence status, and group names so the Optiflow UI shows friendly labels rather than numeric IDs.
 
 **Event sources used by the integration:**
-- **Change Data Capture (CDC)** for Voice and Chat channels
-- **Push Topics** for Case and User Presence
+- **Change Data Capture (CDC)** for Video and Chat sessions
+- **Push Topics** for Support Tickets and User Presence
 
-**High‑level data flow (example):**
-1. **Salesforce** emits new events (CDC/Push Topics) and the **WFM Adapter** receives them; if unmapped IDs are detected, the adapter calls Salesforce REST APIs to fetch users, presence statuses, and groups.
-2. The **WFM Adapter** batches historical events and posts them to the **WFM Data Processor**.
-3. Real‑time presence is posted directly to the **WFM Presence API**.
-4. The **Data Processor** aggregates **queue metrics** (e.g., 15‑minute intervals) and posts to the **WFM Queue Metrics API**.
-5. The **Data Processor** aggregates **agent metrics** (e.g., daily intervals) and posts to the **WFM Agent Metrics API**.
+**High-level data flow:**
+1. **CloudSync** emits new events (CDC/Push Topics) and the **Optiflow Adapter** receives them; if unmapped IDs are detected, the adapter calls CloudSync REST APIs to fetch users, presence statuses, and groups.
+2. The **Optiflow Adapter** batches historical events and posts them to the **Optiflow Data Processor**.
+3. Real-time session monitoring is posted directly to the **Optiflow LSM API**.
+4. The **Data Processor** aggregates **ticket trends** (e.g., 15-minute intervals) and posts to the **Optiflow STT API**.
+5. The **Data Processor** aggregates **interaction metrics** (e.g., daily intervals) and posts to the **Optiflow CIM API**.
 
 ---
 
 ## Customer Onboarding
 
-Most setup is performed by the WFM provider, but customers must complete **Salesforce admin configuration** to enable authentication and event delivery:
+Most setup is performed by Optiflow, but customers must complete **CloudSync admin configuration** to enable authentication and event delivery:
 
 | Step | Responsible | Name                      | Description                                                                 |
 |------|-------------|---------------------------|-----------------------------------------------------------------------------|
-| 1    | Provider    | Internal Authentication   | Provider configures secure adapter access to the customer WFM tenant.       |
-| 2    | Customer    | Salesforce Setup          | Customer enables CDC/Push Topics and configures authentication.             |
-| 3    | Provider    | Deploy WFM Adapter        | Provider enables the adapter and sets parameters for required data feeds.    |
+| 1    | Optiflow    | Internal Authentication   | Optiflow configures secure adapter access to the customer Optiflow tenant. |
+| 2    | Customer    | CloudSync Setup           | Customer enables CDC/Push Topics and configures authentication.            |
+| 3    | Optiflow    | Deploy Optiflow Adapter   | Optiflow enables the adapter and sets parameters for required data feeds.  |
 
 ---
 
-## Customer Salesforce Setup
+## CloudSync CRM Setup
 
 ### Workflow: Set up access flow
 
-**Before you begin**: Obtain a **public certificate** (e.g., `wfm-integration.crt`) from your WFM provider.
+**Before you begin**: Obtain a **public certificate** (e.g., `optiflow-integration.crt`) from Optiflow.
 
 **Workflow:**
-1. [Enable Change Data Capture (CDC)](#enable-change-data-capture-cdc) for relevant objects (Chat, Voice, Case) if historical metrics are in scope.
-2. [Create a user and service account](#create-a-user-and-service-account) used for system‑to‑system authentication.
+1. [Enable Change Data Capture (CDC)](#enable-change-data-capture-cdc) for relevant objects (Chat, Video, Support Tickets).
+2. [Create a user and service account](#create-a-user-and-service-account) used for system-to-system authentication.
 3. [Create a permission set](#workflow-create-a-permission-set) granting access to Push Topics and CDC objects.
 4. [Assign permission set to user](#assign-permission-set-to-user).
-5. [Create a connected app](#create-a-connected-app) for secure OAuth‑based communication.
+5. [Create a connected app](#create-a-connected-app) for secure OAuth-based communication.
 6. [Configure connected app policies](#configure-connected-app-policies) including **Client Credentials Flow**.
 7. [Generate a consumer key](#generate-a-consumer-key) for API access.
 8. [Validate the integration configurations](#validate-the-integration-configurations) with Postman.
@@ -102,17 +110,13 @@ Most setup is performed by the WFM provider, but customers must complete **Sales
 
 ### Enable Change Data Capture (CDC)
 
-**Prerequisite**: Salesforce admin access.
-
 **Steps:**
-1. In Salesforce **Setup**, search for **Change Data Capture**.
-2. On the **Change Data Capture** page, move relevant entities to **Selected Entities**, such as:
-   - **LiveChatTranscript** (Chat Transcript)
-   - **VoiceCall** (Voice)
-   - **Case** (Case)
+1. In CloudSync **Setup**, search for **Change Data Capture**.
+2. Move relevant entities to **Selected Entities**, such as:
+   - **ChatSession**
+   - **VideoSession**
+   - **SupportTicket**
 3. **Save** your selections.
-
-> Select only the entities you need for your integration scope.
 
 ---
 
@@ -122,9 +126,9 @@ Create an integration **User** and link it to a **service account** used by the 
 
 **Steps:**
 1. In **Setup**, go to **Users** → **New User**.
-2. Complete required fields (examples): Last Name, Alias, Email (verification required), Username (used by the integration), Nickname.
-3. Choose a **User License** appropriate for integrations (e.g., *Salesforce Integration*).
-4. Set **Profile** to a minimal, API‑only profile (e.g., *Minimum Access – API Only Integrations*).
+2. Complete required fields: Last Name, Alias, Email, Username, Nickname.
+3. Choose a **User License** appropriate for integrations (e.g., *CloudSync API Integration*).
+4. Set **Profile** to a minimal, API-only profile.
 5. **Save** and verify the email address.
 
 ---
@@ -136,95 +140,70 @@ Grant access to Push Topics and CDC objects used by the integration.
 #### Create a new permission set
 1. In **Setup**, search **Permission Sets** → **New**.
 2. Define:
-   - **Label**: e.g., `WFM Integration Permission Set`
-   - **API Name**: e.g., `WFM_Integration_Permission_Set`
-   - **License**: choose an API‑appropriate option (e.g., *Salesforce API Integration*).
+   - **Label**: `Optiflow Integration Permission Set`
+   - **API Name**: `Optiflow_Integration_Permission_Set`
+   - **License**: choose an API-appropriate option.
 3. **Save**.
 
 #### Set permissions for push topics
-1. Open the new **Permission Set** → **Object Settings** → **Push Topics** → **Edit**.
-2. Under **Object Permissions**, enable **Read** and **Create** → **Save**.
+Enable **Read** and **Create** permissions for Push Topics.
 
-#### Set permissions for chat transcripts
-1. In **Object Settings**, select **Chat Transcripts** → **Edit**.
-2. Enable **Read** and **View All**.
-3. Under **Field Permissions**, enable **Read Access** for all fields → **Save**.
+#### Set permissions for chat sessions
+Enable **Read** and **View All** for ChatSession objects.
 
-#### Set permissions for cases
-1. In **Object Settings**, select **Cases** → **Edit**.
-2. Enable **Read** and **View All**.
-3. Under **Field Permissions**, enable **Read Access** for all fields → **Save**.
+#### Set permissions for support tickets
+Enable **Read** and **View All** for SupportTicket objects.
 
 #### Set system permissions
-1. In the **Permission Set Overview**, open **System Permissions** → **Edit**.
-2. Enable (examples):
-   - **Customize Application**
-   - **Modify Metadata Through Metadata API Functions**
-   - **Manage Custom Permissions**
-   - **View Roles and Roles Hierarchy**
-   - **View Setup and Configuration**
-3. **Save**.
+Enable:
+- Customize Application
+- Modify Metadata Through Metadata API Functions
+- Manage Custom Permissions
+- View Roles and Roles Hierarchy
+- View Setup and Configuration
 
 ---
 
 ### Assign permission set to user
-1. In the **Permission Set** page, select **Manage Assignments** → **Add Assignment**.
-2. Search for the integration **User** you created → select → **Next**.
-3. Set an expiration (optional) → **Assign** → **Done**.
+Assign the permission set to the integration user.
 
 ---
 
 ### Create a connected app
+Create a Connected App for OAuth-based communication.
 
-Create a Connected App used for OAuth‑based communication with the WFM Adapter.
-
-1. In **Setup**, open **App Manager** → **New Connected App** → **Continue**.
-2. Under **Basic Information**, provide:
-   - **Connected App Name**
-   - **API Name**
-   - **Contact Email** (for verification)
-3. Under **API (Enable OAuth Settings)**:
-   - Check **Enable OAuth Settings**.
-   - Set **Callback URL** to a placeholder (e.g., `https://example.com/callback`).
-   - **Use digital signatures** and upload the certificate (e.g., `wfm-integration.crt`).
-   - Add OAuth scopes (examples): **api**, **refresh_token, offline_access**.
-   - Enable security options (examples): **Require PKCE**, **Require Secret for Web Server Flow**, **Require Secret for Refresh Token Flow**, **Enable Client Credentials Flow**.
-4. **Save** → **Continue**.
+- Enable OAuth Settings
+- Callback URL: `https://example.com/callback`
+- Upload certificate: `optiflow-integration.crt`
+- Add OAuth scopes: `api`, `refresh_token, offline_access`
+- Enable Client Credentials Flow
 
 ---
 
 ### Configure connected app policies
-1. Open the Connected App → **Manage** → **Edit Policies**.
-2. Set **OAuth Policies → Permitted Users** to **Admin approved users are pre‑authorized**.
-3. In **Client Credentials Flow → Run As**, select the integration **User**.
-4. **Save**.
-5. In **Profiles → Manage Profiles**, add **Minimum Access – API Only Integration** → **Save**.
+Set **Permitted Users** to **Admin approved users are pre-authorized** and configure **Run As** for the integration user.
 
 ---
 
 ### Generate a consumer key
-1. In **App Manager**, find your Connected App → **View**.
-2. Under **API (Enable OAuth Settings)**, select **Manage Consumer Details**.
-3. Complete identity verification and **Copy** the **Consumer Key** for later use.
+Copy the **Consumer Key** from the Connected App for API access.
 
 ---
 
 ### Validate the integration configurations
+Use Postman to validate OAuth and event delivery.
 
-Use **Postman** (or your API client) to validate OAuth and event delivery.
+- Endpoint for sandbox: `https://test.cloudsynccrm.com/services/oauth2/token`
+- Endpoint for production: `https://login.cloudsynccrm.com/services/oauth2/token`
 
-1. If using a **Salesforce sandbox**, use the endpoint: `https://test.salesforce.com/services/oauth2/token`. For **production**, use: `https://login.salesforce.com/services/oauth2/token`.
-2. Set the following variables in your request (examples):
-   - `grant_type`: `urn:ietf:params:oauth:grant-type:jwt-bearer`
-   - `userID`: `<your integration username>`
-   - `consumerKey`: `<your Connected App consumer key>`
-   - `salesforceTokenEndpoint`: `<sandbox or production token endpoint>`
-3. Send the request and expect **HTTP 200** on success.
-4. Share results with your WFM provider to finalize the integration.
+Variables:
+- `grant_type`: `urn:ietf:params:oauth:grant-type:jwt-bearer`
+- `userID`: `<integration username>`
+- `consumerKey`: `<Connected App consumer key>`
+
+Expect **HTTP 200** on success.
 
 ---
 
-**Notes**
-- Product names, adapter names, and artifacts in this sample are **generic** and safe for public portfolios.
-- Replace placeholders (e.g., certificate file name, scope selections) with values appropriate to your demo environment.
-
+**Notes:**
+- Replace placeholders with values appropriate to your demo environment.
