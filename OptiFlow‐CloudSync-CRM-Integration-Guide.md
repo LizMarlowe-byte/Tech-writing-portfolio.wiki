@@ -32,8 +32,15 @@ In the Optiflow–CloudSync integration, CloudSync pushes events to Optiflow, en
 
 - **Live Session Monitoring (LSM):** Provides real-time visibility into active chat or video sessions (used for operational dashboards).
 
+Topics:
 
-## Integration overview**
+- [Integration overview](#integration-overview)
+- [Integration details](#integration-details)
+- [Integration method](#integration-method)
+- [Integration feeds](#integration-feeds)
+
+
+## Integration overview
 
 ---
 
@@ -52,13 +59,13 @@ In the Optiflow–CloudSync integration, CloudSync pushes events to Optiflow, en
 
 ---
 
-## Integration Overview
+## Integration details
 
 This integration supports users of **CloudSync Service Hub**, utilizing **Chat Sessions**, **Video Support**, and **Support Ticket** channels. The real-time monitoring feed leverages CloudSync’s **Omnichannel presence** to display active sessions in Optiflow dashboards.
 
 > The Optiflow–CloudSync integration uses the available **CloudSync API suite** and does **not** require installing any packages in your CloudSync environment. Some minor setup in CloudSync is required to provide authentication and populate the APIs with the required data.
 
-### Integration Method
+## Integration method
 
 The Optiflow–CloudSync integration uses a **push method**, where data is pushed to Optiflow by CloudSync. _No data is sent from Optiflow back to CloudSync_.
 
@@ -71,7 +78,7 @@ Within CloudSync, the objects from which data is pushed for the integration incl
 
 Optiflow also requests updates for mapping purposes to ensure usernames, statuses, and groups remain synchronized for ease of use and setup.
 
-### Integration Feeds
+## Integration feeds
 
 The three types of feeds available in the Optiflow–CloudSync integration include:
 
