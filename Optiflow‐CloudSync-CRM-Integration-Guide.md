@@ -14,7 +14,7 @@ To achieve this, I focused on:
 
 # Table of Contents
 
-- [Introduction to the OptiFlow-CloudSync CRM Integration](#introduction-to-the-optiflow-cloudsync-crm-integration)
+- [Introduction to the Optiflow-CloudSync CRM Integration](#introduction-to-the-optiflow-cloudsync-crm-integration)
 - [Integration Overview](#integration-overview)
 - [Data Retrieval](#data-retrieval)
 - [Customer Onboarding](#customer-onboarding)
