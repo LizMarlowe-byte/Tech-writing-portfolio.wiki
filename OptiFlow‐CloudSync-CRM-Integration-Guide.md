@@ -32,7 +32,7 @@ In the Optiflow–CloudSync integration, CloudSync pushes events to Optiflow, en
 
 - **Live Session Monitoring (LSM):** Provides real-time visibility into active chat or video sessions (used for operational dashboards).
 
-Topics:
+**Topics:**
 
 - [Integration overview](#integration-overview)
 - [Integration details](#integration-details)
