@@ -35,7 +35,7 @@ In the Optiflow–CloudSync integration, CloudSync pushes events to Optiflow, en
 **Topics:**
 
 - [Integration overview](#integration-overview)
-- [Integration details](#integration-details)
+- [Integration channels and installation](#integration-channels-and-installation)
 - [Integration method](#integration-method)
 - [Integration feeds](#integration-feeds)
 
@@ -59,7 +59,7 @@ In the Optiflow–CloudSync integration, CloudSync pushes events to Optiflow, en
 
 ---
 
-## Integration details
+## Integration channels and installation
 
 This integration supports users of **CloudSync Service Hub**, utilizing **Chat Sessions**, **Video Support**, and **Support Ticket** channels. The real-time monitoring feed leverages CloudSync’s **Omnichannel presence** to display active sessions in Optiflow dashboards.
 
