@@ -24,7 +24,15 @@ To achieve this, I focused on:
 
 # Introduction to the OptiFlow-CloudSync CRM Integration
 
-The **Optiflow–CloudSync CRM integration** enables operational teams to access **Customer Interaction Metrics (CIM)**, **Support Ticket Trends (STT)**, and **Live Session Monitoring (LSM)** data from CloudSync CRM directly in Optiflow dashboards. This push-based integration uses CloudSync APIs and requires minimal setup—no managed packages needed.
+The **Optiflow–CloudSync CRM integration** enables operational teams to access the following data from CloudSync CRM directly in Optiflow dashboards:
+
+-  **Customer Interaction Metrics (CIM)**
+
+-  **Support Ticket Trends (STT)**
+
+-  **Live Session Monitoring (LSM)** data 
+
+This push-based integration uses CloudSync APIs and requires minimal setup—no managed packages needed.
 
 ---
 
