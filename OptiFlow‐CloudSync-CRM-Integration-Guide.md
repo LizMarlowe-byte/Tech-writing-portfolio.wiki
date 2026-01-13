@@ -38,6 +38,7 @@ In the Optiflow–CloudSync integration, CloudSync pushes events to Optiflow, en
 - [Integration channels and installation](#integration-channels-and-installation)
 - [Integration method](#integration-method)
 - [Integration feeds](#integration-feeds)
+- [Customer onboarding](#customer-onboarding)
 
 
 ## Integration overview
