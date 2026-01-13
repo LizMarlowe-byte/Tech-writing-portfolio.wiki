@@ -73,7 +73,7 @@ The CloudSync CRM Adapter:
 
 - Posts real-time data directly to the **Live Session Monitoring (LSM) API**
 
-- Aggregates both statistical and historical data through a Data Processor, which posts this data to the **Support Ticket Trends (STT) API** and the **Customer Interaction Metrics (CIM) API**.
+- Aggregates trend and analytical data through a Data Processor, which posts this data to the **Support Ticket Trends (STT) API** and the **Customer Interaction Metrics (CIM) API**.
 
 The following diagram illustrates this data flow, and the accompanying table describes each numbered step.
 
@@ -110,117 +110,17 @@ The workflow includes the following steps:
 
 # Customer CloudSync CRM Setup
 
-### Workflow: Set up access flow
+The customer administrator needs to set up the access flow from their CloudSync tenant to the Optiflow adapter.
 
-**Before you begin**: Obtain a **public certificate** (e.g., `optiflow-integration.crt`) from Optiflow.
+**Before you begin**
 
-**Workflow:**
-1. [Enable Change Data Capture (CDC)](#enable-change-data-capture-cdc) for relevant objects (Chat, Video, Support Tickets).
-2. [Create a user and service account](#create-a-user-and-service-account) used for system-to-system authentication.
-3. [Create a permission set](#workflow-create-a-permission-set) granting access to Push Topics and CDC objects.
-4. [Assign permission set to user](#assign-permission-set-to-user).
-5. [Create a connected app](#create-a-connected-app) for secure OAuth-based communication.
-6. [Configure connected app policies](#configure-connected-app-policies) including **Client Credentials Flow**.
-7. [Generate a consumer key](#generate-a-consumer-key) for API access.
-8. [Validate the integration configurations](#validate-the-integration-configurations) with Postman.
+Obtain a public certificate file named **cloudsync.crt** from an Optiflow engineer.
 
----
+**Workflow**
 
-### Enable Change Data Capture (CDC)
+1. [Enable change data capture](#enable-change-data-capture)<br>If you are processing the STT and CIM APIs, select the relevant CDC (Change Data Capture) entities for the integration, which can include: **ChatSession**, **SupportTicket, and **VideoSession**.
 
-**Steps:**
-1. In CloudSync **Setup**, search for **Change Data Capture**.
-2. Move relevant entities to **Selected Entities**, such as:
-   - **ChatSession**
-   - **VideoSession**
-   - **SupportTicket**
-3. **Save** your selections.
-
----
-
-### Create a user and service account
-
-Create an integration **User** and link it to a **service account** used by the Connected App.
-
-**Steps:**
-1. In **Setup**, go to **Users** → **New User**.
-2. Complete required fields: Last Name, Alias, Email, Username, Nickname.
-3. Choose a **User License** appropriate for integrations (e.g., *CloudSync API Integration*).
-4. Set **Profile** to a minimal, API-only profile.
-5. **Save** and verify the email address.
-
----
-
-### Workflow: Create a permission set
-
-Grant access to Push Topics and CDC objects used by the integration.
-
-#### Create a new permission set
-1. In **Setup**, search **Permission Sets** → **New**.
-2. Define:
-   - **Label**: `Optiflow Integration Permission Set`
-   - **API Name**: `Optiflow_Integration_Permission_Set`
-   - **License**: choose an API-appropriate option.
-3. **Save**.
-
-#### Set permissions for push topics
-Enable **Read** and **Create** permissions for Push Topics.
-
-#### Set permissions for chat sessions
-Enable **Read** and **View All** for ChatSession objects.
-
-#### Set permissions for support tickets
-Enable **Read** and **View All** for SupportTicket objects.
-
-#### Set system permissions
-Enable:
-- Customize Application
-- Modify Metadata Through Metadata API Functions
-- Manage Custom Permissions
-- View Roles and Roles Hierarchy
-- View Setup and Configuration
-
----
-
-### Assign permission set to user
-Assign the permission set to the integration user.
-
----
-
-### Create a connected app
-Create a Connected App for OAuth-based communication.
-
-- Enable OAuth Settings
-- Callback URL: `https://example.com/callback`
-- Upload certificate: `optiflow-integration.crt`
-- Add OAuth scopes: `api`, `refresh_token, offline_access`
-- Enable Client Credentials Flow
-
----
-
-### Configure connected app policies
-Set **Permitted Users** to **Admin approved users are pre-authorized** and configure **Run As** for the integration user.
-
----
-
-### Generate a consumer key
-Copy the **Consumer Key** from the Connected App for API access.
-
----
-
-### Validate the integration configurations
-Use Postman to validate OAuth and event delivery.
-
-- Endpoint for sandbox: `https://test.cloudsynccrm.com/services/oauth2/token`
-- Endpoint for production: `https://login.cloudsynccrm.com/services/oauth2/token`
-
-Variables:
-- `grant_type`: `urn:ietf:params:oauth:grant-type:jwt-bearer`
-- `userID`: `<integration username>`
-- `consumerKey`: `<Connected App consumer key>`
-
-Expect **HTTP 200** on success.
-
+2. [Create a new user and service account](#create-a-new-user-and-service-account)
 
 
 
