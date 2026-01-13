@@ -24,13 +24,31 @@ To achieve this, I focused on:
 
 # Introduction to the OptiFlow-CloudSync CRM Integration
 
-The **Optiflow–CloudSync CRM integration** is a push-based integration, enabling operational teams to access the following data from CloudSync CRM directly in Optiflow dashboards:
+In the Optiflow–CloudSync integration, CloudSync pushes events to Optiflow, enabling operational teams to access the following data directly in Optiflow dashboards:
 
--  **Customer Interaction Metrics (CIM)**
+- **Customer Interaction Metrics (CIM):** Provides details about customer engagement across channels.
 
--  **Support Ticket Trends (STT)**
+- **Support Ticket Trends (STT):** Supplies historical data about ticket volumes and resolution times (used for forecasting and resource planning).
 
--  **Live Session Monitoring (LSM)**
+- **Live Session Monitoring (LSM):** Provides real-time visibility into active chat or video sessions (used for operational dashboards).
+
+
+## Integration overview**
+
+---
+
+![Optiflow–CloudSync integration data flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Optiflow_CloudSync_Integration_flow.png "Optiflow–CloudSync integration data flow")
+
+---
+
+|Step|Source        |Destination|Description|
+|:---|:-------------|:----------|:----------
+|1   |Push Topics, Change Data Capture, and User Data|CloudSync CRM Adapter|CloudSync CRM pushes new events (Push Topics, Change Data Capture (CDC), or User Data) to the CloudSync CRM Adapter in the Optiflow system. The CloudSync CRM Adapter in Optiflow Cloud receives these events and checks to make sure all statuses, groups, and user IDs are recognized. If any IDs are _not_ mapped, the adapter calls the required Rest API to retrieve the correct mappings.|
+|2   |CloudSync CRM Adapter|Data Processor|The CloudSync CRM Adapter in Optiflow Cloud gathers events for the historical data and posts the data to the Data Processor for aggregation.|
+|3   |CloudSync CRM Adapter|Live Session Monitoring (LSM) API|The CloudSync Adapter posts real-time session monitoring directly to the Live Session Monitoring (LSM) API as the data is received.|
+|4    |Data Processor|Support Ticket Trends (STT) API|The Data Processor aggregates ticket trends (e.g., 15-minute intervals) and posts to the Support Ticket Trends (STT) API.|
+|5    |Data Processor|Customer Interaction Metrics (CIM)|The Data Processor aggregates interaction metrics (e.g., daily intervals) and posts to the Customer Interaction Metrics (CIM) API.|
+
 
 ---
 
@@ -69,31 +87,6 @@ Configure the relevant adapters in Optiflow to receive the feeds you want:
 |Support Ticket Trends (STT)           |STT Adapter                 |Ticket volume and resolution insights  |
 |Live Session Monitoring (LSM)         |LSM Adapter                 |Real-time session visibility           |
 
-
-## Optiflow–CloudSync Data Retrieval
-
-In the Optiflow–CloudSync integration, CloudSync pushes events to the Optiflow Adapter. The adapter makes **read-only REST API calls** back to CloudSync to synchronize user, presence status, and group names for data synchronization purposes.
-
-Event sources used by the integration include:
-
-- **Change Data Capture (CDC)** for Video and Chat sessions
-- **Push Topics** for Support Tickets and User Presence
-
-**Optiflow–CloudSync integration data flow**
-
----
-
-![Optiflow–CloudSync integration data flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Optiflow_CloudSync_Integration_flow.png "Optiflow–CloudSync integration data flow")
-
----
-
-|Step|Source        |Destination|Description|
-|:---|:-------------|:----------|:----------
-|1   |Push Topics, Change Data Capture, and User Data|CloudSync CRM Adapter|CloudSync CRM pushes new events (Push Topics, Change Data Capture (CDC), or User Data) to the CloudSync CRM Adapter in the Optiflow system. The CloudSync CRM Adapter in Optiflow Cloud receives these events and checks to make sure all statuses, groups, and user IDs are recognized. If any IDs are _not_ mapped, the adapter calls the required Rest API to retrieve the correct mappings.|
-|2   |CloudSync CRM Adapter|Data Processor|The CloudSync CRM Adapter in Optiflow Cloud gathers events for the historical data and posts the data to the Data Processor for aggregation.|
-|3   |CloudSync CRM Adapter|Live Session Monitoring (LSM) API|The CloudSync Adapter posts real-time session monitoring directly to the Live Session Monitoring (LSM) API as the data is received.|
-|4    |Data Processor|Support Ticket Trends (STT) API|The Data Processor aggregates ticket trends (e.g., 15-minute intervals) and posts to the Support Ticket Trends (STT) API.|
-|5    |Data Processor|Customer Interaction Metrics (CIM)|The Data Processor aggregates interaction metrics (e.g., daily intervals) and posts to the Customer Interaction Metrics (CIM) API.|
 
 ## Customer Onboarding
 
