@@ -30,15 +30,13 @@ The **Optiflow–CloudSync CRM integration** enables operational teams to access
 
 -  **Support Ticket Trends (STT)**
 
--  **Live Session Monitoring (LSM)** data 
+-  **Live Session Monitoring (LSM)**
 
 This push-based integration uses CloudSync APIs and requires minimal setup—no managed packages needed.
 
 ---
 
 ## Integration Overview
-
-The **Optiflow–CloudSync CRM integration** supplies **Customer Interaction Metrics (CIM)**, **Support Ticket Trends (STT)**, and **Live Session Monitoring (LSM)** data from the CloudSync CRM system to the Optiflow tenant.  
 
 This integration supports users of **CloudSync Service Hub**, utilizing **Chat Sessions**, **Video Support**, and **Support Ticket** channels. The real-time monitoring feed leverages CloudSync’s **Omnichannel presence** to display active sessions in Optiflow dashboards.
 
