@@ -95,15 +95,6 @@ Event sources used by the integration include:
 |4    |Data Processor|Support Ticket Trends (STT) API|The Data Processor aggregates ticket trends (e.g., 15-minute intervals) and posts to the **Optiflow STT API**.|
 |5    |Data Processor|Customer Interaction Metrics (CIM)|The Data Processor aggregates interaction metrics (e.g., daily intervals) and posts to the **Optiflow CIM API**.|
 
-### Data Flow Diagram
-
-![Optiflow–CloudSync Data Flow Diagram](images/optiflow_data_flow.png)
-
-*Legend:*  
-— Solid line: **REST API**  
-— Dashed line: **Streaming API**
-
-
 ## Customer Onboarding
 
 Most setup is performed by Optiflow, but customers must complete **CloudSync admin configuration** to enable authentication and event delivery:
