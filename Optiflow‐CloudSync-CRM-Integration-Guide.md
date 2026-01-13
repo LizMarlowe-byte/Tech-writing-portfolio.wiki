@@ -122,5 +122,7 @@ Obtain a public certificate file named **cloudsync.crt** from an Optiflow engine
 
 2. [Create a new user and service account](#create-a-new-user-and-service-account)
 
+   Create a new user and associate the user with a service account, which is used by the integration to authenticate between CloudSync and Optiflow.
+
 
 
