@@ -72,7 +72,7 @@ Configure the relevant adapters in Optiflow to receive the feeds you want:
 
 ## Optiflow–CloudSync Data Retrieval
 
-In the Optiflow–CloudSync integration, CloudSync pushes events (**Push Topics** and **Change Data Capture (CDC)**) to the Optiflow Adapter. The adapter makes **read-only REST API calls** back to CloudSync to synchronize user, presence status, and group names for data synchronization purposes.
+In the Optiflow–CloudSync integration, CloudSync pushes events to the Optiflow Adapter. The adapter makes **read-only REST API calls** back to CloudSync to synchronize user, presence status, and group names for data synchronization purposes.
 
 Event sources used by the integration include:
 
@@ -80,6 +80,12 @@ Event sources used by the integration include:
 - **Push Topics** for Support Tickets and User Presence
 
 **High-level data flow:**
+
+---
+
+![Optiflow–CloudSync integration data flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Data_retrieval_flow.png "Optiflow–CloudSync integration data flow")
+
+---
 1. **CloudSync** emits new events (CDC/Push Topics) and the **Optiflow Adapter** receives them; if unmapped IDs are detected, the adapter calls CloudSync REST APIs to fetch users, presence statuses, and groups.
 2. The **Optiflow Adapter** batches historical events and posts them to the **Optiflow Data Processor**.
 3. Real-time session monitoring is posted directly to the **Optiflow LSM API**.
