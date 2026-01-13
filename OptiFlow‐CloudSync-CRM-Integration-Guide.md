@@ -79,18 +79,21 @@ Event sources used by the integration include:
 - **Change Data Capture (CDC)** for Video and Chat sessions
 - **Push Topics** for Support Tickets and User Presence
 
-**High-level data flow:**
+**Optiflow–CloudSync integration data flow**
 
 ---
 
 ![Optiflow–CloudSync integration data flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Data_retrieval_flow.png "Optiflow–CloudSync integration data flow")
 
 ---
-1. **CloudSync** emits new events (CDC/Push Topics) and the **Optiflow Adapter** receives them; if unmapped IDs are detected, the adapter calls CloudSync REST APIs to fetch users, presence statuses, and groups.
-2. The **Optiflow Adapter** batches historical events and posts them to the **Optiflow Data Processor**.
-3. Real-time session monitoring is posted directly to the **Optiflow LSM API**.
-4. The **Data Processor** aggregates **ticket trends** (e.g., 15-minute intervals) and posts to the **Optiflow STT API**.
-5. The **Data Processor** aggregates **interaction metrics** (e.g., daily intervals) and posts to the **Optiflow CIM API**.
+
+|Step|Source        |Destination|Description|
+|:---|:-------------|:----------|:----------
+|1   |Push Topics, Change Data Capture, and User Data|CloudSync Adapter|CloudSync pushes new events using push topics or change data capture events. The Optiflow Adapter in Optiflow Cloud receives these events and checks to make sure all statuses, groups, and user IDs are recognized. If any IDs are not mapped, the adapter calls the required Rest API to retrieve the correct mappings.|
+|2   |CloudSync Adapter|Data Processor|The CloudSync Adapter in Optiflow Cloud gathers events for the historical data (CIM API) and posts the data to the Data Processor for aggregation.|
+|3   |CloudSync Adapter|Live Session Monitoring (LSM) API|The CloudSync Adapter posts real-time session monitoring directly to the **Optiflow LSM API** as the data is received.|
+|4    |Data Processor|Support Ticket Trends (STT) API|The Data Processor aggregates ticket trends (e.g., 15-minute intervals) and posts to the **Optiflow STT API**.|
+|5    |Data Processor|Customer Interaction Metrics (CIM)|The Data Processor aggregates interaction metrics (e.g., daily intervals) and posts to the **Optiflow CIM API**.|
 
 ### Data Flow Diagram
 
