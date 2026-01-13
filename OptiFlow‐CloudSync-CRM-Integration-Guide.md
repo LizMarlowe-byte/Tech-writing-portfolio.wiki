@@ -83,7 +83,7 @@ Event sources used by the integration include:
 
 ---
 
-![Optiflow–CloudSync integration data flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Data_retrieval_flow.png "Optiflow–CloudSync integration data flow")
+![Optiflow–CloudSync integration data flow](https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Optiflow_CloudSync_Integration_flow.png "Optiflow–CloudSync integration data flow")
 
 ---
 
