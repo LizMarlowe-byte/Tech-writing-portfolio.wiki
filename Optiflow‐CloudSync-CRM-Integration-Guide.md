@@ -118,7 +118,8 @@ Obtain a public certificate file named **cloudsync.crt** from an Optiflow engine
 
 **Workflow**
 
-1. [Enable change data capture](#enable-change-data-capture): If you are processing the STT and CIM APIs, select the relevant CDC (Change Data Capture) entities for the integration, which can include: **ChatSession**, **SupportTicket, and **VideoSession**.
+1. [Enable change data capture](#enable-change-data-capture)
+   If you are processing the STT and CIM APIs, select the relevant CDC (Change Data Capture) entities for the integration, which can include: **ChatSession**, **SupportTicket, and **VideoSession**.
 
 2. [Create a new user and service account](#create-a-new-user-and-service-account)
 
