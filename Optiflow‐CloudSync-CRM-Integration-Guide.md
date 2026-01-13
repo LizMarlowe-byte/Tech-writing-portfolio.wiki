@@ -1,8 +1,8 @@
 ## ℹ️ About this guide
 
-I created this guide for a **fictional integration scenario** between two sample platforms—**Optiflow** and **CloudSync CRM**—to demonstrate my ability to write clear, structured, and user-focused technical documentation for complex system integrations. This guide is _not_ based on a real product. It uses generic names and data types while showcasing best practices.
+I created this guide for a fictional system integration between two sample platforms—**Optiflow** and **CloudSync CRM**—to demonstrate my ability to write clear, structured, and user-focused technical documentation for complex system integrations. This guide is _not_ based on a real product. It uses generic names and data types while showcasing best practices.
 
-The guide provides step-by-step instructions for configuring authentication, enabling event feeds, and validating API connectivity. It organizes tasks into logical workflows and includes conceptual context, so readers understand *why* each step matters.
+The guide provides step-by-step instructions for configuring authentication, enabling event feeds, and validating API connectivity. It organizes tasks into logical workflows and includes conceptual context, so readers understand why each step matters.
 
 To achieve this, I focused on:
 
@@ -15,33 +15,59 @@ To achieve this, I focused on:
 # Table of Contents
 
 - [Introduction to the Optiflow-CloudSync CRM Integration](#introduction-to-the-optiflow-cloudsync-crm-integration)
-- [Integration Overview](#integration-overview)
-- [Data Retrieval](#data-retrieval)
-- [Customer Onboarding](#customer-onboarding)
-- [CloudSync CRM Setup](#cloudsync-crm-setup)
+
+- [Customer CloudSync CRM Setup](#customer-cloudsync-crm-setup)
 
 ---
 
-# Introduction to the OptiFlow-CloudSync CRM Integration
+# Introduction to the Optiflow-CloudSync CRM Integration
 
-In the Optiflow–CloudSync integration, CloudSync pushes events to Optiflow, enabling operational teams to access the following data directly in Optiflow dashboards:
-
-- **Customer Interaction Metrics (CIM):** Provides details about customer engagement across channels.
-
-- **Support Ticket Trends (STT):** Supplies historical data about ticket volumes and resolution times (used for forecasting and resource planning).
-
-- **Live Session Monitoring (LSM):** Provides real-time visibility into active chat or video sessions (used for operational dashboards).
+In the _Optiflow–CloudSync CRM_ integration, CloudSync supplies customer engagement, ticket data, and real-time visibility updates from the CloudSync CRM system to the Optiflow dashboards.
 
 **Topics:**
 
-- [Integration overview](#integration-overview)
-- [Integration channels and installation](#integration-channels-and-installation)
-- [Integration method](#integration-method)
-- [Integration feeds](#integration-feeds)
+- [Overview](#overview)
+- [Data retrieval flow](#data-retrieval-flow)
 - [Customer onboarding](#customer-onboarding)
 
+## Overview
 
-## Integration overview
+The Optiflow–CloudSync CRM integration uses a **push method**, where data is pushed to Optiflow by CloudSync. _No data is sent from Optiflow back to CloudSync_.
+
+Within CloudSync, the objects from which data is pushed for the integration include:
+
+- **ChatSession object**
+- **SupportTicket object**
+- **VideoSession object**
+- **UserPresence object**
+
+Optiflow also requests updates for mapping purposes to ensure usernames, statuses, and groups remain synchronized for ease of use and setup.
+
+This integration supports users of **CloudSync Service Hub**, utilizing **Chat Sessions**, **Video Support**, and **Support Ticket** channels. The real-time monitoring feed leverages CloudSync’s **Omnichannel presence** to display active sessions in Optiflow dashboards.
+
+> The Optiflow–CloudSync CRM integration uses the available **CloudSync API suite** and does **not** require installing any packages in your CloudSync environment. Some minor setup in CloudSync is required to provide authentication and populate the APIs with the required data.
+
+**Integration feeds**
+
+The three types of feeds available in the Optiflow–CloudSync CRM integration include:
+
+- **Customer Interaction Metrics (CIM):** Provides details about customer engagement across channels.
+- **Support Ticket Trends (STT):** Supplies historical data about ticket volumes and resolution times (used for forecasting and resource planning).
+- **Live Session Monitoring (LSM):** Provides real-time visibility into active chat or video sessions (used for operational dashboards).
+
+Configure the relevant adapters in Optiflow to receive the feeds you want:
+
+|CloudSync → Optiflow Feed            |Optiflow Adapter (generic) |Purpose                                |
+|:------------------------------------|:-----------------------------|:-----------------------------------|
+|Customer Interaction Metrics (CIM)   |CIM Adapter                 |Historical interaction analytics       |
+|Support Ticket Trends (STT)           |STT Adapter                 |Ticket volume and resolution insights  |
+|Live Session Monitoring (LSM)         |LSM Adapter                 |Real-time session visibility           |
+
+
+
+## Data retrieval flow
+
+In the Optiflow–CloudSync CRM integration, CloudSync CRM pushes new events (Push Topics, Change Data Capture ((CDC)), or User Data) to the CloudSync CRM Adapter in the Optiflow system. <br>The CloudSync CRM Adapter both posts real-time data directly to the Live Session Monitoring (LSM) API, and aggregates both statistical and historical data through a Data Processor, which posts this data to the Support Ticket Trends (STT) API and the Customer Interaction Metrics (CIM) API.
 
 ---
 
@@ -60,41 +86,6 @@ In the Optiflow–CloudSync integration, CloudSync pushes events to Optiflow, en
 
 ---
 
-## Integration channels and installation
-
-This integration supports users of **CloudSync Service Hub**, utilizing **Chat Sessions**, **Video Support**, and **Support Ticket** channels. The real-time monitoring feed leverages CloudSync’s **Omnichannel presence** to display active sessions in Optiflow dashboards.
-
-> The Optiflow–CloudSync integration uses the available **CloudSync API suite** and does **not** require installing any packages in your CloudSync environment. Some minor setup in CloudSync is required to provide authentication and populate the APIs with the required data.
-
-## Integration method
-
-The Optiflow–CloudSync integration uses a **push method**, where data is pushed to Optiflow by CloudSync. _No data is sent from Optiflow back to CloudSync_.
-
-Within CloudSync, the objects from which data is pushed for the integration include:
-
-- **ChatSession object**
-- **SupportTicket object**
-- **VideoSession object**
-- **UserPresence object**
-
-Optiflow also requests updates for mapping purposes to ensure usernames, statuses, and groups remain synchronized for ease of use and setup.
-
-## Integration feeds
-
-The three types of feeds available in the Optiflow–CloudSync integration include:
-
-- **Customer Interaction Metrics (CIM):** Provides details about customer engagement across channels.
-- **Support Ticket Trends (STT):** Supplies historical data about ticket volumes and resolution times (used for forecasting and resource planning).
-- **Live Session Monitoring (LSM):** Provides real-time visibility into active chat or video sessions (used for operational dashboards).
-
-Configure the relevant adapters in Optiflow to receive the feeds you want:
-
-|CloudSync → Optiflow Feed            |Optiflow Adapter (generic) |Purpose                                |
-|:------------------------------------|:-----------------------------|:-----------------------------------|
-|Customer Interaction Metrics (CIM)   |CIM Adapter                 |Historical interaction analytics       |
-|Support Ticket Trends (STT)           |STT Adapter                 |Ticket volume and resolution insights  |
-|Live Session Monitoring (LSM)         |LSM Adapter                 |Real-time session visibility           |
-
 
 ## Customer Onboarding
 
@@ -107,7 +98,7 @@ Most setup is performed by Optiflow, but customers must complete **CloudSync adm
 | 3    | Optiflow    | Deploy Optiflow Adapter | Optiflow enables the adapter and sets parameters for required data feeds.    |
 
 
-## Customer CloudSync CRM Setup
+# Customer CloudSync CRM Setup
 
 ### Workflow: Set up access flow
 
