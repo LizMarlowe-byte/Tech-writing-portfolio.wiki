@@ -47,7 +47,7 @@ This integration supports users of **CloudSync Service Hub**, utilizing **Chat S
 
 > The Optiflow–CloudSync CRM integration uses the available **CloudSync API suite** and does **not** require installing any packages in your CloudSync environment. Some minor setup in CloudSync is required to provide authentication and populate the APIs with the required data.
 
-**Integration feeds**
+### Integration feeds
 
 The three types of feeds available in the Optiflow–CloudSync CRM integration include:
 
@@ -55,7 +55,7 @@ The three types of feeds available in the Optiflow–CloudSync CRM integration i
 - **Support Ticket Trends (STT):** Supplies historical data about ticket volumes and resolution times (used for forecasting and resource planning).
 - **Live Session Monitoring (LSM):** Provides real-time visibility into active chat or video sessions (used for operational dashboards).
 
-**Configure adapters for feeds**
+### Configure adapters for feeds
 
 Configure the relevant adapters in Optiflow to receive the feeds you want:
 
