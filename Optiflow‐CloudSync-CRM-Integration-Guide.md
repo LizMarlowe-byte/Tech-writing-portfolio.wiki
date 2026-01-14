@@ -167,6 +167,17 @@ Create a new user and associate the user with a service account, which is used b
 
 [Enable change data capture](#enable-change-data-capture)
  
+**Procedure**
+
+1. From the CloudSync tenant application, from the **Quick End** textbox, type: **Users**.
+
+2. From the **All Users** screen, select **New User**.
+
+3. On the **New User** screen, complete the following mandatory fields for the user:
+
+|Field                         |Description                                                                 |
+|:-----------------------------|:---------------------------------------------------------------------------|
+|Last Name                     |                                            
 
 
 
