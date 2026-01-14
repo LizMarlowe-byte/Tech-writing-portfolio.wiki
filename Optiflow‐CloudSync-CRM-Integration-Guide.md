@@ -149,7 +149,7 @@ Log on to the CloudSync tenant application as an administrator.
 
 4. From **Available Entities**, move the relevant CDC entities that are in scope for the integration to **Selected Entities**, which can include:<ul><li>**SupportTickets**</li><li>**ChatSessions**</li><li>**UserPresence**</li>.
 
-> _**Note:** Only select the entities that are included in the integration. For example, if chats are not included, do not select **ChatSessions**.
+> **Note:** Only select the entities that are included in the integration. For example, if chats are not included, do not select **ChatSessions**.
 
 5. Select **Save**.
 
