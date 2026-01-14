@@ -129,7 +129,23 @@ Obtain a public certificate file named **cloudsync.crt** from an Optiflow engine
 |7     |[Generate a consumer key](#generate-a-consumer-key)|Generate the API access credentials from the WFM Integration Connected App.|
 |8     |[Validate the integration configurations](#validate-the-integration-configurations)|To validate that everything is configured correctly for the integration, use the Postman collection to ensure you receive a successful response.|
 
-  
+## Enable change data capture
+
+## Create a new user and service account
+
+## Create a permission set
+
+## Assign a permission set to a user
+
+## Create a connected app
+
+## Configure connected app policies
+
+## Generate a consumer key
+
+## Validate the integration configurations
+
+
 
 
 
