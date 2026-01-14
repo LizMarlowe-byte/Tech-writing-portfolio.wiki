@@ -149,23 +149,65 @@ Log on to the CloudSync tenant application as an administrator.
 
 4. From **Available Entities**, move the relevant CDC entities that are in scope for the integration to **Selected Entities**, which can include:<ul><li>**SupportTickets**</li><li>**ChatSessions**</li><li>**UserPresence**</li>.
 
+> _**Note:** Only select the entities that are included in the integration. For example, if chats are not included, do not select **ChatSessions**.
 
+5. Select **Save**.
 
+  The CDC entities that you selected are included in the integration.
 
+**What to do next?**
+
+[Create a new user and service account](#create-a-new-user-and-service-account)
 
 ## Create a new user and service account
 
+
+**What to do next?**
+
+[Create a permission set](#create-a-permission-set)
+
 ## Create a permission set
+
+
+**What to do next?**
+
+[Assign a permission set to a user](#assign-a-permission-set-to-a-user)
 
 ## Assign a permission set to a user
 
+
+**What to do next?**
+
+[Create a connected app](#create-a-connected-app)
+
 ## Create a connected app
+
+
+**What to do next?**
+
+[Configure connected app policies](#configure-connected-app-policies)
 
 ## Configure connected app policies
 
+
+
+**What to do next?**
+
+[Generate a consumer key](#generate-a-consumer-key)
+
 ## Generate a consumer key
 
+
+
+**What to do next?**
+
+[Validate the integration configurations](#validate-the-integration-configurations)
+
+
+
 ## Validate the integration configurations
+
+
 
 
 
