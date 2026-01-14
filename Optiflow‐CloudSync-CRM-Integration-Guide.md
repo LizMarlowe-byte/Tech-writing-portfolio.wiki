@@ -161,12 +161,28 @@ Log on to the CloudSync tenant application as an administrator.
 
 ## Create a new user and service account
 
+Create a new user and associate the user with a service account, which is used by the integration to authenticate between CloudSync and Optiflow.
+
+**Before you begin**
+
+[Enable change data capture](#enable-change-data-capture)
+ 
+
+
 
 **What to do next?**
 
 [Create a permission set](#create-a-permission-set)
 
 ## Create a permission set
+
+**Before you begin**
+
+[Create a new user and service account](#create-a-new-user-and-service-account)
+
+**Procedure**
+
+1. 
 
 
 **What to do next?**
@@ -175,6 +191,16 @@ Log on to the CloudSync tenant application as an administrator.
 
 ## Assign a permission set to a user
 
+**Before you begin**
+
+[Create a permission set](#create-a-permission-set)
+
+
+
+**Procedure**
+
+1. 
+
 
 **What to do next?**
 
@@ -182,12 +208,32 @@ Log on to the CloudSync tenant application as an administrator.
 
 ## Create a connected app
 
+**Before you begin**
+
+[Assign a permission set to a user](#assign-a-permission-set-to-a-user)
+
+
+
+**Procedure**
+
+1. 
+
 
 **What to do next?**
 
 [Configure connected app policies](#configure-connected-app-policies)
 
 ## Configure connected app policies
+
+**Before you begin**
+
+[Create a connected app](#create-a-connected-app)
+
+
+
+**Procedure**
+
+1. 
 
 
 
@@ -197,15 +243,33 @@ Log on to the CloudSync tenant application as an administrator.
 
 ## Generate a consumer key
 
+**Before you begin**
+
+[Configure connected app policies](#configure-connected-app-policies)
+
+
+
+**Procedure**
+
+1. 
+
 
 
 **What to do next?**
 
 [Validate the integration configurations](#validate-the-integration-configurations)
 
-
-
 ## Validate the integration configurations
+
+**Before you begin**
+
+[Generate a consumer key](#generate-a-consumer-key)
+
+
+
+**Procedure**
+
+1. 
 
 
 
