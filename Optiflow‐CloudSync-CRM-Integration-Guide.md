@@ -131,6 +131,28 @@ Obtain a public certificate file named **cloudsync.crt** from an Optiflow engine
 
 ## Enable change data capture
 
+If you are processing STT and CIM APIs, select the relevant CDC (Change Data Capture) entities for the integration, which can include: **SupportTickets**, **ChatSessions** and **UserPresence** objects.
+
+**Before you begin**
+
+Log on to the CloudSync tenant application as an administrator.
+
+**Procedure**
+
+1. From the CloudSync tenant application, from the **Setup** icon, select **Setup**.
+
+2. From the **Quick Find** textbox, type: **Change Data Capture**.
+
+3. Select **Change Data Capture**.
+
+   The **Change Data Capture** screen is displayed. In **Available Entities**, the system displays the CDC entities that are available to be selected for the change data capture service for the integration.
+
+4. From **Available Entities**, move the relevant CDC entities that are in scope for the integration to **Selected Entities**, which can include:<ul><li>**SupportTickets**</li><li>**ChatSessions**</li><li>**UserPresence**</li>.
+
+
+
+
+
 ## Create a new user and service account
 
 ## Create a permission set
