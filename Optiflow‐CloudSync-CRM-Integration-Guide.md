@@ -124,8 +124,7 @@ Obtain a public certificate file named **cloudsync.crt** from an Optiflow engine
 |2     |[Create a new user and service account](#create-a-new-user-and-service-account)| Create a new user and associate the user with a service account, which is used by the integration to authenticate between CloudSync and Optiflow.|
 |3     |[Create a permission set](#create-a-permission-set)|Create a permission set to be used by the integration. The permission set includes permissions to allow CloudSync to push data to Optiflow.|
 |4     |[Assign a permission set to a user](#assign-a-permission-set-to-a-user)|Once you create the permission set, assign it to the new user you created.|
-|5     |[Create a connected app](#create-a-connected-app)|Create the Integration Connected App, which is used to authenticate communication
-between CloudSync and Optiflow. It also provides security and limits related to the access of data in the integration.|
+|5     |[Create a connected app](#create-a-connected-app)|Create the Integration Connected App, which is used to authenticate communication between CloudSync and Optiflow. It also provides security and limits related to the access of data in the integration.|
 |6     |[Configure connected app policies](#configure-connected-app-policies)|For the new Integration Connected App, configure system administration permissions and app policies.|
 |7     |[Generate a consumer key](#generate-a-consumer-key)|Generate the API access credentials from the WFM Integration Connected App.|
 |8     |[Validate the integration configurations](#validate-the-integration-configurations)|To validate that everything is configured correctly for the integration, use the Postman collection to ensure you receive a successful response.|
