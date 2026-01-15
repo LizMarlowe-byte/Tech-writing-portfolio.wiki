@@ -241,7 +241,7 @@ Once you create the permission set, assign it to a specific user.
 
 2. At the upper right of the **Current Assignments** page, select **Add Assignment**.
 
-  The system displays all users in a list.
+   The system displays all users in a list.
 
 3. In the search text box, enter the user you created in [Create a new user and service account](#create-a-new-user-and-service-account).
 
@@ -314,17 +314,29 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
 ## Configure connected app policies
 
+For the new Integration Connected App, configure system administration permissions and app policies.
+
 **Before you begin**
 
 [Create a connected app](#create-a-connected-app)
 
-
-
 **Procedure**
 
-1. 
+1. From the connected app, select **Manage**.
 
+2. Select **Edit Policies**.
 
+3. In **OAuth Policies**, from **Permitted Users**, select **Admin approved users are pre-authorized**.
+
+4. In **Client Credentials Flow**, in the **Run As** field, browse, and select the user you created for the integration.
+
+   The Client Credentials Flow defines the permissions used in the system-to-system communication. These permissions are defined for the user in the integration.
+
+5. Select **Save**.
+
+6. In **Profiles**, select **Manage Profiles**.
+
+7. From the list of user profiles, select **Minimum Access - API Only Integration**, and select **Save**.
 
 **What to do next?**
 
@@ -332,17 +344,25 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
 ## Generate a consumer key
 
+Generate the API access credentials from the Integration Connected App.
+
 **Before you begin**
 
 [Configure connected app policies](#configure-connected-app-policies)
 
-
-
 **Procedure**
 
-1. 
+1. From the Setup view, select **App Manager**.
 
+2. From the app list, find the **Integration Connected App**.
 
+3. From the drop-down menu, select **View**.
+
+4. In **API (Enable OAuth Settings)**, select **Manage Consumer Details**.
+
+5. At the **Verify Your Identity** prompt, type the verification code sent to the verification email address, and select **Verify**.
+
+6. For the **Consumer Key**, select **Copy**.
 
 **What to do next?**
 
