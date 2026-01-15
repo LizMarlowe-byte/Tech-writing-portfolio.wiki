@@ -36,10 +36,10 @@ The Optiflow–CloudSync CRM integration uses a **push method**, where data is p
 
 Within CloudSync, the objects from which data is pushed for the integration include:
 
-- **ChatSession object**
-- **SupportTicket object**
-- **VideoSession object**
-- **UserPresence object**
+- **ChatSession**
+- **SupportTicket**
+- **VideoSession**
+- **UserPresence**
 
 Optiflow also requests updates for mapping purposes to ensure usernames, statuses, and groups remain synchronized for ease of use and setup.
 
