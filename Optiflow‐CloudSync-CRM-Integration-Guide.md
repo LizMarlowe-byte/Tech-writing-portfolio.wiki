@@ -105,7 +105,7 @@ The workflow includes the following steps:
 |------|-------------|-------------------------|------------------------------------------------------------------------------|
 | 1    | Optiflow    | Internal Authentication | Optiflow sets up the internal cloud authentication tokens to ensure that the adapter can communicate with the Optiflow tenant.   |
 | 2    | Customer    | [Customer CloudSync CRM Setup](#customer-cloudsync-crm-setup)| The customer sets up the access flow from their CloudSync tenant to the Optiflow adapter. In addition, they enable the push topics and change data captures required for the desired channels. |
-| 3    | Optiflow    | Deploy CloudSync CRM Adapter | Optiflow enables the adapter and populates it with the required parameters to supply the data points required for the Optiflow tenant.    |
+| 3    | Optiflow    | Deploy CloudSync CRM Adapter | Optiflow enables the adapter, and populates it with the required parameters to supply the data points required for the Optiflow tenant.    |
 
 
 # Customer CloudSync CRM Setup
