@@ -169,7 +169,7 @@ Create a new user and associate the user with a service account, which is used b
  
 **Procedure**
 
-1. From the CloudSync tenant application, from the **Quick End** textbox, type: **Users**.
+1. From the CloudSync tenant application, from the **Quick Find** textbox, type: **Users**.
 
 2. From the **All Users** screen, select **New User**.
 
@@ -201,7 +201,7 @@ Create a new user and associate the user with a service account, which is used b
 
 ## Create a permission set
 
-Create a new permission set to be used by the integration. You can define specific attributes for the permission set, including the label, API name, description, and license.
+Create a new permission set to be used by the integration. You can define specific attributes for the permission set, including the label, API name, and license.
 
 **Before you begin**
 
@@ -259,7 +259,7 @@ Once you create the permission set, assign it to a specific user.
 
 ## Create a connected app
 
-Create the Integration Connected App, which is used to authenticate communication between Salesforce and Verint. It also provides security and limits related to the access of data in the integration.
+Create the Integration Connected App, which is used to authenticate communication between CloudSync and Optiflow. It also provides security and limits related to the access of data in the integration.
 
 **Before you begin**
 
