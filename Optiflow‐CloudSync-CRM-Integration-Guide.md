@@ -71,9 +71,9 @@ In the Optiflow–CloudSync CRM integration, CloudSync CRM pushes new events (Pu
 
 The CloudSync CRM Adapter:
 
-- Posts real-time data directly to the **Live Session Monitoring (LSM) API**
+- Posts real-time data directly to the **Live Session Monitoring (LSM)** API.
 
-- Aggregates trend and analytical data through a Data Processor, which posts this data to the **Support Ticket Trends (STT) API** and the **Customer Interaction Metrics (CIM) API**.
+- Aggregates trend and analytical data through a Data Processor, which posts this data to the **Support Ticket Trends (STT)** API and the **Customer Interaction Metrics (CIM)** API.
 
 The following diagram illustrates this data flow, and the accompanying table describes each numbered step.
 
