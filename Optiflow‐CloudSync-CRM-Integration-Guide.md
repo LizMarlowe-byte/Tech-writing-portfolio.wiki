@@ -22,7 +22,7 @@ To achieve this, I focused on:
 
 # Introduction to the Optiflow-CloudSync CRM Integration
 
-In the _Optiflow–CloudSync CRM_ integration, CloudSync supplies customer engagement, ticket data, and real-time visibility updates from the CloudSync CRM system to the Optiflow dashboards.
+In the _Optiflow–CloudSync CRM_ integration, CloudSync supplies customer engagement, ticket data, and real-time visibility updates from the CloudSync CRM system to the Optiflow system.
 
 **Topics:**
 
