@@ -177,9 +177,23 @@ Create a new user and associate the user with a service account, which is used b
 
 |Field                         |Description                                                                 |
 |:-----------------------------|:---------------------------------------------------------------------------|
-|Last Name                     |                                            
+|Last Name                     |Last name of the user.|
+|Alias                         |Shorter name representing the user. |
+|Email                         |User's valid email address, which is also used for verification in a later step.|
+|Username                      |Value that reflects the service account user for the integration. The username is shared with the Optiflow engineer at the end of the customer onboarding setup.|
+|Nickname                      |Short name for the user or service account.|
 
+4. Select **Save**.       
 
+5. Next to the **Email** field, select the **Verify** link to send a verification email to the user.
+
+6. To send a verification link to the defined email address, click **OK**.    
+
+   The system sends an email to the user with a link to verify the account. 
+
+7. From the _Welcome to CloudSync!_ email, select **Verify Account**.     
+
+   The system verifies the email account, and changes the **Verify** link next to the **Email** field to: **Verified**. The integration uses this user account to authenticate between CloudSync and Optiflow.                     
 
 **What to do next?**
 
