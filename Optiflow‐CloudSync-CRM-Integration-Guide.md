@@ -275,11 +275,27 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
 4. On the **New Connected App** screen, under **Basic Information**, complete the following mandatory fields:
 
-  - Connected App Name
+  - **Connected App Name**
 
-  - API Name
+  - **API Name**
 
-  - Contact Email (must be a valid email address)
+  - **Contact Email** (must be a valid email address)
+
+5. From **API (Enable OAuth Settings)**:
+
+   1. Select **Enable OAuth Settings**.
+
+   2. In **Callback URL**, text a dummy URL, such as: **https://dummy.com**.
+
+   3. Select **Use digital signatures**.
+
+   4. To upload the certificate provided by Optiflow, select **Choose File**, and browse and select the file, **cloudsync.crt** provided by an Optiflow engineer.
+
+   5. Add the following **Available OAuth Scopes** to **Selected OAuth Scopes**:
+
+     - **Manage user data via APIs (api)**
+
+     - **Perform requests at any time (refresh_token, offline_access)**
 
 
 **What to do next?**
