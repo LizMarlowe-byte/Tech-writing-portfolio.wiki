@@ -295,8 +295,7 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
 10. Verify the following are selected:
 
-      - **Require Proof Key for Code Exchange (PKCE) Extension for Supported Authorization**
-**Flows**
+      - **Require Proof Key for Code Exchange (PKCE) Extension for Supported Authorization Flows**
 
       - **Require Secret for Web Server Flow**
 
