@@ -59,7 +59,7 @@ The three types of feeds available in the Optiflow–CloudSync CRM integration i
 
 Configure the relevant adapters in Optiflow to receive the feeds you want:
 
-|CloudSync → Optiflow Feed            |Optiflow Adapter (generic) |Purpose                                |
+|CloudSync → Optiflow Feed            |Optiflow Adapter              |Purpose                                |
 |:------------------------------------|:-----------------------------|:-----------------------------------|
 |Customer Interaction Metrics (CIM)   |CIM Adapter                 |Historical interaction analytics       |
 |Support Ticket Trends (STT)           |STT Adapter                 |Ticket volume and resolution insights  |
