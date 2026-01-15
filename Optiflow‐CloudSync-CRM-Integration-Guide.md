@@ -265,11 +265,21 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
 [Assign a permission set to a user](#assign-a-permission-set-to-a-user)
 
-
-
 **Procedure**
 
-1. 
+1. From the **Quick Find** textbox, type: **App Manager**.
+
+2. On the upper right, select **New Connected App**.
+
+3. Select **Create a Connected App**, and select **Continue**.
+
+4. On the **New Connected App** screen, under **Basic Information**, complete the following mandatory fields:
+
+  - Connected App Name
+
+  - API Name
+
+  - Contact Email (must be a valid email address)
 
 
 **What to do next?**
