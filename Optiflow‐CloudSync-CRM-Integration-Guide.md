@@ -247,7 +247,7 @@ Once you create the permission set, assign it to a specific user.
 
 5. Set the expiration date for the assignment, and select **Assign**.
 
-  The system displays a confirmation message, stating that the assignments were successful.
+   The system displays a confirmation message, stating that the assignments were successful.
 
 6. Select **Done**.
 
