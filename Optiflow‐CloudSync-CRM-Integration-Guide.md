@@ -370,15 +370,33 @@ Generate the API access credentials from the Integration Connected App.
 
 ## Validate the integration configurations
 
+To validate that everything is configured correctly for the integration, use the Postman collection to ensure you receive a successful response.
+
 **Before you begin**
 
 [Generate a consumer key](#generate-a-consumer-key)
 
-
-
 **Procedure**
 
-1. 
+1. Open your Postman collection.
+
+   If you are working with a CloudSync sandbox instance, make sure to use the following endpoint: https://test.cloudsync.com/services/oauth2/token (instead of the production endpoint: https://login.cloudsync.com/services/oauth2/token).
+
+2. On the **Variable** tab, update the following key-value pairs with your credentials:
+
+   - grant_type: **urn:ietf:params:oauth:grant-type:jwt-bearer**
+
+   - userID: **<Your username>**
+
+   - consumerKey: **<Your Consumer Key copied from the previous step>**
+
+   - cloudsyncTokenEndpoint: **<Your CloudSync Token Endpoint>**
+
+3. Select **Send**.
+
+   If the configuration was defined correctly, the system displays a success response (200) when executing the postman request.
+
+4. Upon receiving a success response (200), share the results with Optiflow for the CloudSync integration.
 
 
 
