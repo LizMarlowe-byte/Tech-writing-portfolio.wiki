@@ -325,7 +325,7 @@ For the new Integration Connected App, configure system administration permissio
 
 3. In **OAuth Policies**, from **Permitted Users**, select **Admin approved users are pre-authorized**.
 
-4. In **Client Credentials Flow**, in the **Run As** field, browse, and select the user you created for the integration.
+4. In **Client Credentials Flow**, in the **Run As** field, browse and select the user you created for the integration.
 
    The Client Credentials Flow defines the permissions used in the system-to-system communication. These permissions are defined for the user in the integration.
 
