@@ -67,7 +67,7 @@ Configure the relevant adapters in Optiflow to receive the feeds you want:
 
 ## Data retrieval flow
 
-In the Optiflow–CloudSync CRM integration, CloudSync CRM pushes new events (Push Topics, Change Data Capture ((CDC)), or User Data) to the CloudSync CRM Adapter in the Optiflow system. 
+In the Optiflow–CloudSync CRM integration, CloudSync CRM pushes new events (Push Topics, Change Data Capture, or User Data) to the CloudSync CRM Adapter in the Optiflow system. 
 
 The CloudSync CRM Adapter:
 
