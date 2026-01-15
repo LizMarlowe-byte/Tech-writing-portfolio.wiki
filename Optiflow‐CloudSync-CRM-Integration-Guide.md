@@ -32,7 +32,7 @@ In the _Optiflow–CloudSync CRM_ integration, CloudSync supplies customer engag
 
 ## Overview
 
-The Optiflow–CloudSync CRM integration uses a **push method**, where data is pushed to Optiflow by CloudSync. _No data is sent from Optiflow back to CloudSync_.
+The Optiflow–CloudSync CRM integration uses a _push_ method, where data is pushed to Optiflow by CloudSync. _No data is sent from Optiflow back to CloudSync_.
 
 Within CloudSync, the objects from which data is pushed for the integration include:
 
