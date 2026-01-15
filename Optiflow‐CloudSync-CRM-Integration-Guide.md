@@ -275,29 +275,27 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
 4. On the **New Connected App** screen, under **Basic Information**, complete the following mandatory fields:
 
-  - **Connected App Name**
+   - **Connected App Name**
 
-  - **API Name**
+   - **API Name**
 
-  - **Contact Email** (must be a valid email address)
+   - **Contact Email** (must be a valid email address)
 
-5. From **API (Enable OAuth Settings)**:
+5. From **API (Enable OAuth Settings)**, select **Enable OAuth Settings**.
 
-   1. Select **Enable OAuth Settings**.
+6. In **Callback URL**, text a dummy URL, such as: **https://dummy.com**.
 
-   2. In **Callback URL**, text a dummy URL, such as: **https://dummy.com**.
+7. Select **Use digital signatures**.
 
-   3. Select **Use digital signatures**.
+8. To upload the certificate provided by Optiflow, select **Choose File**, and browse and select the file, **cloudsync.crt** provided by an Optiflow engineer.
 
-   4. To upload the certificate provided by Optiflow, select **Choose File**, and browse and select the file, **cloudsync.crt** provided by an Optiflow engineer.
-
-   5. Add the following **Available OAuth Scopes** to **Selected OAuth Scopes**:
+9. Add the following **Available OAuth Scopes** to **Selected OAuth Scopes**:
 
      - **Manage user data via APIs (api)**
 
      - **Perform requests at any time (refresh_token, offline_access)**
 
-   6. Verify the following are selected:
+10. Verify the following are selected:
 
       - **Require Proof Key for Code Exchange (PKCE) Extension for Supported Authorization**
 **Flows**
@@ -308,7 +306,7 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
       - **Enable Client Credentials Flow**
 
-6. Select **Save**, and then **Continue**.
+11. Select **Save**, and then **Continue**.
 
 **What to do next?**
 
