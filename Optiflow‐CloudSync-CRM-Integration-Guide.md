@@ -297,6 +297,18 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
      - **Perform requests at any time (refresh_token, offline_access)**
 
+   6. Verify the following are selected:
+
+      - **Require Proof Key for Code Exchange (PKCE) Extension for Supported Authorization**
+**Flows**
+
+      - **Require Secret for Web Server Flow**
+
+      - **Require Secret for Refresh Token Flow**
+
+      - **Enable Client Credentials Flow**
+
+6. Select **Save**, and then **Continue**.
 
 **What to do next?**
 
