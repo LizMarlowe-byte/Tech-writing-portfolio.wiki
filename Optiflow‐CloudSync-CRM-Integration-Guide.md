@@ -7,7 +7,7 @@ The guide provides step-by-step instructions for configuring authentication, ena
 To achieve this, I focused on:
 
 - Applying industry best practices for integration guides, including prerequisites, workflows, and validation steps.
-- Ensuring accessibility through descriptive alt text and logical navigation.
+- Ensuring accessibility through logical navigation.
 - Demonstrating technical depth with OAuth configuration, permission sets, and API testing.
 
 ***
