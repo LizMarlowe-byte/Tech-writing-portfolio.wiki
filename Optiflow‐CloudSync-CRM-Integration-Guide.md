@@ -201,14 +201,27 @@ Create a new user and associate the user with a service account, which is used b
 
 ## Create a permission set
 
+Create a new permission set to be used by the integration. You can define specific attributes for the permission set, including the label, API name, description, and license.
+
 **Before you begin**
 
 [Create a new user and service account](#create-a-new-user-and-service-account)
 
 **Procedure**
 
-1. 
+1. From the CloudSync tenant application, from the **Quick Find** textbox, type: **Permission Sets**.
 
+2. From the **Permission Sets** screen, create a new permission set by selecting **New**.
+
+3. On the **Permission Set Create** screen, complete the following mandatory fields:
+
+|Field                         |Description                                                                 |
+|:-----------------------------|:---------------------------------------------------------------------------|
+|Label                         |Name of the permission set that displays in the tenant application. |
+|API Name                      |Name of the permission set that is used for the API name. |
+|License                       |CloudSync API Integration. |
+
+4. Select **Save**.
 
 **What to do next?**
 
@@ -216,16 +229,29 @@ Create a new user and associate the user with a service account, which is used b
 
 ## Assign a permission set to a user
 
+Once you create the permission set, assign it to a specific user.
+
 **Before you begin**
 
 [Create a permission set](#create-a-permission-set)
 
-
-
 **Procedure**
 
-1. 
+1. At the top of the **Permission Set** page, select **Manage Assignments**.
 
+2. At the upper right of the **Current Assignments** page, select **Add Assignment**.
+
+  The system displays all users in a list.
+
+3. In the search text box, enter the user you created in [Create a new user and service account](#create-a-new-user-and-service-account).
+
+4. Select the check box next to the relevant user name, and select **Next**.
+
+5. Set the expiration date for the assignment, and select **Assign**.
+
+  The system displays a confirmation message, stating that the assignments were successful.
+
+6. Select **Done**.
 
 **What to do next?**
 
