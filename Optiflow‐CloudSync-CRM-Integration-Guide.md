@@ -259,6 +259,8 @@ Once you create the permission set, assign it to a specific user.
 
 ## Create a connected app
 
+Create the Integration Connected App, which is used to authenticate communication between Salesforce and Verint. It also provides security and limits related to the access of data in the integration.
+
 **Before you begin**
 
 [Assign a permission set to a user](#assign-a-permission-set-to-a-user)
