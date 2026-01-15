@@ -2,7 +2,7 @@
 
 I created this guide for a fictional system integration between two sample platforms—**Optiflow** and **CloudSync CRM**—to demonstrate my ability to write clear, structured, and user-focused technical documentation for complex system integrations. This guide is _not_ based on a real product. It uses generic names and data types while showcasing best practices.
 
-The guide provides step-by-step instructions for configuring authentication, enabling event feeds, and validating API connectivity. It organizes tasks into logical workflows and includes conceptual context, so readers understand why each step matters.
+This guide provides step-by-step instructions for configuring authentication, enabling event feeds, and validating API connectivity. It organizes tasks into logical workflows and includes conceptual context, so readers understand why each step matters.
 
 To achieve this, I focused on:
 
