@@ -120,7 +120,7 @@ Obtain a public certificate file named **cloudsync.crt** from an Optiflow engine
 
 |Seq.# |Step                          |Description                                                                 |
 |:-----|:-----------------------------|:---------------------------------------------------------------------------|
-|1     |[Enable change data capture](#enable-change-data-capture)| If you are processing the STT and CIM APIs, select the relevant CDC (Change Data Capture) entities for the integration, which can include: **ChatSession**, **SupportTicket, and **VideoSession**.|
+|1     |[Enable change data capture](#enable-change-data-capture)| If you are processing the STT and CIM APIs, select the relevant CDC (Change Data Capture) entities for the integration, which can include: **ChatSession**, **SupportTicket**, and **VideoSession**.|
 |2     |[Create a new user and service account](#create-a-new-user-and-service-account)| Create a new user and associate the user with a service account, which is used by the integration to authenticate between CloudSync and Optiflow.|
 |3     |[Create a permission set](#create-a-permission-set)|Create a permission set to be used by the integration. The permission set includes permissions to allow CloudSync to push data to Optiflow.|
 |4     |[Assign a permission set to a user](#assign-a-permission-set-to-a-user)|Once you create the permission set, assign it to the new user you created.|
