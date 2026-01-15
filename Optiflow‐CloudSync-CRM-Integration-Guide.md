@@ -281,7 +281,7 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
 5. From **API (Enable OAuth Settings)**, select **Enable OAuth Settings**.
 
-6. In **Callback URL**, text a dummy URL, such as: **https://dummy.com**.
+6. In **Callback URL**, enter a dummy URL, such as: **https://dummy.com**.
 
 7. Select **Use digital signatures**.
 
