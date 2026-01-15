@@ -267,7 +267,7 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
 1. From the **Quick Find** textbox, type: **App Manager**.
 
-2. On the upper right, select **New Connected App**.
+2. Select **New Connected App**.
 
 3. Select **Create a Connected App**, and select **Continue**.
 
