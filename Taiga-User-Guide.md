@@ -253,7 +253,7 @@ You can update details about a project, including the name, description, logo, p
 |:-----------------|:-----------------------|
 |Project Name      |Update a unique name for your project.|
 |Project Description |Update the description for your project.|
-|Tags              |Add tags to your project to group, filter, and organize projects. Tags appear on the dashboard, providing a quick overview of relevant project attributes and their status. |
+|Tags              |Add tags to your project to group, filter, and organize projects. <br>Tags appear on the dashboard, providing a quick overview of relevant project attributes and their status. |
 |Project owner     |Change the owner of the project to another defined team member. <br>For more information, see [Add new members](#add-new-members).|
 |Is this project looking for people?|To add new members to the project with a specific profile or skills, toggle this setting to the **On** position. When the toggle is set to **On**, you can define the profiles of the users you need. <br>For example: _Need UX designer for front-end development_.|
 |Receive feedback from Taiga users? |To receive feedback about your project from other Taiga users, toggle this setting to the **On** position.|
