@@ -85,7 +85,7 @@ The following diagram illustrates this data flow, and the accompanying table des
 
 |Step|Source        |Destination|Description|
 |:---|:-------------|:----------|:----------
-|1   |Push Topics, Change Data Capture, and User Data|CloudSync CRM Adapter|CloudSync CRM pushes new events (Push Topics, Change Data Capture, and User Data) to the CloudSync CRM Adapter in the Optiflow system. <br>The CloudSync CRM Adapter in Optiflow Cloud receives these events and checks to make sure all statuses, groups, and user IDs are recognized. If any IDs are _not_ mapped, the adapter calls the required Rest API to retrieve the correct mappings.|
+|1   |Push Topics, Change Data Capture, and User Data|CloudSync CRM Adapter|CloudSync CRM pushes new events (Push Topics, Change Data Capture, and User Data) to the CloudSync CRM Adapter in the Optiflow system. <br>The CloudSync CRM Adapter in Optiflow Cloud receives these events and checks to make sure all statuses, groups, and user IDs are recognized. If any IDs are _not_ mapped, the adapter calls the required REST API to retrieve the correct mappings.|
 |2   |CloudSync CRM Adapter|Data Processor|The CloudSync CRM Adapter in Optiflow Cloud gathers events for the historical data and posts the data to the Data Processor for aggregation.|
 |3   |CloudSync CRM Adapter|Live Session Monitoring (LSM) API|The CloudSync CRM Adapter posts real-time session monitoring directly to the Live Session Monitoring (LSM) API, as the data is received.|
 |4    |Data Processor|Support Ticket Trends (STT) API|The Data Processor aggregates ticket trends in 15-minute intervals, and posts to the Support Ticket Trends (STT) API.|
@@ -141,7 +141,7 @@ Log on to the CloudSync tenant application as an administrator.
 
 1. From the CloudSync tenant application, from the **Setup** icon, select **Setup**.
 
-2. From the **Quick Find** textbox, type: **Change Data Capture**.
+2. From the **Quick Find** text box, type: **Change Data Capture**.
 
 3. Select **Change Data Capture**.
 
@@ -169,7 +169,7 @@ Create a new user and associate the user with a service account, which is used b
  
 **Procedure**
 
-1. From the CloudSync tenant application, from the **Quick Find** textbox, type: **Users**.
+1. From the CloudSync tenant application, from the **Quick Find** text box, type: **Users**.
 
 2. From the **All Users** screen, select **New User**.
 
@@ -207,7 +207,7 @@ Create a new permission set to be used by the integration. You can define specif
 
 **Procedure**
 
-1. From the CloudSync tenant application, from the **Quick Find** textbox, type: **Permission Sets**.
+1. From the CloudSync tenant application, from the **Quick Find** text box, type: **Permission Sets**.
 
 2. From the **Permission Sets** screen, create a new permission set by selecting **New**.
 
@@ -265,7 +265,7 @@ Create the Integration Connected App, which is used to authenticate communicatio
 
 **Procedure**
 
-1. From the **Quick Find** textbox, type: **App Manager**.
+1. From the **Quick Find** text box, type: **App Manager**.
 
 2. Select **New Connected App**.
 
@@ -379,7 +379,7 @@ To validate that everything is configured correctly for the integration, use the
 
    If you are working with a CloudSync sandbox instance, make sure to use the following endpoint: https://test.cloudsync.com/services/oauth2/token (instead of the production endpoint: https://login.cloudsync.com/services/oauth2/token).
 
-2. On the **Variable** tab, update the following key-value pairs with your credentials:
+2. On the **Variables** tab, update the following key-value pairs with your credentials:
 
    - grant_type: **urn:ietf:params:oauth:grant-type:jwt-bearer**
 
@@ -391,7 +391,7 @@ To validate that everything is configured correctly for the integration, use the
 
 3. Select **Send**.
 
-   If the configuration was defined correctly, the system displays a success response (200) when executing the postman request.
+   If the configuration was defined correctly, the system displays a success response (200) when executing the Postman request.
 
 4. Upon receiving a success response (200), share the results with Optiflow for the CloudSync integration.
 
