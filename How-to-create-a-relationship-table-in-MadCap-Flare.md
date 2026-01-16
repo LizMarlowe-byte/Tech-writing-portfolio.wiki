@@ -162,7 +162,7 @@ Create the first row in your relationship table.
 
 ---
 
-2. In the **Row Type** field, enter the name of the row (or subject), and click **Ok**. <br>For example, I want to put links to topics related to getting up and running in an application called Workforce Optimization. Therefore, the name of my row is **Getting Started**.
+2. In the **Row Type** field, enter the name of the row (or subject), and click **OK**. <br>For example, I want to put links to topics related to getting up and running in an application called Workforce Optimization. Therefore, the name of my row is **Getting Started**.
 
 ---
 
