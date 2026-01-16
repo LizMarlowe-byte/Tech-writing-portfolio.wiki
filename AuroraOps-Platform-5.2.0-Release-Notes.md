@@ -79,7 +79,7 @@ The platform now supports multiple certificate authorities. It is no longer requ
 
 ## 5. Unified logging
 
-This release includes the unification of log retention and the management of the logging levels centrally across all sub-systems. To support unified logging, the Recorded Sessions logger was updated to be consistent with other loggers.
+This release unifies log retention and centralizes the management of logging levels across all sub‑systems. To support unified logging, the Recorded Sessions logger was updated to be consistent with other loggers.
 
 This utility enables users to: 
 
