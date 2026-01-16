@@ -40,7 +40,7 @@ In a relationship table:
 
 - To link the _same_ topic types in the same row to each other, you need to define those topics as a **Family**. Once you do that, topics in the same **Family** link to each other in your output. <br>For example, define the task topics, _Sign in to the portal_ and _Sign out of the portal_, as a **Family**. As a result, they link to each other in the output.
 
-This example shows a relationship table for a “Getting Started” chapter, with concept, task, and reference topics grouped in one row. The accompanying table explains the function of each numbered element.
+This example shows a relationship table for a _Getting Started_ chapter, with concept, task, and reference topics grouped in one row. The accompanying table explains the function of each numbered element.
 
 ---
 
