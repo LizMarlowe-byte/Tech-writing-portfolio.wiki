@@ -200,7 +200,7 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 4. Select **Create Project**.
 
-   The system creates the new project. From here, you can start populating your project with stories, tasks and issues. For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Create a user story](#create-a-user-story)).
+   The system creates the new project. From here, you can start populating your project with stories, tasks and issues. <br>For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Create a user story](#create-a-user-story)).
 
 ---
 
