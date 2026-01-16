@@ -529,10 +529,10 @@ Review the [Scrum project workflow](#scrum-project-workflow)
 |Field             |Description|
 |:-----------------|:-----------------------|
 |Name          |Name of the epic.
-|Project       |Project associated with the epic. A blank value indicates that the project is the one in which the epic was created (the current project). If the epic was assigned to a project other than the one in which it was created, the name of the project is displayed in this field. |
-|Sprint       |Sprint to which the epic is assigned. <br>NOTE: This field is often blank because epics span multiple sprints. They are not single-sprint items. Instead, epics are linked to their specific user stories or tasks, which get assigned to sprints.|
-|Assigned     |Member of the project to which the epic is assigned. By default, this field is blank. Typically, this is assigned to the specific team member who is responsible for the high-level goal or initiative of the epic.|
-|Status       |Status of the epic. By default, a new epic is set to **New**. Can be set to **New**, **Ready**, **In Progress**, **Ready for Test**, and **Done**.|
+|Project       |Project associated with the epic. <br>A blank value indicates that the project is the one in which the epic was created (the current project). If the epic was assigned to a project other than the one in which it was created, the name of the project is displayed in this field. |
+|Sprint       |Sprint to which the epic is assigned. <br>**Note**: This field is often blank because epics span multiple sprints. They are _not_ single-sprint items. Instead, epics are linked to their specific user stories or tasks, which get assigned to sprints.|
+|Assigned     |Member of the project to which the epic is assigned. <br>By default, this field is blank. Typically, this is assigned to the specific team member who is responsible for the high-level goal or initiative of the epic.|
+|Status       |Status of the epic. <br>By default, a new epic is set to **New**. Can be set to **New**, **Ready**, **In Progress**, **Ready for Test**, and **Done**.|
 |Progress |Calculated rollup that reflects the completion status of all associated user stories (or Kanban cards) linked to the epic. <br>This is _not_ a manually editable field.
 
 **What to do next?**
