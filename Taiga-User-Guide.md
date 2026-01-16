@@ -21,13 +21,13 @@ With over a decade of experience in Agile environments, I recognized Taiga's str
 ***
 
 # Table of Contents
-1. [Introduction to Taiga](#introduction-to-Taiga)
+1. [Introduction to Taiga](#introduction-to-taiga)
 2. [Getting started](#getting-started)
 3. [Defining project settings](#defining-project-settings)
 4. [Scrum project workflow](#scrum-project-workflow)
 5. [Scrum backlog management](#scrum-backlog-management)
 6. [Scrum sprint execution](#scrum-sprint-execution)
-6. [Project management beyond scrum](#project-management-beyond-scrum)
+7. [Project management beyond scrum](#project-management-beyond-scrum)
 
 # Introduction to Taiga
 
@@ -36,9 +36,9 @@ _Taiga_ is an open-source project management tool with an intuitive interface an
 **Topics**:
 
 * [Overview](#overview)
-* [Taiga Deployment Options](#Taiga-deployment-options)
-* [Key Features](#Key-features)
-* [Target Audience](#Target-audience)
+* [Taiga deployment options](#Taiga-deployment-options)
+* [Key features](#Key-features)
+* [Target audience](#Target-audience)
 
 ## Overview
 
@@ -113,7 +113,7 @@ Create your account for the Taiga Cloud Basic deployment option. Then, set up yo
 
 ## Create your account
 
-Create your account for the Taiga Cloud Basic deployment option.
+Create your account using the Taiga Cloud Basic deployment option.
 
 > **Note:** For more information about other types of deployment options, see [Taiga deployment options](#Taiga-deployment-options).
 
@@ -145,7 +145,7 @@ Create your account for the Taiga Cloud Basic deployment option.
 
 ## Create a project
 
-Create a _project_, which is the top-level entity in Taiga for organizing your team's work. For example, in a Scrum environment, a project can contain all of your epics, stories, tasks and issues related to a specific software release.
+Create a _project_, which is the top-level container for organizing your team's work. For example, in a Scrum environment, a project can contain all of your epics, stories, tasks and issues related to a specific software release.
 
 You can create a Scrum or Kanban project. You can also copy an existing project and modify as required, or import a project from Taiga or other platforms (including Jira, Github, Trello, or Asana).
 
@@ -227,7 +227,7 @@ Define specific settings for your project, including updating project details, a
 
 ## Update project details
 
-You can update details about a project, including the name, description, logo, project owner, and public/private status. In addition, you can indicate whether you are looking for additional team members, and whether you want to receive feedback from Taiga users about your project. 
+Update existing project settings (such as name, description, logo, owner, and public/private status). The fields are the same as during creation unless noted. See [Create a Project](#create-a-project) for first-time setup. The items below call out update-only behaviors and additional options.
 
 **Before you begin**
 
@@ -249,15 +249,20 @@ You can update details about a project, including the name, description, logo, p
 
 ---
 
-|Field |Description|
-|:-----------------|:-----------------------|
-|Project Name      |Update a unique name for your project.|
-|Project Description |Update the description for your project.|
-|Tags              |Add tags to your project to group, filter, and organize projects. <br>Tags appear on the dashboard, providing a quick overview of relevant project attributes and their status. |
-|Project owner     |Change the owner of the project to another defined team member. <br>For more information, see [Add new members](#add-new-members).|
-|Is this project looking for people?|To add new members to the project with a specific profile or skills, toggle this setting to the **On** position. When the toggle is set to **On**, you can define the profiles of the users you need. <br>For example: _Need UX designer for front-end development_.|
-|Receive feedback from Taiga users? |To receive feedback about your project from other Taiga users, toggle this setting to the **On** position.|
-|Public Project / Private Project |Update the public / private status of the project. <br>For more information, see [Create a project](#create-a-project).|
+
+| Field                                | Notes When Updating                                                                                 |
+|:-------------------------------------|:--------------------------------------------------------------------------------------------------------|
+| Project Name                         | Rename the project. (Same field as during creation.)                                                    |
+| Project Description                  | Update the description. (Same field as during creation.)                                                |
+| Tags                                 | Add tags to group, filter, and organize projects. Tags appear on the dashboard for quick scanning.      |
+| Project Owner                        | Reassign ownership to another team member.                                                              |
+| Is this project looking for people?  | Toggle **On** to advertise you’re seeking teammates and specify desired profiles/skills.                |
+| Receive feedback from Taiga users?   | Toggle **On** to allow feedback from the broader Taiga community.                                       |
+| Public Project / Private Project     | Change visibility. For limits on public projects, see [Taiga deployment options](#taiga-deployment-options). |
+
+
+For field definitions shown during project creation (such as visibility and description), see [Create a Project](#create-a-project).
+
 
 4. Select **Save**.
 
@@ -329,6 +334,8 @@ Add new members whom you want to contribute to your project. Typically, this inc
 ## Define role permissions
 
 You can update the default permissions for defined roles (including **Design**, **Front**, **Back**, **Product Owner**, **Stakeholder**, and **External User** roles). In addition, you can create new roles and define specific permissions for these roles.
+
+Role permissions help control who can create, edit, or delete Agile entities, such as stories, tasks, and sprints.
 
 **Procedure**
 
@@ -803,7 +810,7 @@ During the daily standups, discuss any blockers, issues, and dependencies, and t
 |Seq. # |Description                                    |
 |:------|:----------------------------------------------|
 |1      |Sprint name and time frame.                    |
-|2      |Sprint status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. <br>Iocaine doses indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time. For more information, see the **Iocaine Drinker** title description in [Manage the team board](#manage-the-team-board). |
+|2      |Sprint status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. <br>Iocaine doses are a Taiga-specific, playful gamification signal (a _Princess Bride_ reference) that a teammate is taking on a difficult or outside-their-comfort-zone task, and may need extra support or time. See **Iocaine Drinker** in [Manage the team board](#manage-the-team-board). |
 |3      |Burn-down chart (when selected), which shows the sprint's approximate or projected progress based on estimated closed tasks. |
 |4      |Zoom functionality, providing expanded and compact views of the board.                                                                    |
 |5      |Filter data (user stories and tasks) by keywords.                                                                                        |
@@ -1010,7 +1017,7 @@ The following table describes the titles on the team board, which highlight team
 |Title |Description                                    |
 |:------------|:----------------------------------------------|
 |Mr. Wolf     |Member who has closed many issues.                   |
-|Iocaine Drinker|Member who has ingested many iocaine doses. <br>A fictional reference to _The Princess Bride_, a member who has ingested many iocaine doses in Taiga indicates that they have tackled difficult or outside-their-comfort-zone tasks. Users can click a button to _take an imaginary dose_, which indicates that they might need extra support or time with a challenging task.|
+|Iocaine Drinker|Member who has ingested many iocaine doses. <br>A fictional reference to _The Princess Bride_, a member who has ingested many iocaine doses in Taiga indicates that they have tackled difficult or outside-their-comfort-zone tasks. Users can click a button to _take an imaginary dose_, which indicates that they might need extra support or time with a challenging task. (Also referenced on the Sprint Taskboard.)|
 |Cervantes    |Member who has edited many wiki pages.|
 |Bug Hunter   |Member who has reported many issues.    |
 |Night Shift |Member who has closed many tasks.      |
@@ -1026,7 +1033,7 @@ The following table describes the titles on the team board, which highlight team
 
 4. To view specific details about a team member, select the team member's name.
 
-   The system displays detailed about the selected team member.
+   The system displays details about the selected team member.
 
 ---
 
