@@ -24,7 +24,7 @@ In MadCap Flare, _relationship tables_ allow you to create groups of related top
 
 <h1 id="target-audience">🎯 Target audience</h1>
 
-This guide is intended for **technical writers**, **content developers**, and **documentation specialists** who already use MadCap Flare and want to streamline topic linking with relationship tables.
+This guide is intended for technical writers, content developers, and documentation specialists who already use MadCap Flare and want to streamline topic linking with relationship tables.
 
 <h1 id="key-concepts">💡 Key Concepts</h1>
 
