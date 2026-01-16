@@ -13,5 +13,5 @@
 - [How to create a relationship table in MadCap Flare](How-to-create-a-relationship-table-in-MadCap-Flare)
 
 # 📖 Technical Reference Guides
-- [Integration Guide](integration-guide)
-- [Release Notes](release-notes)
+- [Optiflow‑CloudSync CRM Integration Guide](Optiflow%E2%80%90CloudSync-CRM-Integration-Guide)
+- [AuroraOps Platform 5.2.0 Release Notes](AuroraOps-Platform-5.2.0-Release-Notes)
