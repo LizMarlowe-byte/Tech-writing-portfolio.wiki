@@ -73,7 +73,7 @@ To consolidate authentication information, a new _Authentication Configuration G
 
 ## 4. Support for multiple certificate authorities
 
-Multiple certificate authorities are now supported in the system. It is no longer required to have the same root certificate authority certificates deployed on system servers.
+The platform now supports multiple certificate authorities. It is no longer required to have the same root certificate authority certificates deployed on system servers.
 
 ---
 
@@ -84,7 +84,7 @@ This release includes the unification of log retention and the management of the
 This utility enables users to: 
 
 - Download files and folders from one or more servers from the same navigation place.
-- Troubleshoot issues by listing common problematic use cases, and grouping all log and configuration files in to a single place.
+- Troubleshoot issues by listing common problematic use cases, and grouping all log and configuration files into a single view.
 - Change the log settings of a component across one or more servers at one time.
 - Update the latest version of this utility across all servers in a single click.
 
