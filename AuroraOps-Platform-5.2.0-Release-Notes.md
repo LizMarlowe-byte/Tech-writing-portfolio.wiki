@@ -27,7 +27,7 @@ To achieve this, I focused on:
 
 ---
 
-# 📄 Overview
+<h1 id="overview">📄 Overview</h1> 
 
 **Release Version:** 5.2.0  
 **Release Date:** January 15, 2026
@@ -38,7 +38,7 @@ For questions or support, contact the AuroraOps Support Team at *support@aurorao
 
 ---
 
-# 🚀 New Features & Enhancements
+<h1 id="new-features--enhancements">🚀 New Features & Enhancements </h1> 
 
 ## 1. Unified Monitoring Dashboard 
 
