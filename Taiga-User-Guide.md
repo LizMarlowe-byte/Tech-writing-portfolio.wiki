@@ -573,7 +573,7 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 |Field             |Description|
 |:-----------------|:-----------------------|
-|New user story / existing user story| To create a new story for the epic, select **New user story**. To select an existing story for the epic, select **Existing user story**.|
+|New user story / existing user story| Do one of the following:<ul><li>To create a new story for the epic, select **New user story**.</li><li>To select an existing story for the epic, select **Existing user story**.</li></ul>|
 |Which project?     |Select the project with which you want to associate the user story.|
 |Subject          |Enter the name of the story.|
 
