@@ -20,13 +20,13 @@ As a **Senior Content Developer** at Verint Systems, Inc., I incorporated these 
 
 <h1 id="overview">📝 Overview</h1> 
 
-In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. If a topic is removed, any reference to that topic gets updated automatically, eliminating errors resulting from broken links.
+In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. Because related links are generated at build time from the table, removing a topic from a row (or the project) prevents stale links from appearing after you rebuild.
 
 <h1 id="target-audience">🎯 Target audience</h1>
 
 This guide is intended for technical writers, content developers, and documentation specialists who already use MadCap Flare and want to streamline topic linking with relationship tables.
 
-<h1 id="key-concepts">💡 Key Concepts</h1>
+<h1 id="key-concepts">💡 Key concepts</h1>
 
 In a relationship table:
 
@@ -134,7 +134,7 @@ To easily move the topics from your TOC to your relationship table, move your TO
 
 ---
 
-2. When you do that, Flare displays multiple shaded squares, prompting you to place the TOC in a specific location on the screen. For example, to place the TOC on the right side, select the square this is shaded on the right.
+2. When you do that, Flare displays multiple shaded squares, prompting you to place the TOC in a specific location on the screen. For example, to place the TOC on the right side, select the square that is shaded on the right.
 
 ---
 
