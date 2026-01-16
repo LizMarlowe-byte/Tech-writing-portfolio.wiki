@@ -1,6 +1,6 @@
 ## ℹ️ About this guide
 
-I created this Release Notes document for a fictional software platform —**AuroraOps Platform** — to demonstrate my ability to write clear, structured, and user‑focused technical documentation for software version releases. This document is _not_ based on a real product. It is based on a fictional system and sample version details, while showcasing standard best practices for release notes documentation.
+I created this Release Notes document for a fictional software platform, **AuroraOps Platform**, to demonstrate my ability to write clear, structured, and user‑focused technical documentation for software version releases. This document is _not_ based on a real product. It is based on a fictional system and sample version details, while showcasing standard best practices for release notes documentation.
 
 This guide summarizes new features, enhancements, resolved issues, known issues, and hotfixes included in a sample software release. It presents technical updates in a concise, easy‑to‑navigate format designed to support administrators, developers, and stakeholders who need to understand what is changing in the system.
 
@@ -24,6 +24,12 @@ To achieve this, I focused on:
 - [New Features & Enhancements](#new-features--enhancements)
 
 - [Resolved Issues](#resolved-issues)
+
+- [Known Issues](#known-issues)
+
+- [Hotfixed Included Since Previous Release](#hotfixes-included-since-previous-release)
+
+- [Additional Notes](#additional-notes)
 
 ---
 
@@ -118,9 +124,7 @@ Descriptions for custom connector schemas may generate without sample payloads.
 
 ---
 
-# 🔧 Hotfixes Included Since Previous Release
-
-<h1 id="known-issues">⚠️ Known Issues </h1>
+<h1 id="hotfixes-included-since-previous-release">🔧 Hotfixes Included Since Previous Release </h1>
 
 | Hotfix ID | Release Date | Affected Version(s) | Description | Status |
 |-----------|--------------|---------------------|-------------|--------|
@@ -130,7 +134,7 @@ Descriptions for custom connector schemas may generate without sample payloads.
 
 ---
 
-# 📚 Additional Notes
+<h1 id="additional-notes">📚 Additional Notes </h1>
 
 ## Deprecations
 
