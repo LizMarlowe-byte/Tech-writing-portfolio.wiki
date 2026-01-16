@@ -86,7 +86,7 @@ AuroraOps now supports mapping SAML or OIDC attributes to AuroraOps user roles d
 
 ---
 
-# 🛠 Resolved Issues
+<h1 id="resolved-issues">🛠 Resolved Issues </h1>
 
 | Issue ID | Description | Resolution |
 |----------|-------------|------------|
@@ -97,7 +97,8 @@ AuroraOps now supports mapping SAML or OIDC attributes to AuroraOps user roles d
 
 ---
 
-# ⚠️ Known Issues
+<h1 id="known-issues">⚠️ Known Issues </h1>
+
 
 ## 1. Delayed Webhook Delivery Under High Load
 Under very high throughput, webhook dispatch may experience a delay of up to 45 seconds.  
@@ -118,6 +119,8 @@ Descriptions for custom connector schemas may generate without sample payloads.
 ---
 
 # 🔧 Hotfixes Included Since Previous Release
+
+<h1 id="known-issues">⚠️ Known Issues </h1>
 
 | Hotfix ID | Release Date | Affected Version(s) | Description | Status |
 |-----------|--------------|---------------------|-------------|--------|
