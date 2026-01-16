@@ -803,7 +803,7 @@ During the daily standups, discuss any blockers, issues, and dependencies, and t
 |Seq. # |Description                                    |
 |:------|:----------------------------------------------|
 |1      |Sprint name and time frame.                    |
-|2      |Sprint status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. <br>Iocaine doses indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time. For more information, see {cross-ref to more about this.}  |
+|2      |Sprint status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. <br>Iocaine doses indicate that a user is tackling a difficult or outside-their-comfort-zone task, indicating they might need extra support or time. For more information, see the **Iocaine Drinker** title description in [Manage the team board](#manage-the-team-board). |
 |3      |Burn-down chart (when selected), which shows the sprint's approximate or projected progress based on estimated closed tasks. |
 |4      |Zoom functionality, providing expanded and compact views of the board.                                                                    |
 |5      |Filter data (user stories and tasks) by keywords.                                                                                        |
