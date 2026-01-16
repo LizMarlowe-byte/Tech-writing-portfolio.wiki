@@ -117,7 +117,7 @@ This includes:
 <h1 id="resolved-issues">🛠 Resolved issues </h1>
 
 | Issue ID | Description | Resolution |
-|----------|-------------|------------|
+|:----------|:-------------|:------------|
 | AO-1923  | Workflow editor did not display step-level error messages during validation. | Updated validation engine to surface full error messages in UI. |
 | AO-2044  | API key rotation logs displayed incorrect timestamps. | Corrected timestamp serialization and applied timezone normalization. |
 | AO-2157  | Users with read-only permissions could see "Edit" on Job Schedules. | Updated UI permission checks to properly hide edit actions. |
@@ -128,19 +128,19 @@ This includes:
 <h1 id="known-issues">⚠️ Known issues </h1>
 
 
-## 1. Delayed Webhook Delivery Under High Load
+## 1. Delayed webhook delivery Under high load
 Under very high throughput, webhook dispatch may experience a delay of up to 45 seconds.  
 **Workaround:** Enable auto-retry in the Notification Settings page.
 
 ---
 
-## 2. Inaccurate CPU Metric Spikes on the Monitoring Dashboard
+## 2. Inaccurate CPU metric spikes on the Monitoring dashboard
 Some tenants may see intermittent CPU spikes due to metrics sampling drift.  
 **Status:** Fix planned for version 5.2.1 (hotfix scheduled).
 
 ---
 
-## 3. Incomplete Auto-Generated API Documentation for Custom Connectors
+## 3. Incomplete auto-generated API documentation for custom connectors
 Descriptions for custom connector schemas may generate without sample payloads.  
 **Workaround:** Refer to the _Connector Developer Guide_ for sample schema definitions.
 
@@ -159,10 +159,10 @@ A user creates a group, configures a scheduling period for the group, and assign
 <h1 id="hotfixes">🔧 Hotfixes</h1>
 
 | Hotfix ID | Release Date | Affected Version(s) | Description | Status |
-|-----------|--------------|---------------------|-------------|--------|
-| HF‑4.6.12‑1 | Feb 3, 2026 | 4.6.12 | Resolved a deadlock in the event-processing engine affecting high-throughput tenants. | Included |
-| HF‑4.6.11‑2 | Jan 27, 2026 | 4.6.10–4.6.11 | Fixed an issue where scheduled jobs did not trigger after a scheduler service restart. | Included |
-| HF‑4.6.10‑1 | Jan 20, 2026 | 4.6.10 | Addressed a memory leak in the monitoring collector service. | Included |
+|:-----------|:--------------|:---------------------|:-------------|:--------|
+| HF‑5.1.12‑1 | Jan 30, 2026 | 5.1.12 | Resolved a deadlock in the event-processing engine affecting high-throughput tenants. | Included |
+| HF‑5.1.11‑2 | Jan 27, 2026 | 5.1.10–5.1.11 | Fixed an issue where scheduled jobs did not trigger after a scheduler service restart. | Included |
+| HF‑5.1.10‑1 | Jan 20, 2026 | 5.1.10 | Addressed a memory leak in the monitoring collector service. | Included |
 
 ---
 
