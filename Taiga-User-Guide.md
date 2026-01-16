@@ -100,7 +100,7 @@ There are two main types of deployment options:
 
 ## Target audience
 
-This guide is designed for project managers who manage work using Agile methodologies, including Scrum and Kanban frameworks.
+This guide is intended for project managers and team leads who manage work using Agile methodologies, including Scrum and Kanban frameworks.
 
 # Getting started
 
