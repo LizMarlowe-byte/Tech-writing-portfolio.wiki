@@ -893,7 +893,7 @@ You can easily move a page to a different space. This is helpful if the content 
 
 **Procedure**
 
-1. From the Home page, select the space for which you want to move a page.
+1. From the Home page, select the space that contains the page you want to move.
 
 2. From the list of pages displayed in the space, select the page you want to move.
 
