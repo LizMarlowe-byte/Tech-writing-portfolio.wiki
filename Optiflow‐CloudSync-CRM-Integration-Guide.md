@@ -13,10 +13,8 @@ To achieve this, I focused on:
 ***
 
 # Table of Contents
-
-- [Introduction to the Optiflow-CloudSync CRM Integration](#introduction-to-the-optiflow-cloudsync-crm-integration)
-
-- [Customer CloudSync CRM Setup](#customer-cloudsync-crm-setup)
+1. [Introduction to the Optiflow-CloudSync CRM Integration](#introduction-to-the-optiflow-cloudsync-crm-integration)
+2.[Customer CloudSync CRM Setup](#customer-cloudsync-crm-setup)
 
 ---
 
