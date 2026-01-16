@@ -859,7 +859,9 @@ Create a page, which contains content within a space. For example, for the _Huma
 
 3. On the new page, type a title for the page, such as **Annual Goals**.
 
-4. Add content to the page. You can use the editing bar to apply headings, alignment, text formatting, links, and comments.  
+4. Add content to the page. 
+
+   You can use the editing bar to apply headings, alignment, text formatting, links, and comments.  
 
 ---
 
