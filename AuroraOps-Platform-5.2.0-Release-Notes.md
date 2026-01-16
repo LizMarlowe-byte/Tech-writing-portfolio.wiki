@@ -47,6 +47,14 @@ This document is intended for customers and partners who need to understand what
 
 <h1 id="new-features--enhancements">🚀 New Features & Enhancements </h1> 
 
+## 1. New Sign-In Flow
+
+Along with new graphics, the system sign-in page features a new flow that supports multiple authentication methods. Once the employee enters the user name, the system presents a screen appropriate to the configured authentication method:
+
+- DB or LDAP authentication: Password screen
+- LDAP/SSO with Trusted Login: WFO portal
+- SAML: IdP sign-in screen
+
 ## 1. Unified Monitoring Dashboard 
 
 A new dashboard provides real-time visibility into pipeline throughput, task execution times, and system resource utilization.
