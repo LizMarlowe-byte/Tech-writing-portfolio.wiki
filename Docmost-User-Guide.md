@@ -837,7 +837,7 @@ Within a space, create and manage individual documents, or **_pages_**, which co
 
 ## Create a page
 
-Create a page, which contains content within a space. For example, for the Human Resources Space, create a page that describes the department's annual goals.
+Create a page, which contains content within a space. For example, for the _Human Resources_ space, create a page that describes the department's annual goals.
 
 **Procedure**
 
