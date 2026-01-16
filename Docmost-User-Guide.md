@@ -33,7 +33,7 @@ _Docmost_ is an open-source collaborative wiki that provides easy and robust con
 **Topics**:
 
 * [Overview](#overview)
-* [Workspaces, spaces, and pages](#Workspaces-Spaces-and-Pages)
+* [Workspaces, spaces, and pages](#workspaces-spaces-and-pages)
 * [Key features](#key-features)
 * [Target audience](#target-audience)
 
@@ -165,7 +165,7 @@ After setting up your Docmost account, define your profile settings and preferen
 |Password       |Update your password. |
 |2-step verification |_Optional_. Select **Add 2FA method** and follow the instructions to set up the 2-step authentication method.|
 
-3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2 px solid #000; border-radius: 8 px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
+3. From the <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/DocMost3.png" alt="My workspace icon" style="border: 2px solid #000; border-radius: 8px;" title="My workspace icon" width="16" height="16"> **My workspace** drop-down list, select **My preferences**.
 
 ---
 
