@@ -921,7 +921,7 @@ You can easily copy a page to a different space. This allows you to include the 
 
 **Procedure**
 
-1. From the Home page, select the space for which you want to copy a page.
+1. From the Home page, select the space that contains the page you want to copy.
 
 2. From the list of pages displayed in the space, select the page you want to copy.
 
