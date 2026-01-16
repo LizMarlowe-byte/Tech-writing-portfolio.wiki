@@ -1,4 +1,4 @@
-This how‑to article demonstrates my ability to create clear, task‑based instructions that guide users through completing a specific workflow.
+These technical reference guides showcase my ability to create clear, detailed documentation for complex systems, including integrations, data flows, and platform‑level release updates.
 
 ***
 
