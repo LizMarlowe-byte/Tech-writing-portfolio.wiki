@@ -399,7 +399,11 @@ When creating a new Agile entity in Taiga (such as an epic, user story, or task)
 
 5. To save your changes, hover over the row and select **Update custom field**.
 
-6. To edit or delete the custom field, after you save it, hover over the row again and select the **Edit custom field** or **Delete custom field** icons.
+6. To edit or delete the custom field, after you save it, hover over the row again and select one of the following icons: 
+   
+   -  **Edit custom field**
+ 
+   -  **Delete custom field** 
 
 ---
 
