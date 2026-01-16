@@ -131,7 +131,7 @@ Obtain a public certificate file named **cloudsync.crt** from an Optiflow engine
 
 ## Enable change data capture
 
-If you are processing STT and CIM APIs, select the relevant CDC (Change Data Capture) entities for the integration, which can include: **SupportTicket**, **ChatSession**, **UserPresence** and **VideoSession** objects.
+If you are processing STT and CIM APIs, select the relevant CDC (Change Data Capture) entities for the integration, which can include: **SupportTicket**, **ChatSession**, **UserPresence**, and **VideoSession** objects.
 
 **Before you begin**
 
@@ -147,7 +147,7 @@ Log on to the CloudSync tenant application as an administrator.
 
    The **Change Data Capture** screen is displayed. In **Available Entities**, the system displays the CDC entities that are available to be selected for the change data capture service for the integration.
 
-4. From **Available Entities**, move the relevant CDC entities that are in scope for the integration to **Selected Entities**, which can include:<ul><li>**SupportTicket**</li><li>**ChatSession**</li><li>**VideoSession**</li><li>**UserPresence**</li>
+4. From **Available Entities**, move the relevant CDC entities that are in scope for the integration to **Selected Entities**, which can include:<ul><li>**SupportTicket**</li><li>**ChatSession**</li><li>**VideoSession**</li><li>**UserPresence**</li></ul>
 
 > **Note:** Only select the entities that are included in the integration. For example, if chats are not included, do _not_ select **ChatSession**.
 
@@ -325,7 +325,7 @@ For the new Integration Connected App, configure system administration permissio
 
 3. In **OAuth Policies**, from **Permitted Users**, select **Admin approved users are pre-authorized**.
 
-4. In **Client Credentials Flow**, in the **Run As** field, browse and select the user you created for the integration.
+4. In **Client Credentials Flow**, in the **Run As** field, browse, and select the user you created for the integration.
 
    The Client Credentials Flow defines the permissions used in the system-to-system communication. These permissions are defined for the user in the integration.
 
