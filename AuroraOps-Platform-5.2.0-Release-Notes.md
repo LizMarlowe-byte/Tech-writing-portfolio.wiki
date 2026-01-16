@@ -18,7 +18,8 @@ To achieve this, I focused on:
 ***
 
 # Table of Contents
-1. [Overview](#overview)
+1. [AuroraOps Platform 5.2.0 Overview](#auroraOps-platform-5.2.0-overview)
+2. [Target audience](#target-audience)
 2. [New Features & Enhancements](#new-features--enhancements)
 3. [Resolved Issues](#resolved-issues)
 4. [Known Issues](#known-issues)
@@ -27,14 +28,20 @@ To achieve this, I focused on:
 
 ---
 
-<h1 id="overview">📄 Overview</h1> 
+<h1 id="auroraOps-platform-5.2.0-overview">📄 AuroraOps Platform 5.2.0 Overview</h1> 
 
 **Release Version:** 5.2.0  
-**Release Date:** January 15, 2026
+**Release Date:** February 1, 2026
 
-This document summarizes the new features, enhancements, resolved issues, and known issues included in the **AuroraOps Platform 5.2.0** release. This release focuses on performance improvements, administrator experience, workflow automation, and platform stability.
+Welcome to the release of AuroraOps Platform 5.2.0. This document summarizes the new features, product enhancements, resolved issues, and known issues in **AuroraOps Platform 5.2.0**. It includes updates in the initial AuroraOps Platform 5.0.0 release, in addition to enhancements in subsequent hotfix rollup (HFR) releases, up to AuroraOps 5.2.0.
 
-For questions or support, contact the AuroraOps Support Team at *support@auroraops.example*.
+For questions or support, contact the AuroraOps Support Team at *support@auroraops.com*.
+
+---
+
+<h1 id="target-audience">🎯 Target audience</h1>
+
+This document is intended for customers and partners who need to understand what’s new or improved in the AuroraOps Platform 5.2.0 release.
 
 ---
 
