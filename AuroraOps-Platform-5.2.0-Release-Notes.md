@@ -1,0 +1,119 @@
+**Release Version:** 4.7.0  
+**Release Date:** January 15, 2026
+
+---
+
+## 📄 Overview
+
+This document summarizes the new features, enhancements, resolved issues, and known issues included in the **AuroraOps Platform 4.7.0** release. This release focuses on performance improvements, administrator experience, workflow automation, and platform stability.
+
+For questions or support, contact the AuroraOps Support Team at *support@auroraops.example*.
+
+---
+
+# 🚀 New Features & Enhancements
+
+## 1. Unified Monitoring Dashboard 
+
+A new dashboard provides real-time visibility into pipeline throughput, task execution times, and system resource utilization.
+
+- Consolidates multiple monitoring pages into a single view  
+
+- Includes configurable widgets and data refresh intervals  
+
+- Supports role-based visualization  
+
+---
+
+## 2. API Rate Limiting Controls 
+
+Administrators can now configure tenant-level API rate limits from the AuroraOps Admin Console.
+
+- Set per-minute and burst limits 
+ 
+- Monitor API throttling events  
+
+- Export rate-limit logs for compliance reviews  
+
+---
+
+## 3. Workflow Orchestrator Improvements
+
+- Improved parallel task execution engine for more efficient workflows  
+
+- Reduced orchestration scheduling latency  
+
+- Updated workflow editor UI for clearer step sequencing  
+
+---
+
+## 4. SSO Role Mapping 
+
+AuroraOps now supports mapping SAML or OIDC attributes to AuroraOps user roles during login.
+
+- Allows auto-provisioning of users into groups  
+
+- Reduces manual onboarding steps  
+
+- Supports Okta, Azure AD, and Ping Identity  
+
+---
+
+# 🛠 Resolved Issues
+
+| Issue ID | Description | Resolution |
+|----------|-------------|------------|
+| AO-1923 | Workflow editor did not display step-level error messages during validation. | Updated validation engine to surface full error messages in UI. |
+| AO-2044 | API key rotation logs displayed incorrect timestamps. | Corrected timestamp serialization and applied timezone normalization. |
+| AO-2157 | Users with read-only permissions could see "Edit" on Job Schedules. | Updated UI permission checks to properly hide edit actions. |
+| AO-2199 | High memory usage on the Notification Service during bulk event processing. | Optimized memory allocation and added queue backpressure handling. |
+
+---
+
+# ⚠️ Known Issues
+
+## 1. Delayed Webhook Delivery Under High Load
+Under very high throughput, webhook dispatch may experience a delay of up to 45 seconds.  
+**Workaround:** Enable auto-retry in the Notification Settings page.
+
+---
+
+## 2. Inaccurate CPU Metric Spikes on the Monitoring Dashboard
+Some tenants may see intermittent CPU spikes due to metrics sampling drift.  
+**Status:** Fix planned for version 4.7.1 (hotfix scheduled).
+
+---
+
+## 3. Incomplete Auto-Generated API Documentation for Custom Connectors
+Descriptions for custom connector schemas may generate without sample payloads.  
+**Workaround:** Refer to the Connector Developer Guide for sample schema definitions.
+
+---
+
+# 🔧 Hotfixes Included Since Previous Release
+
+| Hotfix ID | Release Date | Affected Version(s) | Description | Status |
+|-----------|--------------|---------------------|-------------|--------|
+| HF‑4.6.12‑1 | Feb 3, 2026 | 4.6.12 | Resolved a deadlock in the event-processing engine affecting high-throughput tenants. | Included |
+| HF‑4.6.11‑2 | Jan 27, 2026 | 4.6.10–4.6.11 | Fixed an issue where scheduled jobs did not trigger after a scheduler service restart. | Included |
+| HF‑4.6.10‑1 | Jan 20, 2026 | 4.6.10 | Addressed a memory leak in the monitoring collector service. | Included |
+
+---
+
+# 📚 Additional Notes
+
+## Deprecations
+
+- The Legacy File Importer API (`/v1/import`) will be deprecated in version **5.3.0**.  
+
+- The Classic Admin Panel will enter deprecation in version **5.4**.
+
+---
+
+## Upgrade Considerations
+
+- A service restart is required for tenants using the Workflow Orchestrator.  
+
+- API clients must refresh OAuth tokens after upgrading to support new rate-limit headers.
+
+---
