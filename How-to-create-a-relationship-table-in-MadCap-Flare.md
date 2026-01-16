@@ -274,7 +274,7 @@ Add all relevant topics to your relationship table. In addition, add your relati
 
 <h1 id="tips">💡 Tips</h1>
 
-- For most guides, it makes sense to create a relationship table for each chapter in your guide. However, for smaller guides, up to 50 pages, use a single relationship table.
+- For large guides, it makes sense to create a relationship table for every chapter in your guide. For smaller guides, up to 50 pages, use a single relationship table.
 
 - Every row in a relationship table must have _at least two_ topics. If there are _only_ two topics, they either need to be of _different_ topic types or the _same_ topic type linked together as a _Family_.
 
