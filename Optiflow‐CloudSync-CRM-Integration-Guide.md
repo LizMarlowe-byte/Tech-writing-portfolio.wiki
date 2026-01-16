@@ -13,18 +13,19 @@ To achieve this, I focused on:
 ***
 
 # Table of Contents
-1. [Introduction to the Optiflow-CloudSync CRM Integration](#introduction-to-the-optiflow-cloudsync-crm-integration)
-2. [Customer CloudSync CRM Setup](#customer-cloudsync-crm-setup)
+1. [Introduction to the Optiflow-CloudSync CRM integration](#introduction-to-the-optiflow-cloudsync-crm-integration)
+2. [Customer CloudSync CRM setup](#customer-cloudsync-crm-setup)
 
 ---
 
-# Introduction to the Optiflow-CloudSync CRM Integration
+# Introduction to the Optiflow-CloudSync CRM integration
 
 In the _Optiflow–CloudSync CRM_ integration, CloudSync supplies customer engagement, ticket data, and real-time visibility updates from the CloudSync CRM system to the Optiflow system.
 
 **Topics:**
 
 - [Overview](#overview)
+- [Target audience](#target-audience)
 - [Data retrieval flow](#data-retrieval-flow)
 - [Customer onboarding](#customer-onboarding)
 
@@ -62,6 +63,10 @@ Configure the relevant adapters in Optiflow to receive the feeds you want:
 |Customer Interaction Metrics (CIM)   |CIM Adapter                 |Historical interaction analytics       |
 |Support Ticket Trends (STT)           |STT Adapter                 |Ticket volume and resolution insights  |
 |Live Session Monitoring (LSM)         |LSM Adapter                 |Real-time session visibility           |
+
+## Target audience
+
+This guide is intended for technical users who want to integrate Optiflow with CloudSync CRM using the platform’s supported APIs, authentication workflows, and configuration tools.
 
 ## Data retrieval flow
 
