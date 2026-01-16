@@ -949,7 +949,7 @@ You can duplicate a page to the same space. This is helpful if you want to creat
 
 **Procedure**
 
-1. From the Home page, select the space for which you want to duplicate a page.
+1. From the Home page, select the space that contains the page you want to duplicate.
 
 2. From the list of pages displayed in the space, select the page you want to duplicate.
 
