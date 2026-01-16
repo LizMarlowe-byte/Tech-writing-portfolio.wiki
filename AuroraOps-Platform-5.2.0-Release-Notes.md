@@ -21,7 +21,7 @@ To achieve this, I focused on:
 
 - [Overview](#overview)
 
-- [New Features &amp; Enhancements](#new-features-&amp;-enhancements)
+- [New Features & Enhancements](#new-features--enhancements)
 
 ---
 
