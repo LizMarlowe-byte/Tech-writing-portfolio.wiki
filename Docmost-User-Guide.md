@@ -2,7 +2,7 @@
 
 I created this user guide for [_Docmost_](https://docmost.com/) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Docmost_icon.png" alt="Docmost icon" width="25" />, an open-source collaborative wiki platform, to demonstrate a structured, task-oriented approach that improves clarity and usability beyond the official documentation. It provides step-by-step instructions, logical workflows, and visuals that help users get up and running quickly.
 
-Unlike the official Docmost documentation, this guide groups related tasks in the order users work (Workspaces > Spaces > Groups > Pages). For easy scanning, conceptual content is separated from tasks. In addition, contextual visuals and real-world examples enhance user comprehension.
+Unlike the official Docmost documentation, this guide groups related tasks in the order users work (**Workspaces** > **Spaces** > **Groups** > **Pages**). For easy scanning, conceptual content is separated from tasks. In addition, contextual visuals and real-world examples enhance user comprehension.
 
 I chose Docmost because it represents a modern, open-source platform that benefits from clear, user-friendly documentation.
 
