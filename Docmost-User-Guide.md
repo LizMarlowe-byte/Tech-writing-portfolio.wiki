@@ -95,7 +95,7 @@ Here's what you can do:
 
 ## Target audience
 
-This guide is designed for users who want to create and share content in a wiki format and collaborate with other users.
+This guide is intended for users who want to create and share content in a wiki format and collaborate with other users.
 
 # Getting started
 
