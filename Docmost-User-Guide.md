@@ -869,7 +869,7 @@ Create a page, which contains content within a space. For example, for the _Huma
 
 ---
 
-5. Once you have added content, you can share the page with other members of the space, manage comments, and do other actions related to the page (including but not limited to move, export, print, and view page history).
+5. Once you have added content, you can share the page with other members of the space, manage comments, and do other actions related to the page (including but not limited to _move_, _export_, _print_, and _view page history_).
 
 ---
 
