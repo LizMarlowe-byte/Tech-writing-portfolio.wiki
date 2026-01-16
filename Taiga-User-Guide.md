@@ -563,7 +563,7 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 
 ---
 
-3. On the **Create a relationship** with screen, complete the fields.
+3. On the **Create a relationship with** screen, complete the fields.
 
 ---
 
