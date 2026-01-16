@@ -621,7 +621,7 @@ If you no longer need a space, you can delete it. For example, you created a spa
 
 # Managing Groups
 
-Create **_groups_**, which allow you to manage user permissions for multiple users simultaneously. Instead of assigning roles and privileges to individual users, assign them to a group, simplifying access control across your Workspace.
+Create **_groups_**, which allow you to manage user permissions for multiple users simultaneously. Instead of assigning roles and privileges to individual users, assign them to a group, simplifying access control across your workspace.
 
 All users are assigned to a default group called **Everyone**.
 
