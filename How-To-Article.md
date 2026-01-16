@@ -2,4 +2,4 @@ This how‑to article demonstrates my ability to create clear, task‑based inst
 
 ***
 
-[**Create a relationship table in MadCap Flare**](https://github.com/LizMarlowe-byte/Tech-writing-portfolio/wiki/How-to-create-a-relationship-table-in-MadCap-Flare)**: Step‑by‑step article with annotated screenshots and best practices.
+[**Create a relationship table in MadCap Flare**](https://github.com/LizMarlowe-byte/Tech-writing-portfolio/wiki/How-to-create-a-relationship-table-in-MadCap-Flare): Step‑by‑step article with annotated screenshots and best practices.
