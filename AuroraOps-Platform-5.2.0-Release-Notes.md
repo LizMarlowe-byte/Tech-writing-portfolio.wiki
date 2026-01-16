@@ -20,11 +20,11 @@ To achieve this, I focused on:
 # Table of Contents
 1. [AuroraOps Platform 5.2.0 overview](#auroraOps-platform-5.2.0-overview)
 2. [Target audience](#target-audience)
-2. [New features & enhancements](#new-features--enhancements)
-3. [Resolved issues](#resolved-issues)
-4. [Known issues](#known-issues)
-5. [Hotfixes](#hotfixes)
-6. [Additional notes](#additional-notes)
+3. [New features & enhancements](#new-features--enhancements)
+4. [Resolved issues](#resolved-issues)
+5. [Known issues](#known-issues)
+6. [Hotfixes](#hotfixes)
+7. [Additional notes](#additional-notes)
 
 ---
 
@@ -33,7 +33,7 @@ To achieve this, I focused on:
 **Release Version:** 5.2.0  
 **Release Date:** February 1, 2026
 
-Welcome to the release of AuroraOps Platform 5.2.0. This document summarizes the new features, product enhancements, resolved issues, and known issues in **AuroraOps Platform 5.2.0**. It includes updates in the initial AuroraOps Platform 5.0.0 release, in addition to enhancements in subsequent hotfix rollup (HFR) releases, up to AuroraOps 5.2.0.
+Welcome to the release of AuroraOps Platform 5.2.0. This document summarizes the new features, product enhancements, resolved issues, and known issues in **AuroraOps Platform 5.2.0**. This release builds on the major changes introduced in 5.0 and includes improvements rolled up from all 5.1.x hotfix releases.
 
 For questions or support, contact the AuroraOps Support Team at *support@auroraops.com*.
 
@@ -84,7 +84,7 @@ This release includes the unification of log retention and the management of the
 This utility enables users to: 
 
 - Download files and folders from one or more servers from the same navigation place.
-- Troubleshoot issues by listing lists common problematic use cases, and grouping all log and configuration files in to a single place.
+- Troubleshoot issues by listing common problematic use cases, and grouping all log and configuration files in to a single place.
 - Change the log settings of a component across one or more servers at one time.
 - Update the latest version of this utility across all servers in a single click.
 
@@ -128,8 +128,8 @@ This includes:
 <h1 id="known-issues">⚠️ Known issues </h1>
 
 
-## 1. Delayed webhook delivery Under high load
-Under very high throughput, webhook dispatch may experience a delay of up to 45 seconds.  
+## 1. Delayed webhook delivery under high load
+Under very high API traffic, webhook dispatch may experience a delay of up to 45 seconds.  
 **Workaround:** Enable auto-retry in the Notification Settings page.
 
 ---
@@ -147,7 +147,7 @@ Descriptions for custom connector schemas may generate without sample payloads.
 ---
 
 ## 4. Saving a search twice produces an error
-When Saving from the Advanced Search dialog box, clicking the Save button twice can result in error notifications. The search has been saved and the notifications can be noted and ignored.
+When saving from the **Advanced Search** dialog box, clicking the **Save** button twice can result in error notifications. The search has been saved and the notifications can be noted and ignored.
 **Workaround:** Save one search, log out and log back into the system, and save the next search.
 
 ---
