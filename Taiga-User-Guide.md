@@ -395,7 +395,7 @@ When creating a new Agile entity in Taiga (such as an epic, user story, or task)
 |:-----------------|:-----------------------|
 |Name              |Enter the name of the custom field. <br>For example, if you are adding a field for acceptance criteria for user stories, enter: **Acceptance Criteria**|
 |Description       |Enter a description for the custom field. <br>For example, for **Acceptance Criteria**: _Set of clear, measurable conditions that a user story must satisfy to be considered complete and accepted by the product owner or stakeholders._ |
-|Type              |Select the valid input type for the field. Valid values include: **Text**, **Multi-line**, **Rich text**, **Date**, **Url**, **Dropdown**, **Checkbox**, **Number**.|
+|Type              |Select the valid input type for the field. <br>Valid values include: **Text**, **Multi-line**, **Rich text**, **Date**, **Url**, **Dropdown**, **Checkbox**, **Number**.|
 
 5. To save your changes, hover over the row and select **Update custom field**.
 
