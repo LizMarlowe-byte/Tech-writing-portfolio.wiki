@@ -23,6 +23,8 @@ To achieve this, I focused on:
 
 - [New Features & Enhancements](#new-features--enhancements)
 
+- [Resolved Issues](#resolved-issues)
+
 ---
 
 # 📄 Overview
