@@ -659,9 +659,9 @@ Create a group to manage user permissions for multiple users simultaneously.
 
 |Field          |Description|
 |:--------------|:----------| 
-|Group name     |Enter the name of the group. For example: **Core Engineering Team**.|
-|Group description| Enter a description for the group. For example: **Developers working on the core features for the NovaBuild release.**|
-|Add group members|Search for and enter the members you want to add to the group. (You can also add members at a later time.)|
+|Group name     |Enter the name of the group. <br>For example: **Core Engineering Team**.|
+|Group description| Enter a description for the group. <br>For example: **Developers working on the core features for the NovaBuild release.**|
+|Add group members|Search for and enter the members you want to add to the group. <br>You can also add members at a later time.|
 
 5. Select **Create**.
 
