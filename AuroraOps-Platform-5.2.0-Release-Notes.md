@@ -18,17 +18,17 @@ To achieve this, I focused on:
 ***
 
 # Table of Contents
-1. [AuroraOps Platform 5.2.0 Overview](#auroraOps-platform-5.2.0-overview)
+1. [AuroraOps Platform 5.2.0 overview](#auroraOps-platform-5.2.0-overview)
 2. [Target audience](#target-audience)
-2. [New Features & Enhancements](#new-features--enhancements)
-3. [Resolved Issues](#resolved-issues)
-4. [Known Issues](#known-issues)
-5. [Hotfixed Included Since Previous Release](#hotfixes-included-since-previous-release)
-6. [Additional Notes](#additional-notes)
+2. [New features & enhancements](#new-features--enhancements)
+3. [Resolved issues](#resolved-issues)
+4. [Known issues](#known-issues)
+5. [Hotfixes](#hotfixes)
+6. [Additional notes](#additional-notes)
 
 ---
 
-<h1 id="auroraOps-platform-5.2.0-overview">📄 AuroraOps Platform 5.2.0 Overview</h1> 
+<h1 id="auroraOps-platform-5.2.0-overview">📄 AuroraOps Platform 5.2.0 overview</h1> 
 
 **Release Version:** 5.2.0  
 **Release Date:** February 1, 2026
@@ -45,9 +45,9 @@ This document is intended for customers and partners who need to understand what
 
 ---
 
-<h1 id="new-features--enhancements">🚀 New Features & Enhancements </h1> 
+<h1 id="new-features--enhancements">🚀 New features & enhancements </h1> 
 
-## 1. New Sign-In Flow
+## 1. New sign-in flow
 
 Along with new graphics, the system sign-in page features a new flow that supports multiple authentication methods. 
 
@@ -59,7 +59,7 @@ When an employee enters their user name, the system presents a screen appropriat
 
 ---
 
-## 2. Limit Concurrent User Sessions
+## 2. Limit concurrent user sessions
 
 You can now limit the number of concurrent sessions for each user. You can limit the number of IP addresses per user and/or the number of sessions a user can have per IP address. In mobile deployments, the service provider can set the user limits for each tenant.
 
@@ -71,13 +71,13 @@ To consolidate authentication information, a new _Authentication Configuration G
 
 ---
 
-## 4. Support for Multiple Certificate Authorities
+## 4. Support for multiple certificate authorities
 
 Multiple certificate authorities are now supported in the system. It is no longer required to have the same root certificate authority certificates deployed on system servers.
 
 ---
 
-## 5. Unified Logging
+## 5. Unified logging
 
 This release includes the unification of log retention and the management of the logging levels centrally across all sub-systems. To support unified logging, the Recorded Sessions logger was updated to be consistent with other loggers.
 
@@ -90,7 +90,7 @@ This utility enables users to:
 
 ---
 
-## 6. API Rate Limiting Controls 
+## 6. API rate limiting controls 
 
 Administrators can now configure tenant-level API rate limits from the AuroraOps Admin Console.
 
@@ -102,7 +102,7 @@ Administrators can now:
 
 ---
 
-## 7. SSO Role Mapping 
+## 7. SSO role mapping 
 
 AuroraOps now supports mapping SAML or OIDC attributes to AuroraOps user roles during login.
 
@@ -114,7 +114,7 @@ This includes:
 
 ---
 
-<h1 id="resolved-issues">🛠 Resolved Issues </h1>
+<h1 id="resolved-issues">🛠 Resolved issues </h1>
 
 | Issue ID | Description | Resolution |
 |----------|-------------|------------|
@@ -125,7 +125,7 @@ This includes:
 
 ---
 
-<h1 id="known-issues">⚠️ Known Issues </h1>
+<h1 id="known-issues">⚠️ Known issues </h1>
 
 
 ## 1. Delayed Webhook Delivery Under High Load
@@ -146,7 +146,7 @@ Descriptions for custom connector schemas may generate without sample payloads.
 
 ---
 
-<h1 id="hotfixes-included-since-previous-release">🔧 Hotfixes Included Since Previous Release </h1>
+<h1 id="hotfixes">🔧 Hotfixes</h1>
 
 | Hotfix ID | Release Date | Affected Version(s) | Description | Status |
 |-----------|--------------|---------------------|-------------|--------|
@@ -156,7 +156,7 @@ Descriptions for custom connector schemas may generate without sample payloads.
 
 ---
 
-<h1 id="additional-notes">📚 Additional Notes </h1>
+<h1 id="additional-notes">📚 Additional notes </h1>
 
 ## Deprecations
 
