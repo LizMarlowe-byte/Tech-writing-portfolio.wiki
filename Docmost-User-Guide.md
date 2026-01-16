@@ -411,9 +411,9 @@ Within your workspace, create a new space to group together documents, permissio
 
 |Field          |Description|
 |:--------------|:----------| 
-|Space name     |Enter the name of the space. For example: **Human Resources**.|
-|Space slug     |Enter the slug for the space, which identifies the page in a unique, user-friendly way. For example: **HR**.|
-|Space description |Enter the purpose of the space. For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**|
+|Space name     |Enter the name of the space. <br>For example: **Human Resources**.|
+|Space slug     |Enter the slug for the space, which identifies the page in a unique, user-friendly way. <br>For example: **HR**.|
+|Space description |Enter the purpose of the space. <br>For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**|
 
 5. Select **Create**.
 
