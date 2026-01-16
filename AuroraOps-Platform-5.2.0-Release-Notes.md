@@ -18,18 +18,12 @@ To achieve this, I focused on:
 ***
 
 # Table of Contents
-
-- [Overview](#overview)
-
-- [New Features & Enhancements](#new-features--enhancements)
-
-- [Resolved Issues](#resolved-issues)
-
-- [Known Issues](#known-issues)
-
-- [Hotfixed Included Since Previous Release](#hotfixes-included-since-previous-release)
-
-- [Additional Notes](#additional-notes)
+1. [Overview](#overview)
+2. [New Features & Enhancements](#new-features--enhancements)
+3. [Resolved Issues](#resolved-issues)
+4. [Known Issues](#known-issues)
+5. [Hotfixed Included Since Previous Release](#hotfixes-included-since-previous-release)
+6. [Additional Notes](#additional-notes)
 
 ---
 
