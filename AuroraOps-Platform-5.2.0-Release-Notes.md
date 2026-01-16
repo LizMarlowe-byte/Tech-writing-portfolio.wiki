@@ -49,54 +49,67 @@ This document is intended for customers and partners who need to understand what
 
 ## 1. New Sign-In Flow
 
-Along with new graphics, the system sign-in page features a new flow that supports multiple authentication methods. Once the employee enters the user name, the system presents a screen appropriate to the configured authentication method:
+Along with new graphics, the system sign-in page features a new flow that supports multiple authentication methods. 
+
+When an employee enters their user name, the system presents a screen appropriate to the configured authentication method:
 
 - DB or LDAP authentication: Password screen
 - LDAP/SSO with Trusted Login: WFO portal
 - SAML: IdP sign-in screen
 
-## 1. Unified Monitoring Dashboard 
+---
 
-A new dashboard provides real-time visibility into pipeline throughput, task execution times, and system resource utilization.
+## 2. Limit Concurrent User Sessions
 
-- Consolidates multiple monitoring pages into a single view  
-
-- Includes configurable widgets and data refresh intervals  
-
-- Supports role-based visualization  
+You can now limit the number of concurrent sessions for each user. You can limit the number of IP addresses per user and/or the number of sessions a user can have per IP address. In mobile deployments, the service provider can set the user limits for each tenant.
 
 ---
 
-## 2. API Rate Limiting Controls 
+## 3. New Authentication Configuration Guide
+
+To consolidate authentication information, a new _Authentication Configuration Guide_ has been developed. This guide replaces the _SAML_, _OpenID Connect_, and _Active Directory Validation Tool_ guides.
+
+---
+
+## 4. Support for Multiple Certificate Authorities
+
+Multiple certificate authorities are now supported in the system. It is no longer required to have the same root certificate authority certificates deployed on system servers.
+
+---
+
+## 5. Unified Logging
+
+This release includes the unification of log retention and the management of the logging levels centrally across all sub-systems. To support unified logging, the Recorded Sessions logger was updated to be consistent with other loggers.
+
+This utility enables users to: 
+
+- Download files and folders from one or more servers from the same navigation place.
+- Troubleshoot issues by listing lists common problematic use cases, and grouping all log and configuration files in to a single place.
+- Change the log settings of a component across one or more servers at one time.
+- Update the latest version of this utility across all servers in a single click.
+
+---
+
+## 6. API Rate Limiting Controls 
 
 Administrators can now configure tenant-level API rate limits from the AuroraOps Admin Console.
 
-- Set per-minute and burst limits 
- 
-- Monitor API throttling events  
+Administrators can now:
 
+- Set per-minute and burst limits 
+- Monitor API throttling events  
 - Export rate-limit logs for compliance reviews  
 
 ---
 
-## 3. Workflow Orchestrator Improvements
-
-- Improved parallel task execution engine for more efficient workflows  
-
-- Reduced orchestration scheduling latency  
-
-- Updated workflow editor UI for clearer step sequencing  
-
----
-
-## 4. SSO Role Mapping 
+## 7. SSO Role Mapping 
 
 AuroraOps now supports mapping SAML or OIDC attributes to AuroraOps user roles during login.
 
+This includes:
+
 - Allows auto-provisioning of users into groups  
-
 - Reduces manual onboarding steps  
-
 - Supports Okta, Azure AD, and Ping Identity  
 
 ---
