@@ -118,10 +118,10 @@ This includes:
 
 | Issue ID | Description | Resolution |
 |----------|-------------|------------|
-| AO-1923 | Workflow editor did not display step-level error messages during validation. | Updated validation engine to surface full error messages in UI. |
-| AO-2044 | API key rotation logs displayed incorrect timestamps. | Corrected timestamp serialization and applied timezone normalization. |
-| AO-2157 | Users with read-only permissions could see "Edit" on Job Schedules. | Updated UI permission checks to properly hide edit actions. |
-| AO-2199 | High memory usage on the Notification Service during bulk event processing. | Optimized memory allocation and added queue backpressure handling. |
+| AO-1923  | Workflow editor did not display step-level error messages during validation. | Updated validation engine to surface full error messages in UI. |
+| AO-2044  | API key rotation logs displayed incorrect timestamps. | Corrected timestamp serialization and applied timezone normalization. |
+| AO-2157  | Users with read-only permissions could see "Edit" on Job Schedules. | Updated UI permission checks to properly hide edit actions. |
+| AO-2199  | High memory usage on the Notification Service during bulk event processing. | Optimized memory allocation and added queue backpressure handling. |
 
 ---
 
@@ -136,15 +136,25 @@ Under very high throughput, webhook dispatch may experience a delay of up to 45 
 
 ## 2. Inaccurate CPU Metric Spikes on the Monitoring Dashboard
 Some tenants may see intermittent CPU spikes due to metrics sampling drift.  
-**Status:** Fix planned for version 4.7.1 (hotfix scheduled).
+**Status:** Fix planned for version 5.2.1 (hotfix scheduled).
 
 ---
 
 ## 3. Incomplete Auto-Generated API Documentation for Custom Connectors
 Descriptions for custom connector schemas may generate without sample payloads.  
-**Workaround:** Refer to the Connector Developer Guide for sample schema definitions.
+**Workaround:** Refer to the _Connector Developer Guide_ for sample schema definitions.
 
 ---
+
+## 4. Saving a search twice produces an error
+When Saving from the Advanced Search dialog box, clicking the Save button twice can result in error notifications. The search has been saved and the notifications can be noted and ignored.
+**Workaround:** Save one search, log out and log back into the system, and save the next search.
+
+---
+
+## 5. Limitation on Scheduling screen when groups are created during user session
+A user creates a group, configures a scheduling period for the group, and assigns it to a queue. The user navigates to the Scheduling screen, but is unable to edit any scheduling values or run any other actions for the newly created group.
+**Workaround:** Refresh the Scheduling screen. After refreshing the screen, the user privileges are updated and all the actions the user is entitled to are enabled.
 
 <h1 id="hotfixes">🔧 Hotfixes</h1>
 
