@@ -21,10 +21,10 @@ As a core member of a cross-functional team that implemented a company-wide wiki
 # Table of Contents
 1. [Introduction to Docmost](#introduction-to-docmost)
 2. [Getting started](#getting-started)
-3. [Managing workspaces](#managing-Workspaces)
-4. [Managing spaces](#managing-Spaces)
-5. [Managing groups](#managing-Groups)
-6. [Managing pages](#managing-Pages)
+3. [Managing workspaces](#managing-workspaces)
+4. [Managing spaces](#managing-spaces)
+5. [Managing groups](#managing-groups)
+6. [Managing pages](#managing-pages)
 
 # Introduction to Docmost
 
@@ -332,7 +332,7 @@ After sending an invitation to a member, you can resend the invitation. This is 
 
 ## Revoke invitation to a member
 
-After sending an invitation to a member, you can revoke the invitation. This is helpful when an invitation was accidentally sent to the wrong person.
+After sending an invitation to a member, you can revoke the invitation. This is helpful if you accidentally send an invitation to the wrong person.
 
 **Procedure**
 
@@ -427,7 +427,7 @@ Within your workspace, create a new space to group together documents, permissio
 
 ## Edit space settings
 
-After creating a space, you can easily edit a space's settings.
+After creating a space, you can edit a space's settings.
 
 **Procedure**
 
