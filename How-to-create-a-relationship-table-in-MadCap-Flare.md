@@ -1,4 +1,4 @@
-# ℹ️ About this article
+## ℹ️ About this article
 
 This article demonstrates my ability to create clear, structured, and user-focused technical documentation for complex authoring tools. It provides step-by-step instructions for using **relationship tables** in **MadCap Flare**, a DITA-based feature that dynamically links related topics. 
 
