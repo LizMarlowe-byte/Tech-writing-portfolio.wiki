@@ -2,7 +2,7 @@
 
 I created this user guide for [_Docmost_](https://docmost.com/) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Docmost_icon.png" alt="Docmost icon" width="25" />, an open-source collaborative wiki platform, to demonstrate a structured, task-oriented approach that improves clarity and usability beyond the official documentation. It provides step-by-step instructions, logical workflows, and visuals that help users get up and running quickly.
 
-Unlike the official Docmost documentation, this guide groups related tasks in the order users work (**Workspaces** > **Spaces** > **Groups** > **Pages**). For easy scanning, conceptual content is separated from tasks. In addition, contextual visuals and real-world examples enhance user comprehension.
+Unlike the official Docmost documentation, this guide groups related tasks in the order users work (**workspaces** > **spaces** > **groups** > **pages**). For easy scanning, conceptual content is separated from tasks. In addition, contextual visuals and real-world examples enhance user comprehension.
 
 I chose Docmost because it represents a modern, open-source platform that benefits from clear, user-friendly documentation.
 
@@ -189,7 +189,7 @@ After setting up your Docmost account, define your profile settings and preferen
 |Default page edit mode|Select one of the following: <ul><li>**Edit**: Opens every page in **Edit** mode by default.</li><li>**Read**: Opens every page in **Read** mode by default. To make any edits on a page, change the mode to **Edit**.</li></ul>
 
 
-# Managing Workspaces
+# Managing workspaces
 
 Create and customize your _**workspace**_, which is the top-level entity for organizing your content, user roles, and permissions.  After creating your workspace, invite others to collaborate within it.
 
@@ -427,7 +427,7 @@ Within your workspace, create a new space to group together documents, permissio
 
 ## Edit space settings
 
-After creating a space, you can easily edit the settings of a space.
+After creating a space, you can easily edit a space's settings.
 
 **Procedure**
 
@@ -617,7 +617,7 @@ If you no longer need a space, you can delete it. For example, you created a spa
 
 6. At the system prompt, type the name of the space you want to delete and select **Confirm** to delete the space.
 
-   This system deletes the space, including all of its pages, comments, attachments, and permissions.
+   The system deletes the space, including all of its pages, comments, attachments, and permissions.
 
 # Managing Groups
 
@@ -897,7 +897,7 @@ You can easily move a page to a different space. This is helpful if the content 
 
 2. From the list of pages displayed in the space, select the page you want to move.
 
-3. From the left pane, hover the mouse over the page, select the three dots, and select **Move**.
+3. From the left pane, hover over the page, select the three dots, and select **Move**.
 
 ---
 
@@ -925,7 +925,7 @@ You can easily copy a page to a different space. This allows you to include the 
 
 2. From the list of pages displayed in the space, select the page you want to copy.
 
-3. From the left pane, hover the mouse over the page, select the three dots, and select **Copy to space**.
+3. From the left pane, hover over the page, select the three dots, and select **Copy to space**.
 
 ---
 
@@ -953,7 +953,7 @@ You can duplicate a page to the same space. This is helpful if you want to creat
 
 2. From the list of pages displayed in the space, select the page you want to duplicate.
 
-3. From the left pane, hover the mouse over the page, select the three dots and select **Duplicate**.
+3. From the left pane, hover over the page, select the three dots and select **Duplicate**.
 
 ---
 
@@ -977,7 +977,7 @@ You can import pages to a specific space in HTML and Markdown formats. You can a
 
 1. From the Home page, select the space for which you want to import a file.
 
-2. From the left pane, hover the mouse over the **Pages** heading, select the three dots, and select **Import pages**.
+2. From the left pane, hover over the **Pages** heading, select the three dots, and select **Import pages**.
 
 ---
 
@@ -1015,7 +1015,7 @@ You can export a page in either Markdown or HTML format for external use. You ca
 
 2. From the list of pages displayed in the space, select the page you want to export.
 
-3. From the left pane, hover the mouse over the page, select the three dots, and select **Export page**.
+3. From the left pane, hover over the page, select the three dots, and select **Export page**.
 
 ---
 
