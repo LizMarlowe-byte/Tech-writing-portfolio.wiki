@@ -245,7 +245,7 @@ Invite people to collaborate in your workspace. Assign the invited members to ei
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Manage members**.
+1. From your workspace drop-down menu, select **Manage members**.
 
 ---
 
@@ -315,7 +315,7 @@ After sending an invitation to a member, you can resend the invitation. This is 
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Manage members**.
+1. From your workspace drop-down menu, select **Manage members**.
 
 2. On the **Members** page, select the **Pending** tab.
 
@@ -336,7 +336,7 @@ After sending an invitation to a member, you can revoke the invitation. This is 
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Manage members**.
+1. From your workspace drop-down menu, select **Manage members**.
 
 2. On the **Members** page, select the **Pending** tab.
 
@@ -359,7 +359,7 @@ You can delete a member from a workspace.
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Manage members**.
+1. From your workspace drop-down menu, select **Manage members**.
 
 2. On the **Members** page, select the **Members** tab.
 
@@ -395,7 +395,7 @@ Within your workspace, create a new space to group together documents, permissio
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Workspace settings**.
+1. From your workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
@@ -431,7 +431,7 @@ After creating a space, you can easily edit the settings of a space.
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Workspace settings**.
+1. From your workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
@@ -469,7 +469,7 @@ Add individual members to a space for collaboration. Set specific permission lev
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Workspace settings**.
+1. From your workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
@@ -511,7 +511,7 @@ You can remove a member from a space.
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Workspace settings**.
+1. From your workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
@@ -544,7 +544,7 @@ You can export a space in both Markdown and HTML formats for backup, migration, 
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Workspace settings**.
+1. From your workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
@@ -593,7 +593,7 @@ If you no longer need a space, you can delete it. For example, you created a spa
 
 **Procedure**
 
-1. From your workspace drop-down list, select **Workspace settings**.
+1. From your workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
@@ -643,7 +643,7 @@ Create a group to manage user permissions for multiple users simultaneously.
 
 **Procedure**
 
-1. From your Workspace drop-down menu, select **Workspace settings**.
+1. From your workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, select **Groups**.
 
@@ -709,7 +709,7 @@ Instead of adding _individual_ members to a space, you can add _groups_. Assign 
 
 **Procedure**
 
-1. From your Workspace drop-down menu, select **Workspace settings**.
+1. From your workspace drop-down menu, select **Workspace settings**.
 
 2. From the left pane, under **Settings** and **Workspace**, select **Spaces**.
 
