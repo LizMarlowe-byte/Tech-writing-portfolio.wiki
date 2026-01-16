@@ -72,7 +72,7 @@ Within a space, you can create and manage individual documents, or **_pages_**, 
 
 For example, you want to create a wiki that holds content related to your organization, divided by departments. 
 
-Here's what you can do:
+Here's what you do:
 
 * Create a **_workspace_** and call it the name of your organization, such as **Acme Corp**. 
 * Within your workspace, create a **_space_** for each department, such as **HR**, **R&D**, and **Finance**. 
