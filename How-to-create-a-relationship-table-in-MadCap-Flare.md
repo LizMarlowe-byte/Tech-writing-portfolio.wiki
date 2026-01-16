@@ -4,7 +4,7 @@ I created this article to address a documentation gap I noticed in [_MadCap Flar
 
 While the feature is documented conceptually, the official instructions lack practical examples, real-world use cases, and the level of detail content developers need to implement it confidently. After receiving recurring feedback from writers on my team who struggled to apply the feature, I created these instructions to provide clear explanations, actionable steps, and structured best practices that support both understanding and successful application.
 
-As a **Senior Content Developer** at Verint Systems, Inc., I incorporated these types of features into our style guide and shared them during monthly documentation meetings as part of an initiative to streamline our authoring tool processes. Using relationship tables across our group reduced broken links by 35% and improved navigation for users. This piece reflects my ability to simplify technical concepts, improve content workflows, and deliver documentation that enhances the user experience. 
+As a **Senior Content Developer** at Verint Systems, Inc., I incorporated these types of features into our style guide and shared them during monthly documentation meetings as part of an initiative to streamline our authoring tool processes. Using relationship tables across our group reduced broken links by 35% and improved navigation for users. This piece reflects my ability to simplify technical concepts, streamline content workflows, and deliver documentation that enhances the user experience. 
 
 ***
 
