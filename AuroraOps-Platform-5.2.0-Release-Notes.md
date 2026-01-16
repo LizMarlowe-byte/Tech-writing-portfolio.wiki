@@ -19,9 +19,9 @@ To achieve this, I focused on:
 
 # Table of Contents
 
-- [Introduction to the Optiflow-CloudSync CRM Integration](#introduction-to-the-optiflow-cloudsync-crm-integration)
+- [Overview](#overview)
 
-- [Customer CloudSync CRM Setup](#customer-cloudsync-crm-setup)
+- [New Features & Enhancements](#new-features-&-enhancements)
 
 ---
 
