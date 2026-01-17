@@ -609,7 +609,7 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 |Comments          |Enter any relevant comments about the story. <br>For example, this can include URLs, information about dependencies, potential issues, etc.|
 |Points            |Enter the relevant story points for the relevant development areas. <br>For example, for a UI update, enter points for **UX**, **Design**, and **Front**.|
 |Assigned          |Select **+ Add assigned** and select a member from the list. To assign the story to yourself, select **Assign to me**.|
-|Watchers          |Select **+ Add watchers** and select the members you want to _watch_ the story. These members will receive email notifications when there are story updates, and what the story has a status change.|
+|Watchers          |Select **+ Add watchers** and select the members you want to _watch_ the story. These members will receive email notifications when there are story updates, and when the story's status changes.|
 
 15. To create more stories for the epic, repeat these steps for the additional stories.
 
