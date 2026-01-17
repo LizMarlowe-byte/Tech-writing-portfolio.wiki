@@ -27,7 +27,7 @@ With over a decade of experience in Agile environments, I recognized Taiga's str
 4. [Scrum project workflow](#scrum-project-workflow)
 5. [Scrum backlog management](#scrum-backlog-management)
 6. [Scrum sprint execution](#scrum-sprint-execution)
-7. [Project management beyond scrum](#project-management-beyond-scrum)
+7. [Project management beyond Scrum](#project-management-beyond-scrum)
 
 # Introduction to Taiga
 
@@ -681,7 +681,7 @@ The system saves the new task.
 
 # Scrum sprint execution
 
-During sprint execution, you deliver the work that was prepared during backlog management. This phase includes planning sprints, assigning prioritized user stories to the sprint backlog, and coordinating daily progress through standups. 
+During sprint execution, you deliver the work that was prepared during backlog management. This phase includes planning sprints, assigning prioritized user stories to the sprint backlog, and coordinating daily progress. 
 
 Teams work collaboratively to complete stories within the sprint’s timebox, resolve blockers, and track progress using task boards or burndown charts. At the end of the sprint, completed work is reviewed and demonstrated, and the team reflects on improvements during the retrospective.
 
@@ -827,7 +827,7 @@ During the daily standups, discuss any blockers, issues, and dependencies, and t
 
 --- 
 
-4. To add additional tasks to a story, select the **+** icon next to the story. You can also add a bulk list of tasks by selecting the bulk task icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
+4. To add additional tasks to a story, select the **+** icon next to the story. You can also add multiple tasks at once using the **bulk task** icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
 
 ---
 
