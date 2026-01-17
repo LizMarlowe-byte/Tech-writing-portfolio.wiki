@@ -36,9 +36,9 @@ _Taiga_ is an open-source project management tool with an intuitive interface an
 **Topics**:
 
 * [Overview](#overview)
-* [Taiga deployment options](#Taiga-deployment-options)
-* [Key features](#Key-features)
-* [Target audience](#Target-audience)
+* [Taiga deployment options](#taiga-deployment-options)
+* [Key features](#key-features)
+* [Target audience](#target-audience)
 
 ## Overview
 
@@ -145,7 +145,7 @@ Create your account using the Taiga Cloud Basic deployment option.
 
 ## Create a project
 
-Create a _project_, which is the top-level container for organizing your team's work. For example, in a Scrum environment, a project can contain all of your epics, stories, tasks and issues related to a specific software release.
+Create a _project_, which is the top-level container for organizing your team's work. For example, in a Scrum environment, a project can contain all of your epics, stories, tasks, and issues related to a specific software release.
 
 You can create a Scrum or Kanban project. You can also copy an existing project and modify as required, or import a project from Taiga or other platforms (including Jira, Github, Trello, or Asana).
 
@@ -200,7 +200,7 @@ You can create a Scrum or Kanban project. You can also copy an existing project 
 
 4. Select **Create Project**.
 
-   The system creates the new project. From here, you can start populating your project with stories, tasks and issues. <br>For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Create a user story](#create-a-user-story)).
+   The system creates the new project. From here, you can start populating your project with stories, tasks, and issues. <br>For example, if you selected a Scrum project, you can start creating user stories for your product backlog (see [Create a user story](#create-a-user-story)).
 
 ---
 
@@ -227,7 +227,7 @@ Define specific settings for your project, including updating project details, a
 
 ## Update project details
 
-Update existing project settings (such as name, description, logo, owner, and public/private status). The fields are the same as during creation unless noted. See [Create a Project](#create-a-project) for first-time setup. The items below call out update-only behaviors and additional options.
+Update existing project settings (such as name, description, logo, owner, and public/private status). The fields are the same as during creation unless noted. For first-time setup, see [Create a project](#create-a-project). The items below call out update-only behaviors and additional options.
 
 **Before you begin**
 
@@ -241,7 +241,7 @@ Update existing project settings (such as name, description, logo, owner, and pu
 
 3. From the **Project** tab, select **Project Details**.
 
-3. On the **Project details** page, update any relevant fields.
+4. On the **Project details** page, update any relevant fields.
 
 ---
 
@@ -261,10 +261,10 @@ Update existing project settings (such as name, description, logo, owner, and pu
 | Public Project / Private Project     | Change visibility. For limits on public projects, see [Taiga deployment options](#taiga-deployment-options). |
 
 
-For field definitions shown during project creation (such as visibility and description), see [Create a Project](#create-a-project).
+For field definitions shown during project creation (such as visibility and description), see [Create a project](#create-a-project).
 
 
-4. Select **Save**.
+5. Select **Save**.
 
    The application saves your updates.
 
@@ -749,7 +749,7 @@ From the backlog, according to deployment priorities, related work, and developm
 
 2. Do one of the following:
 
-   - If the sprint to which you want to assign the stories is the latest sprint, select **Move to latest Sprint**.
+   - If the sprint to which you want to assign the stories is the latest sprint, select **Move to latest sprint**.
 
    - Alternatively, drag and drop the selected stories to the sprint you created.
 
@@ -1017,7 +1017,7 @@ The following table describes the titles on the team board, which highlight team
 |Title |Description                                    |
 |:------------|:----------------------------------------------|
 |Mr. Wolf     |Member who has closed many issues.                   |
-|Iocaine Drinker|Member who has ingested many iocaine doses. <br>A fictional reference to _The Princess Bride_, a member who has ingested many iocaine doses in Taiga indicates that they have tackled difficult or outside-their-comfort-zone tasks. Users can click a button to _take an imaginary dose_, which indicates that they might need extra support or time with a challenging task. (Also referenced on the Sprint Taskboard.)|
+|Iocaine Drinker|Member who has ingested many iocaine doses. <br>A fictional reference to _The Princess Bride_, a member who has ingested many iocaine doses in Taiga indicates that they have tackled difficult or outside-their-comfort-zone tasks. A user can mark an iocaine dose to indicate they’re tackling a difficult task. (Also referenced on the Sprint Taskboard.)|
 |Cervantes    |Member who has edited many wiki pages.|
 |Bug Hunter   |Member who has reported many issues.    |
 |Night Shift |Member who has closed many tasks.      |
