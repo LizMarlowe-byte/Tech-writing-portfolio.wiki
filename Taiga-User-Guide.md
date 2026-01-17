@@ -909,7 +909,7 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
 --- 
 
-4. To create multiple user stories in bulk:
+6. To create multiple user stories in bulk:
 
    1. From any status swim lane, select the **Add new bulk** icon <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Taiga_trackprogress5.png" alt="Bulk Task icon" width="25" />.
 
@@ -919,7 +919,7 @@ Kanban is a high-level workflow-based Agile software development methodology for
 
      The system creates the user stories in the relevant status swim lanes. 
 
-5. During project status meetings, change the status of stories as required until completion.
+7. During project status meetings, change the status of stories as required until completion.
 
 ---
 
