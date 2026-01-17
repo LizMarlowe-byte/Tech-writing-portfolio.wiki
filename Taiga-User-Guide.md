@@ -817,7 +817,7 @@ During the daily standups, discuss any blockers, issues, and dependencies, and t
 |6      |Assigned user stories in the sprint.|
 |7      |Status swim lanes, indicating the status of each task. <br>Drag and drop tasks to the relevant status lane. When all tasks are in the **Closed** lane, the story is closed.|
 
-3. To display the burn-down chart, select the **Show statistics** icon.
+3. To display the burndown chart, select the **Show statistics** icon.
 
    This chart shows your team's progress in a sprint by displaying the remaining work against the time frame in which to complete it. The burndown chart helps identify if you're on track (below ideal line) or falling behind (above ideal line).
 
