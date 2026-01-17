@@ -586,7 +586,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
-|`coord`        |Top-level `coordinates` key whose value is an object containing geographic coordinates.   |object|      |
+|`coord`        |Top-level `coord` key whose value is an object containing geographic coordinates.   |object|      |
 |`coord.lon`    |Longitude of the location of the current weather data.                                      |number  |      |
 |`coord.lat`    |Latitude of the location of the current weather data.                                       |number  |      |
 |`weather`      |Top-level `weather` key whose value is an object containing weather data.                   |object|      |
@@ -602,7 +602,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`main.humidity`| Current percentage of humidity in the air.                                               |number|          |
 |`main.sea_level`| Current atmospheric pressure at sea level.                                                      |number|          |
 |`main.grnd_level`| Current atmospheric pressure at ground level.                                                  |number|          |
-|`visibility`| Current visibility factor, measured in kilometers (km).                                             |number|Maximum value: **10 km**
+|`visibility`| Current visibility factor, measured in meters.                                             |number|Maximum value: **10,000 (10 km)**
 |`wind`| Top-level `wind` key whose value is an object containing data about the wind conditions.           |object|                  |
 |`wind.speed`| Current wind speed.                                                                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`wind.deg`| Current wind direction.                                                                        |number| Value is in meteorological degrees.
@@ -820,11 +820,11 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
 |`cnt`          |Number of timestamps returned in the API response.                                        |integer |      |
 |`list`         |Top-level `list` key whose value is an object containing data about the forecast data.    |object| |
-|`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |string| |Values are in UTC time zone.|
+|`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |integer| |Values are in UTC time zone.|
 |`list.main`| Top-level `main` key whose value is an object containing data about the temperature of the forecasted data.|object|         |
 |`list.main.temp`| Forecasted temperature of the location at the specified hour.                          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.         |
 |`list.main.feels_like`| Forecasted temperature of the location at the specified hour. This temperature parameter accounts for the human perception of weather. |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.           |
-|`list main.temp_min`| Forecasted minimum temperature of the location at the specified hour.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
+|`list.main.temp_min`| Forecasted minimum temperature of the location at the specified hour.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
 |`list.main.temp_max`| Forecasted maximum temperature of the location at the specified hour.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).          |    
 |`list.main.pressure`| Forecasted atmospheric pressure at sea level of the location at the specified hour.    |number|          |
 |`list.main.humidity`| Forecasted percentage of humidity in the air of the location at the specified hour.    |number|          |
@@ -845,11 +845,11 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.rain.1h`| Forecasted volume of precipitation of the location at the specified hour.                |number| Unit of measurement is **mm/h**.|
 |`list.snow`| Top-level `snow` key whose value is an object containing data about the snow conditions.   |object|                     |
 |`list.snow.1h`| Forecasted volume of snow of the location at the specified hour.                         |number| Unit of measurement is **mm/h**.|
-|`list.visibility`| Forecasted visibility factor of the location at the specified hour, measured in kilometers (km). |number|Maximum value: **10 km**.
+|`list.visibility`| Forecasted visibility factor of the location at the specified hour, measured in meters. |number|Maximum value: **10,000**.
 |`list.pop`| Probability of precipitation of the location at the specified hour.                            |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation at the specified hour.
 |`list.sys`| Top-level `sys` key whose value is an object containing data about the part of the day of the forecast. |object|                    |
 |`list.sys.pod`| Part of the day for the hourly forecast.                                        |string| Valid values: **n** and **d**, where **n**=night and **d**=day.|
-|`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone.|
+|`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone. The timestamp string is in local time.|
 
 
 ## Get daily forecast data
