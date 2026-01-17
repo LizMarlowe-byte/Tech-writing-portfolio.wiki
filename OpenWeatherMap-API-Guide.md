@@ -116,6 +116,8 @@ Each tier offers specific rate limits and monthly quotas for API calls:
 |Expert         |100,000 calls/minute    |3 billion calls  |
 |Enterprise     |200,000 calls/minute    |5 billion calls  |
 
+> _**Note:** These values are intentionally normalized for portfolio demonstration and do _not_ reflect current OpenWeatherMap pricing tiers.
+
 
 ## Handling 429 errors (Too Many Requests)
 
@@ -175,19 +177,14 @@ except Exception as e:
 
 Errors and statuses are returned with appropriate HTTP status codes and a structured JSON body.
 
-## Example: JSON error response
+## Example: JSON error response (400)
 
 ```json
-{
-  "error": {
-    "code": "invalid_request",
-    "message": "Field 'name' is required.",
-    "details": [
-      { "field": "name", "issue": "missing" }
-    ],
-    "request_id": "req_8fA7ka"
-  }
-}
+
+
+{"cod": "400", "message": "bad query"}
+
+
 ```
 
 ## Common HTTP status codes
@@ -195,13 +192,10 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 |Code           |Description|When It Occurs|
 |:--------------|:----------|:-------------|
 |200            |OK         |Successful requests|
-|201            |Created    |Resource created (POST)  |
-|204            |No Content |Successful DELETE  |
 |400            |Bad Request|Validation errors, malformed JSON  |
 |401            |Unauthorized|Missing/invalid token|
 |403            |Forbidden   |Insufficient permissions|
 |404            |Not Found   |Resource does not exist|
-|409            |Conflict    |duplicate or version conflict|
 |429            |Too Many Requests|Rate limited|
 |500            |Server Error|Unexpected server-side error
 
@@ -343,28 +337,19 @@ http://api.openweathermap.org/geo/1.0/direct?q=London&limit=5&appid={API key}
 
 The API response will be similar to the following:
 
-```
-                
+```               
 [
-   {
-      "name":"London",
-      "local_names":{
-         "ms":"London",
-         "gu":"લંડન"
-      },
-      {
-      "lat":51.5156177,
-      "lon":-0.0919983,
-      "country":"GB",
-      "state":"England"
-   },
-   {
-      "name":"London",
-      "lat":37.1289771,
-      "lon":-84.0832646,
-      "country":"US",
-      "state":"Kentucky"
-   }
+  {
+    "name": "London",
+    "local_names": {
+      "ms": "London",
+      "gu": "લંડન"
+    },
+    "lat": 51.5156177,
+    "lon": -0.0919983,
+    "country": "GB",
+    "state": "England"
+  }
 ]
 
 ```
@@ -868,6 +853,8 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 ## Get daily forecast data
 
 Retrieves daily forecast data for any location on the globe. You can retrieve weather forecast data for up to 16 days in advance. Response data is available in JSON or XML formats.
+
+> _**Note:** This endpoint is deprecated in the real API. It is included here for portfolio purposes _only_.
 
 ### Method
 
