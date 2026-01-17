@@ -811,7 +811,7 @@ During the daily standups, discuss any blockers, issues, and dependencies, and t
 |:------|:----------------------------------------------|
 |1      |Sprint name and time frame.                    |
 |2      |Sprint status summary, including the number of total story points, completed story points, open tasks, closed tasks, and iocaine doses. <br>Iocaine doses are a Taiga-specific, playful gamification signal (a _Princess Bride_ reference) that a teammate is taking on a difficult or outside-their-comfort-zone task, and may need extra support or time. See **Iocaine Drinker** in [Manage the team board](#manage-the-team-board). |
-|3      |Burn-down chart (when selected), which shows the sprint's approximate or projected progress based on estimated closed tasks. |
+|3      |Burndown chart (when selected), which shows the sprint's approximate or projected progress based on estimated closed tasks. |
 |4      |Zoom functionality, providing expanded and compact views of the board.                                                                    |
 |5      |Filter data (user stories and tasks) by keywords.                                                                                        |
 |6      |Assigned user stories in the sprint.|
@@ -819,7 +819,7 @@ During the daily standups, discuss any blockers, issues, and dependencies, and t
 
 3. To display the burn-down chart, select the **Show statistics** icon.
 
-   This chart shows your team's progress in a sprint by displaying the remaining work against the time frame in which to complete it. The burn-down chart helps identify if you're on track (below ideal line) or falling behind (above ideal line).
+   This chart shows your team's progress in a sprint by displaying the remaining work against the time frame in which to complete it. The burndown chart helps identify if you're on track (below ideal line) or falling behind (above ideal line).
 
 ---
 
