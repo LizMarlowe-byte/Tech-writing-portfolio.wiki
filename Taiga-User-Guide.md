@@ -44,7 +44,7 @@ _Taiga_ is an open-source project management tool with an intuitive interface an
 
 Taiga helps project managers organize, track, and prioritize work using Agile methodologies, including Scrum and Kanban frameworks. As a powerful alternative to Jira or Trello, Taiga helps teams define deliverables, align priorities, and maintain transparency across ongoing activities and resource allocation.
 
-Using Taiga, you can easily manage daily stand-up meetings with your team. Create user stories that capture all required tasks, and include attachments, story points, internal requirements, client requests, and dependencies. Generate individual or bulk tasks and drag them into clear status swim lanes on the Sprint Taskboard. Story points, due dates, and blocked tasks are prominently displayed, making it simple to track high-priority items and assist team members facing blockers.
+Using Taiga, you can easily manage daily standups with your team. Create user stories that capture all required tasks, and include attachments, story points, internal requirements, client requests, and dependencies. Generate individual or bulk tasks and drag them into clear status swim lanes on the Sprint Taskboard. Story points, due dates, and blocked tasks are prominently displayed, making it simple to track high-priority items and assist team members facing blockers.
 
 As Taiga offers robust customization options, you can easily configure and customize epics, user stories, tasks, issue workflows, custom fields, role permissions, integrations, and plugins. Create a project wiki for documentation and other content. To encourage team collaboration and engagement, highlight team member skills and contributions on the unique team board, such as highlighting a _Bug Hunter_ for issue reporting. In addition, use Taiga's powerful search capabilities to find any type of data across your project.
 
@@ -402,7 +402,7 @@ When creating a new Agile entity in Taiga (such as an epic, user story, or task)
 |:-----------------|:-----------------------|
 |Name              |Enter the name of the custom field. <br>For example, if you are adding a field for acceptance criteria for user stories, enter: **Acceptance Criteria**|
 |Description       |Enter a description for the custom field. <br>For example, for **Acceptance Criteria**: _Set of clear, measurable conditions that a user story must satisfy to be considered complete and accepted by the product owner or stakeholders._ |
-|Type              |Select the valid input type for the field. <br>Valid values include: **Text**, **Multi-line**, **Rich text**, **Date**, **Url**, **Dropdown**, **Checkbox**, **Number**.|
+|Type              |Select the valid input type for the field. <br>Valid values include: **Text**, **Multi-line**, **Rich text**, **Date**, **URL**, **Dropdown**, **Checkbox**, **Number**.|
 
 5. To save your changes, hover over the row and select **Update custom field**.
 
@@ -458,9 +458,9 @@ For example, you might want to add an issue type that is related to work that is
 
 In Scrum, work typically moves through two main phases: 
 
-- _Backlog Management_ : Prepare and prioritize work by creating and refining epics, user stories and tasks. 
+- _Backlog Management_: Prepare and prioritize work by creating and refining epics, user stories and tasks. 
 
-- _Sprint Execution_ : Create and plan sprints, assign stories and tasks to members, and track story and task progress through to completion.
+- _Sprint Execution_: Create and plan sprints, assign stories and tasks to members, and track story and task progress through to completion.
 
 ---
 
@@ -1017,7 +1017,7 @@ The following table describes the titles on the team board, which highlight team
 |Title |Description                                    |
 |:------------|:----------------------------------------------|
 |Mr. Wolf     |Member who has closed many issues.                   |
-|Iocaine Drinker|Member who has ingested many iocaine doses. <br>A fictional reference to _The Princess Bride_, a member who has ingested many iocaine doses in Taiga indicates that they have tackled difficult or outside-their-comfort-zone tasks. A user can mark an iocaine dose to indicate they’re tackling a difficult task. (Also referenced on the Sprint Taskboard.)|
+|Iocaine Drinker|Member who has ingested many iocaine doses. <br>A fictional reference to _The Princess Bride_, a member who has ingested many iocaine doses in Taiga indicates that they have tackled difficult or outside-their-comfort-zone tasks. A user can mark an iocaine dose to indicate they’re tackling a difficult or outside‑their‑comfort‑zone task. (Also referenced on the Sprint Taskboard.)|
 |Cervantes    |Member who has edited many wiki pages.|
 |Bug Hunter   |Member who has reported many issues.    |
 |Night Shift |Member who has closed many tasks.      |
