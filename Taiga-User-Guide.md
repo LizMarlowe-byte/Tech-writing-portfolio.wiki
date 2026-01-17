@@ -1043,11 +1043,11 @@ The following table describes the titles on the team board, which highlight team
 
 |Detail       |Description                                    |
 |:------------|:----------------------------------------------|
-|Projects     |Number of projects with which the team member is associated. |
+|Projects (Number) |Number of projects with which the team member is associated. |
 |Closed US    |Number of user stories the team member has closed.       |
 |Contact Count |Number of contacts for the team member.     |
 |Timeline     |Date when the team member joined Taiga.     |
-|Projects     |Names of the projects with which the team member is associated. |
+|Projects (Tab) |Names of the projects with which the team member is associated. |
 |Likes        |Number of likes the team member has on their page. |
 |Watched      |Entities that the team member "watches," including projects, epics, stories, tasks, and issues.|
 |Contact List |Names of the team member's contacts.
