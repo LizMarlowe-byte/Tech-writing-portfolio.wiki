@@ -312,7 +312,7 @@ Run the following request to get coordinates for your city:
 
 ```
 
-http://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{country code}&limit={limit}&appid={API key}
+https://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{country code}&limit={limit}&appid={API key}
 
 ```
 
@@ -331,7 +331,7 @@ For example, to retrieve the geographic coordinates for the city of London in En
 
 ```
 
-http://api.openweathermap.org/geo/1.0/direct?q=London&limit=5&appid={API key}
+https://api.openweathermap.org/geo/1.0/direct?q=London&limit=5&appid={API key}
 
 ```
 
@@ -385,8 +385,10 @@ Verify that the response is successful:
 
 {
   "coord": { "lon": -0.1257, "lat": 51.5085 },
-  "weather": { "description": "light rain" },
-  "main": { "temp": 12.34, "humidity": 81 },
+  "weather": [
+    { "id": 500, "main": "Rain", "description": "light rain", "icon": "10d" }
+  ],
+  "main": { "temp": 285.49, "humidity": 81 },
   "name": "London"
 }
 
@@ -394,7 +396,7 @@ Verify that the response is successful:
 Where the response elements are:
 
 - `"coord": { "lon": -0.1257, "lat": 51.5085 }: Latitude 51.5085 N and longitude -0.1257 W coordinates point to London, England.
-- `"weather": { "description": "light rain" }: Current weather conditions, which are "light rain." Typical for London!
+- `"weather":[ { "description": "light rain" }]: Current weather conditions, which are "light rain." Typical for London!
 - `main": { "temp": 12.34, "humidity": 81 }: Temperature (in Celsius) and the relative humidity of the air is 81%.
 
 If you get a similar response, you're all set up with the OpenWeatherMap API.
@@ -1388,7 +1390,7 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 
 ```
 
-http://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=51.51&lon=-0.13&start=1586853378&end=1589445367&threshold=284&appid={API key}
+https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=51.51&lon=-0.13&start=1586853378&end=1589445367&threshold=284&appid={API key}
 
 ```
 
@@ -1429,7 +1431,7 @@ https://history.openweathermap.org/data/2.5/history/accumulated_precipitation
 
 ```
 
-http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat={lat}&lon={lon}&start={start}&end={end}&appid={API key}
+https://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat={lat}&lon={lon}&start={start}&end={end}&appid={API key}
 
 ```
 
@@ -1446,7 +1448,7 @@ http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat
 ### Request example
 
 ```
-http://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat=51.51&lon=-0.12&start=1586853378&end=1589445367&appid={API key}
+https://history.openweathermap.org/data/2.5/history/accumulated_precipitation?lat=51.51&lon=-0.12&start=1586853378&end=1589445367&appid={API key}
 
 ```
 
