@@ -163,6 +163,7 @@ try:
     data = call_owm_with_backoff(BASE_URL, PARAMS)
     print("Weather:", data.get("weather"))
 except Exception as e:
+    print(f"Request failed: {e}")
 
 ```
 ---
