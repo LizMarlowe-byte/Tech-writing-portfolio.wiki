@@ -1051,7 +1051,7 @@ curl --request GET \
         "spotify": "string"
       },
       "followers": {
-        "href": "string",
+        "href": "null",
         "total": 0
       },
       "genres": [
