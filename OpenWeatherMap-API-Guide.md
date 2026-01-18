@@ -1396,7 +1396,7 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
 |`date`         |Date of the accumulated temperature data.                                                 |string  |      |
-|`temp`         |Temperature based on accumulated indicators on the specified date.                        |number  |The unit of measurement is **Kelvin**.|
+|`temp`         |Accumulated temperature indicator for the date.                      |number  |Unit: **Kelvin**.|
 |`count`        |Number of data measurements used in the accumulation of this data.                        |integer|               |
 
 ### Get accumulated precipitation data
@@ -1453,7 +1453,7 @@ https://history.openweathermap.org/data/2.5/history/accumulated_precipitation?la
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
 |`date`         |Date of the accumulated precipitation data.                                               |string  |      |
-|`temp`         |Precipitation based on accumulated indicators on the specified date.                      |number  |The unit of measurement is **mm**.|
+|`rain`         |Accumulated precipitation for the date.                      |number  |Unit: **mm**.|
 |`count`        |Number of data measurements used in the accumulation of this data.                        |integer|               |
 
 > The `threshold` parameter is _not_ used. The whole amount of precipitation data is provided for a specific period.
