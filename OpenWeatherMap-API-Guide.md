@@ -52,7 +52,7 @@ The _OpenWeatherMap_ API is a weather data service that provides access to compr
 
 - Organized around REST principles with resource-oriented URLs.
 - Supports JSON by default, with optional XML and HTML formats.
-- Uses form-encoded request bodies, standard HTTP response codes and API key-based authentication.
+- Uses query parameters, standard HTTP response codes, and API key–based authentication.
 
 ---
 
@@ -852,8 +852,7 @@ https://api.openweathermap.org/data/2.5/forecast/daily
 ### Request syntax
 
 ```
-
-https://api.openweathermap.org/data/2.5/forecast/daily?lat={lat}&lon={lon}&appid={API key}&mode={mode}&cnt={limit_days}&units={unit}&lang={lang}
+https://api.openweathermap.org/data/2.5/forecast/daily?lat=44.34&amp;lon=10.99&amp;appid={API key}&amp;units=metric&amp;lang=en&amp;cnt=10
 
 ```
 
