@@ -813,7 +813,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.main.humidity`| Forecasted percentage of humidity in the air of the location at the specified hour.    |number|          |
 |`list.main.sea_level`| Forecasted atmospheric pressure at sea level of the location at the specified hour.   |number|          |
 |`list.main.grnd_level`| Forecasted atmospheric pressure at ground level of the location at the specified hour.|number|          |
-|`list.weather`      |Top-level `weather` key whose value is an object containing data about the weather conditions.   |object|      |
+|`list.weather`      |Top‑level `weather` key whose value is an **array** of weather‑condition objects.   |array|      |
 |`list.weather.id`   |ID of the weather condition group.                 |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`list.weather.main` |Group of weather conditions.                       |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`list.weather.description`|Description of the weather condition group.  |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
@@ -827,12 +827,12 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.rain`| Top-level `rain` key whose value is an object containing data about the rain.                |object|
 |`list.rain.1h`| Forecasted precipitation volume for the last 1 hour at that timestamp.                    |number| Unit: **mm**.|
 |`list.snow`| Top-level `snow` key whose value is an object containing data about the snow conditions.   |object|                     |
-|`list.snow.1h`| Forecasted volume of snow of the location at the specified hour.                         |number| Unit of measurement is **mm/h**.|
+|`list.snow.1h`| Forecasted snow volume for the last 1 hour at that timestamp.                         |number|Unit: **mm**.|
 |`list.visibility`| Forecasted visibility factor of the location at the specified hour, measured in meters. |number|Maximum value: **10,000**.
 |`list.pop`| Probability of precipitation of the location at the specified hour.                            |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation at the specified hour.
 |`list.sys`| Top-level `sys` key whose value is an object containing data about the part of the day of the forecast. |object|                    |
 |`list.sys.pod`| Part of the day for the hourly forecast.                                        |string| Valid values: **n** and **d**, where **n**=night and **d**=day.|
-|`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in Unix, UTC. The timestamp string is in local time.|
+|`list.dt_txt`| Local date/time string for the forecast timestamp.                                         |string|Local time (string).|
 
 
 ## Get daily forecast data
