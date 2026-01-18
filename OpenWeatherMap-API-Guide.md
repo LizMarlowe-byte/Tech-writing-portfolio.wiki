@@ -1021,7 +1021,7 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat=44.34&amp;lon=10.99&a
 |`list.feels_like.morn`| Forecasted temperature at 06:00 local time on the specified day. This temperature parameter accounts for the human perception of weather.|number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).|
 |`list.pressure`| Forecasted atmospheric pressure at sea level on the specified day.    |number|          |
 |`list.humidity`| Forecasted percentage of humidity in the air on the specified day.    |number|          |
-|`list.weather`      |Top-level `weather` key whose value is an object containing weather data.               |object|      |
+|`list.weather`      |Top‑level `weather` key whose value is an array of weather‑condition objects.               |array|      |
 |`list.weather.id`   |ID of the weather condition group.                 |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`list.weather.main` |Group of weather conditions.                       |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`list.weather.description`|Description of the weather condition group.  |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
@@ -1030,8 +1030,8 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat=44.34&amp;lon=10.99&a
 |`list.deg`| Forecasted wind direction on the specified day.                        |number| Value is in meteorological degrees.
 |`list.gust`| Forecasted wind gust on the specified day.                            |number|Unit default: **meters per second (m/s)**, Metric: **meters per second (m/s)**, Imperial: **miles per hour**.|
 |`list.clouds`| Forecasted percentage of cloudiness on the specified day.                                      |number|                   |
-|`list.rain`|Forecasted volume of precipitation on the specified day.                |number| Unit of measurement is **mm/h**.|
-|`list.snow`| Forecasted volume of snow on the specified day.                         |number| Unit of measurement is **mm/h**.|
+|`list.rain`|Forecasted precipitation for the day.                                  |number| Unit: **mm**.|
+|`list.snow`|Forecasted snowfall for the day.                                       |number| Unit: **mm**.|
 |`list.pop`| Probability of precipitation on the specified day.                       |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation for the specified day.
 
 ## Historical weather data 🕰 
