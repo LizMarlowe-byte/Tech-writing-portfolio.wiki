@@ -83,7 +83,6 @@ OpenWeather authenticates via the `appid` **query parameter** (no auth header). 
 For example:
 
 ```http
-
 GET https://api.openweathermap.org/data/2.5/weather?q=Boulder&appid=<YOUR_API_KEY>
 
 ```
@@ -1389,7 +1388,7 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
   "date": "2025-4-17",
   "temp": 574.37,
   "count": 2
-},
+}
                                                    
 ```     
 > **Note:** This sample shows a subset of the full response. The actual response includes additional objects for the specified range.        
@@ -1446,7 +1445,7 @@ https://history.openweathermap.org/data/2.5/history/accumulated_precipitation?la
   "date": "2025-4-25",
   "rain": 0.6,
   "count": 2
-},  
+}
                                                    
 ```    
 > **Note:** This sample shows a subset of the full response. The actual response includes additional objects for the specified range.        
