@@ -1072,9 +1072,10 @@ https://history.openweathermap.org/data/2.5/history/city?lat={lat}&lon={lon}&app
 |`lon`          |Longitude coordinate of the location.|number|required| 
 |`type`         |Type of historical data you want to retrieve.                                            |string| required| The value for this parameter should be: `hour`.|                                                                                
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
-|`start`         |Start date from which you want to retrieve data.                       |string|optional|Dates are in unix time, UTC time zone. For example: 1369728000.
-|`end`        |End date until which you want to retrieve data.                       |string|optional|Dates are in unix time, UTC time zone. For example: 1369728000.
-|`cnt`         |Number of timestamps returned in the API response.                                    |string|optional|Displays one item of data per hour. Can be used instead of the parameter, `end`.
+|`start`        |Start timestamp (Unix, UTC).                                   |integer|optional|Example: `1369728000`.|
+|`end`          |End timestamp (Unix, UTC).                                     |integer|optional|Example: `1369789200`.|
+|`cnt`          |Number of timestamps to return (**one per hour**).             |integer|optional|Can be used instead of `end`.|
+
 
 
 ### Request example
@@ -1136,7 +1137,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |`main.pressure`| Atmospheric pressure at sea level for the specified timestamp.                           |number|          |
 |`main.humidity`| Percentage of humidity in the air for the specified timestamp.                           |number|          |
 |`main.temp_min`| Minimum temperature of the location for the specified timestamp.                         |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
-|`main.temp.max`| Maximum temperature of the location for the specified timestamp.                         |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).          |    
+|`main.temp_max`| Maximum temperature of the location for the specified timestamp.                         |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).          |    
 |`main.sea_level`| Atmospheric pressure at sea level for the specified timestamp.                          |number|          |
 |`main.grnd_level`| Atmospheric pressure at ground level for the specified timestamp.                      |number|          |
 |`wind`| Top-level `wind` key whose value is an object containing data about the wind conditions.                                                                             |object|                  |
