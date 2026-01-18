@@ -654,14 +654,15 @@ The following table summarizes the resource groups and their associated endpoint
 |                           |                                                                                       |**[Add items to playlist](#add-items-to-playlist)**|Adds one or more items to a user's playlist.|
 |                           |                                                                                        |**[Remove playlist items](#remove-playlist-items)**|Removes one or more items from a user's playlist.
 
+
 ### Headers
 
-The following headers are mandatory for authentication and authorization in all API requests:
+The following headers are commonly used:
 
 |Header Name    |Description|Required|Notes|
-|:--------------|:----------|:-------|-----| 
-|`Authorization`  |Sends the access token to the API.|Required |Valid values are: **Bearer {Access Token}**, where **{Access Token}** is the alphanumeric token sent to the application.|
-|`Content-Type`   |Indicates the media type of the resource in the request body.| Required | Valid value: **application/json**. Use when a body is present. Otherwise, omit this header.
+|`Authorization`  |Sends the access token to the API.|Required |`Bearer {access_token}`|
+|`Content-Type`   |Media type of the request body.|Conditional|Use **application/json** for JSON request bodies (e.g., POST/PUT with a body). Use **application/x-www-form-urlencoded** for token requests. Omit when there is no body (e.g., simple GET).|
+
 
 ### Error responses
 
