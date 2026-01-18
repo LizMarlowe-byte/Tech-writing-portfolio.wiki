@@ -58,7 +58,7 @@ The _OpenWeatherMap_ API is a weather data service that provides access to compr
 
 # Base URL
 
-OpenWeatherMap uses multiple service hosts. 
+OpenWeather uses multiple service hosts. 
 
 Use the product‑specific host shown in each endpoint:
 
@@ -78,7 +78,7 @@ The OpenWeatherMap API uses [API keys](#create-more-api-keys) to authenticate re
 
 ## Headers
 
-OpenWeatherMap authenticates via the `appid` **query parameter** (no auth header). Include `appid` in every request.
+OpenWeather authenticates via the `appid` **query parameter** (no auth header). Include `appid` in every request.
 
 For example:
 
@@ -300,7 +300,7 @@ From your [account page](https://home.openweathermap.org/api_keys), copy your AP
 
 ## Step 2: Get geographic coordinates of a location
 
-To retrieve any type of weather data, the OpenWeatherMap API requires that you specify the location by geographic coordinates (latitude and longitude) and not by location name. 
+Many OpenWeather endpoints accept **city names (`q`)**, ZIP/postal codes, or **coordinates**. Some products (e.g., **One Call API 3.0**) **require** coordinates. In practice, using the **Geocoding API** to resolve to `lat`/`lon` is the most reliable way to target the correct location, especially for ambiguous city names.
 
 Since most people do not know the geographic coordinates of locations by memory, there is an API request that allows you to retrieve this data for any location. To limit the number of locations with the same name returned in the API response, use the `limit` parameter.
 
