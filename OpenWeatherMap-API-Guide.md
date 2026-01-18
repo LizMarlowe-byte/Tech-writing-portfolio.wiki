@@ -190,7 +190,7 @@ However, OpenWeatherMap errors actually look like:
 |:--------------|:----------|:-------------|
 |200            |OK         |Successful requests|
 |400            |Bad Request|Validation errors, malformed JSON  |
-|401            |Unauthorized|Missing/invalid token|
+|401            |Unauthorized|Missing/invalid API key|
 |403            |Forbidden   |Insufficient permissions|
 |404            |Not Found   |Resource does not exist|
 |429            |Too Many Requests|Rate limited|
