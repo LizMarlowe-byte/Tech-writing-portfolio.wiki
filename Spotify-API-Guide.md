@@ -771,14 +771,14 @@ curl --request GET \
       "uri": "string"
     }
   ],
-  "tracks": {
-    "href": "https://api.spotify.com/v1/me/shows?offset=0&limit=20",
-    "limit": 20,
-    "next": "https://api.spotify.com/v1/me/shows?offset=1&limit=1",
-    "offset": 0,
-    "previous": "https://api.spotify.com/v1/me/shows?offset=1&limit=1",
-    "total": 4,
-    "items": [
+ "tracks": {
+  "href": "https://api.spotify.com/v1/albums/2up3OPMp9Tb4dAKM2erWXQ/tracks?offset=0&limit=20",
+  "limit": 20,
+  "next": "https://api.spotify.com/v1/albums/2up3OPMp9Tb4dAKM2erWXQ/tracks?offset=20&limit=20",
+  "offset": 0,
+  "previous": "https://api.spotify.com/v1/albums/2up3OPMp9Tb4dAKM2erWXQ/tracks?offset=0&limit=20",
+  "total": 4,
+  "items": [
       {
         "artists": [
           {
@@ -1497,13 +1497,13 @@ curl --request GET \
   "public": false,
   "snapshot_id": "string",
   "tracks": {
-    "href": "https://api.spotify.com/v1/me/shows?offset=0&limit=20",
-    "limit": 20,
-    "next": "https://api.spotify.com/v1/me/shows?offset=1&limit=1",
-    "offset": 0,
-    "previous": "https://api.spotify.com/v1/me/shows?offset=1&limit=1",
-    "total": 4,
-    "items": [
+  "href": "https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n/tracks?offset=0&limit=20",
+  "limit": 20,
+  "next": "https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n/tracks?offset=20&limit=20",
+  "offset": 0,
+  "previous": "https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n/tracks?offset=0&limit=20",
+  "total": 4,
+  "items": [
       {
         "added_at": "string",
         "added_by": {
