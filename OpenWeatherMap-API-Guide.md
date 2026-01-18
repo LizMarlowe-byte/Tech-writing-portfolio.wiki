@@ -422,6 +422,23 @@ Each endpoint includes the following data:
 - Response example
 - Response elements
 
+### Resource groups and endpoints
+
+The following table summarizes the resource groups and their associated endpoints included in this guide:
+
+|Resource Group |Description|Endpoint|Description|
+|:--------------|:----------|:--------|:---------|
+|[Current and forecast weather data](#current-and-forecast-weather-data-) 🌤 |Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.| **[Get current weather data](#get-current-weather-data)**|Retrieves current weather data for any location on the globe.|
+|                                                                          |               |**[Get hourly forecast data](#get-hourly-forecast-data)**|Retrieves hourly forecast data for any location on the globe.|
+|                                                                          |               |**[Get daily forecast data](#get-daily-forecast-data)**|Retrieves daily forecast data for any location on the globe.|
+|[Historical weather data](#historical-weather-data-) 🕰 | Endpoints related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific time period in the past.| **[Get hourly historical weather data](#get-hourly-historical-weather-data)**|Retrieves hourly historical data for any location on the globe.|
+|                                                       |      |**[Get aggregated annual statistical weather data](#get-aggregated-annual-statistical-weather-data)**|Retrieves aggregated statistical data for a specific location in the current year.|
+|                                                       |       |**[Get accumulated temperature data](#get-accumulated-temperature-data)**|Retrieves accumulated temperature data for a specific location within a specified date range.|
+|                                                       |        |**[Get accumulated precipitation data](#get-accumulated-precipitation-data)**|Retrieves accumulated precipitation for a specific location within a specified date range.|
+|[Bulk download of weather data](#bulk-download-of-weather-data-) 📦 |Endpoints related to retrieving and downloading up-to-date current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.| **[Get current weather data in bulk](#get-current-weather-data-in-bulk)**|Retrieves and downloads updated current weather data for numerous cities and zip codes in Europe, England, and the United States.|
+|                                 |             |**[Get forecasted weather data in bulk](#get-forecasted-weather-data-in-bulk)**|Retrieves and downloads up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States.|
+|                                 |             |**[Get 7-day archived weather data in bulk](#get-7-day-archived-weather-data-in-bulk)**|Retrieves and downloads updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States.
+
 ### Headers
 
 The OpenWeatherMap API does _not_ require headers in the API requests.
@@ -457,23 +474,6 @@ If you want to be explicit, you can include **-X GET** but it's _not_ mandatory:
 curl -X GET "https://api.openweathermap.org/data/2.5/weather?q=London&appid=<YOUR_API_KEY>&units=metric"
 
 ```
-
-### Resource groups and endpoints
-
-The following table summarizes the resource groups and their associated endpoints included in this guide:
-
-|Resource Group |Description|Endpoint|Description|
-|:--------------|:----------|:--------|:---------|
-|[Current and forecast weather data](#current-and-forecast-weather-data-) 🌤 |Endpoints related to retrieving current and forecast weather data. You can retrieve hourly and daily forecast data.| **[Get current weather data](#get-current-weather-data)**|Retrieves current weather data for any location on the globe.|
-|                                                                          |               |**[Get hourly forecast data](#get-hourly-forecast-data)**|Retrieves hourly forecast data for any location on the globe.|
-|                                                                          |               |**[Get daily forecast data](#get-daily-forecast-data)**|Retrieves daily forecast data for any location on the globe.|
-|[Historical weather data](#historical-weather-data-) 🕰 | Endpoints related to retrieving historical weather data. You can retrieve hourly historical weather data for any location on the globe, and download this data in JSON or CSV formats. In addition, you can retrieve aggregated statistical data for the current year. Lastly, you can retrieve accumulated temperature and precipitation data for a specific time period in the past.| **[Get hourly historical weather data](#get-hourly-historical-weather-data)**|Retrieves hourly historical data for any location on the globe.|
-|                                                       |      |**[Get aggregated annual statistical weather data](#get-aggregated-annual-statistical-weather-data)**|Retrieves aggregated statistical data for a specific location in the current year.|
-|                                                       |       |**[Get accumulated temperature data](#get-accumulated-temperature-data)**|Retrieves accumulated temperature data for a specific location within a specified date range.|
-|                                                       |        |**[Get accumulated precipitation data](#get-accumulated-precipitation-data)**|Retrieves accumulated precipitation for a specific location within a specified date range.|
-|[Bulk download of weather data](#bulk-download-of-weather-data-) 📦 |Endpoints related to retrieving and downloading up-to-date current, forecasted, and 7-day historical weather data for numerous cities and zip code areas in Europe, England, and the United States in JSON or CSV file formats.| **[Get current weather data in bulk](#get-current-weather-data-in-bulk)**|Retrieves and downloads updated current weather data for numerous cities and zip codes in Europe, England, and the United States.|
-|                                 |             |**[Get forecasted weather data in bulk](#get-forecasted-weather-data-in-bulk)**|Retrieves and downloads up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States.|
-|                                 |             |**[Get 7-day archived weather data in bulk](#get-7-day-archived-weather-data-in-bulk)**|Retrieves and downloads updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States.
 
 ## Current and forecast weather data 🌤 
 
