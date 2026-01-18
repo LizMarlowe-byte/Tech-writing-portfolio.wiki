@@ -753,7 +753,7 @@ curl --request GET \
   ],
   "name": "string",
   "release_date": "1981-12",
-  "release_date_precision": "year",
+ "release_date_precision": "month",
   "restrictions": {
     "reason": "market"
   },
