@@ -87,7 +87,7 @@ GET https://api.openweathermap.org/data/2.5/weather?q=Boulder&appid=123abc456def
 
 ```
 
-Where appid=123abc456def is your dedicated API key (passed as a query parameter).
+Where **appid=123abc456def** is your dedicated API key (passed as a query parameter).
 
 ---
 
