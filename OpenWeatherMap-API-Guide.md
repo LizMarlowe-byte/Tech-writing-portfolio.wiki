@@ -1132,7 +1132,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |`cnt`        |Number of timestamps returned in the API response.                                          |integer| For example, if `cnt`= 24, 24 timestamps, or historical hourly data for 24 hours (1 day), are returned in the response.                  |
 |`list`    |Top‑level `list` key whose value is an array of hourly records.                                 |array|      |
 |`dt`    |Time of historical data, **Unix, UTC**.                                                 |integer| |Values are in UTC time zone.|
-|`main`| Top-level `temperature` key whose value is an object containing temperature data.                                                                       |object|         |
+|`main`| Top‑level `main` key whose value is an object containing temperature/pressure/humidity data.      |object|         |
 |`main.temp`| Temperature of the location for the specified timestamp.                                      |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
 |`main.feels_like`| Temperature of the location for the specified timestamp. This temperature parameter accounts for the human perception of weather.                       |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
 |`main.pressure`| Atmospheric pressure at sea level for the specified timestamp.                           |number|          |
@@ -1147,16 +1147,16 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |`clouds`| Top-level `clouds` key whose value is an object containing data about the cloud conditions.                                                                         |object|
 |`clouds.all`| Percentage of cloudiness for the specified timestamp.                                       |number|
 |`rain`| Top-level `rain` key whose value is an object containing data about the rain.                                                                                |object|
-|`rain.1h`| Volume of precipitation for the last hour for the specified timestamp.                         |number| Unit of measurement is **mm/h**.|
-|`rain.3h`| Volume of precipitation for the last 3 hours for the specified timestamp.                      |number| Unit of measurement is **mm/h**.|
+|`rain.1h`|Precipitation volume for the last 1 hour.                                                      |number| Unit: **mm**.|
+|`rain.3h`|Precipitation volume for the last 3 hours.                                                     |number| Unit: **mm**.|
 |`snow`| Top‑level `snow` key whose value is an object with optional fields (such as `1h` and `3h`.)        |object|
-|`snow.1h`| Volume of snow for the last hour for the specified timestamp.                         |number| Unit of measurement is **mm/h**.|
-|`snow.3h`| Volume of snow for the last 3 hours for the specified timestamp.                      |number| Unit of measurement is **mm/h**.|
-|`weather`      |Top-level `weather` key whose value is an object containing weather data.                                                                 |object|      |
+|`snow.1h`|Snow volume for the last 1 hour.                                                               |number| Unit: **mm**.|
+|`snow.3h`|Snow volume for the last 3 hours.                                                              |number| Unit: **mm**.|
+|`weather`      |Top‑level `weather` key whose value is an array of weather‑condition objects.         |array|      |
 |`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
-|`weather icon`|ID of the weather icon.|string|          |
+|`weather.icon`|ID of the weather icon.|string|          |
 
 ### Get aggregated annual statistical weather data
 
