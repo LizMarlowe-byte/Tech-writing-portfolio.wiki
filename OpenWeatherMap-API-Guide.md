@@ -96,7 +96,7 @@ Where **appid=<YOUR_API_KEY>** is your dedicated API key.
 
 A rate limit is the number of requests the API can receive in a specific time period. Rate limiting ensures efficient API performance and prevents abuse. Once the limit is reached, API requests from the client will fail.
 
-For authenticated users, the rate limit for the OpenWeatherMap API is 1,000 API requests per day at no cost. If you exceed this daily quota, you will be charged **$0.0015** per request.
+Rate limits and billing vary by _product_ and _subscription_. For example, **One Call API 3.0 (by call)** includes **1,000 calls/day free**, and then **$0.0015 per call** beyond that daily quota. Before you ship, check each product’s pricing and limits. 
 
 ## Subscription Plans
 
