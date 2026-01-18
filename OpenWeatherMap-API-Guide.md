@@ -1320,22 +1320,22 @@ https://history.openweathermap.org/data/2.5/aggregated/year?lat=35&lon=139&appid
 |`result.humidity.st_dev`| Standard deviation of the humidity percentage.                                            |number| For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
 |`result.humidity.num`| Number of measurements.                                                                          |number|                    |
 |`result.wind`  |Top-level `wind` key whose value is an object containing data about the wind conditions.                                                                          |object|        |
-|`result.wind.min`|Absolute minimum wind speed on this date based on all historical measurements.  |number| The unit of measurement is **meters per seconds**.|
-|`result.wind.max`|Absolute maximum wind speed on this date based on all historical measurements.  |number| The unit of measurement is **meters per seconds**.|
-|`result.wind.median` | Median value of the wind speed for this date.                                                 |number| The unit of measurement is **meters per seconds**. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
-|`result.wind.mean`|Average of all wind speed measurements for this date.                                             |number| The unit of measurement is **meters per seconds**.|
-|`result.wind.p25`| First quartile value of the wind speed.                                                            |number| The unit of measurement is **meters per seconds**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.wind.p75`| Third quartile value of the wind speed.                                                            |number| The unit of measurement is **meters per seconds**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.wind.st_dev`| Standard deviation of the wind speed.                                                           |number| The unit of measurement is **meters per seconds**. For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
+|`result.wind.min`|Absolute minimum wind speed on this date based on all historical measurements.  |number| Unit: **meters per second (m/s)**.|
+|`result.wind.max`|Absolute maximum wind speed on this date based on all historical measurements.  |number| Unit: **meters per second (m/s)**.|
+|`result.wind.median` | Median value of the wind speed for this date.                                                 |number| Unit: **meters per second (m/s)**. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
+|`result.wind.mean`|Average of all wind speed measurements for this date.                                             |number| Unit: **meters per second (m/s)**.|
+|`result.wind.p25`| First quartile value of the wind speed.                                                            |number| Unit: **meters per second (m/s)**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.wind.p75`| Third quartile value of the wind speed.                                                            |number| Unit: **meters per second (m/s)**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.wind.st_dev`| Standard deviation of the wind speed.                                                           |number| Unit: **meters per second (m/s)**. For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
 |`result.wind.num`| Number of measurements. 
 |`result.precipitation`  |Top-level `precipitation` key whose value is an object containing data about precipitation.                                                                          |object|        |
-|`result.precipitation.min`|Absolute minimum precipitation on this date based on all historical measurements.  |number| The unit of measurement is **mm**.|
-|`result.precipitation.max`|Absolute maximum precipitation on this date based on all historical measurements.  |number| The unit of measurement is **mm**.|
-|`result.precipitation.median` | Median value of the wind speed for this date.                                 |number| The unit of measurement is **mm**. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
-|`result.precipitation.mean`|Average of all wind speed measurements for this date.                             |number| The unit of measurement is **mm**.|
-|`result.precipitation.p25`| First quartile value of the wind speed.                                                            |number| The unit of measurement is **mm**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.precipitation.p75`| Third quartile value of the wind speed.                                                            |number| The unit of measurement is **mm**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
-|`result.precipitation.st_dev`| Standard deviation of the wind speed.                                                           |number| The unit of measurement is **mm**. For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
+|`result.precipitation.min`|Absolute minimum precipitation on this date based on all historical measurements.  |number| Unit: **meters per second (m/s)**.|
+|`result.precipitation.max`|Absolute maximum precipitation on this date based on all historical measurements.  |number| Unit: **meters per second (m/s)**.|
+|`result.precipitation.median` | Median value of the wind speed for this date.                                 |number| Unit: **meters per second (m/s)**. For more information, see [Median values](https://en.wikipedia.org/wiki/Median).|
+|`result.precipitation.mean`|Average of all wind speed measurements for this date.                             |number| Unit: **meters per second (m/s)**.|
+|`result.precipitation.p25`| First quartile value of the wind speed.                                                            |number| Unit: **meters per second (m/s)**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.precipitation.p75`| Third quartile value of the wind speed.                                                            |number| Unit: **meters per second (m/s)**. For more information, see [Quartile values](https://en.wikipedia.org/wiki/Quartile).|
+|`result.precipitation.st_dev`| Standard deviation of the wind speed.                                                           |number| Unit: **meters per second (m/s)**. For more information, see [Standard deviation values](https://en.wikipedia.org/wiki/Standard_deviation).|
 |`result.precipitation.num`| Number of measurements.                                                                             |number|            |
 
 
