@@ -386,7 +386,7 @@ Verify that the response is successful:
   "weather": [
     { "id": 500, "main": "Rain", "description": "light rain", "icon": "10d" }
   ],
-  "main": { "temp": 285.49, "humidity": 81 },
+  "main": { "temp": 12.34, "humidity": 81 },
   "name": "London"
 }
 
