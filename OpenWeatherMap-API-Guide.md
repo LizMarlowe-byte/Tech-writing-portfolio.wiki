@@ -587,7 +587,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`main.grnd_level`| Current atmospheric pressure at ground level.                                                  |number|          |
 |`visibility`| Current visibility factor, measured in meters.                                             |number|Maximum value: **10,000 (10 km)**
 |`wind`| Top-level `wind` key whose value is an object containing data about the wind conditions.           |object|                  |
-|`wind.speed`| Current wind speed.                                                                          |number| Unit default: **meters per second (m/s)**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`wind.speed`| Current wind speed.                                                                          |number| Unit default: **meters per second (m/s)**, Metric: **meters per second (m/s)**, Imperial: **miles per hour**.|
 |`wind.deg`| Current wind direction.                                                                        |number| Value is in meteorological degrees.
 |`wind.gust`| Current wind gust.                                                                            |number|Unit default: **meters per second (m/s)**, Metric: **meters per second (m/s)**, Imperial: **miles per hour**.|
 |`rain`| Top-level `rain` key whose value is an object containing data about the rain.                      |object|
