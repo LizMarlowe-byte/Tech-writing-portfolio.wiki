@@ -317,8 +317,8 @@ https://api.openweathermap.org/geo/1.0/direct?q={city name},{state code},{countr
 |Parameter      |Description                                                                              |Type  |Required|Notes                     |
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
 |`q`          |City name, state code (only for the US), or country code. |string|required|You do _not_ need to include all of this data. For example, you can only include the city name or only the country code. If you do include multiple attributes, they _must_ be separated by a comma.
-|`limit`      |Maximum number of locations with the same name returned in the API response.|number|required|                                                                                 
-|`appid`      |Your unique API key, which you can access on your account page.                          |string|optional|
+|`limit`      |Maximum number of locations with the same name returned in the API response.|number|optional|                                                                                 
+|`appid`      |Your unique API key, which you can access on your account page.                          |string|required|
 
 
 **Sample request**
