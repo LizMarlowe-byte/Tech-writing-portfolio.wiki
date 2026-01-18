@@ -78,7 +78,7 @@ The OpenWeatherMap API uses [API keys](#create-more-api-keys) to authenticate re
 
 ## Headers
 
-Instead of using a dedicated header for authentication, enter your API key as a query parameter in requests.
+OpenWeatherMap authenticates via the `appid` **query parameter** (no auth header). Include `appid` in every request.
 
 For example:
 
