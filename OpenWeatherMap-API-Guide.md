@@ -801,8 +801,8 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |Element        |Description                                                                               |Type    |Notes|
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
 |`cnt`          |Number of timestamps returned in the API response.                                        |integer |      |
-|`list`         |Top-level `list` key whose value is an object containing data about the forecast data.    |object| |
-|`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |integer| |Values are in UTC time zone.|
+|`list`         |Top‑level `list` key whose value is an array of forecast entries.                          |array  |      |
+|`list.dt`      |Time of forecasted data, **Unix, UTC**.                                                    |integer|Values are in UTC time zone.|
 |`list.main`| Top-level `main` key whose value is an object containing data about the temperature of the forecasted data.|object|         |
 |`list.main.temp`| Forecasted temperature of the location at the specified hour.                          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.         |
 |`list.main.feels_like`| Forecasted temperature of the location at the specified hour. This temperature parameter accounts for the human perception of weather. |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.           |
@@ -824,7 +824,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.wind.deg`| Forecasted wind direction of the location at the specified hour.                        |number| Value is in meteorological degrees.
 |`list.wind.gust`| Forecasted wind gust of the location at the specified hour.                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`list.rain`| Top-level `rain` key whose value is an object containing data about the rain.                |object|
-|`list.rain.1h`| Forecasted volume of precipitation of the location at the specified hour.                |number| Unit of measurement is **mm/h**.|
+|`list.rain.1h`| Forecasted precipitation volume for the last 1 hour at that timestamp.                    |number| Unit: **mm**.|
 |`list.snow`| Top-level `snow` key whose value is an object containing data about the snow conditions.   |object|                     |
 |`list.snow.1h`| Forecasted volume of snow of the location at the specified hour.                         |number| Unit of measurement is **mm/h**.|
 |`list.visibility`| Forecasted visibility factor of the location at the specified hour, measured in meters. |number|Maximum value: **10,000**.
