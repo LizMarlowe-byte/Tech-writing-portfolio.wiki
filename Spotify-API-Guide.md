@@ -631,6 +631,25 @@ Each endpoint includes the following data:
 - Response example
 - Response elements
 
+### Resource groups and endpoints
+
+The following table summarizes the resource groups and their associated endpoints included in this guide:
+
+|Resource Group |Description|Endpoint |Description|
+|:--------------|:----------|:--------|:----------|
+|[Albums](#albums-) 🎵 |Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get album](#get-album)**|Retrieves Spotify catalog information for a single album.|
+|         |            |**[Save albums for current user](#save-albums-for-current-user)**|Saves one or more albums to the current user's music library.|
+|         |            |**[Remove users' saved albums](#remove-users-saved-albums)**|Removes one or more albums from the current user's music library.|
+|[Artists](#artists-) 👤 |Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get several artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
+|         |            |**[Get artist's top tracks](#get-artists-top-tracks)**| Retrieves Spotify catalog information about an artist's top tracks by country.|
+|[Player](#player) ▶️|Endpoints related to performing playback actions on a specific device.|**[Get available devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
+|                       |                                                                      |**[Pause playback](#pause-playback)**|Pauses playback on a user's account.|
+|                       |                                                                      |**[Skip to next](#skip-to-next)**|Skips to the next track in the user's queue. |
+|[Playlists](#playlists-) 📂|Endpoints related to performing actions on a specific playlist owned by a Spotify user.|**[Get playlist](#get-playlist)**|Retrieves a playlist owned by a Spotify user.|
+|                           |                                                                                       |**[Update playlist items](#update-playlist-items)**|Reorders or replaces items in a playlist, depending on the request parameters.|
+|                           |                                                                                       |**[Add items to playlist](#add-items-to-playlist)**|Adds one or more items to a user's playlist.|
+|                           |                                                                                        |**[Remove playlist items](#remove-playlist-items)**|Removes one or more items from a user's playlist.
+
 ### Headers
 
 The following headers are mandatory for authentication and authorization in all API requests:
@@ -659,25 +678,6 @@ For example:
 
 ```
 For more information, see [HTTP Status and Error Codes](#http-status-and-error-codes).
-
-### Resource groups and endpoints
-
-The following table summarizes the resource groups and their associated endpoints included in this guide:
-
-|Resource Group |Description|Endpoint |Description|
-|:--------------|:----------|:--------|:----------|
-|[Albums](#albums-) 🎵 |Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get album](#get-album)**|Retrieves Spotify catalog information for a single album.|
-|         |            |**[Save albums for current user](#save-albums-for-current-user)**|Saves one or more albums to the current user's music library.|
-|         |            |**[Remove users' saved albums](#remove-users-saved-albums)**|Removes one or more albums from the current user's music library.|
-|[Artists](#artists-) 👤 |Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get several artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
-|         |            |**[Get artist's top tracks](#get-artists-top-tracks)**| Retrieves Spotify catalog information about an artist's top tracks by country.|
-|[Player](#player) ▶️|Endpoints related to performing playback actions on a specific device.|**[Get available devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
-|                       |                                                                      |**[Pause playback](#pause-playback)**|Pauses playback on a user's account.|
-|                       |                                                                      |**[Skip to next](#skip-to-next)**|Skips to the next track in the user's queue. |
-|[Playlists](#playlists-) 📂|Endpoints related to performing actions on a specific playlist owned by a Spotify user.|**[Get playlist](#get-playlist)**|Retrieves a playlist owned by a Spotify user.|
-|                           |                                                                                       |**[Update playlist items](#update-playlist-items)**|Reorders or replaces items in a playlist, depending on the request parameters.|
-|                           |                                                                                       |**[Add items to playlist](#add-items-to-playlist)**|Adds one or more items to a user's playlist.|
-|                           |                                                                                        |**[Remove playlist items](#remove-playlist-items)**|Removes one or more items from a user's playlist.
 
 ## Albums 🎵
 
