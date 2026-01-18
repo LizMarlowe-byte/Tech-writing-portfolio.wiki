@@ -58,13 +58,17 @@ The _OpenWeatherMap_ API is a weather data service that provides access to compr
 
 # Base URL
 
-All API requests are made to the following base URL. When constructing requests, append the endpoint paths to this root URL. For security, the API is served over **HTTPS**, and all endpoints are versioned.
+OpenWeatherMap uses multiple service hosts. 
 
-```
+Use the product‑specific host shown in each endpoint:
 
-https://api.openweathermap.org
+- **Current & 5‑day/3‑hour Forecast**: `https://api.openweathermap.org`  
+- **Hourly Forecast (4 days, Pro plans)**: `https://pro.openweathermap.org`  
+- **Geocoding (Direct/Reverse/ZIP)**: `https://api.openweathermap.org/geo/1.0`  
+- **Historical & Statistical**: `https://history.openweathermap.org`  
+- **Bulk (snapshots & 7‑day archives)**: `https://bulk.openweathermap.org`
 
-```
+All requests _must_ use **HTTPS**. For the correct path and parameters, see each endpoint section in [API reference](#api-reference).
 
 ---
 
