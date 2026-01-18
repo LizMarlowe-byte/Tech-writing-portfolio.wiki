@@ -362,7 +362,7 @@ For example:
 
 ```
 
-https://api.openweathermap.org/data/2.5/weather?lat=51.5156177&lon=-0.0919983&appid={API key}
+https://api.openweathermap.org/data/2.5/weather?lat=51.5156177&lon=-0.0919983&appid={API key}&units=metric
 
 ```
 
@@ -392,9 +392,9 @@ Verify that the response is successful:
 ```
 Where the response elements are:
 
-- `"coord": { "lon": -0.1257, "lat": 51.5085 }: Latitude 51.5085 N and longitude -0.1257 W coordinates point to London, England.
-- `"weather":[ { "description": "light rain" }]: Current weather conditions, which are "light rain." Typical for London!
-- `main": { "temp": 12.34, "humidity": 81 }: Temperature (in Celsius) and the relative humidity of the air is 81%.
+- `"coord": { "lon": -0.1257, "lat": 51.5085 }`: Coordinates for London, England.
+- `"weather": [{ "description": "light rain" }]`: Human‑readable weather description.
+- `"main": { "temp": 12.34, "humidity": 81 }`: Temperature in **Celsius** (because `units=metric`) and relative humidity.
 
 If you get a similar response, you're all set up with the OpenWeatherMap API.
 
