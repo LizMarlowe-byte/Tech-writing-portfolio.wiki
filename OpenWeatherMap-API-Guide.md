@@ -217,7 +217,7 @@ It is commonly used in the following forecast endpoints:
 For example, the following API request returns 24 hourly forecast entries for London:
 
 ```
-GET https://api.openweathermap.org/data/2.5/forecast/hourly?q=London&cnt=24&appid=YOUR_API_KEY
+GET https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=51.5085&amp;lon=-0.1257&amp;cnt=24&amp;appid=YOUR_API_KEY
 
 ```
 > **Note:** `cnt` only limits the number of results. It does _not_ provide true pagination (such as page numbers or offsets). To retrieve additional data, you must send separate requests with different parameters.
