@@ -572,11 +572,11 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`coord`        |Top-level `coord` key whose value is an object containing geographic coordinates.   |object|      |
 |`coord.lon`    |Longitude of the location of the current weather data.                                      |number  |      |
 |`coord.lat`    |Latitude of the location of the current weather data.                                       |number  |      |
-|`weather`      |Top-level `weather` key whose value is an object containing weather data.                   |object|      |
+|`weather`      |Top-level `weather` key  whose value is an **array** of weather-condition objects.          |array|      |
 |`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
-|`main`| Top-level `temperature` key whose value is an object containing temperature data.                |object|         |
+|`main`| Top‑level key whose value is an object containing temperature and pressure/humidity data.                |object|         |
 |`main.temp`| Current temperature of the location.                                                   |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
 |`main.feels_like`| Current temperature of the location. This temperature parameter accounts for the human perception of weather.                       |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
 |`main.temp_min`| Current minimum temperature of the location.                                             |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
@@ -591,7 +591,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`wind.deg`| Current wind direction.                                                                        |number| Value is in meteorological degrees.
 |`wind.gust`| Current wind gust.                                                                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`rain`| Top-level `rain` key whose value is an object containing data about the rain.                      |object|
-|`rain.1h`| Current amount of precipitation.                                                                |number| Unit of measurement is **mm/h**.|
+|`rain.1h`| Precipitation volume for the last 1 hour.                                                       |number| Unit: **mm** (millimeters).|
 |`clouds`| Top-level `clouds` key whose value is an object containing data about the cloud conditions.      |object|
 |`clouds.all`| Current percentage of cloudiness.                                                            |number|
                                             
