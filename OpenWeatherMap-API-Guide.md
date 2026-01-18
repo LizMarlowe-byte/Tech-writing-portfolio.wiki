@@ -1520,7 +1520,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains curr
 |:---|:--------------|:------------------------|:------------------|-----------------|
 |1   |weather_14.json.gz| 22,635 cities        |1 time/hour (00:10, 01:10, 02:10,...)|For a list of all cities included in the file, see [Consolidated City List](https://bulk.openweathermap.org/sample/current.city.list.json.gz).|
 |2   |weather_16.json.gz| 209,579 cities       |1 time/hour (00:20, 01:20, 02:20,...)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).|
-|3   |weather_zip.eu.json.gz| 153, 952 EU zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
+|3   |weather_zip.eu.json.gz| 153,952 EU zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
 |4   |weather_zip.us.json.gz| 41,959 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
 |5   |weather_zip.uk.json.gz| 15,225 UK postcodes|1 time/hour (00:20, 01:20, 02:20,...)|
 
