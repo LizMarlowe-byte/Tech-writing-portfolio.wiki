@@ -209,8 +209,9 @@ The `cnt` parameter specifies the maximum number of data points to return in the
 
 It is commonly used in the following forecast endpoints:
 
-- **Hourly Forecast** (/forecast/hourly): `cnt` limits the number of hourly entries. (For example, **`cnt`=24** returns 24 hours of data.)
-- **Daily Forecast** (/forecast/daily): `cnt` limits the number of daily entries. (For example, **`cnt`=5** returns 5 days of data.)
+- **5‑day / 3‑hour Forecast** (`/data/2.5/forecast` on `api.openweathermap.org`): `cnt` limits the number of 3‑hour timestamps returned.  
+- **Hourly Forecast (4 days, Pro)** (`/data/2.5/forecast/hourly` on `pro.openweathermap.org`): `cnt` limits the number of hourly timestamps.  
+- **Daily Forecast (16 days)** (`/data/2.5/forecast/daily`): `cnt` limits the number of daily entries.
 
 For example, the following API request returns 24 hourly forecast entries for London:
 
