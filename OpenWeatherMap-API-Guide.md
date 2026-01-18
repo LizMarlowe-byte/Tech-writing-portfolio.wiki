@@ -426,29 +426,14 @@ The OpenWeatherMap API does _not_ require headers in the API requests.
 
 ### Error responses
 
-All endpoints return errors in a consistent JSON format when something goes wrong. The response includes an error object with four fields:
-
-- `code`: HTTP status code (integer)
-- `message`: Human-readable description of the error (string)
-- `details`: Includes key/value pairs listing details about the affected field and issue.
-- `request_id`: ID of the error.
+OpenWeather error payloads typically return a simple object with `cod` and `message` (strings or numbers).
 
 For example:
 
 ```json
-{
-  "error": {
-    "code": "invalid_request",
-    "message": "Field 'name' is required.",
-    "details": [
-      { "field": "name", "issue": "missing" }
-    ],
-    "request_id": "req_8fA7ka"
-  }
-}
-```
 
-For more information, see [HTTP status and error codes](#http-status-and-error-codes).
+{"cod": "401", "message": "Invalid API key. Please see https://openweathermap.org/faq#error401 for more info."}
+
 
 ### HTTP methods in OpenWeatherMap 
 
