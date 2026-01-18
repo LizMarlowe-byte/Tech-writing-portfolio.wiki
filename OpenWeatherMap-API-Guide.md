@@ -1521,7 +1521,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains curr
 |2   |weather_16.json.gz| 209,579 cities       |1 time/hour (00:20, 01:20, 02:20,...)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).|
 |3   |weather_zip.eu.json.gz| 153, 952 EU zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
 |4   |weather_zip.us.json.gz| 41,959 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
-|5   |weather_zip.uk.json.gz| 15,225 US zip codes|1 time/hour (00:20, 01:20, 02:20,...)|
+|5   |weather_zip.uk.json.gz| 15,225 UK postcodes|1 time/hour (00:20, 01:20, 02:20,...)|
 
 2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
 
@@ -1633,7 +1633,7 @@ https://bulk.openweathermap.org/archive/weather_zip_uk_011020_2000.csv.gz?appid=
 
 ```
 
-https://bulk.openweathermap.org/snapshot/{BULK_FILE_NAME}?appid={API key}
+https://bulk.openweathermap.org/archive/{BULK_FILE_NAME}?appid={API key}
 
 ```
 
