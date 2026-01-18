@@ -802,7 +802,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
 |`cnt`          |Number of timestamps returned in the API response.                                        |integer |      |
 |`list`         |Top‑level `list` key whose value is an array of forecast entries.                          |array  |      |
-|`list.dt`      |Time of forecasted data, **Unix, UTC**.                                                    |integer|Values are in UTC time zone.|
+|`list.dt`      |Time of forecasted data.                                                    |integer|Values are in Unix, UTC.|
 |`list.main`| Top-level `main` key whose value is an object containing data about the temperature of the forecasted data.|object|         |
 |`list.main.temp`| Forecasted temperature of the location at the specified hour.                          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.         |
 |`list.main.feels_like`| Forecasted temperature of the location at the specified hour. This temperature parameter accounts for the human perception of weather. |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**.           |
@@ -831,7 +831,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.pop`| Probability of precipitation of the location at the specified hour.                            |number| Valid values are between **0** and **1**, where **0**=0%, and **1**=100%. For example, a value of **0.5** would be a 50% chance of precipitation at the specified hour.
 |`list.sys`| Top-level `sys` key whose value is an object containing data about the part of the day of the forecast. |object|                    |
 |`list.sys.pod`| Part of the day for the hourly forecast.                                        |string| Valid values: **n** and **d**, where **n**=night and **d**=day.|
-|`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in UTC time zone. The timestamp string is in local time.|
+|`list.dt_txt`| Time that the data was forecasted.                                                         |string|Values are in Unix, UTC. The timestamp string is in local time.|
 
 
 ## Get daily forecast data
@@ -1002,7 +1002,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`city.coord`   |Top-level `coord` key whose value is an object containing geographic coordinates.         |object|        |
 |`city.coord.lat`|Latitude coordinate of the location.                                                |number|        |
 |`city.coord.lon`|Longitude coordinate of the location.                                               |number|        |
-|`timezone`| Time zone of the location.                                                    |integer| Time zone is displayed in relation to UTC time zone (shift in seconds).
+|`timezone`| Time zone of the location.                                                    |integer| Time zone is displayed in relation to Unix, UTC (shift in seconds).|
 |`cnt`          |Number of days returned in the API response.                                              |integer |      |
 |`list`         |Top‑level `list` key whose value is an array of daily forecasts.                                  |array| |
 |`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |integer| |Values are in UTC time zone.|
@@ -1366,8 +1366,8 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 |`lat`          |Latitude coordinate of the location. |number|required|    |
 |`lon`          |Longitude coordinate of the location.|number|required|    |                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
-|`start`        |Start date from which you want to retrieve data.                                                  |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        |
-|`end`          |End date until which you want to retrieve data.                                                    |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        |
+|`start`        |Start date from which you want to retrieve data.                                                  |string|required|Date is in Unix, UTC. For example: 1586445367.        |        |
+|`end`          |End date until which you want to retrieve data.                                                    |string|required|Date is in Unix, UTC. For example: 1589445367.        |
 |`threshold`    |Minimum temperature by which to retrieve accumulated temperature data.            |number|optional| All values smaller than the set value for `threshold` are _not_ included in the accumulated temperature data.       |
 
 ### Request example
@@ -1426,8 +1426,8 @@ https://history.openweathermap.org/data/2.5/history/accumulated_precipitation?la
 |`lat`          |Latitude coordinate of the location. |number|required|    |
 |`lon`          |Longitude coordinate of the location.|number|required|    |                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
-|`start`        |Start date from which you want to retrieve data.                                         |string|required|Date is in unix time in UTC time zone. For example: 1586445367.        |        
-|`end`          |End date until which you want to retrieve data.                                          |string|required|Date is in unix time in UTC time zone. For example: 1589445367.        
+|`start`        |Start date from which you want to retrieve data.                                         |string|required|Date is in Unix, UTC. For example: 1586445367.        |        
+|`end`          |End date until which you want to retrieve data.                                          |string|required|Date is in Unix, UTC. For example: 1589445367.        
 
 ### Request example
 
