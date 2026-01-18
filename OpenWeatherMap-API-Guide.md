@@ -83,11 +83,11 @@ OpenWeather authenticates via the `appid` **query parameter** (no auth header). 
 For example:
 
 ```http
-GET https://api.openweathermap.org/data/2.5/weather?q=Boulder&appid=<YOUR_API_KEY>
+GET https://api.openweathermap.org/data/2.5/weather?q=Boulder&appid=123abc456def
 
 ```
 
-Where **appid=<YOUR_API_KEY>** is your dedicated API key.
+Where appid=123abc456def is your dedicated API key (passed as a query parameter).
 
 ---
 
