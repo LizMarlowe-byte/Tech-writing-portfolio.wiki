@@ -126,7 +126,7 @@ Select the right grant type for the application you are building:
 
 A rate limit is the number of requests the API can receive in a specific time period. Rate limiting ensures efficient API performance and prevents abuse. Once the limit is reached, API requests from the client will fail.
 
-Spotify's rate limit is calculated based on the number of calls that your app makes to Spotify in a _rolling 30-second window_. If your app exceeds the defined rate limit, the Spotify Web API will send a 429 error response. 
+Spotify applies rate limiting and returns **429 Too Many Requests** when your app exceeds allowed thresholds. The exact limits are **not publicly documented** and may vary by app. Use the `Retry-After` response header to back off and retry after the indicated number of seconds.
 
 ## 429 error response
 
