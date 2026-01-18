@@ -900,7 +900,7 @@ https://api.spotify.com/v1/me/albums
 
 ```
 
-PUT https://api.spotify.com/v1/me/albums/{id}
+PUT https://api.spotify.com/v1/me/albums
 
 Authorization: Bearer <Access Token>
 
@@ -956,7 +956,7 @@ https://api.spotify.com/v1/me/albums
 
 ```
 
-DELETE https://api.spotify.com/v1/me/albums/{id}
+DELETE https://api.spotify.com/v1/me/albums
 
 Authorization: Bearer <Access Token>
 
