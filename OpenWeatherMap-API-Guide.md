@@ -853,7 +853,8 @@ https://api.openweathermap.org/data/2.5/forecast/daily
 ### Request syntax
 
 ```
-https://api.openweathermap.org/data/2.5/forecast/daily?lat=44.34&amp;lon=10.99&amp;appid={API key}&amp;units=metric&amp;lang=en&amp;cnt=10
+
+https://api.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid={API key}&units=metric&lang=en&cnt=10
 
 ```
 
@@ -873,7 +874,8 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat=44.34&amp;lon=10.99&a
 ### Request example
 
 ```
-https://api.openweathermap.org/data/2.5/forecast/daily?lat=44.34&amp;lon=10.99&amp;appid={API key}&amp;units=metric&amp;lang=en&amp;cnt=10
+
+https://api.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid={API key}&units=metric&lang=en&cnt=10
 
 ```
 
