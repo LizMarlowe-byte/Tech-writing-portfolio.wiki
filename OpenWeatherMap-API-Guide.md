@@ -631,7 +631,7 @@ https://api.openweathermap.org/data/2.5/forecast/hourly?lat={lat}&lon={lon}&appi
 |`lat`          |Latitude coordinate of the location. |number|required|
 |`lon`          |Longitude coordinate of the location.|number|required|                                                                                 
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
-|`mode`         |Format of the response.                                                                  |string|optional|Valid values: **xml** or **json**.   If you do not use the `mode` parameter, the response is in JSON format by default.
+|`mode`         |Format of the response.                                                                  |string|optional|Valid values: **xml** or **json**.   Default is JSON if omitted.
 |`cnt`          |Limits the number of timestamps (hourly forecasts) returned in the response.           |integer|optional|For more information, see [Limitation of results](https://openweathermap.org/api/hourly-forecast#limit).                           |
 |`lang`         |Language in which the response is displayed.                                             |string|optional|Default is **en**.          |
 
@@ -1017,7 +1017,7 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |integer| |Values are in UTC time zone.|
 |`list.temp`| Top-level `temp` key whose value is an object containing data about the temperature.                                     |object|         |
 |`list.temp.day`| Forecasted temperature at 12:00 local time on the specified day.                                  |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). |
-|`list.temp_min`| Forecasted minimum temperature of the location on the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
+|`list.temp.min`| Forecasted minimum temperature of the location on the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
 |`list.temp_max`| Forecasted maximum temperature of the location on the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). 
 |`list.temp.night`| Forecasted temperature at 00:00 local time on the specified day.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
 |`list.temp.eve`| Forecasted temperature at 18:00 local time on the specified day.          |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).         |
@@ -1163,7 +1163,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |`weather.id`   |ID of the weather condition group.                                                        |integer |For a list of IDs of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the first column in the tables.                
 |`weather.main` |Group of weather conditions.                                                              |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`weather.description`|Description of the weather condition group.                                         |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
-|`weather icon`|ID of the weather icon.|number|          |
+|`weather icon`|ID of the weather icon.|string|          |
 
 ### Get aggregated annual statistical weather data
 
@@ -1589,9 +1589,9 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains fore
 |:---|:--------------|:------------------------|:------------------|-----------------|
 |1   |hourly1h_14.json.gz| 22,635 cities        |4 times/day (03:00, 09:00, 15:00, 21:00)|For a list of all cities included in the file, see [Consolidated City List](https://bulk.openweathermap.org/sample/current.city.list.json.gz).|
 |2   |hourly1h_16.json.gz| 209,579 cities       |4 times/day (03:00, 09:00, 15:00, 21:00)|For a list of all cities included in the file, See [Extended City List](https://bulk.openweathermap.org/sample/city.list.json.gz).|
-|3   |hourly1h_zip.eu.json.gz| 153, 952 EU zip codes|2 times/day (08:00, 20:00)|
+|3   |hourly1h_zip.eu.json.gz| 153,952 EU zip codes|2 times/day (08:00, 20:00)|
 |4   |hourly1h_zip.us.json.gz| 41,959 US zip codes|2 times/day (08:00, 20:00)|
-|5   |hourly1h_zip.uk.json.gz| 15,225 US zip codes|2 times/day (08:00, 20:00)|
+|5   |hourly1h_zip.uk.json.gz| 15,225 UK postcodes|2 times/day (08:00, 20:00)|
 
 2. Unpack the downloaded file by using any suitable archiver software. You will then have a JSON or CSV formatted file that is ready to use.
 
