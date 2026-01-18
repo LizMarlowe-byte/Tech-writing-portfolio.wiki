@@ -316,13 +316,13 @@ Note the following:
 Here’s how to request the second page of playlists and what the response looks like:
 
 ```
-
 curl "https://api.spotify.com/v1/me/playlists?offset=20&limit=20" \
      -H "Authorization: Bearer <access_token>"
 
 ```
 
 ```
+
 {
   "href": "https://api.spotify.com/v1/me/playlists?offset=20&limit=20",
   "items": [ ... ],
@@ -332,6 +332,7 @@ curl "https://api.spotify.com/v1/me/playlists?offset=20&limit=20" \
   "previous": "https://api.spotify.com/v1/me/playlists?offset=0&limit=20",
   "total": 85
 }
+
 
 ```
 
