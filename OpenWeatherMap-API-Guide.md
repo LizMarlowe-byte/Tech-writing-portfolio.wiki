@@ -587,9 +587,9 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`main.grnd_level`| Current atmospheric pressure at ground level.                                                  |number|          |
 |`visibility`| Current visibility factor, measured in meters.                                             |number|Maximum value: **10,000 (10 km)**
 |`wind`| Top-level `wind` key whose value is an object containing data about the wind conditions.           |object|                  |
-|`wind.speed`| Current wind speed.                                                                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`wind.speed`| Current wind speed.                                                                          |number| Unit default: **meters per second (m/s)**, Metric: **meters per second**, Imperial: **miles per hour**.|
 |`wind.deg`| Current wind direction.                                                                        |number| Value is in meteorological degrees.
-|`wind.gust`| Current wind gust.                                                                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`wind.gust`| Current wind gust.                                                                            |number|Unit default: **meters per second (m/s)**, Metric: **meters per second (m/s)**, Imperial: **miles per hour**.|
 |`rain`| Top-level `rain` key whose value is an object containing data about the rain.                      |object|
 |`rain.1h`| Precipitation volume for the last 1 hour.                                                       |number| Unit: **mm** (millimeters).|
 |`clouds`| Top-level `clouds` key whose value is an object containing data about the cloud conditions.      |object|
@@ -820,9 +820,9 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 |`list.clouds`| Top-level `clouds` key whose value is an object containing data about the cloud conditions. |object|                   |
 |`list.clouds.all`| Current percentage of cloudiness of the location at the specified hour.                    |number|                   |
 |`list.wind`| Top-level `wind` key whose value is an object containing data about the wind conditions.    |object|                  |
-|`list.wind.speed`| Forecasted wind speed of the location at the specified hour.                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`list.wind.speed`| Forecasted wind speed of the location at the specified hour.                          |number| Unit default: **meters per second (m/s)**, Metric: **meters per second (m/s)**, Imperial: **miles per hour**.|
 |`list.wind.deg`| Forecasted wind direction of the location at the specified hour.                        |number| Value is in meteorological degrees.
-|`list.wind.gust`| Forecasted wind gust of the location at the specified hour.                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`list.wind.gust`| Forecasted wind gust of the location at the specified hour.                            |number|Unit default: **meters per second (m/s)**, Metric: **meters per second (m/s)**, Imperial: **miles per hour**.|
 |`list.rain`| Top-level `rain` key whose value is an object containing data about the rain.                |object|
 |`list.rain.1h`| Forecasted precipitation volume for the last 1 hour at that timestamp.                    |number| Unit: **mm**.|
 |`list.snow`| Top-level `snow` key whose value is an object containing data about the snow conditions.   |object|                     |
@@ -1025,9 +1025,9 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`list.weather.main` |Group of weather conditions.                       |string  |For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the second column in the tables.
 |`list.weather.description`|Description of the weather condition group.  |string|For a list of weather condition groups, on the [Weather Conditions](https://openweathermap.org/weather-conditions) page, under **Weather condition codes**, view the third column in the tables.
 |`list.weather.icon`| ID of the weather icon.                            |string|                   |
-|`list.speed`| Forecasted maximum wind speed on the specified day.                          |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`list.speed`| Forecasted maximum wind speed on the specified day.                          |number| Unit default: **meters per second (m/s)**, Metric: **meters per second (m/s)**, Imperial: **miles per hour**.|
 |`list.deg`| Forecasted wind direction on the specified day.                        |number| Value is in meteorological degrees.
-|`list.gust`| Forecasted wind gust on the specified day.                            |number|Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`list.gust`| Forecasted wind gust on the specified day.                            |number|Unit default: **meters per second (m/s)**, Metric: **meters per second (m/s)**, Imperial: **miles per hour**.|
 |`list.clouds`| Forecasted percentage of cloudiness on the specified day.                                      |number|                   |
 |`list.rain`|Forecasted volume of precipitation on the specified day.                |number| Unit of measurement is **mm/h**.|
 |`list.snow`| Forecasted volume of snow on the specified day.                         |number| Unit of measurement is **mm/h**.|
@@ -1141,7 +1141,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |`main.sea_level`| Atmospheric pressure at sea level for the specified timestamp.                          |number|          |
 |`main.grnd_level`| Atmospheric pressure at ground level for the specified timestamp.                      |number|          |
 |`wind`| Top-level `wind` key whose value is an object containing data about the wind conditions.                                                                             |object|                  |
-|`wind.speed`| Wind speed for the specified timestamp.                                                     |number| Unit default: **meters per second**, Metric: **meters per second**, Imperial: **miles per hour**.|
+|`wind.speed`| Wind speed for the specified timestamp.                                                     |number| Unit default: **meters per second (m/s)**, Metric: **meters per second (m/s)**, Imperial: **miles per hour**.|
 |`wind.deg`| Wind direction for the specified timestamp.                                                   |number| Value is in meteorological degrees.|
 |`clouds`| Top-level `clouds` key whose value is an object containing data about the cloud conditions.                                                                         |object|
 |`clouds.all`| Percentage of cloudiness for the specified timestamp.                                       |number|
