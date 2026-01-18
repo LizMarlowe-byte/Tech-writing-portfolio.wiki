@@ -481,17 +481,18 @@ You can now request an _access token_, which is a string that contains the crede
 
 3. Using the **Client Credentials** authorization flow, send an API request with the following information:
 
-   - Send a POST request to the token endpoint URI
-   
-   - Add the `Content-Type` header set to the value: **application/x-www-form-urlencoded**.
+   - Send a **POST** request to the token endpoint URI.
+   - Add the `Content-Type` header: **application/x-www-form-urlencoded**.
+   - Add an `Authorization` header using **HTTP Basic** with `base64(client_id:client_secret)`.
+   - Set the body parameter: `grant_type=client_credentials`.
 
-   - Add an HTTP body containing the Client ID and Client Secret, along with the `grant_type` parameter set to the value: **client_credentials**.
-
-```
-
+```bash
 curl -X POST "https://accounts.spotify.com/api/token" \
      -H "Content-Type: application/x-www-form-urlencoded" \
-     -d "grant_type=client_credentials&client_id=your-client-id&client_secret=your-client-secret"
+     -H "Authorization: Basic <base64(client_id:client_secret)>" \
+     -d "grant_type=client_credentials"
+``
+
 
 ```
 
