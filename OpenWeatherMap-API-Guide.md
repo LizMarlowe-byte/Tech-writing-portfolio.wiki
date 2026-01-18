@@ -60,19 +60,9 @@ The _OpenWeatherMap_ API is a weather data service that provides access to compr
 
 All API requests are made to the following base URL. When constructing requests, append the endpoint paths to this root URL. For security, the API is served over **HTTPS**, and all endpoints are versioned.
 
-**Production:**
-
 ```
 
 https://api.openweathermap.org
-
-```
-
-**Sandbox (for testing):** 
-
-```
-
-https://sandbox.api.openweathermap.org
 
 ```
 
@@ -179,11 +169,13 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 
 ## Example: JSON error response (400)
 
+For portfolio clarity, this guide uses normalized error terminology in tables. 
+
+However, OpenWeatherMap errors actually look like:
+
 ```json
 
-
 {"cod": "400", "message": "bad query"}
-
 
 ```
 
@@ -622,7 +614,7 @@ GET (see [HTTP methods in OpenWeatherMap](#http-methods-in-openweathermap)).
 
 ### Endpoint
 
-https://api.openweathermap.org/data/2.5/forecast/hourly
+https://pro.openweathermap.org/data/2.5/forecast/hourly
 
 ### Request syntax
 
@@ -810,7 +802,6 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
   ]
 
   }
-}
                                       
 ```              
 
@@ -856,7 +847,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly?lat=44.34&lon=10.99&appi
 
 Retrieves daily forecast data for any location on the globe. You can retrieve weather forecast data for up to 16 days in advance. Response data is available in JSON or XML formats.
 
-> _**Note:** This endpoint is deprecated in the real API. It is included here for portfolio purposes _only_.
+> _**Note:** This endpoint is deprecated in the real API. It is included here for portfolio purposes _only_. Prefer One Call API v3 (**/data/3.0/onecall**) for daily forecasts. 
 
 ### Method
 
@@ -1006,7 +997,8 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
       "clouds": 97,
       "pop": 0.84,
       "rain": 4.49
-    },
+     }
+   ] 
   }        
                                                                         
 ```              
@@ -1019,10 +1011,10 @@ https://pro.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`city.coord`   |Top-level `coord` key whose value is an object containing geographic coordinates.         |object|        |
 |`city.coord.lat`|Latitude coordinate of the location.                                                |number|        |
 |`city.coord.lon`|Longitude coordinate of the location.                                               |number|        |
-|`timezone`| Time zone of the location.                                                    |string| Time zone is displayed in relation to UTC time zone (shift in seconds).
+|`timezone`| Time zone of the location.                                                    |integer| Time zone is displayed in relation to UTC time zone (shift in seconds).
 |`cnt`          |Number of days returned in the API response.                                              |integer |      |
 |`list`         |Top-level `list` key whose value is an object containing a list of weather data.                                 |object| |
-|`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |string| |Values are in UTC time zone.|
+|`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |integer| |Values are in UTC time zone.|
 |`list.temp`| Top-level `temp` key whose value is an object containing data about the temperature.                                     |object|         |
 |`list.temp.day`| Forecasted temperature at 12:00 local time on the specified day.                                  |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min). |
 |`list.temp_min`| Forecasted minimum temperature of the location on the specified day.              |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit**. For more information, see [Min/max temperature in Current Weather API](https://openweathermap.org/current#min).           |
@@ -1135,7 +1127,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
    "rain": {
      "1h": 0.9
    }
- },
+ ]
 }      
 
 ```              
