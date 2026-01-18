@@ -611,7 +611,7 @@ https://pro.openweathermap.org/data/2.5/forecast/hourly
 
 ```
 
-https://api.openweathermap.org/data/2.5/forecast/hourly?lat={lat}&lon={lon}&appid={API key}&mode={mode}&cnt={limit_timestamps}&lang={lang}
+https://pro.openweathermap.org/data/2.5/forecast/hourly?lat={lat}&lon={lon}&appid={API key}&mode={mode}&cnt={limit_timestamps}&lang={lang}
 
 ```
 
