@@ -82,7 +82,7 @@ OpenWeather authenticates via the `appid` **query parameter** (no auth header). 
 
 For example:
 
-```
+```http
 
 GET https://api.openweathermap.org/data/2.5/weather?q=Boulder&appid=<YOUR_API_KEY>
 
@@ -119,7 +119,7 @@ If your application exceeds per‑minute or daily quotas, the API responds with 
 
 ### Example: 429 error response
 
-```
+```python
 import time
 import requests
 
