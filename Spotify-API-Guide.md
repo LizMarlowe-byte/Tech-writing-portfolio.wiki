@@ -540,7 +540,7 @@ Use the Spotify Desktop App to get the **Spotify ID**:
 
 3. Select **Share** > **Copy link to artist**. 
 
-   The Spotify ID is the value that comes right after the URI, `open.spotify.com/artist`.
+   The Spotify ID is the final path segment in the URL, after `open.spotify.com/artist/`. For example, in `https://open.spotify.com/artist/4Z8W4fKeB5YxbusRsdQVPb`, the ID is `4Z8W4fKeB5YxbusRsdQVPb`.
 
 ## Step 2: Start the API request with the **Get Artist** endpoint
 
