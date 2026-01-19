@@ -499,9 +499,6 @@ curl -X POST "https://accounts.spotify.com/api/token" \
      -H "Authorization: Basic <base64(client_id:client_secret)>" \
      -d "grant_type=client_credentials"
 
-``
-
-
 ```
 
 The response returns an access token that is valid for 1 hour (or 3600 seconds). After that time, the token expires and you need to request a new one.
