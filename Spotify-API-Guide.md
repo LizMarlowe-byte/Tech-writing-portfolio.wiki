@@ -72,10 +72,7 @@ This guide is intended for developers who want to integrate Spotify features int
 
 All API requests are made to the following base URL. When constructing requests, append the endpoint paths to this root URL. For security, the API is served over **HTTPS**, and all endpoints are versioned.
 
-**Production:**
-
 ```
-
 https://api.spotify.com
 
 ```
