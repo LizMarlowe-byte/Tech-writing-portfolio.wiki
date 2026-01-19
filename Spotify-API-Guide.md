@@ -160,7 +160,7 @@ These modes control which users can access your app, and not the per‑second ra
 - **[Extended access (via review)](#apply-for-extended-quota-mode)**: After a successful partner/review process, your app can be used by a broader set of users. Individuals _cannot_ apply. This is for organizations with approved use cases.
 
 
-### Define authenticated users in Development Mode
+### Define authenticated users in development mode
 
 When you first create an app from the Spotify Developer Dashboard, the default quota mode is development mode. You can define authenticated users for the app, including testers, friends, or fellow developers.
 
