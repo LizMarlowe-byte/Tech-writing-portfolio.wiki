@@ -62,6 +62,10 @@ The _Spotify Web API_ is a RESTful API with different endpoints that return JSON
 - Uses JSON exclusively; XML/HTML not natively supported.
 - For authentication and authorization, utilizes OAuth 2.0 with multiple flows, and requires the `Bearer` header with an access token.
 
+## Target audience
+
+This guide is intended for developers who want to integrate Spotify features into web, mobile, or backend applications. It assumes familiarity with HTTP requests, JSON, and basic command-line tools, such as curl. No prior experience with OAuth 2.0 is required; the authentication section provides a clear, task‑oriented explanation to help new integrators get started quickly.
+
 ---
 
 # Base URL
