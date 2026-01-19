@@ -1056,7 +1056,7 @@ curl --request GET \
         "spotify": "string"
       },
       "followers": {
-        "href": "null",
+        "href": null,
         "total": 0
       },
       "genres": [
@@ -1501,7 +1501,7 @@ curl --request GET \
   },
   "public": false,
   "snapshot_id": "string",
-  "tracks": {
+ "tracks": {
   "href": "https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n/tracks?offset=0&limit=20",
   "limit": 20,
   "next": "https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n/tracks?offset=20&limit=20",
