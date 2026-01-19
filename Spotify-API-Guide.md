@@ -1,8 +1,8 @@
 ## ℹ️ About this guide
 
-I created this guide for the [_Spotify Web API_](https://developer.spotify.com/documentation/web-api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_icon.png" alt= "Spotify icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a powerful REST API that enables developers to access Spotify’s music catalog and user data, to demonstrate my ability to write clear, developer-focused documentation that improves the official version. 
+I created this guide for the [_Spotify Web API_](https://developer.spotify.com/documentation/web-api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_icon.png" alt= "Spotify icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a powerful REST API that enables developers to access Spotify’s music catalog and user data. 
 
-I designed and wrote this end‑to‑end developer guide to improve on the official docs by adding concise conceptual overviews (OAuth flows, app access modes, rate limiting), a copy‑pasteable quickstart, and a task‑based tutorial, followed by a curated reference with parameter tables and realistic examples. The structure reflects how developers onboard and build: get a token, try an endpoint, then consult tightly scoped reference sections. This sample demonstrates my strengths in API IA, accuracy, developer empathy, and editorial quality.
+My goal was to demonstrate my ability to produce clear, developer‑focused documentation that improves on the official version by adding concise conceptual overviews (OAuth flows, app access modes, rate limiting), a quickstart developers can copy and run immediately, a task‑based tutorial, and a curated API reference with realistic examples and parameter tables. The guide is structured around the way developers naturally onboard: get a token, call an endpoint, then dive into reference details. This sample highlights my strengths in API information architecture, accuracy, developer empathy, and editorial quality.
 
 I chose the Spotify Web API because it represents a widely used, real-world API that requires precise, task-oriented documentation for successful integration.
 
@@ -14,7 +14,7 @@ To achieve this, I focused on the following:
 
 - Highlighted key endpoints and authentication flows to help developers quickly implement Spotify features.
 
-Leveraging my experience in developer documentation and my perspective as an avid Spotify customer, I emphasize clarity, usability, and real-world use cases in the Spotify API Guide. Spotify’s robust feature set—including retrieving metadata, managing playlists, and accessing user profile data—makes it an excellent example for demonstrating how to document endpoints, complex authentication, and query parameters effectively. These capabilities enable developers to build music-rich applications that enhance user engagement and personalization.
+Leveraging my experience in developer documentation and my perspective as an avid Spotify customer, I emphasize clarity, usability, and real‑world use cases throughout this guide. Spotify’s robust feature set—including metadata retrieval, playlist management, and user profile access—provides an ideal example for demonstrating how to document complex authentication, endpoints, and query parameters effectively. These capabilities enable developers to build music‑rich applications that enhance user engagement and personalization.
 
 > _**Note:** This guide is based on a real API and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current functionality. For accurate and up-to-date information, refer to the official Spotify Web API documentation._
 
