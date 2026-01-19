@@ -54,6 +54,11 @@ The _OpenWeatherMap_ API is a weather data service that provides access to compr
 - Supports JSON by default, with optional XML and HTML formats.
 - Uses query parameters, standard HTTP response codes, and API key–based authentication.
 
+
+## Target audience
+
+This guide is intended for developers who want to integrate real-time, forecasted, or historical weather data into web, mobile, IoT, or backend applications using the OpenWeatherMap API. It assumes basic familiarity with HTTP requests, JSON, and API keys. Developers new to weather APIs can follow the step-by-step tutorial to get started quickly, while experienced developers can use the reference sections to implement specific products and query parameters.
+
 ---
 
 # Base URL
