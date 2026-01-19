@@ -1026,6 +1026,7 @@ https://api.spotify.com/v1/artists
 ```
 GET https://api.spotify.com/v1/artists
 
+
 Authorization: Bearer <access_token>
 
 ```
