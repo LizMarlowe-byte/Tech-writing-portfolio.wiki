@@ -2,7 +2,7 @@
 
 I created this guide for the [_Spotify Web API_](https://developer.spotify.com/documentation/web-api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Spotify_icon.png" alt= "Spotify icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a powerful REST API that enables developers to access Spotify’s music catalog and user data, to demonstrate my ability to write clear, developer-focused documentation that improves the official version. 
 
-Unlike the official Spotify documentation, this guide delivers essential conceptual information in an accessible format, including authentication flows, rate limits, HTTP status codes, and pagination. It features a step-by-step tutorial designed to help developers get up and running quickly. Additionally, curated endpoint details are organized by resource groups, making it easy to locate and implement the functionality you need.
+I designed and wrote this end‑to‑end developer guide to improve on the official docs by adding concise conceptual overviews (OAuth flows, app access modes, rate limiting), a copy‑pasteable quickstart, and a task‑based tutorial, followed by a curated reference with parameter tables and realistic examples. The structure reflects how developers onboard and build: get a token, try an endpoint, then consult tightly scoped reference sections. This sample demonstrates my strengths in API IA, accuracy, developer empathy, and editorial quality.
 
 I chose the Spotify Web API because it represents a widely used, real-world API that requires precise, task-oriented documentation for successful integration.
 
