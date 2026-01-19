@@ -862,7 +862,7 @@ curl --request GET \
 |`images.width`| Image width in pixels. | integer | Example: **300**|
 |`name`| Name of the album. | string | The value could be an empty string.|
 |`release_date`| Date the album was first released. | string | Example: **1981-12**|
-|`release_date_precision`| Precision with which the release date is known. | string | Valid values: **year**, **month**, **day**. Example: **year**|
+|`release_date_precision`| Precision with which the release date is known. | string | Valid values: **year**, **month**, **day**. Example: **month**|
 |`restrictions`| Included in the response when a content restriction is applied. | object| |
 |`restrictions.reason`| Reason for the restriction. | string | Albums can be restricted if the content is not available in a given market, or when the user's account is set to not play explicit content. Additional reasons might be added in the future. Valid values: **market**, **product**, **explicit** |
 |`type`| Object type. | string | Valid values: **album** |
@@ -1685,9 +1685,9 @@ Content-Type: application/json
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`uris`        |Array of Spotify URIs (tracks or episodes).|array|**Required**|URIs to add. Provide as a query parameter or in the request body. Max 100 items.|
+|`uris`        |Array of Spotify URIs (tracks or episodes).|array|_Required_ if used to replace items / _Optional_ if used to reorder items|When you replace items, `uris` is used. When you reorder items, `uris` is _not_ used; instead use range_start, insert_before, and range_length. Provide as a query parameter or in the request body. Max 100 items.|
 |`range_start` |Position of the first item to be reordered.     |integer|Optional  |Use to reorder items. |
-|`insert_before` |Position where the items should be inserted.     |integer|Optional  |To reorder the items to the end of the playlist, set `insert_before` to the position after the last item.|
+|`insert_before` |Position where the items should be inserted.     |integer|Optional |To reorder the items to the end of the playlist, set `insert_before` to the position after the last item.|
 |`range_length`        |Number of items to be reordered.    |integer|Optional  | Range of items to be reordered begins from the `range_start` position, and includes the `range_length` subsequent items. Example: To move the items at index 9-10 to the start of the playlist, set `range_start` to **9**, and `range_length` to **2**.|
 |`snapshot_id`         |Snapshot ID of the playlist against which you want to make the changes.|string |Optional|   |
 
