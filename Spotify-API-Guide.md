@@ -489,11 +489,13 @@ You can now request an _access token_, which is a string that contains the crede
    - Add an `Authorization` header using **HTTP Basic** with `base64(client_id:client_secret)`.
    - Set the body parameter: `grant_type=client_credentials`.
 
+
 ```bash
 curl -X POST "https://accounts.spotify.com/api/token" \
      -H "Content-Type: application/x-www-form-urlencoded" \
      -H "Authorization: Basic <base64(client_id:client_secret)>" \
      -d "grant_type=client_credentials"
+
 ``
 
 
@@ -514,8 +516,8 @@ To use the access token, you must include the `Authorization` header in your API
 
 For example: 
 
-```
-    -H "Authorization: Bearer BQDBKJ5eo5jxbtpWjVOj7ryS84khybFpP_lTqzV7uV-T_m0cTfwvdn5BnBSKPxKgEb11
+```bash
+-H "Authorization: Bearer <access_token>"
 
 ```
 ---
@@ -546,7 +548,7 @@ Use the Spotify Desktop App to get the **Spotify ID**:
 
 ## Step 2: Start the API request with the **Get Artist** endpoint
 
-Append the Spotify ID to the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/<Spotify ID>**).
+Append the Spotify ID to the **Get Artist** endpoint (**https://api.spotify.com/v1/artists/{artist_id}**).
 
 For example:
 
