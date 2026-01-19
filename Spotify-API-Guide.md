@@ -1680,11 +1680,11 @@ Content-Type: application/json
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|uris        |Array of strings.   |array | Optional |Use to replace items, as either a query parameter or in the body of the request.   |
-|range_start |Position of the first item to be reordered.     |integer|Optional  |Use to reorder items. |
-|insert_before |Position where the items should be inserted.     |integer|Optional  |To reorder the items to the end of the playlist, set `insert_before` to the position after the last item.|
-|range_length        |Number of items to be reordered.    |integer|Optional  | Range of items to be reordered begins from the `range_start` position, and includes the `range_length` subsequent items. Example: To move the items at index 9-10 to the start of the playlist, set `range_start` to **9**, and `range_length` to **2**.|
-|snapshot_id         |Snapshot ID of the playlist against which you want to make the changes.|string |Optional|   |
+|`uris`        |Array of Spotify URIs (tracks or episodes).|array|**Required**|URIs to add. Provide as a query parameter or in the request body. Max 100 items.|
+|`range_start` |Position of the first item to be reordered.     |integer|Optional  |Use to reorder items. |
+|`insert_before` |Position where the items should be inserted.     |integer|Optional  |To reorder the items to the end of the playlist, set `insert_before` to the position after the last item.|
+|`range_length`        |Number of items to be reordered.    |integer|Optional  | Range of items to be reordered begins from the `range_start` position, and includes the `range_length` subsequent items. Example: To move the items at index 9-10 to the start of the playlist, set `range_start` to **9**, and `range_length` to **2**.|
+|`snapshot_id`         |Snapshot ID of the playlist against which you want to make the changes.|string |Optional|   |
 
 ### Request example
 
@@ -1761,7 +1761,7 @@ Content-Type: application/json
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`uris`        |Array of strings.   |array | Optional |Use to replace items, as either a query parameter or in the body of the request.   |
+|`uris`        |Array of Spotify URIs (tracks or episodes).|array|**Required**|URIs to add. Provide as a query parameter or in the request body. Max 100 items.|
 |`position`    | Position to insert the items, a zero-based index.| integer |Optional | Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they appear in the uris array. For example: {"uris": ["spotify:track:4iV5W9uYEdYUVa79Axb7Rh","spotify:track:1301WleyT98MSxVHPZCA6M"], "position": 3}
 
 ### Request example
