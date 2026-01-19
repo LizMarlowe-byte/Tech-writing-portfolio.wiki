@@ -715,7 +715,7 @@ https://api.spotify.com/v1/albums/{id}
 ```
 GET https://api.spotify.com/v1/albums/{id}
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 ```
 
@@ -906,7 +906,7 @@ https://api.spotify.com/v1/me/albums
 
 PUT https://api.spotify.com/v1/me/albums
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 ```
 
@@ -962,7 +962,7 @@ https://api.spotify.com/v1/me/albums
 
 DELETE https://api.spotify.com/v1/me/albums
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 ```
 
@@ -1026,7 +1026,7 @@ https://api.spotify.com/v1/artists
 ```
 GET https://api.spotify.com/v1/artists
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 ```
 
@@ -1120,7 +1120,7 @@ https://api.spotify.com/v1/artists/{id}/top-tracks
 ```
 GET https://api.spotify.com/v1/artists/{id}/top-tracks
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 ```
 
@@ -1284,7 +1284,7 @@ https://api.spotify.com/v1/me/player/devices
 
 GET https://api.spotify.com/v1/me/player/devices
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 ```
 
@@ -1354,7 +1354,7 @@ https://api.spotify.com/v1/me/player/pause
 ```
 PUT https://api.spotify.com/v1/me/player/pause
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 ```
 ### Query parameters
@@ -1395,7 +1395,7 @@ https://api.spotify.com/v1/me/player/next
 ```
 POST https://api.spotify.com/v1/me/player/next
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 ```
 ### Query parameters
@@ -1447,7 +1447,7 @@ GET
 ```
 GET https://api.spotify.com/v1/playlists/{playlist_id}
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 ```
 
@@ -1657,7 +1657,7 @@ https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 ```
 PUT https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 Content-Type: application/json
 
@@ -1735,7 +1735,7 @@ https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 ```
 POST https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 Content-Type: application/json
 
@@ -1814,7 +1814,7 @@ https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 ```
 DELETE https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-Authorization: Bearer <Access Token>
+Authorization: Bearer <access_token>
 
 Content-Type: application/json
 
