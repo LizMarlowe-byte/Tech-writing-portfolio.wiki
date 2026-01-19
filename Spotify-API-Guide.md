@@ -1631,7 +1631,7 @@ curl --request GET \
 |`owner.type`            | Object type. | string | Valid values: **"user"** |
 |`owner.uri`             | Spotify URI for this user. | string |            |
 |`owner.display_name`    | Name displayed on the user's profile.| string | If not available, the value is **null**.
-|`public`                | Indicates whether the status of the playlist is public or private (if added to the user's profile). | boolean | Valid values: **true** (public playlist), **false** (private playlist), **null **(playlist status is not relevant).
+|`public`                | Indicates whether the playlist is public on the user's profile. | boolean | Values: **true** (public), **false** (private), **null** (not applicable).|
 |`snapshot_id`           | Version identifier for the current playlist. | string | Can be supplied in other requests to target a specific playlist version. 
 |`tracks`                | Tracks of the playlist.| object | |
 
