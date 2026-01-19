@@ -316,8 +316,10 @@ Note the following:
 Here’s how to request the second page of playlists and what the response looks like:
 
 ```
+
 curl "https://api.spotify.com/v1/me/playlists?offset=20&limit=20" \
      -H "Authorization: Bearer <access_token>"
+
 
 ```
 
@@ -344,7 +346,7 @@ curl "https://api.spotify.com/v1/me/playlists?offset=20&limit=20" \
 
 From the Spotify Developer Dashboard, set up your account. Then, create your first app, which provides you with a _Client ID_ and _Client Secret_. Finally, request an _access token_, which is a string that contains the credentials and permissions you need to access a given resource. 
 
-Every access token is valid for 1 hour. Include the `Authorization` header in your API requests, where the value is a valid access token using the format: `Bearer <Access Token>`.
+Every access token is valid for 1 hour. Include the `Authorization` header in your API requests using: `Bearer <access_token>`.
 
 **Topics**:
 
