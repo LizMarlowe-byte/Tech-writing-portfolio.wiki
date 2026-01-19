@@ -2,7 +2,7 @@
 
 I created this guide for the [_OpenWeatherMap API_](https://openweathermap.org/api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_icon.png" alt= "OpenWeatherMap icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a widely used weather data service, to demonstrate my ability to produce clear, developer-focused documentation that improves on the official version. 
 
-I wrote this guide to improve on the official documentation by adding clear conceptual explanations (hosts, authentication, rate limits, pagination), a practical onboarding tutorial, and a curated API reference organized by resource group. Weather APIs can be complex and fragmented, so this guide emphasizes accuracy, accessibility, and developer workflows—from retrieving coordinates to fetching forecasts and historical data. This sample demonstrates strengths in API information architecture, developer empathy, and high-quality reference documentation.
+To improve on the official documentation, I added clear conceptual explanations (hosts, authentication, rate limits, pagination), a practical onboarding tutorial, and a curated API reference organized by resource group. Weather APIs can be complex and fragmented, so this guide emphasizes accuracy, accessibility, and developer workflows—from retrieving coordinates to fetching forecasts and historical data. This sample demonstrates strengths in API information architecture, developer empathy, and high-quality reference documentation.
 
 I chose OpenWeatherMap because it represents a real-world API that developers frequently integrate into applications, requiring precise, task-oriented documentation for successful implementation.
 
