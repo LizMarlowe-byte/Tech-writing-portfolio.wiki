@@ -1264,7 +1264,7 @@ Endpoints related to performing playback actions on a specific device.
 
 ### Get available devices
 
-Retrieves information about a user's available Spotify Connect devices. Some device models are _not_ supported and will not be listed in the API response.
+Retrieves information about a user's available Spotify Connect devices. Availability can vary by device type and compatibility. Therefore, some devices might _not_ appear in the response.
 
 ### Method
 
