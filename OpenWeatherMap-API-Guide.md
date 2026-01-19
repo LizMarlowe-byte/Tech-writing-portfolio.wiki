@@ -1,6 +1,6 @@
 ## ℹ️ About this guide
 
-I created this guide for the [_OpenWeatherMap API_](https://openweathermap.org/api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_icon.png" alt= "OpenWeatherMap icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a widely used weather data service, to demonstrate my ability to write clear, developer-focused documentation that improves the official version. 
+I created this guide for the [_OpenWeatherMap API_](https://openweathermap.org/api) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/OpenWeather_icon.png" alt= "OpenWeatherMap icon" width="25" style="vertical-align:middle; margin-left:10px;" />, a widely used weather data service, to demonstrate my ability to produce clear, developer-focused documentation that improves on the official version. 
 
 I wrote this guide to improve on the official documentation by adding clear conceptual explanations (hosts, authentication, rate limits, pagination), a practical onboarding tutorial, and a curated API reference organized by resource group. Weather APIs can be complex and fragmented, so this guide emphasizes accuracy, accessibility, and developer workflows—from retrieving coordinates to fetching forecasts and historical data. This sample demonstrates strengths in API information architecture, developer empathy, and high-quality reference documentation.
 
@@ -17,7 +17,6 @@ To achieve this, I focused on the following:
 With extensive experience in developer documentation and a passion for weather forecasting, I emphasize clarity, usability, and real-world use cases in the OpenWeatherMap API Guide. Its robust feature set—such as retrieving current conditions, forecasts, and historical data—provides an ideal example for illustrating best practices in documenting endpoints, authentication, and query parameters. These capabilities empower developers to create weather-aware applications that improve functionality and user engagement.
 
 > _**Note:** This guide is based on a real API and was created exclusively for portfolio purposes. Some content has been modified to showcase technical writing best practices and might not represent the API's current functionality. For accurate and up-to-date information, refer to the official OpenWeatherMap API documentation._
-
 
 ***
 
