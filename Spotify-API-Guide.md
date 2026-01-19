@@ -1655,7 +1655,7 @@ PUT https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
 Authorization: Bearer <Access Token>
 
-Content Type: application/json
+Content-Type: application/json
 
 {
 
@@ -1733,7 +1733,7 @@ POST https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
 Authorization: Bearer <Access Token>
 
-Content Type: application/json
+Content-Type: application/json
 
 {
 
@@ -1812,7 +1812,7 @@ DELETE https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
 Authorization: Bearer <Access Token>
 
-Content Type: application/json
+Content-Type: application/json
 
 {
 
