@@ -1039,7 +1039,7 @@ Authorization: Bearer <access_token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`ids`          |Comma-separated list of Spotify artist IDs.|string|required |Maximum number of IDs: 50. Example: `ids`= **2CIMQHirSU0MQqyYHq0eOx,57dN52uHvrHOxijzpIgu3E,1vCWHaC5f2uS3yhpwWbIA6**|
+|`ids`          |Comma-separated list of Spotify artist IDs.|string|required |Maximum number of IDs: 50. <br>Example: `ids`= **2CIMQHirSU0MQqyYHq0eOx,57dN52uHvrHOxijzpIgu3E,1vCWHaC5f2uS3yhpwWbIA6**|
 
 
 ### Request example
@@ -1098,7 +1098,7 @@ curl --request GET \
 |`artists.followers`             |Information about the followers of the artist.  | object  |    |
 |`artists.followers.href`        |Currently not supported in the Web API.         |string |This parameter is always set to **null**.
 |`artists.followers.total`       |Total number of followers.                      |integer  |
-|`artists.genres`                |List of the genres with which the artist is associated. | array of strings | If not yet classified, the array is empty. Example: **["Prog rock","Grunge"]** |
+|`artists.genres`                |List of the genres with which the artist is associated. | array of strings | If not yet classified, the array is empty. <br>Example: **["Prog rock","Grunge"]** |
 |`artists.href`                  |Link to the Web API endpoint that provides full details of the artist. | string |     |
 |`artists.id`                    |Spotify ID for the artist. | string|      |
 |`artists.images`                |Images of the artist in various sizes, widest first. | array of image objects |       |
@@ -1135,8 +1135,8 @@ Authorization: Bearer <access_token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`id`            |Spotify ID of the artist.    |string|required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an artist. To get the Spotify ID of an artist, from the Spotify Desktop Client, right-click on the artist name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
-|`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client. Example: `market`= **ES**|
+|`id`            |Spotify ID of the artist.    |string|required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for an artist. <br>To get the Spotify ID of an artist, from the Spotify Desktop Client, right-click on the artist name. <br>For example: **6rqhFgbbKwnb9MLmUQDhG6**|
+|`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|optional |Note:<ul><li>If a country code is specified, only content that is available in that market will be returned.</li><li> If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter.</li><li> If neither market or user country are provided, the content is considered unavailable for the client.</li></ul> <br>Example: `market`= **ES**|
 
 ### Request example
 
