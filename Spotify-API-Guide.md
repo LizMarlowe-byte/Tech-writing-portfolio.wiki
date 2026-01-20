@@ -168,9 +168,9 @@ When you first create an app from the Spotify Developer Dashboard, the default q
 
 Complete the [getting started](#getting-started) tasks: 
 
-1. [Set up your account](#set-up-your-account)
+- [Set up your account](#set-up-your-account)
 
-2. [Create an app](#create-an-app)
+- [Create an app](#create-an-app)
 
 **Procedure**:
 
