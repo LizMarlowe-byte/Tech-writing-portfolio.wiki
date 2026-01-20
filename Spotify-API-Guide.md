@@ -1855,7 +1855,7 @@ Content-Type: application/json
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`tracks`        |Array of objects containing Spotify URIs of the tracks or episodes to remove.   |array | required |A maximum of 100 objects can be sent at once. Example: { `tracks`: [{ "uri": **"spotify:track:4iV5W9uYEdYUVa79Axb7Rh"** },{ `uri`: **"spotify:track:1301WleyT98MSxVHPZCA6M"** }] }.   |
+|`tracks`        |Array of objects containing Spotify URIs of the tracks or episodes to remove.   |array | required |A maximum of 100 objects can be sent at once. Example: { `tracks`: [{ `uri`: **"spotify:track:4iV5W9uYEdYUVa79Axb7Rh"** },{ `uri`: **"spotify:track:1301WleyT98MSxVHPZCA6M"** }] }.   |
 |`tracks.uri`    | Spotify URI.| string |required|    |
 |`snapshot_id`   | Snapshot ID of the playlist against which you want to make the changes. The API validates that the specified items exist in the specified positions, and then makes the updates, even if more recent updates have been made to the playlist.|string|required|     |
 
