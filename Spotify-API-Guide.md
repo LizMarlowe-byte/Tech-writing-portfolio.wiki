@@ -1387,7 +1387,9 @@ If successful (**204** status code), playback on the device is paused.
 
 ### Skip to next
 
-Skips to the next track in the user's queue. This API only works for users who have Spotify Premium. The order of execution is not guaranteed when you use this API with other Player API endpoints.
+Skips to the next track in the user's queue. 
+
+> _**Note:** This API only works for users who have Spotify Premium. The order of execution is _not_ guaranteed when you use this API with other Player API endpoints.
 
 ### Method
 
