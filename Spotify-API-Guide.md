@@ -352,7 +352,7 @@ curl "https://api.spotify.com/v1/me/playlists?offset=20&limit=20" \
 
 # Getting started
 
-From the Spotify Developer Dashboard, set up your account. Then, create your first app, which provides you with a _Client ID_ and _Client Secret_. Finally, request an _access token_, which is a string that contains the credentials and permissions you need to access a given resource. 
+From the Spotify Developer Dashboard, set up your account. Then, create your first app, which provides you with a _client ID_ and _client secret_. Finally, request an _access token_, which is a string that contains the credentials and permissions you need to access a given resource. 
 
 Every access token is valid for 1 hour. Include the `Authorization` header in your API requests using: `Bearer <access_token>`.
 
@@ -398,7 +398,7 @@ Set up your Spotify Web API account on the Spotify Developer Dashboard.
 
 After you set up your account, you can create your first app on the Spotify Developer Dashboard. 
 
-An app provides the _Client ID_ and _Client Secret_ you need to request an access token, which is used to access any resource (such as artists, albums, or tracks) or user data (for example, your profile or playlists).
+An app provides the _client ID_ and _client secret_ you need to request an access token, which is used to access any resource (such as artists, albums, or tracks) or user data (for example, your profile or playlists).
 
 **Before you begin**
 
