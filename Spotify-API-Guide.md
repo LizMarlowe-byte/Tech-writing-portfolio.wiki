@@ -976,13 +976,13 @@ Authorization: Bearer <access_token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`ids`            |Comma-separated list of the Spotify IDs for albums.|string|required |Maximum number of IDs: 20. Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
+|`ids`            |Comma-separated list of the Spotify IDs for albums.|string|required |Maximum number of IDs: 20. <br>Example:`ids`= **382ObEPsp2rxGrnsizN5TX,1A2GTWGtFfWp7KSQTwWOyo,2noRn2Aes5aoNVsU6iWThc** |
 
 ### DELETE body
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`ids`            |JSON array of Spotify IDs. |array of strings| optional  |A maximum of 50 items can be specified in one request. Example: "4iV5W9uYEdYUVa79Axb7Rh", "1301WleyT98MSxVHPZCA6M". If the `ids` parameter is present in the query string, any IDs listed here in the body are ignored. |
+|`ids`            |JSON array of Spotify IDs. |array of strings| optional  |A maximum of 50 items can be specified in one request. <br>Example: "**4iV5W9uYEdYUVa79Axb7Rh**", "**1301WleyT98MSxVHPZCA6M**". <br>If the `ids` parameter is present in the query string, any IDs listed in the body are ignored. |
 
 
 ### Request example
