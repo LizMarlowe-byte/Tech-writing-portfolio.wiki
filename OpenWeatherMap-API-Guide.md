@@ -1072,10 +1072,10 @@ https://history.openweathermap.org/data/2.5/history/city?lat={lat}&lon={lon}&app
 |:--------------|:----------------------------------------------------------------------------------------|:-----|:-------|--------------------------| 
 |`lat`          |Latitude coordinate of the location. |number|required|
 |`lon`          |Longitude coordinate of the location.|number|required| 
-|`type`         |Type of historical data you want to retrieve.                                            |string| required| The value for this parameter should be: `hour`.|                                                                                
+|`type`         |Type of historical data you want to retrieve.                                            |string| required| The value for this parameter should be: **hour**.|                                                                                
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|
-|`start`        |Start timestamp (Unix, UTC).                                   |integer|optional|Example: `1369728000`.|
-|`end`          |End timestamp (Unix, UTC).                                     |integer|optional|Example: `1369789200`.|
+|`start`        |Start timestamp (Unix, UTC).                                   |integer|optional|Example: **1369728000**.|
+|`end`          |End timestamp (Unix, UTC).                                     |integer|optional|Example: **1369789200**.|
 |`cnt`          |Number of timestamps to return (**one per hour**).             |integer|optional|Can be used instead of `end`.|
 
 
