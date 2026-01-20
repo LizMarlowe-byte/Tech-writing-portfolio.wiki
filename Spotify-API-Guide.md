@@ -1693,7 +1693,7 @@ Content-Type: application/json
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`uris`        |Array of Spotify URIs (tracks or episodes).|array|Note:<ul><li>_required_ if used to replace items</li><li>_optional_ if used to reorder items</li></ul>|Note:<ul><li>When you replace items, `uris` is used.</li><li> When you reorder items, `uris` is _not_ used. Instead, use range_start, insert_before, and range_length.</li><li> Provide as a query parameter or in the request body.</li></ul> Max 100 items.|
+|`uris`        |Array of Spotify URIs (tracks or episodes).|array|Max 100 items. Note:<ul><li>_required_ if used to replace items</li><li>_optional_ if used to reorder items</li></ul>|Note:<ul><li>When you replace items, `uris` is used.</li><li> When you reorder items, `uris` is _not_ used. Instead, use `range_start`, `insert_before`, and `range_length`.</li><li> Provide as a query parameter or in the request body.</li></ul> |
 |`range_start` |Position of the first item to be reordered.     |integer|optional  |Use to reorder items. |
 |`insert_before` |Position where the items should be inserted.     |integer|optional |To reorder the items to the end of the playlist, set `insert_before` to the position after the last item.|
 |`range_length`        |Number of items to be reordered.    |integer|optional  | Range of items to be reordered begins from the `range_start` position, and includes the `range_length` subsequent items. <br>Example: To move the items at index 9-10 to the start of the playlist, set `range_start` to **9**, and `range_length` to **2**.|
