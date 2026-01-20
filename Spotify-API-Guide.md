@@ -652,7 +652,7 @@ The following table summarizes the resource groups and their associated endpoint
 |:--------------|:----------|:--------|:----------|
 |[Albums](#albums-) 🎵 |Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get album](#get-album)**|Retrieves Spotify catalog information for a single album.|
 |         |            |**[Save albums for current user](#save-albums-for-current-user)**|Saves one or more albums to the current user's music library.|
-|         |            |**[Remove users' saved albums](#remove-users-saved-albums)**|Removes one or more albums from the current user's music library.|
+|         |            |**[Remove a user's saved albums](#remove-a-users-saved-albums)**|Removes one or more albums from the current user's music library.|
 |[Artists](#artists-) 👤 |Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get several artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
 |         |            |**[Get artist's top tracks](#get-artists-top-tracks)**| Retrieves Spotify catalog information about an artist's top tracks by country.|
 |[Player](#player) ▶️|Endpoints related to performing playback actions on a specific device.|**[Get available devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
@@ -950,7 +950,7 @@ curl --request PUT \
 If successful (**200** status code), the album is saved.
 
 
-### Remove users' saved albums
+### Remove a user's saved albums
 
 Removes one or more albums from the current user's music library.
 
