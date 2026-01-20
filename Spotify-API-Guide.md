@@ -671,7 +671,7 @@ The following headers are commonly used:
 |Header Name    |Description|Required|Notes|
 |:--------------|:----------|:-------|:-----|
 |`Authorization`|Sends the access token to the API.|required |Value is: **Bearer <access_token>**|
-|`Content-Type` |Media type of the request body.| conditional |Note: <ul><li>Use **application/json** for JSON request bodies (e.g., POST/PUT with a body).</li><li> Use **application/x-www-form-urlencoded** for token requests.</li><li>Omit when there is no body (e.g., simple GET).</li></ul>|
+|`Content-Type` |Media type of the request body.| conditional |Note: <ul><li>Use **application/json** for JSON request bodies (such as POST/PUT with a body).</li><li> Use **application/x-www-form-urlencoded** for token requests.</li><li>Omit when there is no body (such as a simple GET).</li></ul>|
 
 
 ### Error responses
