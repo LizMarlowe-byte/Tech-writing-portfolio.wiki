@@ -202,7 +202,11 @@ To apply for this mode, your business or organization first needs to be an appro
 
 **Before you begin**
 
-- Complete the [getting started](#getting-started) tasks: [set up your account](#set-up-your-account) and [create an app](#create-an-app).
+- Complete the [getting started](#getting-started) tasks: 
+
+  - [Set up your account](#set-up-your-account)
+
+  - [Create an app](#create-an-app)
 
 - Verify that your organization or business:
 
