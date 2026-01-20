@@ -301,7 +301,7 @@ From your [account page](https://home.openweathermap.org/api_keys), copy your AP
 
 ## Step 2: Get geographic coordinates of a location
 
-Many OpenWeather endpoints accept **city names (`q`)**, ZIP/postal codes, or **coordinates**. Some products (e.g., **One Call API 3.0**) **require** coordinates. In practice, using the **Geocoding API** to resolve to `lat`/`lon` is the most reliable way to target the correct location, especially for ambiguous city names.
+Many OpenWeather endpoints accept city names (`q`), ZIP/postal codes, or coordinates. Some products (such as **One Call API 3.0**) require coordinates. In practice, using the Geocoding API to resolve to `lat`/`lon` is the most reliable way to target the correct location, especially for ambiguous city names.
 
 Since most people do not know the geographic coordinates of locations by memory, there is an API request that allows you to retrieve this data for any location. To limit the number of locations with the same name returned in the API response, use the `limit` parameter.
 
