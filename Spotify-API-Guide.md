@@ -1774,8 +1774,8 @@ Content-Type: application/json
 
 |Element        |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`uris`        |Array of Spotify URIs (tracks or episodes).|array|required|URIs to add. Provide as a query parameter or in the request body. Max 100 items.|
-|`position`    | Position to insert the items, a zero-based index.| integer |optional | Example: To insert the items in the first position, enter: `position`=0. To insert items in the third position, enter: `position`=3. If omitted, the items are appended to the playlist. Items are added in the order in which they appear in the uris array. For example: {"uris": ["spotify:track:4iV5W9uYEdYUVa79Axb7Rh","spotify:track:1301WleyT98MSxVHPZCA6M"], "position": 3}
+|`uris`        |Array of Spotify URIs (tracks or episodes).|array|required|Provide as a query parameter or in the request body. Max 100 items.|
+|`position`    | Position to which to insert the items, based on a zero-based index.| integer |optional |Note:<ul><li>To insert items in the first position, enter: `position`=0.</li><li> To insert items in the third position, enter: `position`=3.</li><li> If omitted, items are appended to the playlist.</li><li> Items are added in the order in which they appear in the uris array. For example: {"uris": ["spotify:track:4iV5W9uYEdYUVa79Axb7Rh","spotify:track:1301WleyT98MSxVHPZCA6M"], "position": 3}</li></ul>
 
 ### Request example
 
