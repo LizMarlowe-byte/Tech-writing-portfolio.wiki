@@ -60,7 +60,7 @@ The _Spotify Web API_ is a RESTful API with different endpoints that return JSON
 - Supports standard HTTP methods: GET, POST, PUT, DELETE (204 responses when applicable).
 - Exchanges data in UTF‑8 encoded JSON. Responses contain metadata for artists, tracks, playlists, playback state, etc.
 - Uses JSON exclusively; XML/HTML not natively supported.
-- For authentication and authorization, utilizes OAuth 2.0 with multiple flows, and requires the `Bearer` header with an access token.
+- Utilizes OAuth 2.0 with multiple flows for authentication and authorization, and requires the `Bearer` header with an access token.
 
 ## Target audience
 
