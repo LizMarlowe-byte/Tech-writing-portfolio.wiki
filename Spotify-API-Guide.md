@@ -854,14 +854,14 @@ curl --request GET \
 ### Response elements
 
 |Element        |Description                |Type    |Notes|
-|:--------------|:--------------------------|:-------|-----| 
+|:--------------|:--------------------------|:-------|:-----| 
 |`album_type`   |Type of the album.         |string  |Valid values: **album**, **single**, **compilation**. Example: **compilation**|
 |`total_tracks` |Number of tracks in the album. |integer |Example: **9**|
 |`available_markets` |Markets in which the album is available: [ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2).| array of strings  |An album is considered available in a market when at least 1 of its tracks is available in that market.|
 |`external_urls`  |`external_urls` object.|object|Known external URLs for the album.    |
-|`external_urls.spotify`| Spotify URL for the object.| string |Example: http://open.spotify.com/track/6rqhFgbbKwnb9MLmUQDhG6
-|`href`|Link to the Web API endpoint, providing full details of the album.| string |
-|`id`| Spotify ID of the album.| string | Example: **2up3OPMp9Tb4dAKM2erWXQ**|
+|`external_urls.spotify`| Spotify URL for the object.| string |Example: http://open.spotify.com/track/6rqhFgbbKwnb9MLmUQDhG6|
+|`href`|Link to the Web API endpoint, providing full details of the album.| string |      |
+|`id`| Spotify ID of the album.| string | Example: **2up3OPMp9Tb4dAKM2erWXQ**|        
 |`images`|Array of `images` objects. | array of objects |Cover art for the album in various sizes, widest first.   |
 |`images.url`| Source URL of the image. |string| Example: **https://i.scdn.co/image/ab67616d00001e02ff9ca10b55ce82ae553c8228**|
 |`images.height`| Image height in pixels. |integer | Example: **300**|
