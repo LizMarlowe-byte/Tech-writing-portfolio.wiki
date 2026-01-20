@@ -176,10 +176,6 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 
 ## Example: JSON error response (400)
 
-For portfolio clarity, this guide uses normalized error terminology in tables. 
-
-However, OpenWeatherMap errors actually look like:
-
 ```json
 
 {"cod": "400", "message": "bad query"}
