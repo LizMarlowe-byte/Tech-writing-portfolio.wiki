@@ -1686,8 +1686,8 @@ Content-Type: application/json
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`playlist_id`            |Spotify ID of the playlist.    |string|required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: **3cEYpjA9oz9GiPac4AsH4n**|
-|`uris`         | Comma-separated list of Spotify URIs to update, which can be track or episode URIs.|string| optional | Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. A maximum of 100 items can be updated in one request.|
+|`playlist_id`            |Spotify ID of the playlist.    |string|required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. <br>To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. <br>For example: **3cEYpjA9oz9GiPac4AsH4n**|
+|`uris`         | Comma-separated list of Spotify URIs to update, which can be track or episode URIs.|string| optional | Examples: `uris`= **spotify:track:4iV5W9uYEdYUVa79Axb7Rh**,**spotify:track:1301WleyT98MSxVHPZCA6M**,**spotify:episode:512ojhOuo1ktJprKbVcKyQ**. <br>A maximum of 100 items can be updated in one request.|
 
 ### PUT body
 
