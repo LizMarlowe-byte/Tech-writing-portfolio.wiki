@@ -56,7 +56,7 @@ The _Spotify Web API_ is a RESTful API with different endpoints that return JSON
 
 ## Technical details
 
-- Resource-oriented endpoints under **https://api.spotify.com**, such as /albums, /artists, /tracks, and /playlists.
+- Supports resource-oriented endpoints under **https://api.spotify.com**, such as /albums, /artists, /tracks, and /playlists.
 - Supports standard HTTP methods: GET, POST, PUT, DELETE (204 responses when applicable).
 - Exchanges data in UTF‑8 encoded JSON. Responses contain metadata for artists, tracks, playlists, playback state, etc.
 - Uses JSON exclusively; XML/HTML not natively supported.
