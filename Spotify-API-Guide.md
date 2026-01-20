@@ -1464,8 +1464,8 @@ Authorization: Bearer <access_token>
 
 |Parameter      |Description|Type  |Required|Notes|
 |:--------------|:----------|:-----|:-------|-----| 
-|`playlist_id`            |Spotify ID of the playlist.    |string|required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist. To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. For example: 6rqhFgbbKwnb9MLmUQDhG6|
-|`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|optional |If a country code is specified, only content that is available in that market will be returned. If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter. If neither market or user country are provided, the content is considered unavailable for the client.|
+|`playlist_id`            |Spotify ID of the playlist.    |string|required |The Spotify ID is the base-62 identifier found at the end of the Spotify URI for a playlist.<br> To get the Spotify ID of a playlist, from the Spotify Desktop Client, right-click on the playlist name. <br>For example: **6rqhFgbbKwnb9MLmUQDhG6**|
+|`market`        |[ISO 3166-1 alpha-2 country code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)|string|optional |Note:<ul><li>If a country code is specified, only content that is available in that market will be returned.</li><li> If a valid user access token is specified in the request header, the country associated with the user account will take priority over this parameter.</li><li> If neither market or user country are provided, the content is considered unavailable for the client.</li></ul>|
 
 
 ### Request example
