@@ -1003,7 +1003,7 @@ curl --request DELETE \
 
 ### Response example
 
-If successful (**200** status code), albums have been removed from the library.
+If successful (**200** status code), the specified albums have been removed from the library.
 
 
 ## Artists 👤
