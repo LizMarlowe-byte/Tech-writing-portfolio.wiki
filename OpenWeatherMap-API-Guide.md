@@ -1591,7 +1591,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains fore
 
 > **Note:** All bulk files are available in both JSON and CSV formats. Filenames in the above table are relevant for JSON format. To download files in CSV format, change **json** to **csv** in the filename. For example, the **JSON** filename is **hourly1h_14.json.gz**, and the **CSV** filename for the same data is **hourly1h_14.csv.gz**.
 
-3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, by the table in step #1. 
+3. To download updated weather data, repeat steps #1-2 at the times indicated in the column, **Updated by UTC Time**, in the table in step #1. 
    Weather data is updated in these files on a regular basis.
 
 ### Get 7-day archived weather data in bulk
