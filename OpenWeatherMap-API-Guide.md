@@ -1368,8 +1368,8 @@ https://history.openweathermap.org/data/2.5/history/accumulated_temperature?lat=
 |`lat`          |Latitude coordinate of the location. |number|required|    |
 |`lon`          |Longitude coordinate of the location.|number|required|    |                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
-|`start`        |Start date from which you want to retrieve data.                                                  |string|required|Date is in Unix, UTC. For example: 1586445367.        |        |
-|`end`          |End date until which you want to retrieve data.                                                    |string|required|Date is in Unix, UTC. For example: 1589445367.        |
+|`start`        |Start date from which you want to retrieve data.                                                  |string|required|Date is in Unix, UTC. For example: **1586445367**.        |        |
+|`end`          |End date until which you want to retrieve data.                                                    |string|required|Date is in Unix, UTC. For example: **1589445367**.        |
 |`threshold`    |Minimum temperature by which to retrieve accumulated temperature data.            |number|optional| All values smaller than the set value for `threshold` are _not_ included in the accumulated temperature data.       |
 
 ### Request example
@@ -1428,8 +1428,8 @@ https://history.openweathermap.org/data/2.5/history/accumulated_precipitation?la
 |`lat`          |Latitude coordinate of the location. |number|required|    |
 |`lon`          |Longitude coordinate of the location.|number|required|    |                                                                             
 |`appid`        |Your unique API key, which you can access on your account page.                          |string|required|        |
-|`start`        |Start date from which you want to retrieve data.                                         |string|required|Date is in Unix, UTC. For example: 1586445367.        |        
-|`end`          |End date until which you want to retrieve data.                                          |string|required|Date is in Unix, UTC. For example: 1589445367.        
+|`start`        |Start date from which you want to retrieve data.                                         |string|required|Date is in Unix, UTC. For example: **1586445367**.        |        
+|`end`          |End date until which you want to retrieve data.                                          |string|required|Date is in Unix, UTC. For example: **1589445367**.        
 
 ### Request example
 
