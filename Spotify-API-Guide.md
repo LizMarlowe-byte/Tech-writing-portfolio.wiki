@@ -97,7 +97,7 @@ Spotify implements the [OAuth2](https://datatracker.ietf.org/doc/html/rfc6749) s
 
 |Seq.#  |Source  |Target     |Description|
 |:-------|:-------|:----------|-----------|
-|1       |User    |Client     |The Spotify user grants consent for requested scopes. (Note: The client ID and client secret are obtained by the developer when creating the app, and _not_ provided by the user.)|
+|1       |User    |Client     |The Spotify user grants consent for requested scopes. <br>Note: The client ID and client secret are obtained by the developer when creating the app, and _not_ provided by the user.|
 |2       |Client  |Spotify Server |To access the protected resources, the client first sends their credentials to the server.|
 |3       |Spotify Server| Client     |The Spotify Server authenticates the client, and sends the client an access token.|
 |4       |Client |Spotify Server| The client uses the access token to send a request to access specific resources on behalf of the user or application.|
