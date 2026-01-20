@@ -1132,7 +1132,7 @@ https://history.openweathermap.org/data/2.5/history/city?lat=41.85&lon=-87.65&ap
 |:--------------|:---------------------------------------------------------------------------------------- |:-------|------| 
 |`cnt`        |Number of timestamps returned in the API response.                                          |integer| For example, if `cnt`= 24, 24 timestamps, or historical hourly data for 24 hours (1 day), are returned in the response.                  |
 |`list`    |Top‑level `list` key whose value is an array of hourly records.                                 |array|      |
-|`dt`    |Time of historical data, **Unix, UTC**.                                                 |integer| |Values are in UTC time zone.|
+|`dt`    |Time of historical data.                                                    |integer|Values are in Unix, UTC.|
 |`main`| Top‑level `main` key whose value is an object containing temperature/pressure/humidity data.      |object|         |
 |`main.temp`| Temperature of the location for the specified timestamp.                                      |number|Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
 |`main.feels_like`| Temperature of the location for the specified timestamp. This temperature parameter accounts for the human perception of weather.                       |number| Unit default value: **Kelvin**, Metric: **Celsius**, Imperial: **Fahrenheit** |
