@@ -1472,7 +1472,7 @@ Endpoints related to retrieving and downloading up-to-date current, forecasted, 
 
 ### Get current weather data in bulk
 
-Retrieves and download updated current weather data for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
+Retrieves and downloads updated current weather data for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
 
 ### Method
 
@@ -1534,7 +1534,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains curr
 
 ### Get forecasted weather data in bulk
 
-Retrieves and download up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
+Retrieves and downloads up-to-date forecasted weather data for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
 
 ### Method
 
@@ -1596,7 +1596,7 @@ where **{BULK_FILE_NAME}** is one of the following five files that contains fore
 
 ### Get 7-day archived weather data in bulk
 
-Retrieves and download updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
+Retrieves and downloads updated 7-day archived weather data (current and forecasted) for numerous cities and zip codes in Europe, England, and the United States in JSON or CSV file formats. 
 
 ### Method
 
