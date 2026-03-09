@@ -4,21 +4,26 @@ Demonstrate end‑to‑end docs‑as‑code practices across multiple static sit
 
 # At-a-Glance
 
-* **What I built**: Four separate documentation sites using MkDocs, Docusaurus, Hugo, and Jekyll.
-* **Automation**: GitHub Actions for CI (build/validate), CD (deploy to Pages), and quality gates (markdown lint, spelling, link check).
+* **What I built**: Four separate documentation sites using MkDocs, Docusaurus, Hugo, and Jekyll:
+   * **MkDocs** → <https://lizmarlowe-byte.github.io/docs-as-code-portfolio-mkdocs/>
+   * **Docusaurus** → <https://lizmarlowe-byte.github.io/docs-as-code-portfolio-docusaurus/>
+   * **Jekyll** → <https://lizmarlowe-byte.github.io/docs-as-code-portfolio-jekyll/>
+   * **Hugo** → <https://lizmarlowe-byte.github.io/docs-as-code-portfolio-hugo/>
+* **Automation**: 
+  * GitHub Actions for CI (build/validate)
+  * CD (deploy to Pages)
+  * Quality gates (markdown lint, spelling, link check).
 * **Outcome**: Fully automated pipelines per repo (green builds and deployments), plus a portfolio site that ties the work together.
 
-# Live Sites
 
-* **MkDocs** → <https://lizmarlowe-byte.github.io/docs-as-code-portfolio-mkdocs/>
-* **Docusaurus** → <https://lizmarlowe-byte.github.io/docs-as-code-portfolio-docusaurus/>
-* **Jekyll** → <https://lizmarlowe-byte.github.io/docs-as-code-portfolio-jekyll/>
-* **Hugo** → <https://lizmarlowe-byte.github.io/docs-as-code-portfolio-hugo/>
+
 
 
 **Main portfolio site**: <https://lizmarlowe-byte.github.io/Tech-writing-portfolio/><br>
 **Portfolio repository**: <https://github.com/LizMarlowe-byte/Tech-writing-portfolio>
 
-# What Docs-as-Code?
+# Why Docs-as-Code?
 
 # Architecture (End-to-End)
+
+Repos & Pipelines
