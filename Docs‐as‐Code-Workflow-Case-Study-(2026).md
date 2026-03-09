@@ -1,6 +1,6 @@
 # Purpose
 
-Demonstrate end‑to‑end docs‑as‑code practices across multiple static site generators (SSGs), with automated CI, CD to GitHub Pages, and docs quality checks—showing how I work like a developer‑adjacent technical writer.
+Learn and implement end‑to‑end docs‑as‑code practices across multiple static site generators (SSGs), with automated CI, CD to GitHub Pages, and docs quality checks.
 
 # At-a-Glance
 
@@ -13,11 +13,7 @@ Demonstrate end‑to‑end docs‑as‑code practices across multiple static sit
   * GitHub Actions for CI (build/validate)
   * CD (deploy to Pages)
   * Quality gates (markdown lint, spelling, link check).
-* **Outcome**: Fully automated pipelines per repo (green builds and deployments), plus a portfolio site that ties the work together.
-
-
-
-
+* **Outcome**: Fully automated pipelines per repo (green builds and deployments)
 
 **Main portfolio site**: <https://lizmarlowe-byte.github.io/Tech-writing-portfolio/><br>
 **Portfolio repository**: <https://github.com/LizMarlowe-byte/Tech-writing-portfolio>
@@ -26,4 +22,4 @@ Demonstrate end‑to‑end docs‑as‑code practices across multiple static sit
 
 # Architecture (End-to-End)
 
-Repos & Pipelines
+# Repos & Pipelines
