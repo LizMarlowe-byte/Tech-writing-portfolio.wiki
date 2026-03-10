@@ -19,7 +19,11 @@ By treating docs as code, you open up possibilities for automation, continuous i
 
 ## Developer and writer collaboration
 
-When you treat docs as code, you bring developers and writers closer together. You dissolve any real or imagined boundaries between the two roles. In a software world where Agile is often the way product teams produce software, the docs _must_ be included in the definition of done. To get to that definition, it makes sense to use the same tools and workflows to develop and build both the documentation and the code.
+When you treat docs as code, you bring developers and writers closer together. You dissolve any real or imagined boundaries between the two roles. 
+
+In a software world where Agile is often the way product teams produce software, the docs _must_ be included in the definition of done. To get to that definition, it makes sense to use the same tools and workflows to develop and build both the documentation and the code.
+
+GitHub and similar code systems avoid _documentation ghettos_ because writers use the same tools that developers use. By adopting software techniques, such as continuous integration, automated testing, and incremental improvement for docs, you get docs that are on par with the code itself. In addition, you gain respect from those who value technical accuracy above all else, such as app developers who consume your API docs. Keeping docs and code together also saves time and keeps context-switching to a minimum.
 
 ## Docs-as-code framework
 
