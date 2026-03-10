@@ -1,6 +1,23 @@
 # Purpose
 
-Learn and implement end‑to‑end docs‑as‑code practices across multiple static site generators (SSGs), with automated CI, CD to GitHub Pages, and docs quality checks.
+Learn the docs-as-code methodology, and implement end‑to‑end docs‑as‑code practices, including creating original technical content using Markdown, implement multiple static site generators (SSGs) to generate doc sites, and develop CI and CD pipelines. Additionally, generate PRs for documentation contributions to simulate the doc contribution process involved in a docs-as-code approach.
+
+# Why Docs-as-Code?
+
+The main concept behind the docs-as-code methodology is that writing parallels coding. To treat docs as code, you use developer tools and workflows. Contributors create and review source content in a Git-based repository, automatically run tests and build artifacts, and publish the artifacts without little to no human intervention.
+
+Collaborative docs-as-code processes and tools work for both open source and enterprise docs. When you treat docs as code, you bring developers and writers closer together. You dissolve any real or imagined boundaries between the two roles. In a software world where Agile is often the way product teams produce software, the docs _must_ be included in the definition of done. To get to that definition, it makes sense to use the same tools and workflows to develop and build both the documentation and the code.
+
+By treating docs as code, you open up possibilities for automation, continuous integration, deployment to web servers, and around-the-clock updated documentation support.
+
+In a docs-as-code framework:
+
+* Doc source files are stored in a version control system (such as GitHub).
+* Docs are written in a language such as Markdown and created and edited using a standard, free or inexpensive editing tool.
+* Doc artifacts are bulit automatically.
+* Automated tests (such as linters) run on the docs, checking and fixing broken links, spelling, style issues, etc.
+* A trusted set of reviewers reviews the docs.
+* Docs are published automatically with little to no human intervention.
 
 # At-a-Glance
 
@@ -18,7 +35,7 @@ Learn and implement end‑to‑end docs‑as‑code practices across multiple st
 **Main portfolio site**: <https://lizmarlowe-byte.github.io/Tech-writing-portfolio/><br>
 **Portfolio repository**: <https://github.com/LizMarlowe-byte/Tech-writing-portfolio>
 
-# Why Docs-as-Code?
+
 
 # Architecture (End-to-End)
 
