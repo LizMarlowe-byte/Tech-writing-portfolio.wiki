@@ -36,6 +36,8 @@ In a docs-as-code framework:
 * A trusted set of reviewers reviews the docs.
 * Docs are published automatically with little to no human intervention.
 
+## Docs-as-code goals
+
 # At-a-Glance
 
 * **What I built**: Four separate documentation sites using MkDocs, Docusaurus, Hugo, and Jekyll:
