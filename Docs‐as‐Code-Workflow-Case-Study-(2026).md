@@ -11,7 +11,9 @@ This includes:
 
 # Why Docs-as-Code?
 
-The main concept behind the docs-as-code methodology is that _writing parallels coding_. To treat docs as code, you use developer tools and workflows. Contributors create and review source content in a Git-based repository, automatically run tests and build artifacts, and publish the artifacts without little to no human intervention. Collaborative docs-as-code processes and tools work for both open source and enterprise docs. 
+The main concept behind the docs-as-code methodology is that _writing parallels coding_. 
+
+To treat docs as code, you use developer tools and workflows. Contributors create and review source content in a Git-based repository, automatically run tests and build artifacts, and publish the artifacts without little to no human intervention. Collaborative docs-as-code processes and tools work for both open source and enterprise docs. 
 
 By treating docs as code, you open up possibilities for automation, continuous integration, deployment to web servers, and around-the-clock updated documentation support.
 
