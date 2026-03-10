@@ -5,9 +5,9 @@ Learn the docs-as-code methodology, and implement end‑to‑end docs‑as‑cod
 This includes:
 
 * Creating original technical content using Markdown.
-* Implementing multiple static site generators (SSGs) to generate doc sites
+* Implementing multiple static site generators (SSGs) to generate doc sites.
 * Developing CI and CD pipelines. 
-* Generating PRs for documentation contributions to simulate the doc contribution process involved in a docs-as-code approach.
+* Generating PRs for documentation contributions (to simulate the doc contribution process involved in a docs-as-code approach).
 
 # Why Docs-as-Code?
 
