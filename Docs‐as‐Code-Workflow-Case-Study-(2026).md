@@ -6,9 +6,13 @@ Learn the docs-as-code methodology, and implement end‑to‑end docs‑as‑cod
 
 The main concept behind the docs-as-code methodology is that writing parallels coding. To treat docs as code, you use developer tools and workflows. Contributors create and review source content in a Git-based repository, automatically run tests and build artifacts, and publish the artifacts without little to no human intervention.
 
+## Developer and writer collaboration
+
 Collaborative docs-as-code processes and tools work for both open source and enterprise docs. When you treat docs as code, you bring developers and writers closer together. You dissolve any real or imagined boundaries between the two roles. In a software world where Agile is often the way product teams produce software, the docs _must_ be included in the definition of done. To get to that definition, it makes sense to use the same tools and workflows to develop and build both the documentation and the code.
 
 By treating docs as code, you open up possibilities for automation, continuous integration, deployment to web servers, and around-the-clock updated documentation support.
+
+## Docs-as-code framework
 
 In a docs-as-code framework:
 
