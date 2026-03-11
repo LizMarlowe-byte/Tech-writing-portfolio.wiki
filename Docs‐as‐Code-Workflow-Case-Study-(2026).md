@@ -5,7 +5,7 @@ Learn the concepts behind the docs-as-code methodology, and implement endâ€‘toâ€
 **_Learning_**:
 
 * To learn the concepts behind the methodology, read _Docs Like Code_ by Anne Gentle.
-* To learn Git/GitHub workflows, take the Udemy course, __Git and GitHub for Writers__ by Peter Gruenbaum.
+* To learn Git/GitHub workflows, take the Udemy course, _Git and GitHub for Writers_ by Peter Gruenbaum.
 * To implement the docs-as-code step-by-step workflows, develop prompts for MS 365 Co-Pilot .
 
 **_Implementation_**:
