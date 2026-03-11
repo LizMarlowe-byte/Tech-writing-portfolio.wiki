@@ -4,13 +4,13 @@ Learn the concepts behind the docs-as-code methodology, and implement end‑to�
 
 # Plan of Action
 
-**_Learning_**:
+### Learning
 
 ✔️ To learn the concepts behind the docs-as-code methodology, read _Docs Like Code_ by Anne Gentle.<br>
 ✔️ To learn Git/GitHub workflows, took the Udemy course, _Git and GitHub for Writers_ by Peter Gruenbaum.<br>
 ✔️ To implement the docs-as-code step-by-step workflows, developed prompts for MS 365 Co-Pilot.
 
-**_Implementation_**:
+### Implementation
 
 ✔️ Created original technical content in Markdown using a standard editor (Notepad++).<br>
 ✔️ Implemented multiple static site generators (SSGs) to generate doc sites.<br>
