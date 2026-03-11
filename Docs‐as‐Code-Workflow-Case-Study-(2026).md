@@ -1,6 +1,21 @@
-# Purpose
+# Purpose / Problem Statement
 
 Learn the concepts behind the docs-as-code methodology, and implement end‑to‑end docs‑as‑code practices.
+
+# Project Scope
+
+### Learning
+
+✔️ To learn the concepts behind the docs-as-code methodology, read _Docs Like Code_ by Anne Gentle.<br>
+✔️ To learn Git/GitHub workflows, took the Udemy course, _Git and GitHub for Writers_ by Peter Gruenbaum.<br>
+✔️ To implement the docs-as-code step-by-step workflows, developed prompts for MS 365 Co-Pilot.
+
+### Implementation
+
+✔️ Created original technical content in Markdown using a standard editor (Notepad++).<br>
+✔️ Implemented multiple static site generators (SSGs) to generate doc sites.<br>
+✔️ Developed CI and CD pipelines.<br>
+✔️ Generated PRs for documentation contributions (to simulate the doc contribution process in a docs-as-code approach).
 
 # Overview
 
@@ -56,20 +71,7 @@ When you treat docs as code, you accomplish the following goals:
 |DocOps         |
 |Repo
 
-# Plan of Action
-
-### Learning
-
-✔️ To learn the concepts behind the docs-as-code methodology, read _Docs Like Code_ by Anne Gentle.<br>
-✔️ To learn Git/GitHub workflows, took the Udemy course, _Git and GitHub for Writers_ by Peter Gruenbaum.<br>
-✔️ To implement the docs-as-code step-by-step workflows, developed prompts for MS 365 Co-Pilot.
-
-### Implementation
-
-✔️ Created original technical content in Markdown using a standard editor (Notepad++).<br>
-✔️ Implemented multiple static site generators (SSGs) to generate doc sites.<br>
-✔️ Developed CI and CD pipelines.<br>
-✔️ Generated PRs for documentation contributions (to simulate the doc contribution process in a docs-as-code approach).
+# Environment & Key Concepts
 
 # At-a-Glance
 
