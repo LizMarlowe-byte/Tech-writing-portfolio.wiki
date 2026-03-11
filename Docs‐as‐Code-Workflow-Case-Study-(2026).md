@@ -4,9 +4,7 @@ Learn the concepts behind the docs-as-code methodology, and implement endâ€‘toâ€
 
 # Overview
 
-Docs-as-code refers to a modern technical documentation methodology where companies treat documentation like code, using the same tools and processes to manage their documentation as they do their code. In docs-as-code, _writing parallels coding_. 
-
-Collaborative docs-as-code processes and tools work for both open source and enterprise docs. 
+Docs-as-code refers to a modern technical documentation methodology where companies treat documentation like code, using the same tools and processes to manage their documentation as they do their code. In docs-as-code, _writing parallels coding_. Collaborative docs-as-code processes and tools work for both open source and enterprise docs. 
 
 ## Docs-as-code Environment
 
