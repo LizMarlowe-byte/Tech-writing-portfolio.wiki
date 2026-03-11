@@ -13,13 +13,11 @@ This includes:
 
 The main concept behind the docs-as-code methodology is that _writing parallels coding_. 
 
-To treat docs as code, you use developer tools and workflows. Contributors create and review source content in a Git-based repository, automatically run tests and build artifacts, and publish the artifacts without little to no human intervention. Collaborative docs-as-code processes and tools work for both open source and enterprise docs. 
-
-By treating docs as code, you open up possibilities for automation, continuous integration, deployment to web servers, and around-the-clock updated documentation support.
+To treat docs as code, you use developer tools and workflows. Contributors create and review source content in a Git-based repository, automatically run tests and build artifacts, and publish the artifacts without little to no human intervention. Collaborative docs-as-code processes and tools work for both open source and enterprise docs. By treating docs as code, you open up possibilities for automation, continuous integration, deployment to web servers, and around-the-clock updated documentation support.
 
 ## Developer and writer collaboration
 
-When you treat docs as code, you bring developers and writers closer together. You dissolve any real or imagined boundaries between the two roles. 
+The docs-as-code ecosystem brings developers and writers closer together. You dissolve any real or imagined boundaries between the two roles. 
 
 In a software world where Agile is often the way product teams produce software, the docs _must_ be included in the definition of done. To get to that definition, it makes sense to use the same tools and workflows to develop and build both the documentation and the code.
 
@@ -37,6 +35,16 @@ In a docs-as-code framework:
 * Docs are published automatically with little to no human intervention.
 
 ## Docs-as-code goals
+
+When you treat docs as code, you accomplish the following goals:
+
+|Goal           |Description|
+|:--------------|:-----------------------|
+|Distribute contributions |              |
+|Developer                |              |
+|Professional   |   |
+|Expert         |   |
+|Enterprise     |  |
 
 # At-a-Glance
 
