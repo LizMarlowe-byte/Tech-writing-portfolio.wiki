@@ -4,7 +4,7 @@ Learn the concepts behind the docs-as-code methodology, and implement endâ€‘toâ€
 
 **_Learning_** includes:
 
-* Reading _Docs Like Code_ by Anne Gentle to learn the concepts behind the methodology, and additional sources of reading for reference.
+* Reading _Docs Like Code_ by Anne Gentle to learn the concepts behind the methodology.
 * Using MS 365 Co-Pilot to implement the docs-as-code step-by-step workflows.
 
 **_Implementation_** includes:
