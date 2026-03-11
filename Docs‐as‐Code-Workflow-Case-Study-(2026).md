@@ -42,6 +42,20 @@ When you treat docs as code, you accomplish the following goals:
 |Expert         |   |
 |Enterprise     |  |
 
+## Docs-as-code terminology
+
+|Term           |Description|
+|:--------------|:-----------------------|
+|Docs-as-code   |              |
+|Git            |              |
+|Markdown       |   |
+|Static Site Generators (SSGs)|   |
+|Pull Requests (PRs)|         |
+|CI             |
+|CD             |
+|DocOps         |
+|Repo
+
 # Plan of Action
 
 ### Learning
