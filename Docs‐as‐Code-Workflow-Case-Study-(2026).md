@@ -2,7 +2,15 @@
 
 Learn the concepts behind the docs-as-code methodology, and implement end‑to‑end docs‑as‑code practices.
 
+# Plan of Action
+
 **_Learning_**:
+
+- [ ] Verify the **About this guide** section appears at the top of the guide.
+- [ ] Verify the **Table of Contents** comes immediately after the About section and includes all accurate Heading 1s.
+- [ ] Verify the **Introduction to the application** chapter includes:
+
+
 
 * To learn the concepts behind the docs-as-code methodology, read _Docs Like Code_ by Anne Gentle.
 * To learn Git/GitHub workflows, took the Udemy course, _Git and GitHub for Writers_ by Peter Gruenbaum.
