@@ -17,6 +17,20 @@ Learn the concepts behind the docs-as-code methodology, and implement end‑to�
 ✔️ Developed CI and CD pipelines.<br>
 ✔️ Generated PRs for documentation contributions (to simulate the doc contribution process in a docs-as-code approach).
 
+# What is Docs-as-Code?
+
+Docs-as-Code refers to a modern technical documentation methodology where companies treat documentation like code, using the same tools and processes to manage their documentation as they do their code.
+
+In a docs-as-code environment, documentation is treated like software:
+
+* Doc source files are stored in a version control system (such as Git).
+* Docs are written in a lightweight markup language, such as Markdown, RST, or  and created and edited using a standard, free or inexpensive editing tool.
+* Doc artifacts are bulit automatically.
+* Automated tests (such as linters) run on the docs, checking and fixing broken links, spelling, style issues, etc.
+* A trusted set of reviewers reviews the docs.
+* Docs are published automatically with little to no human intervention.
+
+
 # Why Docs-as-Code?
 
 The main concept behind the docs-as-code methodology is that _writing parallels coding_. 
@@ -35,12 +49,7 @@ GitHub and similar code systems avoid _documentation ghettos_ because writers us
 
 In a docs-as-code framework:
 
-* Doc source files are stored in a version control system (such as GitHub).
-* Docs are written in a language such as Markdown and created and edited using a standard, free or inexpensive editing tool.
-* Doc artifacts are bulit automatically.
-* Automated tests (such as linters) run on the docs, checking and fixing broken links, spelling, style issues, etc.
-* A trusted set of reviewers reviews the docs.
-* Docs are published automatically with little to no human intervention.
+
 
 ## Docs-as-code goals
 
