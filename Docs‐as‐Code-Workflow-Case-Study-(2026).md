@@ -15,7 +15,7 @@ Learn the concepts behind the docs-as-code methodology, and implement end‑to�
 ✔️ Created original technical content in Markdown using a standard editor (Notepad++).<br>
 ✔️ Implemented multiple static site generators (SSGs) to generate doc sites.<br>
 ✔️ Developed CI and CD pipelines.<br>
-✔️ Generated PRs for documentation contributions (to simulate the doc contribution process involved in a docs-as-code approach).
+✔️ Generated PRs for documentation contributions (to simulate the doc contribution process in a docs-as-code approach).
 
 # Why Docs-as-Code?
 
