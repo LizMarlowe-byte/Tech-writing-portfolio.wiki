@@ -2,17 +2,18 @@
 
 Learn the concepts behind the docs-as-code methodology, and implement end‑to‑end docs‑as‑code practices.
 
-**_Learning_** includes:
+**_Learning_**:
 
-* Reading _Docs Like Code_ by Anne Gentle to learn the concepts behind the methodology.
-* Using MS 365 Co-Pilot to implement the docs-as-code step-by-step workflows.
+* To learn the concepts behind the methodology, read _Docs Like Code_ by Anne Gentle.
+* To learn Git/GitHub workflows, take the Udemy course, __Git and GitHub for Writers__ by Peter Gruenbaum.
+* To implement the docs-as-code step-by-step workflows, develop prompts for MS 365 Co-Pilot .
 
-**_Implementation_** includes:
+**_Implementation_**:
 
-* Creating original technical content in Markdown and using a standard editor.
-* Implementing multiple static site generators (SSGs) to generate doc sites.
-* Developing CI and CD pipelines. 
-* Generating PRs for documentation contributions (to simulate the doc contribution process involved in a docs-as-code approach).
+* Create original technical content in Markdown and using a standard editor.
+* Implement multiple static site generators (SSGs) to generate doc sites.
+* Develop CI and CD pipelines. 
+* Generate PRs for documentation contributions (to simulate the doc contribution process involved in a docs-as-code approach).
 
 # Why Docs-as-Code?
 
