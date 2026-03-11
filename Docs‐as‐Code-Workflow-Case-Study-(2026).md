@@ -2,12 +2,12 @@
 
 Learn the concepts behind the docs-as-code methodology, and implement end‑to‑end docs‑as‑code practices.
 
-Learning includes:
+**_Learning_** includes:
 
 * Reading _Docs Like Code_ by Anne Gentle to learn the concepts behind the methodology, and additional sources of reading for reference.
 * Using MS 365 Co-Pilot to implement the docs-as-code step-by-step workflows.
 
-Implementation includes:
+**_Implementation_** includes:
 
 * Creating original technical content in Markdown and using a standard editor.
 * Implementing multiple static site generators (SSGs) to generate doc sites.
