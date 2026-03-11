@@ -6,22 +6,16 @@ Learn the concepts behind the docs-as-code methodology, and implement end‑to�
 
 **_Learning_**:
 
-- ✔️ Verify the **About this guide** section appears at the top of the guide.
-- [ ] Verify the **Table of Contents** comes immediately after the About section and includes all accurate Heading 1s.
-- [ ] Verify the **Introduction to the application** chapter includes:
-
-
-
-* To learn the concepts behind the docs-as-code methodology, read _Docs Like Code_ by Anne Gentle.
-* To learn Git/GitHub workflows, took the Udemy course, _Git and GitHub for Writers_ by Peter Gruenbaum.
-* To implement the docs-as-code step-by-step workflows, developed prompts for MS 365 Co-Pilot .
+✔️ To learn the concepts behind the docs-as-code methodology, read _Docs Like Code_ by Anne Gentle.
+✔️ To learn Git/GitHub workflows, took the Udemy course, _Git and GitHub for Writers_ by Peter Gruenbaum.
+✔️ To implement the docs-as-code step-by-step workflows, developed prompts for MS 365 Co-Pilot .
 
 **_Implementation_**:
 
-* Created original technical content in Markdown using a standard editor (Notepad++).
-* Implemented multiple static site generators (SSGs) to generate doc sites.
-* Developed CI and CD pipelines. 
-* Generated PRs for documentation contributions (to simulate the doc contribution process involved in a docs-as-code approach).
+✔️ Created original technical content in Markdown using a standard editor (Notepad++).
+✔️ Implemented multiple static site generators (SSGs) to generate doc sites.
+✔️ Developed CI and CD pipelines. 
+✔️ Generated PRs for documentation contributions (to simulate the doc contribution process involved in a docs-as-code approach).
 
 # Why Docs-as-Code?
 
