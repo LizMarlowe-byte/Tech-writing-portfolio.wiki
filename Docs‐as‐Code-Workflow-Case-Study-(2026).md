@@ -43,11 +43,11 @@ This project is my intentional, hands‑on exploration of documenting in a truly
 
 # Overview of docs-as-code
 
-_Docs-as-code_ refers to a modern technical documentation methodology where companies treat documentation the same way they treat software—using the same tools, workflows, and automation to produce, review, and publish content. In a docs-as-code ecosystem, _writing parallels coding_. Writers branch, commit, build, test, and submit PRs, just like developers do. 
+_Docs-as-code_ refers to a modern technical documentation methodology where companies treat documentation the same way they treat software—using the same tools, workflows, and automation to produce, review, and publish content. 
 
 ## Why docs-as-code?
 
-By treating docs as code, you open up possibilities for automation, continuous integration, continuous delivery, and rapid, reliable publishing. Documentation updates can flow automatically to a staging or production environment the moment a PR is merged, ensuring the content stays aligned with the codebase. 
+In a docs-as-code ecosystem, _writing parallels coding_. Writers branch, commit, build, test, and submit PRs, just like developers do. By treating docs as code, you open up possibilities for automation, continuous integration, continuous delivery, and rapid, reliable publishing. Documentation updates can flow automatically to a staging or production environment the moment a PR is merged, ensuring the content stays aligned with the codebase. 
 
 ## Alignment with Agile workflows
 
