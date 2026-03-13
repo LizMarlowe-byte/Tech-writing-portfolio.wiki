@@ -16,20 +16,30 @@ Documentation should evolve at the same pace as the code, reviewed and delivered
 
 This project is my intentional, hands‑on exploration of documenting in a truly modern way—building documentation with the same rigor, tools, and automation as software, so docs and code can live and evolve together.
 
+## Success Criteria
+
+✔️ Creat original technical content in Markdown using a standard editor (Notepad++).<br>
+✔️ Implement multiple static site generators (SSGs) to generate doc sites.<br>
+✔️ Develop CI and CD pipelines.<br>
+✔️ Generate PRs for documentation contributions (to simulate the doc contribution process in a docs-as-code approach).
+
 # Project Scope
 
-### Learning
+## In Scope
 
-✔️ To learn the concepts behind the docs-as-code methodology, read _Docs Like Code_ by Anne Gentle.<br>
-✔️ To learn Git/GitHub workflows, took the Udemy course, _Git and GitHub for Writers_ by Peter Gruenbaum.<br>
-✔️ To implement the docs-as-code step-by-step workflows, developed prompts for MS 365 Co-Pilot.
+* Learn docs-as-code methodology (_Docs Like Code_ by Anne Gentle)<br>
+* Learn Git/GitHub workflows (Udemy course, _Git and GitHub for Writers_ by Peter Gruenbaum)<br>
+* Build four doc sites using MkDocs, Docusaurus, Hugo, and Jekyll
+* Implement CI (build/validate) and CD (deploy to Pages) with GitHub Actions
+* Add quality gates: markdown lint, spelling, link checking
 
-### Implementation
+## Out of Scope (for now)
 
-✔️ Created original technical content in Markdown using a standard editor (Notepad++).<br>
-✔️ Implemented multiple static site generators (SSGs) to generate doc sites.<br>
-✔️ Developed CI and CD pipelines.<br>
-✔️ Generated PRs for documentation contributions (to simulate the doc contribution process in a docs-as-code approach).
+* Multi-environment or multi-region deployments
+* Containerized builds (Docker)
+* Localization 
+* Proprietary internal style guides and Vale rulesets
+* Role-based access/release branching strategies
 
 # Overview
 
