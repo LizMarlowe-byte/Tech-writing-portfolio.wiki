@@ -41,17 +41,23 @@ This project is my intentional, hands‑on exploration of documenting in a truly
 * Proprietary internal style guides and Vale rulesets
 * Role-based access/release branching strategies
 
-# Overview of Docs-as-Code
+# Overview of docs-as-code
 
-_Docs-as-code_ refers to a modern technical documentation methodology where companies treat documentation like code, using the same tools and processes to manage their documentation as they do their code. In docs-as-code, _writing parallels coding_. Collaborative docs-as-code processes and tools work for both open source and enterprise docs. 
+_Docs-as-code_ refers to a modern technical documentation methodology where companies treat documentation the same way they treat software—using the same tools, workflows, and automation to produce, review, and publish content. In a docs-as-code ecosystem, _writing parallels coding_. Writers branch, commit, build, test, and submit PRs, just like developers do. 
 
-By treating docs as code, you open up possibilities for automation, continuous integration, deployment to web servers, and around-the-clock updated documentation support.
+## Why docs-as-code?
 
-The docs-as-code ecosystem brings developers and writers closer together. Any real or imagined boundaries are dissolved between the two roles. 
+By treating docs as code, you open up possibilities for automation, continuous integration, continuous delivery, and rapid, reliable publishing. Documentation updates can flow automatically to a staging or production environment the moment a PR is merged, ensuring the content stays aligned with the codebase. 
 
-In a software world where Agile is often the way product teams produce software, the docs _must_ be included in the definition of done. To get to that definition, it makes sense to use the same tools and workflows to develop and build both the documentation and the code.
+## Alignment with Agile workflows
 
-GitHub and similar code systems avoid _documentation ghettos_ because writers use the same tools that developers use. By adopting software techniques, such as continuous integration, automated testing, and incremental improvement for docs, you get docs that are on par with the code itself. In addition, you gain respect from those who value technical accuracy above all else, such as app developers who consume your API docs. Keeping docs and code together also saves time and keeps context-switching to a minimum.
+In modern Agile environments, documentation __must__ be included in the team’s Definition of Done (DOD). Using the same workflows for docs and code makes this possible. When both writers and developers share Git-based workflows, PR reviews, and automated validation, everyone works in sync and documentation naturally evolves alongside the code.
+
+## Breaking down documentation silos
+
+Traditional documentation often lives in isolated systems (“documentation silos”), with proprietary tools that only writers know how to use. Docs-as-code eliminates that divide. Using GitHub or similar platforms lets writers and developers work side-by-side, using shared tools, shared processes, and shared visibility.
+
+When documentation is built through the same CI/CD pipeline as the product itself, using linting, link checking, automated testing, and incremental improvement, teams produce content that matches the technical accuracy, pace, and quality expected by the developers consuming the docs.
 
 # Environment & Terminology
 
