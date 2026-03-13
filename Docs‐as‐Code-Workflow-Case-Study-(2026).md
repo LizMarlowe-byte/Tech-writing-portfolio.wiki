@@ -14,6 +14,8 @@ I am a content developer; they are code developers. Let all of us developers wor
 
 There's no reason why docs should not be on a continuous integration and deployment schedule, where the content is updated and released whenever the code is. There's no reason why developers should not be able to review, provide comments, and even contribute content in an easy and seamless way. There's no reason why our companies should pay for expensive tooling and licenses in order to keep our docs in separate silos that no one outside of the doc team knows how to access, update, review, and publish. 
 
+We, as content developers, have preached for a long time that documentation is part of the product, but we haven't worked in that way. I wanted to learn that way, where documentation and code truly live as one.
+
 # Project Scope
 
 ### Learning
