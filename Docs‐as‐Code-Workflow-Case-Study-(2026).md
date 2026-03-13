@@ -1,6 +1,12 @@
 # Purpose / Problem Statement
 
+## Objective
+
 Learn the concepts behind the docs-as-code methodology, and implement end‑to‑end docs‑as‑code practices.
+
+## Motivation
+
+After developing technical content for SaaS/Cloud companies using traditional documentation processes, tools, and workflows for over 20 years, I was intrigued by producing content like code in a modern documentation ecosystem. 
 
 # Project Scope
 
