@@ -12,9 +12,9 @@ Professionally, I have often felt like the sole survivor on my own content islan
 
 I am a content developer; they are code developers. Let all of us developers work together, in a similar way, making sure that the product and the content that enables and empowers users to use the product are one. Let's use the same tools, processes, and workflows so we can synchronize reviews, iterations, and deliverables. 
 
-There's no reason why docs should not be on a continuous integration and deployment schedule, where the content is updated and released whenever the code is. There's no reason why developers should not be able to review, provide comments, and even contribute content in an easy and seamless way. There's no reason why our companies should pay for expensive tooling and licenses in order to keep our docs in separate silos that no one outside of the doc team knows how to access, update, review, and publish. 
+Documentation should evolve at the same pace as the code, reviewed and delivered using the same workflows, tools, and automation. There’s no reason docs cannot ship on a continuous integration and deployment schedule. There’s no reason developers shouldn’t be able to contribute directly and easily to the documentation. And there’s no reason companies should maintain siloed, expensive documentation systems that isolate writers from the teams they work with most closely.
 
-We, as content developers, have preached for a long time that documentation is part of the product, but we haven't worked in that way. I wanted to learn that way, where documentation and code truly live as one.
+This project is my intentional, hands‑on exploration of documenting in a truly modern way—building documentation with the same rigor, tools, and automation as software, so docs and code can live and evolve together.
 
 # Project Scope
 
