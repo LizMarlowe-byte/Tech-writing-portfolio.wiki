@@ -41,11 +41,21 @@ This project is my intentional, hands‑on exploration of documenting in a truly
 * Proprietary internal style guides and Vale rulesets
 * Role-based access/release branching strategies
 
-# Overview
+# Overview of Docs-as-Code
 
-Docs-as-code refers to a modern technical documentation methodology where companies treat documentation like code, using the same tools and processes to manage their documentation as they do their code. In docs-as-code, _writing parallels coding_. Collaborative docs-as-code processes and tools work for both open source and enterprise docs. 
+_Docs-as-code_ refers to a modern technical documentation methodology where companies treat documentation like code, using the same tools and processes to manage their documentation as they do their code. In docs-as-code, _writing parallels coding_. Collaborative docs-as-code processes and tools work for both open source and enterprise docs. 
 
-## Docs-as-code Environment
+By treating docs as code, you open up possibilities for automation, continuous integration, deployment to web servers, and around-the-clock updated documentation support.
+
+The docs-as-code ecosystem brings developers and writers closer together. Any real or imagined boundaries are dissolved between the two roles. 
+
+In a software world where Agile is often the way product teams produce software, the docs _must_ be included in the definition of done. To get to that definition, it makes sense to use the same tools and workflows to develop and build both the documentation and the code.
+
+GitHub and similar code systems avoid _documentation ghettos_ because writers use the same tools that developers use. By adopting software techniques, such as continuous integration, automated testing, and incremental improvement for docs, you get docs that are on par with the code itself. In addition, you gain respect from those who value technical accuracy above all else, such as app developers who consume your API docs. Keeping docs and code together also saves time and keeps context-switching to a minimum.
+
+# Environment & Terminology
+
+## Docs-as-Code Environment
 
 In a docs-as-code environment, documentation is treated like software:
 
@@ -58,28 +68,6 @@ In a docs-as-code environment, documentation is treated like software:
   * **Continuous Delivery (CD)** pipelines, which publishes the updated docs to the live site.
   * **Static Site Generators (SSGs)**, tools that turn simple text files into fully structured, styled websites.
 * Docs are published automatically with little to no human intervention.
-
-## Why docs-as-code?
-
-By treating docs as code, you open up possibilities for automation, continuous integration, deployment to web servers, and around-the-clock updated documentation support.
-
-The docs-as-code ecosystem brings developers and writers closer together. Any real or imagined boundaries are dissolved between the two roles. 
-
-In a software world where Agile is often the way product teams produce software, the docs _must_ be included in the definition of done. To get to that definition, it makes sense to use the same tools and workflows to develop and build both the documentation and the code.
-
-GitHub and similar code systems avoid _documentation ghettos_ because writers use the same tools that developers use. By adopting software techniques, such as continuous integration, automated testing, and incremental improvement for docs, you get docs that are on par with the code itself. In addition, you gain respect from those who value technical accuracy above all else, such as app developers who consume your API docs. Keeping docs and code together also saves time and keeps context-switching to a minimum.
-
-## Docs-as-code goals
-
-When you treat docs as code, you accomplish the following goals:
-
-|Goal           |Description|
-|:--------------|:-----------------------|
-|Distribute contributions |              |
-|Developer                |              |
-|Professional   |   |
-|Expert         |   |
-|Enterprise     |  |
 
 ## Docs-as-code terminology
 
@@ -95,7 +83,21 @@ When you treat docs as code, you accomplish the following goals:
 |DocOps         |
 |Repo
 
-# Environment & Key Concepts
+## Docs-as-code goals
+
+When you treat docs as code, you accomplish the following goals:
+
+|Goal           |Description|
+|:--------------|:-----------------------|
+|Distribute contributions |              |
+|Developer                |              |
+|Professional   |   |
+|Expert         |   |
+|Enterprise     |  |
+
+
+
+
 
 # At-a-Glance
 
