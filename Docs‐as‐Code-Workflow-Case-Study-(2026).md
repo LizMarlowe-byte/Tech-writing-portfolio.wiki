@@ -6,19 +6,19 @@ Learn the concepts behind the docs-as-code methodology, and implement end‑to�
 
 ## Motivation
 
-After developing technical content for SaaS/Cloud companies using traditional documentation processes, tools, and workflows for over 20 years, I was intrigued by producing content like code in a modern documentation ecosystem. 
+After developing technical content for SaaS/Cloud companies using traditional documentation processes, tools, and workflows for over 20 years, I was intrigued by the idea of producing content like code within a modern documentation ecosystem. 
 
-Professionally, I have often felt like the sole survivor on my own content island with my doc group's own, proprietary, "you can't touch these" tools, surrounded by a vast ocean of developers hammering and sculpting away on their masterpieces in their state-of-the-art yachts, while we try to catch a glimpse now and again and remind them that we're here and need to be invited sometimes to the party.
+Professionally, I have often felt like the lone survivor on a content island—working within proprietary, “you can’t touch this” documentation tools—surrounded by a vast ocean of developers sailing smoothly in their state‑of‑the‑art yachts. They build, iterate, and deliver continuously, while the doc team watches from the shoreline, hoping to be invited aboard.
 
-I am a content developer; they are code developers. Let all of us developers work together, in a similar way, making sure that the product and the content that enables and empowers users to use the product are one. Let's use the same tools, processes, and workflows so we can synchronize reviews, iterations, and deliverables. 
+I am a content developer; they are code developers. We should all work together, with aligned tools and workflows, ensuring that the product and the content that enables users to understand and adopt that product evolve as one. When writers and developers share the same ecosystem—Git, branches, PRs, CI/CD, automated checks—reviews, iteration cycles, and deliverables stay synchronized. 
 
-Documentation should evolve at the same pace as the code, reviewed and delivered using the same workflows, tools, and automation. There’s no reason docs cannot ship on a continuous integration and deployment schedule. There’s no reason developers shouldn’t be able to contribute directly and easily to the documentation. And there’s no reason companies should maintain siloed, expensive documentation systems that isolate writers from the teams they work with most closely.
+Documentation should evolve at the same pace as code, reviewed and delivered with the same rigor and automation. There’s no reason docs cannot ship on a continuous integration and deployment schedule. There’s no reason developers shouldn’t be able to contribute directly and easily to the docs. And there’s no reason companies should maintain siloed, expensive doc systems that isolate writers from the engineering workflow.
 
-This project is my intentional, hands‑on exploration of documenting in a truly modern way—building documentation with the same rigor, tools, and automation as software, so docs and code can live and evolve together.
+This project is my intentional, hands‑on exploration of documenting in a truly modern way—building documentation with the same tools, workflow, and automation as software, so docs and code can live and evolve together.
 
 ## Success Criteria
 
-✔️ Creat original technical content in Markdown using a standard editor (Notepad++).<br>
+✔️ Create original technical content in Markdown using a standard editor (Notepad++).<br>
 ✔️ Implement multiple static site generators (SSGs) to generate doc sites.<br>
 ✔️ Develop CI and CD pipelines.<br>
 ✔️ Generate PRs for documentation contributions (to simulate the doc contribution process in a docs-as-code approach).
