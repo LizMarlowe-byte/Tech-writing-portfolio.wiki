@@ -588,7 +588,7 @@ https://api.openweathermap.org/data/2.5/weather?lat=44.34&lon=10.99&appid={API k
 |`main.humidity`| Current percentage of humidity in the air.                                               |number|          |
 |`main.sea_level`| Current atmospheric pressure at sea level.                                                      |number|This field only appears for locations with elevation metadata.         |
 |`main.grnd_level`| Current atmospheric pressure at ground level.                                                  |number|This field only appears for locations with elevation metadata.             |
-|`visibility`| Current visibility factor, measured in meters.                                             |number|Maximum value: **10,000 (10 km)**
+|`visibility`| Current visibility factor, measured in meters.                                             |number|Maximum value: **10,000m (10km)**. OpenWeatherMap always limits this to 10,000m (10km).
 |`wind`| Top-level `wind` key whose value is an object containing data about the wind conditions.           |object|                  |
 |`wind.speed`| Current wind speed.                                                                          |number| **m/s** (default & metric), **mph** (imperial).|
 |`wind.deg`| Current wind direction.                                                                        |number| Value is in meteorological degrees.
