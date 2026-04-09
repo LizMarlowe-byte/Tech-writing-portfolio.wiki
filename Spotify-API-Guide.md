@@ -752,8 +752,7 @@ Authorization: Bearer <access_token>
 ```
 curl --request GET \
   --url https://api.spotify.com/v1/albums/4aawyAB9vmqN3uQ7FjRGTy \
-  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
-
+  --header 'Authorization: Bearer <access_token>'
 ```
 
 ### Response example
@@ -1321,7 +1320,7 @@ No query parameters are supported for this endpoint.
 
 curl --request GET \
   --url https://api.spotify.com/v1/me/player/devices \
-  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
+  --header 'Authorization: Bearer <access_token>'
 
 ```
 
@@ -1376,7 +1375,7 @@ https://api.spotify.com/v1/me/player/pause
 ```
 PUT https://api.spotify.com/v1/me/player/pause
 
-Authorization: Bearer <access_token>
+--header 'Authorization: Bearer <access_token>'
 
 ```
 ### Query parameters
@@ -1419,7 +1418,7 @@ https://api.spotify.com/v1/me/player/next
 ```
 POST https://api.spotify.com/v1/me/player/next
 
-Authorization: Bearer <access_token>
+--header 'Authorization: Bearer <access_token>'
 
 ```
 ### Query parameters
@@ -1471,7 +1470,7 @@ GET
 ```
 GET https://api.spotify.com/v1/playlists/{playlist_id}
 
-Authorization: Bearer <access_token>
+--header 'Authorization: Bearer <access_token>'
 
 ```
 
@@ -1489,7 +1488,7 @@ Authorization: Bearer <access_token>
 
 curl --request GET \
   --url https://api.spotify.com/v1/playlists/3cEYpjA9oz9GiPac4AsH4n \
-  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
+  --header 'Authorization: Bearer <access_token>'
 
 ```
 
@@ -1759,7 +1758,7 @@ https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 ```
 POST https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-Authorization: Bearer <access_token>
+--header 'Authorization: Bearer <access_token>'
 
 Content-Type: application/json
 
@@ -1838,7 +1837,7 @@ https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 ```
 DELETE https://api.spotify.com/v1/playlists/{playlist_id}/tracks
 
-Authorization: Bearer <access_token>
+--header 'Authorization: Bearer <access_token>'
 
 Content-Type: application/json
 
