@@ -897,7 +897,7 @@ You can easily move a page to a different space. This is helpful if the content 
 
 2. From the list of pages displayed in the space, select the page you want to move.
 
-3. From the left pane, hover over the page, select the three dots, and select **Move**.
+3. From the left pane, hover over the page you want to move, select the three dots, and select **Move**.
 
 ---
 
