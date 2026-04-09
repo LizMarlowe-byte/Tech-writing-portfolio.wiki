@@ -81,7 +81,7 @@ https://api.spotify.com
 
 # Authentication
 
-In the Spotify Web API, users grant consent for specific scopes to a registered client application. The application (server-side) authenticates to Spotify using its **client ID and client secret** (never exposed to end users) and requests access tokens to call the API. The server authenticates and authorizes the clients, and sends them access tokens, which are used by the clients to make API requests on behalf of the user or application.
+In the Spotify Web API, users grant consent for specific scopes to a registered client application. Applications authenticate to Spotify using their **client ID** and **client secret** (kept server‑side), then request access tokens that are used by clients to call the Web API. The server authenticates and authorizes the clients, and sends them access tokens, which are used by the clients to make API requests on behalf of the user or application.
 
 Access to protected resources is determined by one or several _scopes_. Scopes allow the application to access specific functionality (such as reading a playlist, modifying your library, or streaming) on behalf of a user. The set of scopes set during authorization determines the access permissions that the user is asked to grant.
 
