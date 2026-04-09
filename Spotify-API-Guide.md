@@ -23,7 +23,7 @@ Leveraging my experience in developer documentation and my perspective as an avi
 
 # Table of Contents
 1. [Overview](#overview)
-2. [Base URL](#base-URL)
+2. [Base URL](#base-url)
 3. [Authentication](#authentication)
 4. [Rate limits](#rate-limits)
 5. [HTTP status and error codes](#http-status-and-error-codes)
@@ -120,6 +120,21 @@ Select the right grant type for the application you are building:
 |Authorization Code | Yes | Yes | Yes|
 |Authorization Code with PKCE | Yes | No | Yes |
 |Client Credentials | No | Yes| No|
+
+### Common Spotify Scopes (Overview)
+
+| Scope | Description |
+|-------|-------------|
+| `user-read-email` | Read access to a user’s email address. |
+| `playlist-read-private` | Read a user's private playlists. |
+| `playlist-modify-private` | Create/modify private playlists. |
+| `playlist-modify-public` | Create/modify public playlists. |
+| `user-library-read` | Read access to the user’s “Your Library”. |
+| `user-library-modify` | Add/remove items from “Your Library”. |
+| `user-read-playback-state` | Read access to current playback state. |
+| `user-modify-playback-state` | Control playback on devices. |
+
+> **Note:** Scopes determine which endpoints your token can access; requesting unnecessary scopes may cause users to decline authorization.
 
 ---
 
