@@ -200,13 +200,13 @@ Errors and statuses are returned with appropriate HTTP status codes and a struct
 
 # Pagination
 
-Pagination allows you to retrieve large sets of data in smaller, manageable chunks by using specific parameters to limit the amount of data sent in each API response. 
+Pagination allows you to retrieve large sets of data in smaller, manageable chunks by using specific parameters to limit the amount of data sent in each API response.
 
-Unlike many APIs, OpenWeatherMap does _not_ support traditional pagination mechanisms, such as `limit`, `offset`, or `page` parameters. Instead, it provides a simple way to control the number of results returned using the `cnt` parameter on certain endpoints.
+Unlike many APIs, OpenWeatherMap does _not_ support traditional pagination mechanisms (such as `page`, `offset`, or cursor‑based pagination) for weather data endpoints. Instead, some forecast endpoints allow you to control the number of results returned using the `cnt` parameter, which limits how many timestamps or forecast entries the API returns.
 
 ## How `cnt` works
 
-The `cnt` parameter specifies the maximum number of data points to return in the response. 
+The `cnt` parameter specifies the maximum number of data points to return in the response.
 
 It is commonly used in the following forecast endpoints:
 
