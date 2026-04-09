@@ -1004,7 +1004,7 @@ https://api.openweathermap.org/data/2.5/forecast/daily?lat=44.34&lon=10.99&appid
 |`city.coord`   |Top-level `coord` key whose value is an object containing geographic coordinates.         |object|        |
 |`city.coord.lat`|Latitude coordinate of the location.                                                |number|        |
 |`city.coord.lon`|Longitude coordinate of the location.                                               |number|        |
-|`timezone`| Time zone of the location.                                                    |integer| Time zone is displayed in relation to Unix, UTC (shift in seconds).|
+|`city.timezone`| Time zone of the location.                                                    |integer| Time zone is displayed in relation to Unix, UTC (shift in seconds).|
 |`cnt`          |Number of days returned in the API response.                                              |integer |      |
 |`list`         |Top‑level `list` key whose value is an array of daily forecasts.                                  |array| |
 |`list.dt`      |Timestamp (date and time) of the forecasted data.                                         |integer| |Values are in UTC time zone.|
