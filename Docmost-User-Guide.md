@@ -340,7 +340,7 @@ After sending an invitation to a member, you can revoke the invitation. This is 
 
 2. On the **Members** page, select the **Pending** tab.
 
-3. For the member for whom you want to resend the invitation, click the three dots next to their name (**...**), and select **Revoke invitation**.
+3. For the member for whom you want to revoke the invitation, click the three dots next to their name (**...**), and select **Revoke invitation**.
 
 ---
 
