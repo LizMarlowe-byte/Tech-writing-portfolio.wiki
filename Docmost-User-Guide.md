@@ -128,7 +128,7 @@ Set up your account for Docmost, which provides you with web-based, thin client 
 
 ---
 
-As soon as you create your workspace, the system displays the Docmost Home screen. By default, it creates a **General** space and adds you as the first member.
+After you create your workspace, the system displays the Docmost Home screen. Docmost automatically creates a **General** space and adds you as the first member.
 
 ---
 
