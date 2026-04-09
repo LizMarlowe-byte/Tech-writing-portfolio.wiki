@@ -521,7 +521,7 @@ Review the [Scrum project workflow](#scrum-project-workflow)
 |Epic Name      |Enter a unique name for your epic. <br>For example: _User Management Accessibility Redesign_|
 |Epic Description |Enter a description for your epic, which should describe the type of product development for the epic. <br>For example: _Improve accessibility features in the User Management module to comply with WCAG 2.1 standards._
 |Attachments |If desired, upload or drop any relevant attachments, such as feature specs, customer requirements, etc.|
-|Team requirement / Client requirement / Blocked| Select one of the following:<ul><li>**Team requirement**: Work defined by user stories in the epic is work the development team feels is necessary but it is not a direct client request.</li><li>**Client requirement**: Work defined by user stories in the epic is the result of a direct client request. .</li><li>**Blocked**: Work defined by the user stories in this epic currently _cannot_ be done, due to an external dependency or issue preventing its progress.</li></ul>
+|Team requirement / Client requirement / Blocked| Select one of the following:<ul><li>**Team requirement**: Work defined by user stories in the epic is work the development team feels is necessary but it is not a direct client request.</li><li>**Client requirement**: Work defined by user stories in the epic is the result of a direct client request. </li><li>**Blocked**: Work defined by the user stories in this epic currently _cannot_ be done, due to an external dependency or issue preventing its progress.</li></ul>
 
 4. Select **Create Epic**.
 
