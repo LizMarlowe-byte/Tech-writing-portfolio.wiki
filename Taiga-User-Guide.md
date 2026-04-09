@@ -311,7 +311,7 @@ Add new members whom you want to contribute to your project. Typically, this inc
 
 8. Select **Invite**.
 
-   If users are already registered on Taiga, they will be added automatically to the project. Otherwise, they will receive an email invitation. On the **Manage members** screen, a row is added listing their name, email address, and assigned role with a **Pending** status. You can resend the invitation to any member with a **Pending** status.
+   If the user already has a Taiga account, they are added to the project automatically. Otherwise, they will receive an email invitation. On the **Manage members** screen, a row is added listing their name, email address, and assigned role with a **Pending** status. You can resend the invitation to any member with a **Pending** status.
 
 ---
 
