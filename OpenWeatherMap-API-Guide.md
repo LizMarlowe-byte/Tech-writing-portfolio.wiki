@@ -392,7 +392,7 @@ Verify that the response is successful:
 }
 
 ```
-Where the response elements are:
+Where key response elements include:
 
 - `"coord": { "lon": -0.1257, "lat": 51.5085 }`: Coordinates for London, England.
 - `"weather": [{ "description": "light rain" }]`: Human‑readable weather description.
