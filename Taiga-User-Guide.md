@@ -713,7 +713,7 @@ Complete all steps in [Scrum backlog management](#scrum-backlog-management)
 
 2. From **Sprints**, select **Add +**.
 
-3. On the **New sprint** screen, enter the name of the sprint and the start and end dates, and select **Save**.
+3. On the **New sprint** screen, enter the name of the sprint and the start and end dates.
 
 ---
 
