@@ -371,6 +371,8 @@ From the Spotify Developer Dashboard, set up your account. Then, create your fir
 
 Every access token is valid for 1 hour. Include the `Authorization` header in your API requests using: `Bearer <access_token>`.
 
+> **Note:** The Client Credentials flow cannot access user data such as playlists, saved tracks, listening history, or the user's profile. It only provides access to **non‑user** Spotify catalog endpoints (artists, albums, tracks, etc.). For user‑level operations, use the Authorization Code or Authorization Code with PKCE flows.
+
 **Topics**:
 
 - [Set up your account](#set-up-your-account)
