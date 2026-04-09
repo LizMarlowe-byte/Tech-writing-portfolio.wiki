@@ -776,7 +776,7 @@ curl --request GET \
       "width": 300
     }
   ],
-  "name": "string",
+  "name": "Greatest Hits",
   "release_date": "1981-12",
  "release_date_precision": "month",
   "restrictions": {
@@ -860,7 +860,7 @@ curl --request GET \
     "upc": "string"
   },
   "genres": [],
-  "label": "string",
+  "label": "Warner Records",
   "popularity": 0
 }
 
@@ -1093,7 +1093,7 @@ curl --request GET \
           "width": 300
         }
       ],
-      "name": "string",
+      "name": "Muse",
       "popularity": 0,
       "type": "artist",
       "uri": "string"
@@ -1511,7 +1511,7 @@ curl --request GET \
       "width": 300
     }
   ],
-  "name": "string",
+  "name": "Daily Mix 1",
   "owner": {
     "external_urls": {
       "spotify": "string"
