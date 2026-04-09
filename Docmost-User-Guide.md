@@ -195,7 +195,7 @@ Create and customize your _**workspace**_, which is the top-level entity for org
 
 **Topics**:
 
-* [Define workspace settings](#Define-workspace-settings)
+* [Define workspace settings](#define-workspace-settings)
 * [Invite members to a workspace](#invite-members-to-a-workspace)
 * [Resend invitation to a member](#resend-invitation-to-a-member)
 * [Revoke invitation to a member](#revoke-invitation-to-a-member)
@@ -382,12 +382,12 @@ Create **_spaces_**, which are dedicated, organized areas within your workspace 
 
 **Topics**:
 
-* [Create a space](#Create-a-space)
-* [Edit space settings](#Edit-space-settings)
+* [Create a space](#create-a-space)
+* [Edit space settings](#edit-space-settings)
 * [Add members to a space](#add-members-to-a-space)
 * [Remove a member from a space](#remove-a-member-from-a-space)
-* [Export a space](#Export-a-space)
-* [Delete a space](#Delete-a-space)
+* [Export a space](#export-a-space)
+* [Delete a space](#delete-a-space)
 
 ## Create a space
 
@@ -412,7 +412,7 @@ Within your workspace, create a new space to group together documents, permissio
 |Field          |Description|
 |:--------------|:----------| 
 |Space name     |Enter the name of the space. <br>For example: **Human Resources**.|
-|Space slug     |Enter the slug for the space, which identifies the page in a unique, user-friendly way. <br>For example: **HR**.|
+|Space slug     |Enter the slug for the space, which identifies the space in a unique, user-friendly way. <br>For example: **HR**.|
 |Space description |Enter the purpose of the space. <br>For example: **Includes pages related to annual goals, projections, new hiring requirements, and meeting minutes.**|
 
 5. Select **Create**.
@@ -828,7 +828,7 @@ Within a space, create and manage individual documents, or **_pages_**, which co
 
 **Topics**:
 
-* [Create a page](#Create-a-page)
+* [Create a page](#create-a-page)
 * [Move a page to a different space](#move-a-page-to-a-different-space)
 * [Copy a page to a different space](#copy-a-page-to-a-different-space)
 * [Duplicate a page in the same space](#duplicate-a-page-in-the-same-space)
