@@ -611,7 +611,7 @@ For example, in the epic called _User Management Accessibility Redesign_, create
 |Assigned          |Select **+ Add assigned** and select a member from the list. To assign the story to yourself, select **Assign to me**.|
 |Watchers          |Select **+ Add watchers** and select the members you want to _watch_ the story. These members will receive email notifications when there are story updates, and when the story's status changes.|
 
-15. To create more stories for the epic, repeat these steps for the additional stories.
+To create more stories for the epic, repeat these steps for the additional stories.
 
 **What to do next?**
 
