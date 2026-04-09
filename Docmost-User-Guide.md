@@ -332,7 +332,7 @@ After sending an invitation to a member, you can resend the invitation. This is 
 
 ## Revoke invitation to a member
 
-After sending an invitation to a member, you can revoke the invitation. This is helpful if you accidentally send an invitation to the wrong person.
+After sending an invitation to a member, you can revoke the invitation. This is helpful if you accidentally sent an invitation to the wrong person.
 
 **Procedure**
 
