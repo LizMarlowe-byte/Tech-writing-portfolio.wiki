@@ -667,10 +667,10 @@ The following table summarizes the resource groups and their associated endpoint
 
 |Resource Group |Description|Endpoint |Description|
 |:--------------|:----------|:--------|:----------|
-|[Albums](#albums-) 🎵 |Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get album](#get-album)**|Retrieves Spotify catalog information for a single album.|
+|[Albums](#albums) 🎵 |Endpoints related to retrieving metadata for a single or multiple music albums, including tracks, artists, and availability by market.| **[Get album](#get-album)**|Retrieves Spotify catalog information for a single album.|
 |         |            |**[Save albums for current user](#save-albums-for-current-user)**|Saves one or more albums to the current user's music library.|
 |         |            |**[Remove a user's saved albums](#remove-a-users-saved-albums)**|Removes one or more albums from the current user's music library.|
-|[Artists](#artists-) 👤 |Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get several artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
+|[Artists](#artists) 👤 |Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.|**[Get several artists](#get-several-artists)**| Retrieves Spotify catalog information for several artists based on their Spotify IDs.|
 |         |            |**[Get artist's top tracks](#get-artists-top-tracks)**| Retrieves Spotify catalog information about an artist's top tracks by country.|
 |[Player](#player) ▶️|Endpoints related to performing playback actions on a specific device.|**[Get available devices](#get-available-devices)**|Retrieves information about a user's available Spotify Connect devices.|
 |                       |                                                                      |**[Pause playback](#pause-playback)**|Pauses playback on a user's account.|
@@ -1022,7 +1022,7 @@ curl --request DELETE \
 If successful (**200** status code), the specified albums have been removed from the library.
 
 
-## Artists 👤
+## Artists <a id="artists"></a> 👤
 
 Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.
 
