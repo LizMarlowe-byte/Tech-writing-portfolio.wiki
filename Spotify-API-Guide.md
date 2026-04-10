@@ -928,7 +928,7 @@ https://api.spotify.com/v1/me/albums
 
 PUT https://api.spotify.com/v1/me/albums
 
-Authorization: Bearer <access_token>
+--header 'Authorization: Bearer <access_token>'
 
 ```
 
@@ -951,7 +951,7 @@ Authorization: Bearer <access_token>
 
 curl --request PUT \
   --url 'https://api.spotify.com/v1/me/albums?ids=382ObEPsp2rxGrnsizN5TX%2C1A2GTWGtFfWp7KSQTwWOyo%2C2noRn2Aes5aoNVsU6iWThc' \
-  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z' \
+ --header 'Authorization: Bearer <access_token>' \
   --header 'Content-Type: application/json' \
   --data '{
     "ids": [
@@ -984,7 +984,7 @@ https://api.spotify.com/v1/me/albums
 
 DELETE https://api.spotify.com/v1/me/albums
 
-Authorization: Bearer <access_token>
+--header 'Authorization: Bearer <access_token>'
 
 ```
 
@@ -1007,7 +1007,7 @@ Authorization: Bearer <access_token>
 
 curl --request DELETE \
   --url 'https://api.spotify.com/v1/me/albums?ids=382ObEPsp2rxGrnsizN5TX%2C1A2GTWGtFfWp7KSQTwWOyo%2C2noRn2Aes5aoNVsU6iWThc' \
-  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z' \
+  --header 'Authorization: Bearer <access_token>'
   --header 'Content-Type: application/json' \
   --data '{
     "ids": [
@@ -1049,7 +1049,7 @@ https://api.spotify.com/v1/artists
 GET https://api.spotify.com/v1/artists
 
 
-Authorization: Bearer <access_token>
+--header 'Authorization: Bearer <access_token>'
 
 ```
 
@@ -1064,7 +1064,7 @@ Authorization: Bearer <access_token>
 
 curl --request GET \
   --url 'https://api.spotify.com/v1/artists?ids=2CIMQHirSU0MQqyYHq0eOx%2C57dN52uHvrHOxijzpIgu3E%2C1vCWHaC5f2uS3yhpwWbIA6' \
-  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
+ --header 'Authorization: Bearer <access_token>'
 
 ```
 
@@ -1393,7 +1393,7 @@ PUT https://api.spotify.com/v1/me/player/pause
 
 curl --request PUT \
   --url https://api.spotify.com/v1/me/player/pause \
-  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
+ --header 'Authorization: Bearer <access_token>'
 
 ```
 
@@ -1435,7 +1435,7 @@ POST https://api.spotify.com/v1/me/player/next
 
 curl --request POST \
   --url https://api.spotify.com/v1/me/player/next \
-  --header 'Authorization: Bearer 1POdFZRZbvb...qqillRxMr2z'
+  --header 'Authorization: Bearer <access_token>'
 
 ```
 
