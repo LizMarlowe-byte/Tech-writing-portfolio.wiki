@@ -1022,7 +1022,7 @@ curl --request DELETE \
 If successful (**200** status code), the specified albums have been removed from the library.
 
 
-## Artists <a id="artists"></a> 👤
+## Artists👤
 
 Endpoints related to retrieving Spotify catalog information for a single or multiple artists by their unique Spotify IDs.
 
