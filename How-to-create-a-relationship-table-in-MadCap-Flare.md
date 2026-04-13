@@ -20,7 +20,7 @@ As a **Senior Content Developer** at Verint Systems, Inc., I incorporated these 
 
 <h1 id="overview">📝 Overview</h1> 
 
-In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike regular cross-references, links in relationship tables are dynamic. Because related links are generated at build time from the table, removing a topic from a row (or the project) prevents stale links from appearing after you rebuild.
+In MadCap Flare, _relationship tables_ allow you to create groups of related topics and define how they link to each other. Unlike manual cross‑references, relationship table links are generated dynamically at build time. If a topic is removed from a row or deleted from the project, it automatically disappears from the output, preventing stale links.
 
 <h1 id="target-audience">🎯 Target audience</h1>
 
