@@ -64,7 +64,7 @@ This example shows a relationship table for a _Getting Started_ chapter, with co
 
 - Ensure you have a working installation of MadCap Flare.
 
-- Ensure you have a DITA-structured guide where each topic is one of three types: _concept_, _task_, or _reference_.
+- Ensure you have a topic-based, structured guide where each topic is one of three types: _concept_, _task_, or _reference_.
 
 - Basic familiarity with MadCap Flare is assumed; this guide does _not_ cover introductory concepts.
 
