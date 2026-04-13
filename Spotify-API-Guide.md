@@ -437,7 +437,7 @@ An app provides the _client ID_ and _client secret_ you need to request an acces
 |:--------------|:----------|
 |App name       |Enter the name of the application.|
 |App description |Enter a description of the application.|
-|Website         |Optional_. Enter the Web domain or URL that allows users to get more information about your application.|
+|Website         |Optional. Enter the Web domain or URL that allows users to get more information about your application.|
 |Redirect URIs   |Enter one or more URIs where users can be redirected after authentication success or failure, and select **Add**. <br>These URIs enable the Spotify authentication service to automatically invoke your app every time the user logs in. For example: http://127.0.0.1:8080/. <br>Note that on iOS apps, the redirect URI must adhere to the following:<ul><li>All of the characters are lowercase.</li><li>Prefix _must_ be unique to your application. (It cannot be a general prefix like http.) NOTE: The prefix must only be used by your application for authenticating Spotify. If you already have a URL scheme handled by your application for other uses, do _not_ reuse it.</li><li>Include a path after the first pair of forward slashes. <br>For example, if your app name is _Get My Fav Music Stats_, a good candidate for the redirect URI could be: `get-my-fav-music-stats-login://callback`.</li></ul>|
 |Which API/SDKs are you planning to use?|Select the type of APIs/SDKs you are planning to use for the app.|
 |I understand and agree with Spotify's Developer Terms of Service and Design Guidelines. | Select the terms of service.
