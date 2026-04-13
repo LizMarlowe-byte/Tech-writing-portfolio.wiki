@@ -1,6 +1,6 @@
 ## ℹ️ About this article
 
-I created this article to address a documentation gap I noticed in [_MadCap Flare's_](https://www.madcapsoftware.com/) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Flare_icon.png" alt= "MadCap Flare icon" width="20" style="vertical-align:middle; margin-left:10px;" /> official guidance on _relationship tables_, a DITA-based feature that dynamically links related topics. 
+I created this article to address a documentation gap I noticed in [_MadCap Flare's_](https://www.madcapsoftware.com/) <img src="https://raw.githubusercontent.com/LizMarlowe-byte/Tech-writing-portfolio/main/Images/Flare_icon.png" alt= "MadCap Flare icon" width="20" style="vertical-align:middle; margin-left:10px;" /> official guidance on _relationship tables_, a feature that dynamically links related topics. 
 
 While the feature is documented conceptually, the official instructions lack practical examples, real-world use cases, and the level of detail content developers need to implement it confidently. After receiving recurring feedback from writers on my team who struggled to apply the feature, I created these instructions to provide clear explanations, actionable steps, and structured best practices that support both understanding and successful application.
 
