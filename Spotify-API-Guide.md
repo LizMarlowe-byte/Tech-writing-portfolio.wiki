@@ -111,7 +111,7 @@ Select the right grant type for the application you are building:
 
 - [Authorization Code](https://developer.spotify.com/documentation/web-api/tutorials/code-flow): When developing a long-running application, like a web app running on the server, use this grant type, in which the user grants permission only once and the client secret can be safely stored.
 
-- [Authorization Code with PKCE Extension](https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow): When developing a desktop app, mobile app, or JavaScript web app that run in a browser, the client secret is _not_ safe. To provide protection against attacks where the authorization code can be intercepted, use this grant type.
+- [Authorization Code with PKCE Extension](https://developer.spotify.com/documentation/web-api/tutorials/code-pkce-flow): When developing a desktop app, mobile app, or JavaScript web app that runs in a browser, the client secret is _not_ safe. To provide protection against attacks where the authorization code can be intercepted, use this grant type.
 
 - [Client Credentials](https://developer.spotify.com/documentation/web-api/tutorials/client-credentials-flow): When developing applications that run on the backend, such as CLIs or daemons, the system authenticates and authorizes the app rather than the user. For these applications, Client Credentials is the typical choice. This grant type does _not_ include user authentication, so only endpoints that do _not_ request user information (such as profile data) can be accessed.
 
