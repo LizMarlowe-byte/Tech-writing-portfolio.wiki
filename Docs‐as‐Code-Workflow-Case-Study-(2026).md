@@ -79,7 +79,10 @@ In a docs-as-code environment, documentation is treated like software:
 
 |Term           |Description|
 |:--------------|:-----------------------|
-|Docs-as-code   |              |
+|branch         |Parallel version of a repo within the repo that does not affect the primary or main branch. You can freely work in a branch without affecting the live version. After you make changes, you can merge your branch into the main branch to publish your changes.|
+|clone          |Copy of a repo that lives on your local drive instead of on a website's server.|
+|commit         |Point-in-time snapshot of a repo.|
+|Docs-as-code   |Modern technical documentation methodology where companies treat documentation the same way they treat software—using the same tools, workflows, and automation to produce, review, and publish content.              |
 |Git            |              |
 |Markdown       |   |
 |Static Site Generators (SSGs)|   |
