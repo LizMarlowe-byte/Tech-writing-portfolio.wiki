@@ -59,6 +59,18 @@ Traditional documentation often lives in isolated systems (“documentation silo
 
 When documentation is built through the same CI/CD pipeline as the product itself, using linting, link checking, automated testing, and incremental improvement, teams produce content that matches the technical accuracy, pace, and quality expected by the developers consuming the docs.
 
+## Docs-as-code goals
+
+When you treat docs as code, you accomplish the following goals:
+
+|Goal           |Description|
+|:--------------|:-----------------------|
+|Distribute contributions |              |
+|Developer                |              |
+|Professional   |   |
+|Expert         |   |
+|Enterprise     |  |
+
 # Environment & Terminology
 
 ## Docs-as-Code Environment
@@ -91,22 +103,6 @@ In a docs-as-code environment, documentation is treated like software:
 |CD             |
 |DocOps         |
 |Repo
-
-## Docs-as-code goals
-
-When you treat docs as code, you accomplish the following goals:
-
-|Goal           |Description|
-|:--------------|:-----------------------|
-|Distribute contributions |              |
-|Developer                |              |
-|Professional   |   |
-|Expert         |   |
-|Enterprise     |  |
-
-
-
-
 
 # At-a-Glance
 
